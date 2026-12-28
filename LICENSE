@@ -1,0 +1,86 @@
+DUAL OPEN-SCIENCE LICENSE
+Unmasking the Voynich Manuscript (Beinecke MS 408)
+Directed by Sébastien Bernard — Release 1.0.0 (2026-12-28)
+
+This repository and archival deposit use a Dual Open-Science License designed to maximize
+reproducibility for both software engineers and humanities/scientific researchers:
+
+  1. SOFTWARE & CODE (`src/`, `tests/`, HTML/JS/CSS builders, build scripts):
+     Licensed under the MIT License (below).
+
+  2. REPORTS, TRANSLATIONS, PLATES, FIGURES, DOCUMENTATION & DERIVED DATASETS
+     (`*.md`, `*.pdf`, `public_edition/`, `data/`, `atlas/`):
+     Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) (below).
+
+  3. THIRD-PARTY ARCHIVAL SOURCE IMAGERY (YALE UNIVERSITY BEINECKE MS 408):
+     Public-domain manuscript facsimile courtesy of Yale University; explicitly disclaimed
+     from any copyright claim by this project (see Section 3 below).
+
+===============================================================================
+SECTION 1 — MIT LICENSE (SOFTWARE, SCRIPTS, TESTS & INTERACTIVE BUILDERS)
+===============================================================================
+
+Copyright (c) 2026 Sébastien Bernard
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+===============================================================================
+SECTION 2 — CREATIVE COMMONS ATTRIBUTION 4.0 INTERNATIONAL (CC BY 4.0)
+            (REPORTS, TRANSLATIONS, MUSEUM PLATES & DERIVED JSON DATASETS)
+===============================================================================
+
+Copyright (c) 2026 Sébastien Bernard
+
+All original prose, bilingual reports (English and Canadian French fr-CA),
+translations, analytical figures, museum plates, scholarship concordances,
+and derived JSON/CSV datasets in this release are licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0).
+
+To view a copy of the full legal code, visit:
+  https://creativecommons.org/licenses/by/4.0/legalcode
+
+Summary of your rights (not a substitute for the full license):
+  - Share: copy and redistribute the material in any medium or format for any purpose,
+    even commercially.
+  - Adapt: remix, transform, and build upon the material for any purpose, even commercially.
+
+Under the following terms:
+  - Attribution: You must give appropriate credit to Sébastien Bernard (see `CITATION.cff`),
+    provide a link to the license, and indicate if changes were made. You may do so in any
+    reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+  - No additional restrictions: You may not apply legal terms or technological measures that
+    legally restrict others from doing anything the license permits.
+
+===============================================================================
+SECTION 3 — THIRD-PARTY ARCHIVAL SOURCE DISCLAIMER (BEINECKE MS 408)
+===============================================================================
+
+This project makes NO claim of copyright over the underlying medieval manuscript
+Beinecke MS 408 ("The Voynich Manuscript") or over Yale University's public-domain
+digital facsimile (Digital Facsimile ID 2002046), held and made openly accessible by:
+
+  Beinecke Rare Book and Manuscript Library, Yale University
+  New Haven, Connecticut, USA
+  https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript
+
+All folio thumbnails, miniature crops, and analytical excerpts derived from Yale
+University's public-domain facsimile remain free of any copyright claim by this
+project and must retain proper institutional credit to the Beinecke Rare Book and
+Manuscript Library, Yale University. The raw master facsimile PDF (`2002046.pdf`)
+is excluded from Git and web redistribution; obtain it directly from Yale University.

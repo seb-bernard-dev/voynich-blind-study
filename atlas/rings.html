@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The repeating ring · 57v</title>
+<style>
+:root{--paper:#f7f4ed;--ink:#222e2e;--muted:#585f5a;--green:#135f5b;--red:#963d2e;--line:#cfc8b8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.48 system-ui,sans-serif}
+main{max-width:1320px;padding:24px clamp(15px,4vw,57px) 40px;margin:auto}
+a{color:var(--green);text-underline-offset:3px}header,nav,.line,footer{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header{border-bottom:1px solid;padding-bottom:12px;margin-bottom:23px}
+header,.micro,.coord,.tag{font:12px/1.4 ui-monospace,Menlo,monospace}header,.tag{letter-spacing:1.3px;text-transform:uppercase;font-size:11px;font-weight:bold}
+h1,h2,p,figure,figcaption{margin:0}h1,h2,.big{font:normal clamp(34px,4.4vw,60px)/1.07 Georgia,serif;letter-spacing:-1.4px}
+h2{font-size:26px;letter-spacing:-.5px}p{max-width:76ch} .intro{font-size:16px;margin-top:8px;color:var(--muted)}
+button{background:none;color:inherit;border:0;font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+nav{padding:16px 0 10px}.switch{display:inline-flex;padding:3px;border:1px solid var(--line);border-radius:6px}
+.switch button{padding:6px 13px;border-radius:4px;font-weight:500;font-size:14px}.switch [aria-pressed=true]{background:var(--green);color:white}
+.small{font-size:13px;color:var(--muted)}.tag{color:var(--red)}.pagination button{font-size:16px;border:1px solid var(--line);border-radius:4px;padding:4px 9px}
+.scroller{overflow-x:auto;padding-bottom:4px}#matrix{min-width:800px;padding:4px 3px;display:grid;grid-template-columns:27px repeat(13,1fr) 1.31fr repeat(3,1fr);gap:3px;background:var(--paper)}
+#matrix button{padding:0;min-width:0}#matrix .coord{align-self:center;text-align:center;color:#5b605d;font-size:12px}
+#matrix canvas{display:block;width:100%;height:auto}
+#matrix .current{outline:2px solid var(--green);outline-offset:-2px;position:relative}
+#matrix button.current:after{content:"";position:absolute;inset:0;border:2px solid var(--green);pointer-events:none}
+#matrix .coord.current{background:var(--green);color:white}
+#matrix button:hover{outline:2px solid var(--red);position:relative}
+.hint{font-size:13px;color:var(--muted);margin:6px 0 20px}
+.under{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(20px,3vw,50px);border-top:1px solid var(--line);padding:22px 0}
+#source{display:block;width:100%;border-radius:5px;margin-top:10px;cursor:crosshair}
+figcaption{margin-top:8px;color:var(--muted);font-size:13px}
+#samples{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0 6px}
+#samples canvas{display:block;width:100%;border-radius:3px}
+#samples .coord{text-align:center;padding:5px 0;color:var(--muted)}
+.explain{font-size:14px;color:var(--muted);margin-top:10px}
+#chart{margin-top:20px;border-top:1px solid var(--line);padding-top:18px}
+#bars{display:grid;grid-template-columns:repeat(34,1fr);gap:3px;margin:8px 0 3px;align-items:end;height:94px}
+.bar{background:#a8b9b2;position:relative}.bar.best{background:var(--red)}
+.bar:after{content:attr(data-label);position:absolute;top:100%;left:50%;transform:translateX(-50%);font:11px monospace;padding-top:4px}
+#tokens{margin-top:29px;font-size:14px;color:var(--muted)}footer{border-top:1px solid var(--ink);padding-top:15px;font-size:13px}
+@media(max-width:800px){.under{grid-template-columns:1fr}.inspector{order:-1}header{font-size:10px}h2{font-size:23px}.switch button{font-size:13px;padding-inline:10px}#bars{gap:2px}.intro{font-size:15px}.pagination{font-size:13px}#matrix{min-width:765px}}
+</style></head>
+<body>
+<main>
+<header><span>Study 09 &nbsp; / &nbsp; Folio 57v &nbsp; / &nbsp; S115</span><a href="search.html">Search the manuscript ↗</a><a href="../PHASE_9.md">Study notes ↗</a></header>
+<h1>Four passes around one ring</h1>
+<p class="intro">Follow the second band from the outside. The same forms reappear after about a quarter turn. Compare counting the marks with rotating by a fixed angle.</p>
+<nav>
+<div class="switch"><button id="byOrder" aria-pressed="true">Count 17 positions</button><button id="byAngle" aria-pressed="false">Turn 90°</button></div>
+<div class="pagination line"><button id="prev" aria-label="Previous column">←</button><span class="micro" id="position"></span><button id="next" aria-label="Next column">→</button></div>
+</nav>
+<div class="scroller"><div id="matrix" aria-label="Aligned scan samples"></div></div>
+<p class="hint" id="method"></p>
+<div class="under">
+<figure>
+<div class="line"><h2>Where they appear</h2><a class="small" href="../data/scans/S115.jpg" target="_blank">Full scan ↗</a></div>
+<canvas id="source" width="1360" height="1360" aria-label="Wheel with selected positions indicated"></canvas>
+<figcaption>Choose any point on the ring. The red tick marks the widest center spacing. The first position after it is a display choice. Clockwise order here does not establish reading direction.</figcaption>
+</figure>
+<section class="inspector">
+<div class="line"><h2 id="title"></h2><span class="tag">Native scan details</span></div>
+<div id="samples"></div>
+<p class="explain" id="details" aria-live="polite"></p>
+<div id="chart">
+<h2>Which intervals match?</h2>
+<div id="bars" aria-label="Shape similarity by step from one to thirty-four"></div>
+<p id="tokens">The two highest mean image similarities occur at 17 and 34 positions. Adjacent marks score 0.490, compared with 0.628 at 17 and 0.635 at 34. Each bar starts at zero.</p>
+<p class="explain">These are comparisons of ink shapes. The 68 group centers were marked by eye. Alternative automatic segmentations gave 65–77 groups. The evidence for repetition is stronger than the evidence for a particular alphabet or a starting point.</p>
+</div>
+</section>
+</div>
+<footer><a href="../data/v9/rings/results.json">Measurements</a><a href="../data/v9/rows/index.html">Line spacing beside stars</a><a href="margins.html">Margin colors</a><a href="../V9_DIAGRAMS.md">Diagram labels</a><a href="../V9_MEMORY.md">Line matching</a></footer>
+</main>
+<script src="../data/v9/rings/viewer.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {points,angular_samples:N,offset,radius:R,center:[cx,cy],scores,alignment}=ringStudy;
+const scan=new Image();
+const source=$('source'),ctx=source.getContext('2d'),X0=cx-680,Y0=cy-680;
+const n=points.length, tau=2*Math.PI, wrap=(v,m)=>(v%m+m)%m;
+const start=offset;
+let column=13, rigid=false;
+const radians=i=>points[i]*tau/N;
+const distance=(a,b)=>Math.abs(wrap(a-b+N/2,N)-N/2);
+const nearest=target=>points.reduce((a,p,i)=>distance(p,target)<distance(points[a],target)?i:a,0);
+const index=(j,k)=>rigid?nearest(points[(start+j)%n]+k*N/4):(start+j+17*k)%n;
+const letter=k=>'ABCD'[k];
+function tile(i,w,h){
+  const a=radians(i),u=cx+(R+6)*Math.sin(a),v=cy-(R+6)*Math.cos(a);
+  const canvas=document.createElement('canvas');canvas.width=w*3;canvas.height=h*3;
+  const c=canvas.getContext('2d');c.scale(3,3);c.translate(w/2,h/2);c.rotate(-a);
+  c.drawImage(scan,-u,-v);return canvas;
+}
+function sourceView(){
+  ctx.drawImage(scan,X0,Y0,1360,1360,0,0,1360,1360);
+  const gapAngle=tau*(points[start]+points[start-1])/2/N;
+  function at(a,r){return [680+r*Math.sin(a),680-r*Math.cos(a)]}
+  ctx.beginPath();ctx.moveTo(...at(gapAngle,R-38));ctx.lineTo(...at(gapAngle,R+40));
+  ctx.strokeStyle='#982d20';ctx.lineWidth=6;ctx.stroke();
+  for(let k=0;k<4;k++){
+    const a=radians(index(column,k));
+    ctx.beginPath();ctx.arc(...at(a,R),35,0,tau);ctx.strokeStyle='#0f4d4a';ctx.lineWidth=5;ctx.stroke();
+    ctx.beginPath();ctx.arc(...at(a,R+69),24,0,tau);ctx.fillStyle='#0f4d4a';ctx.fill();
+    ctx.fillStyle='white';ctx.font='bold 30px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(letter(k),...at(a,R+69));
+  }
+}
+function setCol(j,scroll=false){
+  column=wrap(j,17);
+  $('position').textContent='Column '+(column+1)+' of 17';
+  $('title').textContent='Column '+(column+1);
+  for(const node of document.querySelectorAll('[data-col]')){
+    const active=Number(node.dataset.col)===column;
+    node.classList.toggle('current',active);
+    if(node.tagName==='BUTTON')node.setAttribute('aria-pressed',String(active));
+  }
+  if(scroll){
+    const box=$('matrix').parentElement;
+    const item=$('matrix').querySelector('.current');
+    box.scrollLeft+=item.getBoundingClientRect().left-box.getBoundingClientRect().left-box.clientWidth/2;
+  }
+  $('samples').replaceChildren();
+  const inds=[];
+  for(let k=0;k<4;k++){
+    const i=index(column,k), cell=document.createElement('div'),label=document.createElement('div');
+    inds.push(i);
+    label.className='coord';label.textContent=letter(k)+' · '+(360*points[i]/N).toFixed(1)+'°';
+    cell.append(tile(i,82,86),label);$('samples').append(cell);
+  }
+  const steps=inds.map((i,k)=>wrap(inds[(k+1)%4]-i,n));
+  const arcs=inds.map((i,k)=>(wrap(points[inds[(k+1)%4]]-points[i],N)*360/N).toFixed(1)+'°');
+  const hits=alignment.position_ranks.filter(row=>row[column]===1).length;
+  $('details').textContent=rigid?'Counting from one selected group to the next, including the return to A, gives '+steps.join(', ')+' steps. The fixed angle can choose a neighboring form.':
+     'The four jumps of 17 positions span '+arcs.join(', ')+'. A comparison with the other three rows ranked the correct column first for '+hits+' of these four samples.';
+  sourceView();
+}
+function render(){
+  $('byOrder').setAttribute('aria-pressed',String(!rigid));
+  $('byAngle').setAttribute('aria-pressed',String(rigid));
+  $('method').textContent=rigid?'For each mark in A, rows B–D show the nearest marked center after 90°, 180° and 270°. Some groups can appear twice or be skipped.':
+   'Read each row left to right in clockwise order. Each tile shows the original scan rotated to put the outside of the ring at the top. Tightly spaced neighbors can enter the same crop. Select a column to compare all four examples.';
+  const matrix=$('matrix');matrix.replaceChildren();
+  matrix.append(document.createElement('span'));
+  for(let j=0;j<17;j++){
+    const h=document.createElement('div');h.textContent=j+1;h.dataset.col=j;h.className='coord';matrix.append(h);
+  }
+  for(let k=0;k<4;k++){
+    const lab=document.createElement('span');lab.className='coord';lab.textContent=letter(k);matrix.append(lab);
+    for(let j=0;j<17;j++){
+      const b=document.createElement('button');
+      b.append(tile(index(j,k),j===13?76:58,76));b.dataset.col=j;
+      b.setAttribute('aria-label','Row '+letter(k)+', column '+(j+1));
+      b.onclick=()=>setCol(j);matrix.append(b);
+    }
+  }
+  setCol(column,true);
+}
+scan.onload=()=>{
+  for(const s of [...scores].sort((a,b)=>a.lag-b.lag)){
+    const b=document.createElement('div');
+    b.className='bar'+([17,34].includes(s.lag)?' best':'');
+    b.style.height=(s.similarity*100)+'%';b.title=s.lag+' steps · '+s.similarity.toFixed(4);
+    b.dataset.label=[1,5,10,17,24,29,34].includes(s.lag)?s.lag:'';
+    $('bars').append(b);
+  }
+  render();
+  $('byOrder').onclick=()=>{rigid=false;render()};
+  $('byAngle').onclick=()=>{rigid=true;render()};
+  $('prev').onclick=()=>setCol(column-1,true);$('next').onclick=()=>setCol(column+1,true);
+  source.onclick=e=>{
+    const b=source.getBoundingClientRect(),ang=Math.atan2(e.clientX-b.left-b.width/2,b.top+b.height/2-e.clientY);
+    const i=nearest(ang*N/tau);rigid=false;column=wrap(i-start,17);render();
+  };
+};
+scan.onerror=()=>{$('method').textContent='The viewer could not load data/scans/S115.jpg. Keep the atlas and data folders together.'};
+scan.src='../data/scans/S115.jpg';
+</script>
+</body>
+</html>

@@ -1,0 +1,2848 @@
+{
+  "metadata": {
+    "phase": "Phase 11 Decoding Attack #1 — Folio 57v (S115) 4x17 Key-Ring Rosetta Test",
+    "version": "v11.0",
+    "generated_at": "2026-12-27T21:57:40Z",
+    "strict_firewall": true,
+    "zero_web_calls": true,
+    "zero_fabricated_translations": true,
+    "decontaminated_corpus_rule": true,
+    "seeds": {
+      "alignment": 20261101,
+      "hypothesis_a": 20261102,
+      "hypothesis_b": 20261103
+    },
+    "runtime_sec": 20.65
+  },
+  "decontamination_audit": {
+    "flagged_ids_count": 186,
+    "raw_corpus_words": 36002,
+    "excluded_corpus_words": 186,
+    "clean_corpus_words": 35816,
+    "clean_lines_count": 7265,
+    "audit_total_labels": 1079,
+    "covered_ge80_count": 309,
+    "raw_labels_count": 1079,
+    "excluded_labels_count": 309,
+    "clean_isolated_labels_count": 770
+  },
+  "ring_geometry": {
+    "source_scan": "data/scans/S115.jpg",
+    "centers_file": "data/v9/rings/centers.txt",
+    "center_xy": [
+      916,
+      772
+    ],
+    "radius_px": 486,
+    "angular_samples": 3072,
+    "n_stroke_groups": 68,
+    "n_passes": 4,
+    "period": 17,
+    "start_offset_index": 58,
+    "mean_interpass_consistency": 0.6109
+  },
+  "visual_alignment_k21": {
+    "method": "4-pass registered master templates (S115, R=486, offset=58) x K=21 multi-scale/slant (0.45*HOG64 + 0.35*ProtoDens8x8 + 0.20*SpriteNCC32)",
+    "hungarian_mean_similarity": 0.80398,
+    "upright_mean_similarity": 0.75372,
+    "rank1_agreement_count": 11,
+    "rank1_agreement_pct": 64.71,
+    "perm_null_bijections": {
+      "n_perm": 5000,
+      "obs_mean": 0.80398,
+      "null_mean": 0.63624,
+      "null_std": 0.02492,
+      "null_max": 0.71225,
+      "z_score": 6.732,
+      "p_value": 0.0002
+    },
+    "perm_null_row_shuffled_hungarian": {
+      "n_perm": 1000,
+      "obs_mean": 0.80398,
+      "null_mean": 0.80626,
+      "null_max": 0.81658,
+      "p_value": 0.73027
+    },
+    "mapped_ring_gids": [
+      "G01",
+      "G15",
+      "G06",
+      "G19",
+      "G14",
+      "G13",
+      "G07",
+      "G17",
+      "G16",
+      "G02",
+      "G05",
+      "G11",
+      "G03",
+      "G10",
+      "G04",
+      "G12",
+      "G21"
+    ],
+    "mapped_ring_symbols": [
+      "e",
+      "r",
+      "q",
+      "d",
+      "u",
+      "f",
+      "b",
+      "n",
+      "l",
+      "i",
+      "h",
+      "g",
+      "a",
+      "t",
+      "o",
+      "p",
+      "m"
+    ],
+    "unassigned_k21_glyphs": [
+      {
+        "gid": "G08",
+        "symbol": "c",
+        "archetype": "open_right_curve"
+      },
+      {
+        "gid": "G09",
+        "symbol": "k",
+        "archetype": "gallows_2leg"
+      },
+      {
+        "gid": "G18",
+        "symbol": "s",
+        "archetype": "open_right_curve"
+      },
+      {
+        "gid": "G20",
+        "symbol": "w",
+        "archetype": "open_right_curve"
+      }
+    ],
+    "assignments": [
+      {
+        "pos": 1,
+        "pid": "P01",
+        "height_px": 16,
+        "width_px": 17,
+        "bbox_area_px": 272,
+        "aspect_ratio": 1.0625,
+        "ink_mass": 98.37,
+        "protrusion_top": 10.07,
+        "protrusion_mid": 90.58,
+        "protrusion_bot": 11.339,
+        "pass_consistency": 0.7774,
+        "pass_azimuths": [
+          2638,
+          405,
+          1164,
+          1881
+        ],
+        "assigned_gid": "G01",
+        "assigned_symbol": "e",
+        "assigned_archetype": "closed_oval",
+        "is_vowel": true,
+        "assigned_score": 0.9071,
+        "upright_score": 0.9046,
+        "assigned_rank_in_row": 1,
+        "best_transform": {
+          "shear": -0.22,
+          "scale_x": 1.0,
+          "hog_cos": 0.8979,
+          "dens_cos": 0.9467,
+          "sprite_ncc": 0.8581
+        },
+        "top3_candidates": [
+          {
+            "gid": "G01",
+            "symbol": "e",
+            "score": 0.9071
+          },
+          {
+            "gid": "G19",
+            "symbol": "d",
+            "score": 0.8622
+          },
+          {
+            "gid": "G14",
+            "symbol": "u",
+            "score": 0.7878
+          }
+        ],
+        "compound": {
+          "pos": 1,
+          "pid": "P01",
+          "best_single_upright_score": 0.9046,
+          "best_pair_score": 0.7715,
+          "compound_visual_gain": -0.1331,
+          "best_pair_gids": "G11+G17",
+          "best_pair_symbols": "g+n",
+          "best_pair_layout": "side_by_side",
+          "ink_mass": 98.37,
+          "ink_mass_ratio_vs_median": 0.642,
+          "ink_mass_z": -0.687,
+          "bbox_area_ratio_vs_median": 0.387,
+          "protrusion_top": 10.07,
+          "flagged_compound": false
+        }
+      },
+      {
+        "pos": 2,
+        "pid": "P02",
+        "height_px": 20,
+        "width_px": 17,
+        "bbox_area_px": 340,
+        "aspect_ratio": 0.85,
+        "ink_mass": 100.165,
+        "protrusion_top": 11.351,
+        "protrusion_mid": 91.238,
+        "protrusion_bot": 9.655,
+        "pass_consistency": 0.7558,
+        "pass_azimuths": [
+          2677,
+          442,
+          1204,
+          1900
+        ],
+        "assigned_gid": "G15",
+        "assigned_symbol": "r",
+        "assigned_archetype": "open_left_curve",
+        "is_vowel": false,
+        "assigned_score": 0.825,
+        "upright_score": 0.7975,
+        "assigned_rank_in_row": 5,
+        "best_transform": {
+          "shear": 0.22,
+          "scale_x": 1.15,
+          "hog_cos": 0.8155,
+          "dens_cos": 0.8895,
+          "sprite_ncc": 0.7337
+        },
+        "top3_candidates": [
+          {
+            "gid": "G13",
+            "symbol": "f",
+            "score": 0.8982
+          },
+          {
+            "gid": "G11",
+            "symbol": "g",
+            "score": 0.8692
+          },
+          {
+            "gid": "G21",
+            "symbol": "m",
+            "score": 0.8342
+          }
+        ],
+        "compound": {
+          "pos": 2,
+          "pid": "P02",
+          "best_single_upright_score": 0.8845,
+          "best_pair_score": 0.7432,
+          "compound_visual_gain": -0.1413,
+          "best_pair_gids": "G13+G19",
+          "best_pair_symbols": "f+d",
+          "best_pair_layout": "gallows_over_bench",
+          "ink_mass": 100.17,
+          "ink_mass_ratio_vs_median": 0.654,
+          "ink_mass_z": -0.668,
+          "bbox_area_ratio_vs_median": 0.484,
+          "protrusion_top": 11.35,
+          "flagged_compound": false
+        }
+      },
+      {
+        "pos": 3,
+        "pid": "P03",
+        "height_px": 27,
+        "width_px": 20,
+        "bbox_area_px": 540,
+        "aspect_ratio": 0.7407,
+        "ink_mass": 170.464,
+        "protrusion_top": 11.697,
+        "protrusion_mid": 159.659,
+        "protrusion_bot": 19.184,
+        "pass_consistency": 0.7345,
+        "pass_azimuths": [
+          2722,
+          487,
+          1249,
+          1933
+        ],
+        "assigned_gid": "G06",
+        "assigned_symbol": "q",
+        "assigned_archetype": "looped_core",
+        "is_vowel": false,
+        "assigned_score": 0.9328,
+        "upright_score": 0.9104,
+        "assigned_rank_in_row": 1,
+        "best_transform": {
+          "shear": 0.11,
+          "scale_x": 1.15,
+          "hog_cos": 0.9323,
+          "dens_cos": 0.9626,
+          "sprite_ncc": 0.8815
+        },
+        "top3_candidates": [
+          {
+            "gid": "G06",
+            "symbol": "q",
+            "score": 0.9328
+          },
+          {
+            "gid": "G11",
+            "symbol": "g",
+            "score": 0.887
+          },
+          {
+            "gid": "G07",
+            "symbol": "b",
+            "score": 0.8772
+          }
+        ],
+        "compound": {
+          "pos": 3,
+          "pid": "P03",
+          "best_single_upright_score": 0.9104,
+          "best_pair_score": 0.7283,
+          "compound_visual_gain": -0.1822,
+          "best_pair_gids": "G13+G18",
+          "best_pair_symbols": "f+s",
+          "best_pair_layout": "gallows_over_bench",
+          "ink_mass": 170.46,
+          "ink_mass_ratio_vs_median": 1.112,
+          "ink_mass_z": 0.096,
+          "bbox_area_ratio_vs_median": 0.769,
+          "protrusion_top": 11.7,
+          "flagged_compound": false
+        }
+      },
+      {
+        "pos": 4,
+        "pid": "P04",
+        "height_px": 30,
+        "width_px": 21,
+        "bbox_area_px": 630,
+        "aspect_ratio": 0.7,
+        "ink_mass": 157.549,
+        "protrusion_top": 11.328,
+        "protrusion_mid": 149.397,
+        "protrusion_bot": 15.559,
+        "pass_consistency": 0.6216,
+        "pass_azimuths": [
+          2771,
+          524,
+          1288,
+          1973
+        ],
+        "assigned_gid": "G19",
+        "assigned_symbol": "d",
+        "assigned_archetype": "open_left_curve",
+        "is_vowel": false,
+        "assigned_score": 0.7287,
+        "upright_score": 0.7047,
+        "assigned_rank_in_row": 6,
+        "best_transform": {
+          "shear": 0.0,
+          "scale_x": 1.15,
+          "hog_cos": 0.7409,
+          "dens_cos": 0.7891,
+          "sprite_ncc": 0.5956
+        },
+        "top3_candidates": [
+          {
+            "gid": "G16",
+            "symbol": "l",
+            "score": 0.8085
+          },
+          {
+            "gid": "G13",
+            "symbol": "f",
+            "score": 0.7801
+          },
+          {
+            "gid": "G11",
+            "symbol": "g",
+            "score": 0.7801
+          }
+        ],
+        "compound": {
+          "pos": 4,
+          "pid": "P04",
+          "best_single_upright_score": 0.7901,
+          "best_pair_score": 0.655,
+          "compound_visual_gain": -0.1351,
+          "best_pair_gids": "G13+G18",
+          "best_pair_symbols": "f+s",
+          "best_pair_layout": "gallows_over_bench",
+          "ink_mass": 157.55,
+          "ink_mass_ratio_vs_median": 1.028,
+          "ink_mass_z": -0.044,
+          "bbox_area_ratio_vs_median": 0.897,
+          "protrusion_top": 11.33,
+          "flagged_compound": false
+        }
+      },
+      {
+        "pos": 5,
+        "pid": "P05",
+        "height_px": 16,
+        "width_px": 21,
+        "bbox_area_px": 336,
+        "aspect_ratio": 1.3125,
+        "ink_mass": 84.002,
+        "protrusion_top": 10.577,
+        "protrusion_mid": 77.923,
+        "protrusion_bot": 21.77,
+        "pass_consistency": 0.7722,
+        "pass_azimuths": [
+          2814,
+          558,
+          1324,
+          2007
+        ],
+        "assigned_gid": "G14",
+        "assigned_symbol": "u",
+        "assigned_archetype": "arched_core",
+        "is_vowel": true,
+        "assigned_score": 0.7876,
+        "upright_score": 0.7624,
+        "assigned_rank_in_row": 1,
+        "best_transform": {
+          "shear": 0.11,
+          "scale_x": 0.85,
+          "hog_cos": 0.7549,
+          "dens_cos": 0.8618,
+          "sprite_ncc": 0.7315
+        },
+        "top3_candidates": [
+          {
+            "gid": "G14",
+            "symbol": "u",
+            "score": 0.7876
+          },
+          {
+            "gid": "G09",
+            "symbol": "k",
+            "score": 0.7013
+          },
+          {
+            "gid": "G03",
+            "symbol": "a",
+            "score": 0.6977
+          }
+        ],
+        "compound": {
+          "pos": 5,
+          "pid": "P05",
+          "best_single_upright_score": 0.7624,
+          "best_pair_score": 0.887,
+          "compound_visual_gain": 0.1246,
+          "best_pair_gids": "G16+G20",
+          "best_pair_symbols": "l+w",
+          "best_pair_layout": "side_by_side",
+          "ink_mass": 84.0,
+          "ink_mass_ratio_vs_median": 0.548,
+          "ink_mass_z": -0.843,
+          "bbox_area_ratio_vs_median": 0.479,
+          "protrusion_top": 10.58,
+          "flagged_compound": false
+        }
+      },
+      {
+        "pos": 6,
+        "pid": "P06",
+        "height_px": 27,
+        "width_px": 28,
+        "bbox_area_px": 756,
+        "aspect_ratio": 1.037,
+        "ink_mass": 183.56,
+        "protrusion_top": 3.368,
+        "protrusion_mid": 172.556,
+        "protrusion_bot": 16.082,
+        "pass_consistency": 0.6948,
+        "pass_azimuths": [
+          2863,
+          608,
+          1368,
+          2042
+        ],
+        "assigned_gid": "G13",
+        "assigned_symbol": "f",
+        "assigned_archetype": "upper_loop_desc",
+        "is_vowel": false,
+        "assigned_score": 0.807,
+        "upright_score": 0.7621,
+        "assigned_rank_in_row": 1,
+        "best_transform": {
+          "shear": 0.0,
+          "scale_x": 0.85,
+          "hog_cos": 0.8302,
+          "dens_cos": 0.8463,
+          "sprite_ncc": 0.6858
+        },
+        "top3_candidates": [
+          {
+            "gid": "G13",
+            "symbol": "f",
+            "score": 0.807
+          },
+          {
+            "gid": "G16",
+            "symbol": "l",
+            "score": 0.7616
+          },
+          {
+            "gid": "G06",
+            "symbol": "q",
+            "score": 0.7584
+          }
+        ],
+        "compound": {
+          "pos": 6,
+          "pid": "P06",
+          "best_single_upright_score": 0.7621,
+          "best_pair_score": 0.6815,
+          "compound_visual_gain": -0.0807,
+          "best_pair_gids": "G13+G18",
+          "best_pair_symbols": "f+s",
+          "best_pair_layout": "gallows_over_bench",
+          "ink_mass": 183.56,
+          "ink_mass_ratio_vs_median": 1.198,
+          "ink_mass_z": 0.239,
+          "bbox_area_ratio_vs_median": 1.077,
+          "protrusion_top": 3.37,
+          "flagged_compound": false
+        }
+      },
+      {
+        "pos": 7,
+        "pid": "P07",
+        "height_px": 40,
+        "width_px": 25,
+        "bbox_area_px": 1000,
+        "aspect_ratio": 0.625,
+        "ink_mass": 210.42,
+        "protrusion_top": 11.796,
+        "protrusion_mid": 190.05,
+        "protrusion_bot": 12.503,
+        "pass_consistency": 0.6592,
+        "pass_azimuths": [
+          2907,
+          650,
+          1415,
+          2083
+        ],
+        "assigned_gid": "G07",
+        "assigned_symbol": "b",
+        "assigned_archetype": "open_right_curve",
+        "is_vowel": false,
+        "assigned_score": 0.847,
+        "upright_score": 0.7876,
+        "assigned_rank_in_row": 1,
+        "best_transform": {
+          "shear": 0.11,
+          "scale_x": 0.85,
+          "hog_cos": 0.9291,
+          "dens_cos": 0.841,
+          "sprite_ncc": 0.6727
+        },
+        "top3_candidates": [
+          {
+            "gid": "G07",
+            "symbol": "b",
+            "score": 0.847
+          },
+          {
+            "gid": "G05",
+            "symbol": "h",
+            "score": 0.8372
+          },
+          {
+            "gid": "G17",
+            "symbol": "n",
+            "score": 0.8202
+          }
+        ],
+        "compound": {
+          "pos": 7,
+          "pid": "P07",
+          "best_single_upright_score": 0.8064,
+          "best_pair_score": 0.6675,
+          "compound_visual_gain": -0.1389,
+          "best_pair_gids": "G07+G18",
+          "best_pair_symbols": "b+s",
+          "best_pair_layout": "side_by_side",
+          "ink_mass": 210.42,
+          "ink_mass_ratio_vs_median": 1.373,
+          "ink_mass_z": 0.531,
+          "bbox_area_ratio_vs_median": 1.425,
+          "protrusion_top": 11.8,
+          "flagged_compound": false
+        }
+      },
+      {
+        "pos": 8,
+        "pid": "P08",
+        "height_px": 35,
+        "width_px": 34,
+        "bbox_area_px": 1190,
+        "aspect_ratio": 0.9714,
+        "ink_mass": 211.943,
+        "protrusion_top": 3.824,
+        "protrusion_mid": 205.61,
+        "protrusion_bot": 6.823,
+        "pass_consistency": 0.6027,
+        "pass_azimuths": [
+          2947,
+          676,
+          1447,
+          2119
+        ],
+        "assigned_gid": "G17",
+        "assigned_symbol": "n",
+        "assigned_archetype": "open_left_curve",
+        "is_vowel": false,
+        "assigned_score": 0.8015,
+        "upright_score": 0.6561,
+        "assigned_rank_in_row": 2,
+        "best_transform": {
+          "shear": 0.22,
+          "scale_x": 0.85,
+          "hog_cos": 0.8381,
+          "dens_cos": 0.8348,
+          "sprite_ncc": 0.6609
+        },
+        "top3_candidates": [
+          {
+            "gid": "G07",
+            "symbol": "b",
+            "score": 0.8068
+          },
+          {
+            "gid": "G17",
+            "symbol": "n",
+            "score": 0.8015
+          },
+          {
+            "gid": "G06",
+            "symbol": "q",
+            "score": 0.7944
+          }
+        ],
+        "compound": {
+          "pos": 8,
+          "pid": "P08",
+          "best_single_upright_score": 0.7802,
+          "best_pair_score": 0.7165,
+          "compound_visual_gain": -0.0637,
+          "best_pair_gids": "G07+G18",
+          "best_pair_symbols": "b+s",
+          "best_pair_layout": "side_by_side",
+          "ink_mass": 211.94,
+          "ink_mass_ratio_vs_median": 1.383,
+          "ink_mass_z": 0.547,
+          "bbox_area_ratio_vs_median": 1.695,
+          "protrusion_top": 3.82,
+          "flagged_compound": false
+        }
+      },
+      {
+        "pos": 9,
+        "pid": "P09",
+        "height_px": 48,
+        "width_px": 44,
+        "bbox_area_px": 2112,
+        "aspect_ratio": 0.9167,
+        "ink_mass": 244.588,
+        "protrusion_top": 14.931,
+        "protrusion_mid": 229.524,
+        "protrusion_bot": 8.946,
+        "pass_consistency": 0.3485,
+        "pass_azimuths": [
+          2993,
+          728,
+          1495,
+          2171
+        ],
+        "assigned_gid": "G16",
+        "assigned_symbol": "l",
+        "assigned_archetype": "arched_core",
+        "is_vowel": false,
+        "assigned_score": 0.7934,
+        "upright_score": 0.7317,
+        "assigned_rank_in_row": 2,
+        "best_transform": {
+          "shear": 0.11,
+          "scale_x": 0.85,
+          "hog_cos": 0.8681,
+          "dens_cos": 0.7983,
+          "sprite_ncc": 0.6171
+        },
+        "top3_candidates": [
+          {
+            "gid": "G13",
+            "symbol": "f",
+            "score": 0.8084
+          },
+          {
+            "gid": "G16",
+            "symbol": "l",
+            "score": 0.7934
+          },
+          {
+            "gid": "G03",
+            "symbol": "a",
+            "score": 0.7519
+          }
+        ],
+        "compound": {
+          "pos": 9,
+          "pid": "P09",
+          "best_single_upright_score": 0.7375,
+          "best_pair_score": 0.729,
+          "compound_visual_gain": -0.0085,
+          "best_pair_gids": "G06+G05",
+          "best_pair_symbols": "q+h",
+          "best_pair_layout": "side_by_side",
+          "ink_mass": 244.59,
+          "ink_mass_ratio_vs_median": 1.596,
+          "ink_mass_z": 0.902,
+          "bbox_area_ratio_vs_median": 3.009,
+          "protrusion_top": 14.93,
+          "flagged_compound": false
+        }
+      },
+      {
+        "pos": 10,
+        "pid": "P10",
+        "height_px": 24,
+        "width_px": 36,
+        "bbox_area_px": 864,
+        "aspect_ratio": 1.5,
+        "ink_mass": 153.228,
+        "protrusion_top": 8.017,
+        "protrusion_mid": 164.609,
+        "protrusion_bot": 9.585,
+        "pass_consistency": 0.4062,
+        "pass_azimuths": [
+          3044,
+          770,
+          1546,
+          2219
+        ],
+        "assigned_gid": "G02",
+        "assigned_symbol": "i",
+        "assigned_archetype": "open_right_curve",
+        "is_vowel": true,
+        "assigned_score": 0.799,
+        "upright_score": 0.7197,
+        "assigned_rank_in_row": 2,
+        "best_transform": {
+          "shear": 0.22,
+          "scale_x": 0.85,
+          "hog_cos": 0.8666,
+          "dens_cos": 0.8361,
+          "sprite_ncc": 0.5821
+        },
+        "top3_candidates": [
+          {
+            "gid": "G01",
+            "symbol": "e",
+            "score": 0.8252
+          },
+          {
+            "gid": "G02",
+            "symbol": "i",
+            "score": 0.799
+          },
+          {
+            "gid": "G19",
+            "symbol": "d",
+            "score": 0.7792
+          }
+        ],
+        "compound": {
+          "pos": 10,
+          "pid": "P10",
+          "best_single_upright_score": 0.7748,
+          "best_pair_score": 0.7845,
+          "compound_visual_gain": 0.0097,
+          "best_pair_gids": "G09+G05",
+          "best_pair_symbols": "k+h",
+          "best_pair_layout": "side_by_side",
+          "ink_mass": 153.23,
+          "ink_mass_ratio_vs_median": 1.0,
+          "ink_mass_z": -0.091,
+          "bbox_area_ratio_vs_median": 1.231,
+          "protrusion_top": 8.02,
+          "flagged_compound": false
+        }
+      },
+      {
+        "pos": 11,
+        "pid": "P11",
+        "height_px": 39,
+        "width_px": 39,
+        "bbox_area_px": 1521,
+        "aspect_ratio": 1.0,
+        "ink_mass": 211.691,
+        "protrusion_top": 13.5,
+        "protrusion_mid": 197.558,
+        "protrusion_bot": 12.587,
+        "pass_consistency": 0.4458,
+        "pass_azimuths": [
+          32,
+          815,
+          1589,
+          2273
+        ],
+        "assigned_gid": "G05",
+        "assigned_symbol": "h",
+        "assigned_archetype": "open_right_curve",
+        "is_vowel": false,
+        "assigned_score": 0.8248,
+        "upright_score": 0.8099,
+        "assigned_rank_in_row": 1,
+        "best_transform": {
+          "shear": 0.0,
+          "scale_x": 0.85,
+          "hog_cos": 0.8634,
+          "dens_cos": 0.8664,
+          "sprite_ncc": 0.6648
+        },
+        "top3_candidates": [
+          {
+            "gid": "G05",
+            "symbol": "h",
+            "score": 0.8248
+          },
+          {
+            "gid": "G15",
+            "symbol": "r",
+            "score": 0.7688
+          },
+          {
+            "gid": "G13",
+            "symbol": "f",
+            "score": 0.7491
+          }
+        ],
+        "compound": {
+          "pos": 11,
+          "pid": "P11",
+          "best_single_upright_score": 0.8099,
+          "best_pair_score": 0.6688,
+          "compound_visual_gain": -0.1411,
+          "best_pair_gids": "G18+G18",
+          "best_pair_symbols": "s+s",
+          "best_pair_layout": "side_by_side",
+          "ink_mass": 211.69,
+          "ink_mass_ratio_vs_median": 1.382,
+          "ink_mass_z": 0.545,
+          "bbox_area_ratio_vs_median": 2.167,
+          "protrusion_top": 13.5,
+          "flagged_compound": false
+        }
+      },
+      {
+        "pos": 12,
+        "pid": "P12",
+        "height_px": 32,
+        "width_px": 24,
+        "bbox_area_px": 768,
+        "aspect_ratio": 0.75,
+        "ink_mass": 142.776,
+        "protrusion_top": 11.179,
+        "protrusion_mid": 137.181,
+        "protrusion_bot": 11.64,
+        "pass_consistency": 0.5968,
+        "pass_azimuths": [
+          89,
+          857,
+          1626,
+          2330
+        ],
+        "assigned_gid": "G11",
+        "assigned_symbol": "g",
+        "assigned_archetype": "open_right_curve",
+        "is_vowel": false,
+        "assigned_score": 0.7735,
+        "upright_score": 0.7029,
+        "assigned_rank_in_row": 1,
+        "best_transform": {
+          "shear": 0.22,
+          "scale_x": 0.85,
+          "hog_cos": 0.7918,
+          "dens_cos": 0.8286,
+          "sprite_ncc": 0.6358
+        },
+        "top3_candidates": [
+          {
+            "gid": "G11",
+            "symbol": "g",
+            "score": 0.7735
+          },
+          {
+            "gid": "G06",
+            "symbol": "q",
+            "score": 0.7324
+          },
+          {
+            "gid": "G13",
+            "symbol": "f",
+            "score": 0.7294
+          }
+        ],
+        "compound": {
+          "pos": 12,
+          "pid": "P12",
+          "best_single_upright_score": 0.7237,
+          "best_pair_score": 0.5773,
+          "compound_visual_gain": -0.1464,
+          "best_pair_gids": "G13+G18",
+          "best_pair_symbols": "f+s",
+          "best_pair_layout": "gallows_over_bench",
+          "ink_mass": 142.78,
+          "ink_mass_ratio_vs_median": 0.932,
+          "ink_mass_z": -0.205,
+          "bbox_area_ratio_vs_median": 1.094,
+          "protrusion_top": 11.18,
+          "flagged_compound": false
+        }
+      },
+      {
+        "pos": 13,
+        "pid": "P13",
+        "height_px": 19,
+        "width_px": 34,
+        "bbox_area_px": 646,
+        "aspect_ratio": 1.7895,
+        "ink_mass": 60.777,
+        "protrusion_top": 11.7,
+        "protrusion_mid": 58.555,
+        "protrusion_bot": 22.163,
+        "pass_consistency": 0.5535,
+        "pass_azimuths": [
+          141,
+          909,
+          1661,
+          2377
+        ],
+        "assigned_gid": "G03",
+        "assigned_symbol": "a",
+        "assigned_archetype": "arched_core",
+        "is_vowel": true,
+        "assigned_score": 0.6723,
+        "upright_score": 0.6502,
+        "assigned_rank_in_row": 1,
+        "best_transform": {
+          "shear": -0.22,
+          "scale_x": 1.15,
+          "hog_cos": 0.728,
+          "dens_cos": 0.712,
+          "sprite_ncc": 0.4775
+        },
+        "top3_candidates": [
+          {
+            "gid": "G03",
+            "symbol": "a",
+            "score": 0.6723
+          },
+          {
+            "gid": "G10",
+            "symbol": "t",
+            "score": 0.6265
+          },
+          {
+            "gid": "G12",
+            "symbol": "p",
+            "score": 0.6118
+          }
+        ],
+        "compound": {
+          "pos": 13,
+          "pid": "P13",
+          "best_single_upright_score": 0.6502,
+          "best_pair_score": 0.6971,
+          "compound_visual_gain": 0.047,
+          "best_pair_gids": "G15+G19",
+          "best_pair_symbols": "r+d",
+          "best_pair_layout": "side_by_side",
+          "ink_mass": 60.78,
+          "ink_mass_ratio_vs_median": 0.397,
+          "ink_mass_z": -1.096,
+          "bbox_area_ratio_vs_median": 0.92,
+          "protrusion_top": 11.7,
+          "flagged_compound": false
+        }
+      },
+      {
+        "pos": 14,
+        "pid": "P14",
+        "height_px": 55,
+        "width_px": 54,
+        "bbox_area_px": 2970,
+        "aspect_ratio": 0.9818,
+        "ink_mass": 443.539,
+        "protrusion_top": 87.015,
+        "protrusion_mid": 337.341,
+        "protrusion_bot": 19.975,
+        "pass_consistency": 0.4424,
+        "pass_azimuths": [
+          196,
+          976,
+          1711,
+          2423
+        ],
+        "assigned_gid": "G10",
+        "assigned_symbol": "t",
+        "assigned_archetype": "loop_stem_opener",
+        "is_vowel": false,
+        "assigned_score": 0.7335,
+        "upright_score": 0.7084,
+        "assigned_rank_in_row": 5,
+        "best_transform": {
+          "shear": 0.0,
+          "scale_x": 1.15,
+          "hog_cos": 0.8365,
+          "dens_cos": 0.7356,
+          "sprite_ncc": 0.4982
+        },
+        "top3_candidates": [
+          {
+            "gid": "G13",
+            "symbol": "f",
+            "score": 0.7607
+          },
+          {
+            "gid": "G03",
+            "symbol": "a",
+            "score": 0.7556
+          },
+          {
+            "gid": "G15",
+            "symbol": "r",
+            "score": 0.7462
+          }
+        ],
+        "compound": {
+          "pos": 14,
+          "pid": "P14",
+          "best_single_upright_score": 0.7388,
+          "best_pair_score": 0.756,
+          "compound_visual_gain": 0.0171,
+          "best_pair_gids": "G13+G04",
+          "best_pair_symbols": "f+o",
+          "best_pair_layout": "gallows_over_bench",
+          "ink_mass": 443.54,
+          "ink_mass_ratio_vs_median": 2.895,
+          "ink_mass_z": 3.065,
+          "bbox_area_ratio_vs_median": 4.231,
+          "protrusion_top": 87.02,
+          "flagged_compound": true
+        }
+      },
+      {
+        "pos": 15,
+        "pid": "P15",
+        "height_px": 17,
+        "width_px": 18,
+        "bbox_area_px": 306,
+        "aspect_ratio": 1.0588,
+        "ink_mass": 91.051,
+        "protrusion_top": 7.333,
+        "protrusion_mid": 81.693,
+        "protrusion_bot": 29.286,
+        "pass_consistency": 0.73,
+        "pass_azimuths": [
+          255,
+          1034,
+          1766,
+          2480
+        ],
+        "assigned_gid": "G04",
+        "assigned_symbol": "o",
+        "assigned_archetype": "open_left_curve",
+        "is_vowel": true,
+        "assigned_score": 0.8382,
+        "upright_score": 0.7663,
+        "assigned_rank_in_row": 1,
+        "best_transform": {
+          "shear": -0.11,
+          "scale_x": 0.85,
+          "hog_cos": 0.8683,
+          "dens_cos": 0.8619,
+          "sprite_ncc": 0.729
+        },
+        "top3_candidates": [
+          {
+            "gid": "G04",
+            "symbol": "o",
+            "score": 0.8382
+          },
+          {
+            "gid": "G14",
+            "symbol": "u",
+            "score": 0.8159
+          },
+          {
+            "gid": "G01",
+            "symbol": "e",
+            "score": 0.8157
+          }
+        ],
+        "compound": {
+          "pos": 15,
+          "pid": "P15",
+          "best_single_upright_score": 0.7921,
+          "best_pair_score": 0.8644,
+          "compound_visual_gain": 0.0723,
+          "best_pair_gids": "G02+G17",
+          "best_pair_symbols": "i+n",
+          "best_pair_layout": "side_by_side",
+          "ink_mass": 91.05,
+          "ink_mass_ratio_vs_median": 0.594,
+          "ink_mass_z": -0.767,
+          "bbox_area_ratio_vs_median": 0.436,
+          "protrusion_top": 7.33,
+          "flagged_compound": false
+        }
+      },
+      {
+        "pos": 16,
+        "pid": "P16",
+        "height_px": 16,
+        "width_px": 24,
+        "bbox_area_px": 384,
+        "aspect_ratio": 1.5,
+        "ink_mass": 61.414,
+        "protrusion_top": 6.318,
+        "protrusion_mid": 58.715,
+        "protrusion_bot": 19.783,
+        "pass_consistency": 0.5482,
+        "pass_azimuths": [
+          306,
+          1081,
+          1803,
+          2513
+        ],
+        "assigned_gid": "G12",
+        "assigned_symbol": "p",
+        "assigned_archetype": "crossbar_bench",
+        "is_vowel": false,
+        "assigned_score": 0.7733,
+        "upright_score": 0.692,
+        "assigned_rank_in_row": 1,
+        "best_transform": {
+          "shear": -0.22,
+          "scale_x": 1.15,
+          "hog_cos": 0.8744,
+          "dens_cos": 0.7516,
+          "sprite_ncc": 0.5834
+        },
+        "top3_candidates": [
+          {
+            "gid": "G12",
+            "symbol": "p",
+            "score": 0.7733
+          },
+          {
+            "gid": "G02",
+            "symbol": "i",
+            "score": 0.7537
+          },
+          {
+            "gid": "G01",
+            "symbol": "e",
+            "score": 0.7288
+          }
+        ],
+        "compound": {
+          "pos": 16,
+          "pid": "P16",
+          "best_single_upright_score": 0.692,
+          "best_pair_score": 0.7482,
+          "compound_visual_gain": 0.0561,
+          "best_pair_gids": "G02+G05",
+          "best_pair_symbols": "i+h",
+          "best_pair_layout": "side_by_side",
+          "ink_mass": 61.41,
+          "ink_mass_ratio_vs_median": 0.401,
+          "ink_mass_z": -1.089,
+          "bbox_area_ratio_vs_median": 0.547,
+          "protrusion_top": 6.32,
+          "flagged_compound": false
+        }
+      },
+      {
+        "pos": 17,
+        "pid": "P17",
+        "height_px": 26,
+        "width_px": 27,
+        "bbox_area_px": 702,
+        "aspect_ratio": 1.0385,
+        "ink_mass": 121.497,
+        "protrusion_top": 10.449,
+        "protrusion_mid": 114.829,
+        "protrusion_bot": 18.038,
+        "pass_consistency": 0.6957,
+        "pass_azimuths": [
+          358,
+          1123,
+          1847,
+          2548
+        ],
+        "assigned_gid": "G21",
+        "assigned_symbol": "m",
+        "assigned_archetype": "open_right_curve",
+        "is_vowel": false,
+        "assigned_score": 0.823,
+        "upright_score": 0.747,
+        "assigned_rank_in_row": 1,
+        "best_transform": {
+          "shear": 0.22,
+          "scale_x": 0.85,
+          "hog_cos": 0.8469,
+          "dens_cos": 0.8535,
+          "sprite_ncc": 0.7158
+        },
+        "top3_candidates": [
+          {
+            "gid": "G21",
+            "symbol": "m",
+            "score": 0.823
+          },
+          {
+            "gid": "G16",
+            "symbol": "l",
+            "score": 0.7387
+          },
+          {
+            "gid": "G03",
+            "symbol": "a",
+            "score": 0.7083
+          }
+        ],
+        "compound": {
+          "pos": 17,
+          "pid": "P17",
+          "best_single_upright_score": 0.747,
+          "best_pair_score": 0.7243,
+          "compound_visual_gain": -0.0227,
+          "best_pair_gids": "G20+G02",
+          "best_pair_symbols": "w+i",
+          "best_pair_layout": "side_by_side",
+          "ink_mass": 121.5,
+          "ink_mass_ratio_vs_median": 0.793,
+          "ink_mass_z": -0.436,
+          "bbox_area_ratio_vs_median": 1.0,
+          "protrusion_top": 10.45,
+          "flagged_compound": false
+        }
+      }
+    ],
+    "similarity_matrix_17x21": [
+      [
+        0.9071,
+        0.7681,
+        0.7381,
+        0.6766,
+        0.608,
+        0.7213,
+        0.4687,
+        0.7113,
+        0.7647,
+        0.5676,
+        0.6931,
+        0.5953,
+        0.5826,
+        0.7878,
+        0.6693,
+        0.6526,
+        0.5595,
+        0.4558,
+        0.8622,
+        0.5847,
+        0.6155
+      ],
+      [
+        0.7008,
+        0.763,
+        0.6756,
+        0.7132,
+        0.7963,
+        0.832,
+        0.7547,
+        0.6954,
+        0.7011,
+        0.5983,
+        0.8692,
+        0.4831,
+        0.8982,
+        0.6015,
+        0.825,
+        0.7878,
+        0.7526,
+        0.7266,
+        0.6364,
+        0.7574,
+        0.8342
+      ],
+      [
+        0.6947,
+        0.7555,
+        0.5153,
+        0.7263,
+        0.7653,
+        0.9328,
+        0.8772,
+        0.6806,
+        0.6528,
+        0.4137,
+        0.887,
+        0.3124,
+        0.8598,
+        0.5613,
+        0.753,
+        0.8458,
+        0.845,
+        0.7832,
+        0.7313,
+        0.6184,
+        0.7447
+      ],
+      [
+        0.6964,
+        0.6993,
+        0.5275,
+        0.7135,
+        0.7202,
+        0.7498,
+        0.7267,
+        0.5922,
+        0.5954,
+        0.4143,
+        0.7801,
+        0.3674,
+        0.7801,
+        0.565,
+        0.7261,
+        0.8085,
+        0.7384,
+        0.6795,
+        0.7287,
+        0.5488,
+        0.6124
+      ],
+      [
+        0.6246,
+        0.5475,
+        0.6977,
+        0.6876,
+        0.5221,
+        0.5572,
+        0.3885,
+        0.5729,
+        0.7013,
+        0.5895,
+        0.4972,
+        0.6741,
+        0.5338,
+        0.7876,
+        0.5588,
+        0.4663,
+        0.51,
+        0.3327,
+        0.4354,
+        0.6433,
+        0.451
+      ],
+      [
+        0.5348,
+        0.6049,
+        0.6113,
+        0.6056,
+        0.7231,
+        0.7584,
+        0.6881,
+        0.5379,
+        0.6646,
+        0.4384,
+        0.7221,
+        0.4628,
+        0.807,
+        0.5976,
+        0.6943,
+        0.7616,
+        0.7104,
+        0.6504,
+        0.5107,
+        0.6125,
+        0.6317
+      ],
+      [
+        0.561,
+        0.6404,
+        0.4474,
+        0.6421,
+        0.8372,
+        0.7547,
+        0.847,
+        0.5496,
+        0.5422,
+        0.4545,
+        0.7727,
+        0.3086,
+        0.7879,
+        0.4769,
+        0.6849,
+        0.7632,
+        0.8202,
+        0.8054,
+        0.5515,
+        0.5578,
+        0.6931
+      ],
+      [
+        0.6562,
+        0.5768,
+        0.5674,
+        0.731,
+        0.728,
+        0.7944,
+        0.8068,
+        0.4862,
+        0.5708,
+        0.4412,
+        0.7316,
+        0.4084,
+        0.793,
+        0.5563,
+        0.6772,
+        0.7914,
+        0.8015,
+        0.599,
+        0.6591,
+        0.4868,
+        0.6351
+      ],
+      [
+        0.672,
+        0.6624,
+        0.7519,
+        0.7249,
+        0.7259,
+        0.7403,
+        0.6785,
+        0.5684,
+        0.698,
+        0.663,
+        0.7328,
+        0.5986,
+        0.8084,
+        0.6525,
+        0.6991,
+        0.7934,
+        0.6482,
+        0.6147,
+        0.5453,
+        0.5555,
+        0.7231
+      ],
+      [
+        0.8252,
+        0.799,
+        0.7642,
+        0.5466,
+        0.6478,
+        0.7562,
+        0.5347,
+        0.6676,
+        0.7748,
+        0.5597,
+        0.7152,
+        0.5949,
+        0.6688,
+        0.7249,
+        0.6805,
+        0.7039,
+        0.5473,
+        0.5036,
+        0.7792,
+        0.5625,
+        0.6683
+      ],
+      [
+        0.58,
+        0.6305,
+        0.5596,
+        0.6736,
+        0.8248,
+        0.6696,
+        0.6875,
+        0.5465,
+        0.576,
+        0.5487,
+        0.6979,
+        0.445,
+        0.7491,
+        0.5465,
+        0.7688,
+        0.7011,
+        0.7192,
+        0.5612,
+        0.5016,
+        0.6013,
+        0.6968
+      ],
+      [
+        0.647,
+        0.6987,
+        0.3918,
+        0.6514,
+        0.6753,
+        0.7324,
+        0.6762,
+        0.4975,
+        0.4924,
+        0.3572,
+        0.7735,
+        0.2848,
+        0.7294,
+        0.4826,
+        0.694,
+        0.6764,
+        0.6704,
+        0.7024,
+        0.6893,
+        0.4625,
+        0.5564
+      ],
+      [
+        0.4641,
+        0.4368,
+        0.6723,
+        0.4713,
+        0.4037,
+        0.4555,
+        0.4265,
+        0.5412,
+        0.5584,
+        0.6265,
+        0.4816,
+        0.6118,
+        0.5376,
+        0.4919,
+        0.5678,
+        0.411,
+        0.4663,
+        0.4021,
+        0.3309,
+        0.5855,
+        0.5533
+      ],
+      [
+        0.6661,
+        0.6716,
+        0.7556,
+        0.7325,
+        0.7426,
+        0.6917,
+        0.6854,
+        0.6636,
+        0.7208,
+        0.7335,
+        0.7232,
+        0.6542,
+        0.7607,
+        0.7052,
+        0.7462,
+        0.6854,
+        0.69,
+        0.6823,
+        0.503,
+        0.6732,
+        0.6407
+      ],
+      [
+        0.8157,
+        0.7149,
+        0.7458,
+        0.8382,
+        0.656,
+        0.5922,
+        0.3946,
+        0.638,
+        0.7089,
+        0.6677,
+        0.6216,
+        0.7202,
+        0.6225,
+        0.8159,
+        0.7035,
+        0.54,
+        0.4928,
+        0.4157,
+        0.6453,
+        0.6215,
+        0.5728
+      ],
+      [
+        0.7288,
+        0.7537,
+        0.6834,
+        0.5069,
+        0.6052,
+        0.5294,
+        0.3284,
+        0.4969,
+        0.5866,
+        0.6194,
+        0.5288,
+        0.7733,
+        0.4912,
+        0.6727,
+        0.6161,
+        0.5164,
+        0.3336,
+        0.3717,
+        0.5618,
+        0.4053,
+        0.5906
+      ],
+      [
+        0.5736,
+        0.6003,
+        0.7083,
+        0.5161,
+        0.5428,
+        0.598,
+        0.5,
+        0.5877,
+        0.6193,
+        0.6498,
+        0.6235,
+        0.6484,
+        0.6209,
+        0.5763,
+        0.5815,
+        0.7387,
+        0.4749,
+        0.4659,
+        0.5869,
+        0.5206,
+        0.823
+      ]
+    ],
+    "column14_compound_spotlight": {
+      "pid": "P14",
+      "summary": {
+        "pos": 14,
+        "pid": "P14",
+        "best_single_upright_score": 0.7388,
+        "best_pair_score": 0.756,
+        "compound_visual_gain": 0.0171,
+        "best_pair_gids": "G13+G04",
+        "best_pair_symbols": "f+o",
+        "best_pair_layout": "gallows_over_bench",
+        "ink_mass": 443.54,
+        "ink_mass_ratio_vs_median": 2.895,
+        "ink_mass_z": 3.065,
+        "bbox_area_ratio_vs_median": 4.231,
+        "protrusion_top": 87.02,
+        "flagged_compound": true
+      },
+      "median_single_ink_mass": 153.23,
+      "median_single_bbox_area": 702.0,
+      "spatial_split_decomposition": {
+        "left_tall_stem": [
+          {
+            "gid": "G13",
+            "symbol": "f",
+            "archetype": "upper_loop_desc",
+            "score": 0.7874
+          },
+          {
+            "gid": "G16",
+            "symbol": "l",
+            "archetype": "arched_core",
+            "score": 0.7383
+          },
+          {
+            "gid": "G04",
+            "symbol": "o",
+            "archetype": "open_left_curve",
+            "score": 0.7098
+          }
+        ],
+        "right_lower_loop": [
+          {
+            "gid": "G14",
+            "symbol": "u",
+            "archetype": "arched_core",
+            "score": 0.7459
+          },
+          {
+            "gid": "G09",
+            "symbol": "k",
+            "archetype": "gallows_2leg",
+            "score": 0.6964
+          },
+          {
+            "gid": "G03",
+            "symbol": "a",
+            "archetype": "arched_core",
+            "score": 0.6872
+          }
+        ]
+      },
+      "flagged_compound_positions": [
+        "P14"
+      ]
+    }
+  },
+  "hypothesis_a_desk_chart_order": {
+    "desk_chart_orders": {
+      "onset_order_15": [
+        "e",
+        "o",
+        "c",
+        "d",
+        "l",
+        "g",
+        "u",
+        "n",
+        "q",
+        "a",
+        "i",
+        "h",
+        "m",
+        "r",
+        "w"
+      ],
+      "tall_core_order_6": [
+        "t",
+        "f",
+        "s",
+        "b",
+        "p",
+        "k"
+      ],
+      "terminal_order_21": [
+        "s",
+        "u",
+        "w",
+        "f",
+        "d",
+        "c",
+        "m",
+        "l",
+        "g",
+        "a",
+        "n",
+        "b",
+        "k",
+        "r",
+        "q",
+        "h",
+        "p",
+        "t",
+        "i",
+        "o",
+        "e"
+      ],
+      "sukhotin_order_21": [
+        "e",
+        "a",
+        "i",
+        "u",
+        "o",
+        "t",
+        "d",
+        "n",
+        "s",
+        "c",
+        "w",
+        "b",
+        "g",
+        "m",
+        "k",
+        "r",
+        "l",
+        "p",
+        "f",
+        "h",
+        "q"
+      ]
+    },
+    "arc_clustering_details": {
+      "A5_vowel_arc_cluster": {
+        "positions_1based": [
+          1,
+          5,
+          10,
+          13,
+          15
+        ],
+        "pids": [
+          "P01",
+          "P05",
+          "P10",
+          "P13",
+          "P15"
+        ],
+        "symbols": [
+          "e",
+          "u",
+          "i",
+          "a",
+          "o"
+        ],
+        "rayleigh_R": 0.21644,
+        "rayleigh_p": 0.738052,
+        "min_arc_span_slots": 13,
+        "min_arc_span_deg": 275.29,
+        "min_arc_span_p": 0.977005
+      },
+      "A6_mapped_tall_arc_cluster": {
+        "positions_1based": [
+          6,
+          7,
+          14,
+          16
+        ],
+        "pids": [
+          "P06",
+          "P07",
+          "P14",
+          "P16"
+        ],
+        "symbols": [
+          "f",
+          "b",
+          "t",
+          "p"
+        ],
+        "rayleigh_R": 0.02525,
+        "rayleigh_p": 1.0,
+        "min_arc_span_slots": 11,
+        "min_arc_span_deg": 232.94,
+        "min_arc_span_p": 0.811238
+      },
+      "A7_phys_tall_all_arc_cluster": {
+        "positions_1based": [
+          7,
+          8,
+          9,
+          11,
+          14
+        ],
+        "pids": [
+          "P07",
+          "P08",
+          "P09",
+          "P11",
+          "P14"
+        ],
+        "symbols": [
+          "b",
+          "n",
+          "l",
+          "h",
+          "t"
+        ],
+        "rayleigh_R": 0.63876,
+        "rayleigh_p": 0.067986,
+        "min_arc_span_slots": 8,
+        "min_arc_span_deg": 169.41,
+        "min_arc_span_p": 0.091582
+      },
+      "A8_phys_tall_single_arc_cluster": {
+        "positions_1based": [
+          7,
+          8,
+          9,
+          11
+        ],
+        "pids": [
+          "P07",
+          "P08",
+          "P09",
+          "P11"
+        ],
+        "symbols": [
+          "b",
+          "n",
+          "l",
+          "h"
+        ],
+        "rayleigh_R": 0.85739,
+        "rayleigh_p": 0.023195,
+        "min_arc_span_slots": 5,
+        "min_arc_span_deg": 105.88,
+        "min_arc_span_p": 0.029594
+      }
+    },
+    "n_tests": 11,
+    "n_significant_fdr_005": 0,
+    "tests": [
+      {
+        "test_id": "A1_desk_onset_order",
+        "family": "Hypothesis_A",
+        "label": "Desk-Chart Seriated Onset Order (15)",
+        "metric": "max_cyclic_abs_spearman_rho",
+        "observed": 0.31319,
+        "best_alignment": "CW_rot9 (signed=-0.313)",
+        "null_mean": 0.53582,
+        "null_q95": 0.75275,
+        "p_value": 0.975805,
+        "n_perm": 5000,
+        "n_overlap": 13,
+        "bh_q_family": 1.0,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "A2_desk_tall_order",
+        "family": "Hypothesis_A",
+        "label": "Desk-Chart Seriated Tall_Core Order (6)",
+        "metric": "max_cyclic_abs_spearman_rho",
+        "observed": 0.8,
+        "best_alignment": "CW_rot14 (signed=-0.800)",
+        "null_mean": 0.86688,
+        "null_q95": 1.0,
+        "p_value": 1.0,
+        "n_perm": 5000,
+        "n_overlap": 4,
+        "bh_q_family": 1.0,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "A3_desk_terminal_order",
+        "family": "Hypothesis_A",
+        "label": "Desk-Chart Seriated Terminal Order (21)",
+        "metric": "max_cyclic_abs_spearman_rho",
+        "observed": 0.58333,
+        "best_alignment": "CW_rot3 (signed=+0.583)",
+        "null_mean": 0.48099,
+        "null_q95": 0.68627,
+        "p_value": 0.190962,
+        "n_perm": 5000,
+        "n_overlap": 17,
+        "bh_q_family": 0.350097,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "A4_sukhotin_vc_order",
+        "family": "Hypothesis_A",
+        "label": "Sukhotin Vowel-Consonant Score Order (21)",
+        "metric": "max_cyclic_abs_spearman_rho",
+        "observed": 0.32598,
+        "best_alignment": "CW_rot1 (signed=-0.326)",
+        "null_mean": 0.48074,
+        "null_q95": 0.68137,
+        "p_value": 0.927015,
+        "n_perm": 5000,
+        "n_overlap": 17,
+        "bh_q_family": 1.0,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "A5_vowel_arc_cluster",
+        "family": "Hypothesis_A",
+        "label": "Mapped Sukhotin Vowels Circular Clustering",
+        "metric": "circular_rayleigh_R",
+        "observed": 0.21644,
+        "best_alignment": "positions=[1, 5, 10, 13, 15], span=13/17 (p_span=0.9770)",
+        "null_mean": 0.34568,
+        "null_q95": 0.64719,
+        "p_value": 0.738052,
+        "n_perm": 5000,
+        "n_overlap": 5,
+        "bh_q_family": 1.0,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "A6_mapped_tall_arc_cluster",
+        "family": "Hypothesis_A",
+        "label": "Mapped Desk-Chart Tall_Core Circular Clustering",
+        "metric": "circular_rayleigh_R",
+        "observed": 0.02525,
+        "best_alignment": "positions=[6, 7, 14, 16], span=11/17 (p_span=0.8112)",
+        "null_mean": 0.40918,
+        "null_q95": 0.76443,
+        "p_value": 1.0,
+        "n_perm": 5000,
+        "n_overlap": 4,
+        "bh_q_family": 1.0,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "A7_phys_tall_all_arc_cluster",
+        "family": "Hypothesis_A",
+        "label": "Physical S115 Tall Strokes (h>=34px, all 5) Clustering",
+        "metric": "circular_rayleigh_R",
+        "observed": 0.63876,
+        "best_alignment": "positions=[7, 8, 9, 11, 14], span=8/17 (p_span=0.0916)",
+        "null_mean": 0.34766,
+        "null_q95": 0.64719,
+        "p_value": 0.067986,
+        "n_perm": 5000,
+        "n_overlap": 5,
+        "bh_q_family": 0.186962,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "A8_phys_tall_single_arc_cluster",
+        "family": "Hypothesis_A",
+        "label": "Physical S115 Pure Tall Gallows (P07,P08,P09,P11) Arc",
+        "metric": "circular_rayleigh_R",
+        "observed": 0.85739,
+        "best_alignment": "positions=[7, 8, 9, 11], span=5/17 (p_span=0.0296)",
+        "null_mean": 0.40581,
+        "null_q95": 0.78009,
+        "p_value": 0.023195,
+        "n_perm": 5000,
+        "n_overlap": 4,
+        "bh_q_family": 0.137837,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "A9_bigram_pmi_cw",
+        "family": "Hypothesis_A",
+        "label": "De-contaminated Corpus Bigram PMI Adjacency (CW)",
+        "metric": "mean_adjacent_bigram_pmi_bits",
+        "observed": -0.69031,
+        "best_alignment": "17 adjacent pairs on S115 ring",
+        "null_mean": -1.14161,
+        "null_q95": -0.34395,
+        "p_value": 0.172366,
+        "n_perm": 5000,
+        "n_overlap": 17,
+        "bh_q_family": 0.350097,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "A10_bigram_pmi_ccw",
+        "family": "Hypothesis_A",
+        "label": "De-contaminated Corpus Bigram PMI Adjacency (CCW)",
+        "metric": "mean_adjacent_bigram_pmi_bits",
+        "observed": -0.26924,
+        "best_alignment": "17 adjacent pairs on S115 ring",
+        "null_mean": -1.11879,
+        "null_q95": -0.34217,
+        "p_value": 0.037592,
+        "n_perm": 5000,
+        "n_overlap": 17,
+        "bh_q_family": 0.137837,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "A11_bigram_pmi_sym",
+        "family": "Hypothesis_A",
+        "label": "De-contaminated Corpus Bigram PMI Adjacency (Sym)",
+        "metric": "mean_adjacent_bigram_pmi_bits",
+        "observed": -0.47978,
+        "best_alignment": "17 adjacent pairs on S115 ring",
+        "null_mean": -1.1302,
+        "null_q95": -0.55388,
+        "p_value": 0.030194,
+        "n_perm": 5000,
+        "n_overlap": 17,
+        "bh_q_family": 0.137837,
+        "significant_fdr_005": false
+      }
+    ]
+  },
+  "hypothesis_b_alberti_polyalphabetic": {
+    "canonical_17_alphabet": "abcdefgilmnoprstu",
+    "n_shuffled_rings": 1000,
+    "top_opener_keywords": [
+      "thaqo",
+      "thao",
+      "qef"
+    ],
+    "baseline_corpus_metrics": {
+      "raw_full_k21_H2_bits": 3.14954,
+      "raw_ring_17_H2_bits": 2.98921,
+      "raw_unique_word_types": 9955,
+      "decoded_linereset_unique_word_types": 16017,
+      "delta_H2_linereset_bits": 0.81526,
+      "delta_vocab_linereset_types": 6062
+    },
+    "reference_models": {
+      "M1_CircaInstans_DeBalneis": {
+        "title": "Scholastic Pharmacopoeia (Circa Instans / De Balneis)",
+        "short": "Circa Instans / De Balneis",
+        "n_words": 1380,
+        "n_chars": 7530,
+        "n_bigrams": 6150,
+        "self_cross_entropy_bits": 2.9762,
+        "self_perplexity": 7.869
+      },
+      "M2_Northern_Volgare": {
+        "title": "Cisalpine Vernacular Herbal (Volgare Erbario / Ricettario)",
+        "short": "Northern Volgare Erbario",
+        "n_words": 1638,
+        "n_chars": 7230,
+        "n_bigrams": 5592,
+        "self_cross_entropy_bits": 2.849,
+        "self_perplexity": 7.205
+      },
+      "M3_Destillierbuch": {
+        "title": "Upper-Rhine Distillation Manual (Destillierbuch)",
+        "short": "Upper-Rhine Destillierbuch",
+        "n_words": 1464,
+        "n_chars": 7086,
+        "n_bigrams": 5622,
+        "self_cross_entropy_bits": 2.7374,
+        "self_perplexity": 6.669
+      }
+    },
+    "caesar_offset_curves": {
+      "M1_CircaInstans_DeBalneis": {
+        "CW": [
+          6.87861,
+          6.24824,
+          5.84248,
+          6.49885,
+          5.60691,
+          5.96505,
+          6.49755,
+          5.10332,
+          6.22941,
+          6.68204,
+          6.20424,
+          6.39812,
+          5.87615,
+          6.12313,
+          6.45791,
+          5.77334,
+          5.56225
+        ],
+        "CCW": [
+          5.8579,
+          5.80052,
+          6.1785,
+          6.34056,
+          6.45479,
+          5.6498,
+          6.44152,
+          6.02694,
+          6.37882,
+          5.89857,
+          5.45706,
+          6.21247,
+          6.37366,
+          6.02933,
+          6.051,
+          6.17027,
+          6.69449
+        ]
+      },
+      "M2_Northern_Volgare": {
+        "CW": [
+          6.73958,
+          6.56289,
+          6.30303,
+          6.41531,
+          5.6954,
+          6.11544,
+          6.12923,
+          5.74926,
+          6.43277,
+          6.40535,
+          6.66814,
+          6.29463,
+          6.14265,
+          6.21523,
+          6.06719,
+          6.11809,
+          5.79474
+        ],
+        "CCW": [
+          5.39082,
+          6.15061,
+          6.19021,
+          6.42298,
+          6.56896,
+          5.62919,
+          6.70738,
+          6.23973,
+          6.1698,
+          5.9958,
+          5.76684,
+          6.12342,
+          6.16492,
+          6.0255,
+          6.54791,
+          6.47759,
+          6.6371
+        ]
+      },
+      "M3_Destillierbuch": {
+        "CW": [
+          5.84184,
+          6.47319,
+          6.23032,
+          6.39368,
+          5.82398,
+          6.02913,
+          6.61333,
+          5.86855,
+          6.1803,
+          6.52327,
+          6.6446,
+          6.57002,
+          6.16817,
+          6.12608,
+          6.47109,
+          6.44417,
+          5.81885
+        ],
+        "CCW": [
+          6.06466,
+          6.05327,
+          5.94022,
+          5.82009,
+          6.69966,
+          5.97043,
+          6.72241,
+          6.21921,
+          6.09746,
+          5.93612,
+          6.37973,
+          6.01072,
+          6.61354,
+          6.58335,
+          6.34163,
+          6.16506,
+          6.89734
+        ]
+      }
+    },
+    "linereset_step_curves": [
+      {
+        "direction": "CW",
+        "step": 1,
+        "cond_entropy_H2": 3.8354,
+        "min_ce_by_ref": {
+          "M1_CircaInstans_DeBalneis": 6.00883,
+          "M2_Northern_Volgare": 6.13505,
+          "M3_Destillierbuch": 6.12819
+        }
+      },
+      {
+        "direction": "CW",
+        "step": 2,
+        "cond_entropy_H2": 3.85145,
+        "min_ce_by_ref": {
+          "M1_CircaInstans_DeBalneis": 5.96765,
+          "M2_Northern_Volgare": 6.14412,
+          "M3_Destillierbuch": 6.08827
+        }
+      },
+      {
+        "direction": "CW",
+        "step": 3,
+        "cond_entropy_H2": 3.80447,
+        "min_ce_by_ref": {
+          "M1_CircaInstans_DeBalneis": 5.81773,
+          "M2_Northern_Volgare": 6.12308,
+          "M3_Destillierbuch": 6.15232
+        }
+      },
+      {
+        "direction": "CW",
+        "step": 4,
+        "cond_entropy_H2": 3.82729,
+        "min_ce_by_ref": {
+          "M1_CircaInstans_DeBalneis": 5.86569,
+          "M2_Northern_Volgare": 6.10558,
+          "M3_Destillierbuch": 6.08229
+        }
+      },
+      {
+        "direction": "CCW",
+        "step": 1,
+        "cond_entropy_H2": 3.81994,
+        "min_ce_by_ref": {
+          "M1_CircaInstans_DeBalneis": 5.99486,
+          "M2_Northern_Volgare": 6.10025,
+          "M3_Destillierbuch": 6.11117
+        }
+      },
+      {
+        "direction": "CCW",
+        "step": 2,
+        "cond_entropy_H2": 3.85854,
+        "min_ce_by_ref": {
+          "M1_CircaInstans_DeBalneis": 6.01057,
+          "M2_Northern_Volgare": 6.11389,
+          "M3_Destillierbuch": 6.16118
+        }
+      },
+      {
+        "direction": "CCW",
+        "step": 3,
+        "cond_entropy_H2": 3.80815,
+        "min_ce_by_ref": {
+          "M1_CircaInstans_DeBalneis": 5.8105,
+          "M2_Northern_Volgare": 6.09434,
+          "M3_Destillierbuch": 6.07722
+        }
+      },
+      {
+        "direction": "CCW",
+        "step": 4,
+        "cond_entropy_H2": 3.8286,
+        "min_ce_by_ref": {
+          "M1_CircaInstans_DeBalneis": 5.84058,
+          "M2_Northern_Volgare": 6.03483,
+          "M3_Destillierbuch": 6.02664
+        }
+      }
+    ],
+    "n_tests": 14,
+    "n_significant_fdr_005": 0,
+    "tests": [
+      {
+        "test_id": "B1_caesar_M1_CircaInstans_DeBalneis",
+        "family": "Hypothesis_B",
+        "label": "Static Caesar Shift vs Circa Instans / De Balneis",
+        "metric": "cross_entropy_bits",
+        "observed": 5.10332,
+        "observed_perplexity": 34.376,
+        "best_config": "CW_k0=7",
+        "null_mean": 5.26546,
+        "null_q05": 4.98112,
+        "null_min": 4.74934,
+        "p_value": 0.160839,
+        "n_shuffled_rings": 1000,
+        "bh_q_family": 0.714686,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "B2_linereset_M1_CircaInstans_DeBalneis",
+        "family": "Hypothesis_B",
+        "label": "Word-Step Line-Reset Alberti vs Circa Instans / De Balneis",
+        "metric": "cross_entropy_bits",
+        "observed": 5.8105,
+        "observed_perplexity": 56.122,
+        "best_config": "CCW_step=3_k0=4",
+        "null_mean": 5.84755,
+        "null_q05": 5.72589,
+        "null_min": 5.58071,
+        "p_value": 0.307692,
+        "n_shuffled_rings": 1000,
+        "bh_q_family": 0.714686,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "B3_labels_caesar_M1_CircaInstans_DeBalneis",
+        "family": "Hypothesis_B",
+        "label": "Isolated Labels (n=770) Caesar vs Circa Instans / De Balneis",
+        "metric": "cross_entropy_bits",
+        "observed": 5.56588,
+        "observed_perplexity": 47.369,
+        "best_config": "isolated_labels_best_offset",
+        "null_mean": 5.48529,
+        "null_q05": 5.24647,
+        "null_min": 5.0044,
+        "p_value": 0.696304,
+        "n_shuffled_rings": 1000,
+        "bh_q_family": 0.812355,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "B1_caesar_M2_Northern_Volgare",
+        "family": "Hypothesis_B",
+        "label": "Static Caesar Shift vs Northern Volgare Erbario",
+        "metric": "cross_entropy_bits",
+        "observed": 5.39082,
+        "observed_perplexity": 41.956,
+        "best_config": "CCW_k0=0",
+        "null_mean": 5.37035,
+        "null_q05": 5.08401,
+        "null_min": 4.7271,
+        "p_value": 0.51049,
+        "n_shuffled_rings": 1000,
+        "bh_q_family": 0.714686,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "B2_linereset_M2_Northern_Volgare",
+        "family": "Hypothesis_B",
+        "label": "Word-Step Line-Reset Alberti vs Northern Volgare Erbario",
+        "metric": "cross_entropy_bits",
+        "observed": 6.03483,
+        "observed_perplexity": 65.564,
+        "best_config": "CCW_step=4_k0=4",
+        "null_mean": 5.97341,
+        "null_q05": 5.83962,
+        "null_min": 5.64368,
+        "p_value": 0.777223,
+        "n_shuffled_rings": 1000,
+        "bh_q_family": 0.837009,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "B3_labels_caesar_M2_Northern_Volgare",
+        "family": "Hypothesis_B",
+        "label": "Isolated Labels (n=770) Caesar vs Northern Volgare Erbario",
+        "metric": "cross_entropy_bits",
+        "observed": 5.55384,
+        "observed_perplexity": 46.975,
+        "best_config": "isolated_labels_best_offset",
+        "null_mean": 5.59939,
+        "null_q05": 5.38242,
+        "null_min": 5.04464,
+        "p_value": 0.334665,
+        "n_shuffled_rings": 1000,
+        "bh_q_family": 0.714686,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "B1_caesar_M3_Destillierbuch",
+        "family": "Hypothesis_B",
+        "label": "Static Caesar Shift vs Upper-Rhine Destillierbuch",
+        "metric": "cross_entropy_bits",
+        "observed": 5.81885,
+        "observed_perplexity": 56.448,
+        "best_config": "CW_k0=16",
+        "null_mean": 5.47407,
+        "null_q05": 5.15686,
+        "null_min": 4.88447,
+        "p_value": 0.985015,
+        "n_shuffled_rings": 1000,
+        "bh_q_family": 0.985015,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "B2_linereset_M3_Destillierbuch",
+        "family": "Hypothesis_B",
+        "label": "Word-Step Line-Reset Alberti vs Upper-Rhine Destillierbuch",
+        "metric": "cross_entropy_bits",
+        "observed": 6.02664,
+        "observed_perplexity": 65.193,
+        "best_config": "CCW_step=4_k0=13",
+        "null_mean": 6.03333,
+        "null_q05": 5.89748,
+        "null_min": 5.80866,
+        "p_value": 0.461538,
+        "n_shuffled_rings": 1000,
+        "bh_q_family": 0.714686,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "B3_labels_caesar_M3_Destillierbuch",
+        "family": "Hypothesis_B",
+        "label": "Isolated Labels (n=770) Caesar vs Upper-Rhine Destillierbuch",
+        "metric": "cross_entropy_bits",
+        "observed": 5.59861,
+        "observed_perplexity": 48.456,
+        "best_config": "isolated_labels_best_offset",
+        "null_mean": 5.64252,
+        "null_q05": 5.41443,
+        "null_min": 5.17284,
+        "p_value": 0.355644,
+        "n_shuffled_rings": 1000,
+        "bh_q_family": 0.714686,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "B4_intrinsic_linereset_H2",
+        "family": "Hypothesis_B",
+        "label": "Intrinsic Line-Reset Word-Step Entropy H(Y|X)",
+        "metric": "cond_entropy_bits",
+        "observed": 3.80447,
+        "observed_perplexity": 13.972,
+        "best_config": "CW_step=3",
+        "null_mean": 3.80915,
+        "null_q05": 3.75709,
+        "null_min": 3.69823,
+        "p_value": 0.396603,
+        "n_shuffled_rings": 1000,
+        "bh_q_family": 0.714686,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "B5_intrinsic_vig_word_H2",
+        "family": "Hypothesis_B",
+        "label": "Intrinsic Word-Reset Char-Step Vigenere H(Y|X)",
+        "metric": "cond_entropy_bits",
+        "observed": 3.39732,
+        "observed_perplexity": 10.536,
+        "best_config": "L=4_word_reset",
+        "null_mean": 3.39043,
+        "null_q05": 3.34723,
+        "null_min": 3.26323,
+        "p_value": 0.586414,
+        "n_shuffled_rings": 1000,
+        "bh_q_family": 0.746345,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "B6_intrinsic_vig_line_H2",
+        "family": "Hypothesis_B",
+        "label": "Intrinsic Line-Reset Char-Step Vigenere H(Y|X)",
+        "metric": "cond_entropy_bits",
+        "observed": 3.55726,
+        "observed_perplexity": 11.772,
+        "best_config": "L=4_line_reset",
+        "null_mean": 3.55756,
+        "null_q05": 3.50851,
+        "null_min": 3.45339,
+        "p_value": 0.471528,
+        "n_shuffled_rings": 1000,
+        "bh_q_family": 0.714686,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "B7_intrinsic_kw_vig_H2",
+        "family": "Hypothesis_B",
+        "label": "Corpus Opener Key-Word Vigenere ('thaqo') H(Y|X)",
+        "metric": "cond_entropy_bits",
+        "observed": 3.40506,
+        "observed_perplexity": 10.593,
+        "best_config": "keyword=thaqo",
+        "null_mean": 3.40603,
+        "null_q05": 3.37065,
+        "null_min": 3.32933,
+        "p_value": 0.502498,
+        "n_shuffled_rings": 1000,
+        "bh_q_family": 0.714686,
+        "significant_fdr_005": false
+      },
+      {
+        "test_id": "B8_vocab_compression_linereset",
+        "family": "Hypothesis_B",
+        "label": "Word-Type Vocabulary Compression Under Line-Reset Step=1",
+        "metric": "unique_word_types",
+        "observed": 16017.0,
+        "observed_perplexity": null,
+        "best_config": "raw_unique=9955",
+        "null_mean": 16083.071,
+        "null_q05": 16012.0,
+        "null_min": 15918.0,
+        "p_value": 0.062937,
+        "n_shuffled_rings": 1000,
+        "bh_q_family": 0.714686,
+        "significant_fdr_005": false
+      }
+    ]
+  },
+  "master_fdr_ledger": {
+    "method": "Benjamini-Hochberg step-up FDR",
+    "n_total_tests": 27,
+    "n_significant_global_fdr_005": 1,
+    "tests": [
+      {
+        "test_id": "V1_hungarian_bijection",
+        "family": "Visual_Alignment",
+        "label": "57v 17 Templates <-> K=21 Optimal Hungarian Bijection (5,000 perms)",
+        "observed": 0.80398,
+        "null_mean": 0.63624,
+        "p_value": 0.0002,
+        "bh_q_family": 0.0004,
+        "bh_q_global": 0.0054,
+        "significant_global_fdr_005": true
+      },
+      {
+        "test_id": "V2_hungarian_rowshuf",
+        "family": "Visual_Alignment",
+        "label": "57v 17 Templates <-> K=21 vs Row-Shuffled Hungarian Optima (1,000)",
+        "observed": 0.80398,
+        "null_mean": 0.80626,
+        "p_value": 0.73027,
+        "bh_q_family": 0.73027,
+        "bh_q_global": 0.948924,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "A1_desk_onset_order",
+        "family": "Hypothesis_A",
+        "label": "Desk-Chart Seriated Onset Order (15)",
+        "observed": 0.31319,
+        "null_mean": 0.53582,
+        "p_value": 0.975805,
+        "bh_q_family": 1.0,
+        "bh_q_global": 1.0,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "A2_desk_tall_order",
+        "family": "Hypothesis_A",
+        "label": "Desk-Chart Seriated Tall_Core Order (6)",
+        "observed": 0.8,
+        "null_mean": 0.86688,
+        "p_value": 1.0,
+        "bh_q_family": 1.0,
+        "bh_q_global": 1.0,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "A3_desk_terminal_order",
+        "family": "Hypothesis_A",
+        "label": "Desk-Chart Seriated Terminal Order (21)",
+        "observed": 0.58333,
+        "null_mean": 0.48099,
+        "p_value": 0.190962,
+        "bh_q_family": 0.350097,
+        "bh_q_global": 0.572886,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "A4_sukhotin_vc_order",
+        "family": "Hypothesis_A",
+        "label": "Sukhotin Vowel-Consonant Score Order (21)",
+        "observed": 0.32598,
+        "null_mean": 0.48074,
+        "p_value": 0.927015,
+        "bh_q_family": 1.0,
+        "bh_q_global": 1.0,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "A5_vowel_arc_cluster",
+        "family": "Hypothesis_A",
+        "label": "Mapped Sukhotin Vowels Circular Clustering",
+        "observed": 0.21644,
+        "null_mean": 0.34568,
+        "p_value": 0.738052,
+        "bh_q_family": 1.0,
+        "bh_q_global": 0.948924,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "A6_mapped_tall_arc_cluster",
+        "family": "Hypothesis_A",
+        "label": "Mapped Desk-Chart Tall_Core Circular Clustering",
+        "observed": 0.02525,
+        "null_mean": 0.40918,
+        "p_value": 1.0,
+        "bh_q_family": 1.0,
+        "bh_q_global": 1.0,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "A7_phys_tall_all_arc_cluster",
+        "family": "Hypothesis_A",
+        "label": "Physical S115 Tall Strokes (h>=34px, all 5) Clustering",
+        "observed": 0.63876,
+        "null_mean": 0.34766,
+        "p_value": 0.067986,
+        "bh_q_family": 0.186962,
+        "bh_q_global": 0.305937,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "A8_phys_tall_single_arc_cluster",
+        "family": "Hypothesis_A",
+        "label": "Physical S115 Pure Tall Gallows (P07,P08,P09,P11) Arc",
+        "observed": 0.85739,
+        "null_mean": 0.40581,
+        "p_value": 0.023195,
+        "bh_q_family": 0.137837,
+        "bh_q_global": 0.253746,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "A9_bigram_pmi_cw",
+        "family": "Hypothesis_A",
+        "label": "De-contaminated Corpus Bigram PMI Adjacency (CW)",
+        "observed": -0.69031,
+        "null_mean": -1.14161,
+        "p_value": 0.172366,
+        "bh_q_family": 0.350097,
+        "bh_q_global": 0.572886,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "A10_bigram_pmi_ccw",
+        "family": "Hypothesis_A",
+        "label": "De-contaminated Corpus Bigram PMI Adjacency (CCW)",
+        "observed": -0.26924,
+        "null_mean": -1.11879,
+        "p_value": 0.037592,
+        "bh_q_family": 0.137837,
+        "bh_q_global": 0.253746,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "A11_bigram_pmi_sym",
+        "family": "Hypothesis_A",
+        "label": "De-contaminated Corpus Bigram PMI Adjacency (Sym)",
+        "observed": -0.47978,
+        "null_mean": -1.1302,
+        "p_value": 0.030194,
+        "bh_q_family": 0.137837,
+        "bh_q_global": 0.253746,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "B1_caesar_M1_CircaInstans_DeBalneis",
+        "family": "Hypothesis_B",
+        "label": "Static Caesar Shift vs Circa Instans / De Balneis",
+        "observed": 5.10332,
+        "null_mean": 5.26546,
+        "p_value": 0.160839,
+        "bh_q_family": 0.714686,
+        "bh_q_global": 0.572886,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "B2_linereset_M1_CircaInstans_DeBalneis",
+        "family": "Hypothesis_B",
+        "label": "Word-Step Line-Reset Alberti vs Circa Instans / De Balneis",
+        "observed": 5.8105,
+        "null_mean": 5.84755,
+        "p_value": 0.307692,
+        "bh_q_family": 0.714686,
+        "bh_q_global": 0.800199,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "B3_labels_caesar_M1_CircaInstans_DeBalneis",
+        "family": "Hypothesis_B",
+        "label": "Isolated Labels (n=770) Caesar vs Circa Instans / De Balneis",
+        "observed": 5.56588,
+        "null_mean": 5.48529,
+        "p_value": 0.696304,
+        "bh_q_family": 0.812355,
+        "bh_q_global": 0.948924,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "B1_caesar_M2_Northern_Volgare",
+        "family": "Hypothesis_B",
+        "label": "Static Caesar Shift vs Northern Volgare Erbario",
+        "observed": 5.39082,
+        "null_mean": 5.37035,
+        "p_value": 0.51049,
+        "bh_q_family": 0.714686,
+        "bh_q_global": 0.810778,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "B2_linereset_M2_Northern_Volgare",
+        "family": "Hypothesis_B",
+        "label": "Word-Step Line-Reset Alberti vs Northern Volgare Erbario",
+        "observed": 6.03483,
+        "null_mean": 5.97341,
+        "p_value": 0.777223,
+        "bh_q_family": 0.837009,
+        "bh_q_global": 0.953865,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "B3_labels_caesar_M2_Northern_Volgare",
+        "family": "Hypothesis_B",
+        "label": "Isolated Labels (n=770) Caesar vs Northern Volgare Erbario",
+        "observed": 5.55384,
+        "null_mean": 5.59939,
+        "p_value": 0.334665,
+        "bh_q_family": 0.714686,
+        "bh_q_global": 0.800199,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "B1_caesar_M3_Destillierbuch",
+        "family": "Hypothesis_B",
+        "label": "Static Caesar Shift vs Upper-Rhine Destillierbuch",
+        "observed": 5.81885,
+        "null_mean": 5.47407,
+        "p_value": 0.985015,
+        "bh_q_family": 0.985015,
+        "bh_q_global": 1.0,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "B2_linereset_M3_Destillierbuch",
+        "family": "Hypothesis_B",
+        "label": "Word-Step Line-Reset Alberti vs Upper-Rhine Destillierbuch",
+        "observed": 6.02664,
+        "null_mean": 6.03333,
+        "p_value": 0.461538,
+        "bh_q_family": 0.714686,
+        "bh_q_global": 0.810778,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "B3_labels_caesar_M3_Destillierbuch",
+        "family": "Hypothesis_B",
+        "label": "Isolated Labels (n=770) Caesar vs Upper-Rhine Destillierbuch",
+        "observed": 5.59861,
+        "null_mean": 5.64252,
+        "p_value": 0.355644,
+        "bh_q_family": 0.714686,
+        "bh_q_global": 0.800199,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "B4_intrinsic_linereset_H2",
+        "family": "Hypothesis_B",
+        "label": "Intrinsic Line-Reset Word-Step Entropy H(Y|X)",
+        "observed": 3.80447,
+        "null_mean": 3.80915,
+        "p_value": 0.396603,
+        "bh_q_family": 0.714686,
+        "bh_q_global": 0.810778,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "B5_intrinsic_vig_word_H2",
+        "family": "Hypothesis_B",
+        "label": "Intrinsic Word-Reset Char-Step Vigenere H(Y|X)",
+        "observed": 3.39732,
+        "null_mean": 3.39043,
+        "p_value": 0.586414,
+        "bh_q_family": 0.746345,
+        "bh_q_global": 0.879621,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "B6_intrinsic_vig_line_H2",
+        "family": "Hypothesis_B",
+        "label": "Intrinsic Line-Reset Char-Step Vigenere H(Y|X)",
+        "observed": 3.55726,
+        "null_mean": 3.55756,
+        "p_value": 0.471528,
+        "bh_q_family": 0.714686,
+        "bh_q_global": 0.810778,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "B7_intrinsic_kw_vig_H2",
+        "family": "Hypothesis_B",
+        "label": "Corpus Opener Key-Word Vigenere ('thaqo') H(Y|X)",
+        "observed": 3.40506,
+        "null_mean": 3.40603,
+        "p_value": 0.502498,
+        "bh_q_family": 0.714686,
+        "bh_q_global": 0.810778,
+        "significant_global_fdr_005": false
+      },
+      {
+        "test_id": "B8_vocab_compression_linereset",
+        "family": "Hypothesis_B",
+        "label": "Word-Type Vocabulary Compression Under Line-Reset Step=1",
+        "observed": 16017.0,
+        "null_mean": 16083.071,
+        "p_value": 0.062937,
+        "bh_q_family": 0.714686,
+        "bh_q_global": 0.305937,
+        "significant_global_fdr_005": false
+      }
+    ]
+  },
+  "plates": [
+    "data/v11/plates/p11_ring57_glyph_alignment.png",
+    "data/v11/plates/p11_ring57_alberti_and_chart_test.png"
+  ]
+}

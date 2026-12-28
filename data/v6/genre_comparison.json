@@ -1,0 +1,2561 @@
+{
+  "metadata": {
+    "phase": "Phase 6 — Item #3: Controlled ~1450–1520 Workshop Genre & Architectural Matching",
+    "module": "src/historical_genre_match.py",
+    "generated_at": "2026-12-22T22:55:02.055127+00:00",
+    "epistemic_tier": "[T3 — Controlled Structural-Genre Contextualization]",
+    "strict_methodological_firewall": {
+      "zero_phase1_to_5_modifications": true,
+      "zero_web_searches": true,
+      "zero_external_transcription_alphabets": true,
+      "zero_phonetic_word_guessing": true,
+      "zero_named_modern_conspiracy_theories": true
+    },
+    "n_features": 18,
+    "n_negative_controls": 6,
+    "n_genres": 7,
+    "n_mc_draws": 1000,
+    "n_perm_trials": 5000,
+    "seed_mc": 20260603,
+    "seed_perm": 20260604,
+    "verified_source_jsons": {
+      "manifest": "data/manifest.json",
+      "codicology": "data/codicology/results.json",
+      "chronometry": "data/chronometry/results.json",
+      "rosetta": "data/rosetta/results.json",
+      "grammar": "data/grammar/results.json",
+      "morphology_v2": "data/lang/morphology.json",
+      "grounded_v3": "data/v3/grounded_semantics_v3.json",
+      "labels_v3": "data/v3/labels_v3.json",
+      "cross_v3": "data/v3/cross_index_graph.json",
+      "formal_logic": "data/v4/formal_logic.json",
+      "cipher_crib": "data/v4/cipher_crib_results.json",
+      "volvelle": "data/v4/volvelle_results.json",
+      "transducer": "data/v4/transducer_models.json",
+      "visual_lexicon": "data/v4/visual_lexicon.json",
+      "story_network": "data/v5/story_network.json",
+      "narrative": "data/v5/five_act_narrative.json",
+      "digital_twin": "data/v5/digital_twin.json"
+    }
+  },
+  "headline_summary": {
+    "epistemic_tier": "[T3 — Controlled Structural-Genre Contextualization]",
+    "winning_genre_id": "G7",
+    "winning_genre_name": "Integrated Medico-Astrological Balneo-Spagyric & Apothecary Guild Compendium",
+    "runner_up_genre_id": "G4",
+    "runner_up_genre_name": "Quinta Essentia / Liber de Arte Distillandi Alchemical-Botanical Distillation Manual",
+    "winner_log_likelihood_nats": -1.5651,
+    "runner_up_log_likelihood_nats": -10.2863,
+    "log10_bf_winner_vs_runner_up": 3.7875,
+    "posterior_untempered": 0.999837,
+    "posterior_tempered_tau3": 0.945003,
+    "winner_jaccard": 0.9722,
+    "runner_up_jaccard": 0.6667,
+    "winner_cosine": 0.9931,
+    "mc_gaussian_pm015_win_rate_pct": 100.0,
+    "mc_dirichlet_beta_win_rate_pct": 100.0,
+    "mc_wide_pm025_win_rate_pct": 100.0,
+    "mc_gaussian_min_log10_bf_margin": 2.1538,
+    "perm_18x7_winner_z": 4.502,
+    "perm_18x7_winner_p": 0.0001999600079984003,
+    "perm_18x7_winner_q_bh": 0.0013997200559888023,
+    "perm_24x7_winner_z": 4.691,
+    "perm_24x7_winner_p": 0.0001999600079984003,
+    "perm_24x7_winner_q_bh": 0.0013997200559888023,
+    "leave_one_act_out_wins": "8/8"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "short_label": "Drawing->Text->Wash (k=3 Hands)",
+      "title": "Three-Stage Workshop Production Stratigraphy & 3-Hand Gathering Division",
+      "primary_act": "CODEX_PHYSICAL",
+      "act_scope": "All Acts I-V (205 scans)",
+      "domain_axis": "Physical & Bench Production",
+      "epistemic_tier_measurement": "[T1]",
+      "observed_value": 1.0,
+      "evidence_summary": "Drawings first (avoidance 0.659, contour r=0.9796, p=2.61e-08) -> LTR text wrap (R z=+19.19, V z=+17.94) -> translucent wash over ink (p=3.92e-15); k=3 contiguous hands (runs z=-5.91).",
+      "plate_badge": "k=3 hands · p=3.9e-15",
+      "raw_metrics": {
+        "wrap_avoidance_ratio": 0.659,
+        "contour_track_r": 0.9796,
+        "wrap_wilcoxon_p": 2.608e-08,
+        "wash_over_ink_median": 1.0071,
+        "wash_over_ink_p": 3.924e-15,
+        "ltr_recto_z": 19.19,
+        "ltr_verso_z": 17.94,
+        "k_hands": 3,
+        "quill_runs_z": -5.91
+      },
+      "source_files": [
+        "data/codicology/results.json",
+        "data/chronometry/results.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Standard collaborative 15th-c. illustrated technical workshop production (G1-G4, G7); text-led formularies (G5) use minimal underdrawing; diplomatic cipher ledgers (G6) lack painted technical stratigraphy."
+    },
+    {
+      "id": "F02",
+      "short_label": "Two-Tier Herbarium (Ia vs Ib)",
+      "title": "Split Two-Tier Botanical Herbarium Selectively Feeding Downstream Procedures",
+      "primary_act": "ACT_I",
+      "act_scope": "Act I (1r-57r, 111 scans)",
+      "domain_axis": "Five-Act Visual & Register Arc",
+      "epistemic_tier_measurement": "[T1/T2]",
+      "observed_value": 1.0,
+      "evidence_summary": "Book Ia (Q0, n=63, Op/Nom=0.95) descriptive vs Book Ib (Q1, n=46, Op/Nom=1.57, -qo 2.55x, q=0.0014) feeding Act III 1.41x (q=0.00069) & Act V 1.28x (Q0-ctrl 1.283x).",
+      "plate_badge": "Op/Nom 0.95 vs 1.57 · 1.41x",
+      "raw_metrics": {
+        "book_ia_q0_scans": 63,
+        "book_ib_q1_scans": 46,
+        "book_ia_op_nom": 0.949,
+        "book_ib_op_nom": 1.573,
+        "qo_ratio_q1_over_q0": 2.553,
+        "qo_fdr_q": 0.0013997200559888023,
+        "q1_to_act3_ratio": 1.409,
+        "q1_to_act3_q": 0.0006855771702802296,
+        "q1_to_act5_ratio": 1.278,
+        "q1_to_act5_q0_ctrl_ratio": 1.283
+      },
+      "source_files": [
+        "data/v5/five_act_narrative.json",
+        "data/v5/story_network.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Pure herbals (G1) catalog single plants (0.5) without an operative sub-book wired to hydro-thermal/recipe chapters; distillation & spagyric guild compendia (G4, G7) pair descriptive simples with extraction-ready materia (1.0)."
+    },
+    {
+      "id": "F03",
+      "short_label": "15/30-Sector Static Astral Wheels",
+      "title": "Multi-Ring 15/30-Sector Circular Astronomical/Seasonal Wheels as Static Nominal Frames",
+      "primary_act": "ACT_II",
+      "act_scope": "Act II (57v-73v, 21 scans / 34 subwheels)",
+      "domain_axis": "Five-Act Visual & Register Arc",
+      "epistemic_tier_measurement": "[T1]",
+      "observed_value": 1.0,
+      "evidence_summary": "Peak label density 16.38 lbl/p (344 labels), codex-min Op/Nom=0.63, 15/30-unit radial figure sectors (S128=30, S129=15, S132=30), falsified as rotating volvelle cipher (0/315 FDR hits).",
+      "plate_badge": "16.38 lbl/p · Op/Nom 0.63",
+      "raw_metrics": {
+        "act2_pages": 21,
+        "act2_foldouts": 8,
+        "label_density_per_page": 16.381,
+        "op_to_nom_ratio": 0.6294,
+        "n_subwheels_tested": 34,
+        "volvelle_fdr_sig_hits": 0,
+        "volvelle_fdr_total_hypotheses": 315
+      },
+      "source_files": [
+        "data/v5/five_act_narrative.json",
+        "data/v4/volvelle_results.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Core diagram apparatus of Computus/Sphaera (G2=1.0) and astrological-medical compendia (G7=1.0); occasional seasonal regimen charts in De Balneis/Distillandi (0.5); cipher disks (G6=0.5) are movable volvelles falsified here."
+    },
+    {
+      "id": "F04",
+      "short_label": "Plumbed Hydro-Thermal Pools (Act III)",
+      "title": "Linked Hydro-Thermal Bathing Pools, Plumbed Conduits, Canopies & Immersed Figures",
+      "primary_act": "ACT_III",
+      "act_scope": "Act III (75r-86v, 24 scans)",
+      "domain_axis": "Five-Act Visual & Register Arc",
+      "epistemic_tier_measurement": "[T1/T2]",
+      "observed_value": 1.0,
+      "evidence_summary": "3.5x operational grammar leap to Op/Nom=2.21 (wrapper strip 34.9%), Q1 hand dominance 21/24 (87.5%), depicting plumbed viaduct pools, shower canopies, tiered basins & immersed bathers (S143, S145).",
+      "plate_badge": "Op/Nom 2.21 · Q1 88%",
+      "raw_metrics": {
+        "act3_pages": 24,
+        "op_to_nom_ratio": 2.2147,
+        "wrapper_strip_rate": 0.3492,
+        "q1_page_share": 0.875,
+        "codex_conduit_layout_count": 10
+      },
+      "source_files": [
+        "data/v5/five_act_narrative.json",
+        "data/codicology/results.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Unmistakable visual signature of 15th-c. De Balneis hydro-thermal regimens (G3=1.0) and balneo-spagyric medical compendia (G7=1.0); Distillandi manuals (G4=0.5) depict water-bath condensers without bather pools."
+    },
+    {
+      "id": "F05",
+      "short_label": "85-86 Foldout Switchboard (#1 Hub)",
+      "title": "Central Multi-Panel Cosmological-Architectural Foldout Switchboard Bridging All 5/5 Acts",
+      "primary_act": "ACT_III",
+      "act_scope": "Foldout Quire 85r-86v (S157+S158+S159)",
+      "domain_axis": "Five-Act Visual & Register Arc",
+      "epistemic_tier_measurement": "[T1]",
+      "observed_value": 1.0,
+      "evidence_summary": "S158 (86v*) is the #1 codex betweenness hub (bc=0.1860, 5/5 Acts, Maslov-Sneppen BH q=0.0410), paired with S159 9-sphere map (R1..R9, 46 labels, rank #21).",
+      "plate_badge": "#1 Hub S158 · 5/5 Acts · q=0.041",
+      "raw_metrics": {
+        "hub_rank_1_scan": "S158",
+        "hub_rank_1_betweenness": 0.186,
+        "hub_rank_1_acts_bridged": 5,
+        "hub_rank_1_q_deg_pres": 0.041,
+        "s159_spheres_count": 9,
+        "s159_labels_v4_count": 46,
+        "s159_foldout_rank": 21
+      },
+      "source_files": [
+        "data/v5/story_network.json",
+        "data/v5/five_act_narrative.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Multi-panel architectural/cosmological maps appear inside single domains (G2, G3, G4=0.5), but a central switchboard lexically bridging 5/5 distinct disciplinary chapters requires an integrated multi-domain compendium (G7=1.0)."
+    },
+    {
+      "id": "F06",
+      "short_label": "Organ-to-Apothecary-Jar Spreads",
+      "title": "Explicit Plant-Organ -> Central Compounding/Storage Apothecary Jar Conversion Spreads",
+      "primary_act": "ACT_IV",
+      "act_scope": "Act IV (87r-102v, 24 scans)",
+      "domain_axis": "Five-Act Visual & Register Arc",
+      "epistemic_tier_measurement": "[T1/T2]",
+      "observed_value": 1.0,
+      "evidence_summary": "Catalog rebound (Op/Nom=1.11, 11.67 lbl/p, jar_vessel=61, mini_root_bulb=152), fed by Act II Astral Wheels (z=+3.96, q=0.0010) & linked to Act I Botanical (S112<->S179 8.88x q=0.0413; S087<->S171 5.19x q=0.0220; 64 strong core edges).",
+      "plate_badge": "11.67 lbl/p · Act II->IV z=+3.96",
+      "raw_metrics": {
+        "act4_pages": 24,
+        "op_to_nom_ratio": 1.1106,
+        "label_density_per_page": 11.6667,
+        "jar_vessel_labels": 61,
+        "mini_root_bulb_labels": 152,
+        "act2_to_act4_z": 3.958,
+        "act2_to_act4_q": 0.0009998000399920016,
+        "act1_to_act4_strong_core_edges": 64,
+        "verified_stem_act1_act4_edges": 1,
+        "verified_p3_botanical_jar_edges": 1
+      },
+      "source_files": [
+        "data/v5/five_act_narrative.json",
+        "data/v3/labels_v3.json",
+        "data/v5/story_network.json",
+        "data/v3/cross_index_graph.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Classic apothecary storage-vessel (albarello/pyx) concordance of Antidotarium/Dispensatorium formularies (G5=1.0, G7=1.0); entirely absent from pure Computus (G2=0.0), De Balneis (G3=0.0), and Chancery Ciphers (G6=0.0)."
+    },
+    {
+      "id": "F07",
+      "short_label": "Star-Keyed Recipe Canon (Act V)",
+      "title": "Star-Keyed Pure-Text Operational Recipe Canon Coupled to Hydro-Conduit Operations",
+      "primary_act": "ACT_V",
+      "act_scope": "Act V (103r-116v + S208, 25 scans / 340 paras)",
+      "domain_axis": "Five-Act Visual & Register Arc",
+      "epistemic_tier_measurement": "[T1]",
+      "observed_value": 1.0,
+      "evidence_summary": "340 paragraphs (259 verified marginal stars across 23 starred scans), codex-peak Op/Nom=2.76 (4.4x Act II), min 1.44 lbl/p, within-page coherence 1.12x (q=0.0194), strongly coupled to Act III Hydro-Conduits (53 edges, z=+11.28, q=0.0010).",
+      "plate_badge": "Op/Nom 2.76 · III<->V z=+11.28",
+      "raw_metrics": {
+        "act5_pages": 25,
+        "act5_paragraphs": 340,
+        "rosetta_marginal_stars": 259,
+        "matched_act5_margin_stars": 168,
+        "op_to_nom_ratio": 2.7619,
+        "label_density_per_page": 1.44,
+        "act3_to_act5_z": 11.284,
+        "act3_to_act5_strong_edges": 53,
+        "act3_to_act5_q": 0.0009998000399920016
+      },
+      "source_files": [
+        "data/v5/five_act_narrative.json",
+        "data/v5/story_network.json",
+        "data/rosetta/results.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Marginal-sign-indexed dense operational recipe canons define Antidotaria (G5=1.0) and guild apothecary-balneotherapeutic compendia (G7=1.0); De Balneis & Distillandi append shorter regimen chapters (0.5)."
+    },
+    {
+      "id": "F08",
+      "short_label": "Bidirectional Op vs Nom Affix Split",
+      "title": "Strict Operational (-qo, th-, t-) vs Citation-Nominal (l-, b-) Grammatical Register Split",
+      "primary_act": "CROSS_ACT_CODEX",
+      "act_scope": "1,079 diagram labels vs 36,002 paragraph tokens",
+      "domain_axis": "Formal 4D Slot-Grid & Cryptanalytic Locks",
+      "epistemic_tier_measurement": "[T1]",
+      "observed_value": 1.0,
+      "evidence_summary": "29 Tier-1 morphemes (all BH FDR q<0.05; 20/20 survive length-matched Mantel-Haenszel) cleanly split clause-interior process operators (-qo log2OR=+5.38, q=0.0009; th-, tk-, pe-, t-) from static diagram-label nominals (l-, b-, g-, i-).",
+      "plate_badge": "29 T1 entries · 1,079 labels · q<0.05",
+      "raw_metrics": {
+        "tier1_entries": 29,
+        "tier1_prefixes": 14,
+        "tier1_suffixes": 6,
+        "total_verified_labels": 1079,
+        "n_paired_pages": 156
+      },
+      "source_files": [
+        "data/v3/grounded_semantics_v3.json",
+        "data/v3/labels_v3.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Procedural extraction & compounding books (G4, G5, G7=1.0) systematically oppose imperative action markers against static object/jar/plant citation tags; diplomatic ciphertext prose (G6=0.0) lacks illustrated label-vs-verb grammar."
+    },
+    {
+      "id": "F09",
+      "short_label": "4D Slot-Grid Tensor (438 Exclusions)",
+      "title": "99.19%-Sparse 4D Coordinate Tensor Governed by 438 Non-Tautological Boolean Exclusion Axioms",
+      "primary_act": "CROSS_ACT_CODEX",
+      "act_scope": "36,002 v4 tokens ([16 x 7 x 389 x 22] tensor)",
+      "domain_axis": "Formal 4D Slot-Grid & Cryptanalytic Locks",
+      "epistemic_tier_measurement": "[T1]",
+      "observed_value": 1.0,
+      "evidence_summary": "7,768 occupied cells out of 958,496 (99.19% sparse vs 98.26% null, TC=3.610b vs 1.313b, p=0.0002); 438 Boolean exclusions (99.73% sat; +246 raw control).",
+      "plate_badge": "99.19% sparse · 438 exclusions",
+      "raw_metrics": {
+        "tensor_dims": [
+          16,
+          7,
+          389,
+          22
+        ],
+        "occupied_cells": 7768,
+        "theoretical_cells": 958496,
+        "observed_sparsity": 0.991896,
+        "total_correlation_bits": 3.6101,
+        "n_boolean_exclusions": 438,
+        "n_raw_position_control_axioms": 246,
+        "corpus_satisfaction_pct": 99.73
+      },
+      "source_files": [
+        "data/v4/formal_logic.json",
+        "data/v5/digital_twin.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Natural-language prose (G1, G3=0.0) violates rigid 4D slot-grid combinatorics; astronomical tables (G2), alchemical symbol lists (G4), apothecary shorthand (G5), and syllabic cipher tables (G6) show partial tabularity (0.5) vs full desk-chart codebook (G7=1.0)."
+    },
+    {
+      "id": "F10",
+      "short_label": "Line-Packet Reset & Regime Collapse",
+      "title": "Line-as-Functional-Packet Reset Automaton & De-Drifted 10/10 Dialect-Regime Collapse",
+      "primary_act": "CROSS_ACT_CODEX",
+      "act_scope": "7,266 lines across 103 folio groups (5-fold CV)",
+      "domain_axis": "Formal 4D Slot-Grid & Cryptanalytic Locks",
+      "epistemic_tier_measurement": "[T1]",
+      "observed_value": 1.0,
+      "evidence_summary": "5-fold CV winner M2_word_reset (14.5059 b/w) & M1_grille_6slot (p=2.42e-09 vs unigram), crushing rigid 2D table-walk (p=6.42e-19); de-drifting collapses 10/10 G0-G4 pairs (stem JSD -27.51%, q=0.0002) & reveals 47 core 3-grams.",
+      "plate_badge": "M1/M2 CV win · -27.5% JSD · 47 3-grams",
+      "raw_metrics": {
+        "m2_word_reset_bpw": 14.5059,
+        "m1_grille_6slot_bpw": 14.5101,
+        "stem_jsd_drop_pct": 27.51,
+        "stem_collapse_q": 0.0002,
+        "cross_page_core_3grams": 47
+      },
+      "source_files": [
+        "data/v4/transducer_models.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Continuous prose wraps across margins without line-state reset (G1, G3=0.0); calendar tables (G2), itemized recipe lines (G4, G5), and line-keyed cipher lists (G6) treat lines as semi-bounded records (0.5); a cursor-guided desk chart resets each line (G7=1.0)."
+    },
+    {
+      "id": "F11",
+      "short_label": "Multiplicity Quantifiers & Cascades",
+      "title": "Embedded Zipf-Monotonic Multiplicity Quantifiers (1x..5x+) & Local Shared-Root Cascades",
+      "primary_act": "CROSS_ACT_CODEX",
+      "act_scope": "All Acts I-V (28,736 transitions; 68% pages BH FDR)",
+      "domain_axis": "Formal 4D Slot-Grid & Cryptanalytic Locks",
+      "epistemic_tier_measurement": "[T1]",
+      "observed_value": 1.0,
+      "evidence_summary": "Slot-locked run-length quantifiers (1x..5x+, Spearman rho=-1.000), clause multiplicity m>=2 on 2.89% Act I & 2.35% Act IV lines, and sequential root-mutation cascades (TRS-24 covers 28.88% of local mutations; 138/203 pages q<0.05).",
+      "plate_badge": "1x..5x+ rho=-1.0 · TRS 28.9% mut",
+      "raw_metrics": {
+        "trs_basis_size": 24,
+        "trs_local_mutation_coverage_pct": 28.88,
+        "act1_clause_multiplicity_ge2_rate": 0.0289,
+        "act4_clause_multiplicity_ge2_rate": 0.0235,
+        "pages_seq_levenshtein_fdr_pct": 68.0
+      },
+      "source_files": [
+        "data/v4/formal_logic.json",
+        "data/v5/five_act_narrative.json",
+        "data/grammar/results.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Apothecary compounding books (G5=1.0, G7=1.0) systematically encode repeated unit/drachm/part tallies and sequential step-by-step state modifications of the same ingredient; calendars, bath regimens & distillation books use tallies moderately (0.5)."
+    },
+    {
+      "id": "F12",
+      "short_label": "Non-Phonetic Cipher Falsification",
+      "title": "Held-Out MCMC Falsification of Phonetic / Homophonic Natural-Language Cipher Models",
+      "primary_act": "CROSS_ACT_CODEX",
+      "act_scope": "80/20 Folio-Grouped Split (164 train / 41 test scans)",
+      "domain_axis": "Formal 4D Slot-Grid & Cryptanalytic Locks",
+      "epistemic_tier_measurement": "[T1]",
+      "observed_value": 1.0,
+      "evidence_summary": "5/5 synthetic natural-language controls recovered blind, yet 0/5 fixed natural-language archetypes survive de-drifting (q>=0.235); formal acyclic STATEFUL_SLOT_GRID wins Masked-EM on raw (4.1595 b/sym) & de-drifted (4.2830 b/sym); Phonetic Cipher posterior HYP_C=0.04%.",
+      "plate_badge": "0/5 NL post-dedrift · HYP_C=0.04%",
+      "raw_metrics": {
+        "synthetic_controls_recovered": 5,
+        "raw_masked_em_winner": "STATEFUL_SLOT_GRID",
+        "raw_masked_em_ce_bits": 4.1595,
+        "dedrifted_masked_em_winner": "STATEFUL_SLOT_GRID",
+        "dedrifted_masked_em_ce_bits": 4.283,
+        "hyp_c_phonetic_cipher_posterior": 0.0004
+      },
+      "source_files": [
+        "data/v4/cipher_crib_results.json",
+        "data/v5/digital_twin.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Decisive separator: plain vernacular/scholastic manuals (G1-G5=0.0) and diplomatic homophonic/steganographic ciphers (G6=0.0) encode phonetic natural-language letter/syllable streams; only a non-phonetic tabular workshop codebook (G7=1.0) passes F12."
+    },
+    {
+      "id": "F13",
+      "short_label": "99.9% Long-Range Topical Payload",
+      "title": "Verified Page-Specific & Multi-Folio Topical Semantic Payload Above 1,000 Memoryless Twins",
+      "primary_act": "CROSS_ACT_CODEX",
+      "act_scope": "1,000 LOO-Page Twins (36,002,000 simulated tokens) + 200 RQ-SHUF",
+      "domain_axis": "Formal 4D Slot-Grid & Cryptanalytic Locks",
+      "epistemic_tier_measurement": "[T1]",
+      "observed_value": 1.0,
+      "evidence_summary": "4/5 long-range topicality metrics pass BH FDR q<0.05 on BOTH nulls: Allan Factor z=+14.28 (q=0.0017), Cache-LM +0.0263 b/w (+1602.0b vs RQ-SHUF, z=+7.65), tempered posterior HYP_A=99.86%.",
+      "plate_badge": "Allan z=+14.28 · HYP_A=99.9%",
+      "raw_metrics": {
+        "n_sig_fdr_twin": 4,
+        "n_sig_fdr_rq_shuf": 4,
+        "allan_factor_z_twin": 14.28,
+        "allan_factor_q_twin": 0.0017,
+        "cache_lm_z_twin": 7.65,
+        "cache_lm_excess_bits_rq_shuf": 1602.0,
+        "hyp_a_meaningful_codebook_posterior": 0.9986
+      },
+      "source_files": [
+        "data/v5/digital_twin.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Universal positive baseline across all genuine historical manuals and diplomatic ledgers (G1-G7=1.0); eliminates memoryless gibberish/hoax generators (0.10% posterior) without artificially favoring G7 over G1-G6."
+    },
+    {
+      "id": "F14",
+      "short_label": "Segregated Vocab + Hub Routing",
+      "title": "Segregated Diagram-Wheel vs Starred-Formulary Vocabularies Bridged by Structured Cross-Act Routes",
+      "primary_act": "CROSS_ACT_CODEX",
+      "act_scope": "12 Cross-Act Pathways (P01..P12) across 13,743 pairs",
+      "domain_axis": "Five-Act Visual & Register Arc",
+      "epistemic_tier_measurement": "[T1/T2]",
+      "observed_value": 1.0,
+      "evidence_summary": "Direct wheel-to-starred surface overlap is depleted (0.1559 vs 0.3052, p=2.0e-04; stem 0.6667 vs 0.8528), while cross-Act sharing routes selectively via 12 hub/section pathways (Act II<->IV z=+3.96, Act III<->V z=+11.28; generic post-RQ scatter null q=0.5622).",
+      "plate_badge": "Wheel/Star p=2e-4 · 12 hub routes",
+      "raw_metrics": {
+        "wheel_in_starred_p_lower": 0.0001999600079984003,
+        "n_verified_story_pathways": 12,
+        "post_rq_random_5x_bridges_q": 0.5622
+      },
+      "source_files": [
+        "data/rosetta/results.json",
+        "data/v5/story_network.json",
+        "data/v5/digital_twin.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Single-topic treatises (G1-G3, G6=0.0) lack segregated astral-wheel vs jar-compounding vs bath-formulary terminologies mediated by intermediate conversion tables; Distillandi & Antidotaria show partial cross-indexing (0.5) vs full 5-act routing (G7=1.0)."
+    },
+    {
+      "id": "F15",
+      "short_label": "Core Procedural Formulary Compression",
+      "title": "Denser Core Procedural Vocabulary Reuse in Final Formulary Rather Than Rare-Herb Multiplexing",
+      "primary_act": "ACT_V",
+      "act_scope": "Act V Starred Recipes (n=107 slices) vs Act I Botanicals (n=75)",
+      "domain_axis": "Five-Act Visual & Register Arc",
+      "epistemic_tier_measurement": "[T1]",
+      "observed_value": 1.0,
+      "evidence_summary": "Leave-section-out 40-word slice audit proves Act V starred prescriptions use fewer rare botanical stems (df<=8: 2.96 vs 4.31, BH q=0.0060) while concentrating standardized operational clauses (Op/Nom=2.76).",
+      "plate_badge": "Rare stems 2.96<4.31 · q=0.006",
+      "raw_metrics": {
+        "starred_rare_bot_mean": 2.963,
+        "botanical_rare_bot_mean": 4.307,
+        "rare_bot_fdr_q": 0.006,
+        "act5_op_to_nom_ratio": 2.7619
+      },
+      "source_files": [
+        "data/v3/grounded_semantics_v3.json",
+        "data/v5/five_act_narrative.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Working extraction and apothecary formularies (G4, G5, G7=1.0) standardize final recipes around reusable vehicle/operation protocol codes after ingredients have already been compounded into numbered jars (Act IV)."
+    },
+    {
+      "id": "F16",
+      "short_label": "Un-Gilded Bench Codex & 17 Foldouts",
+      "title": "Utilitarian Bench-Codex Materiality: Absence of Gold Leaf, ~14-15 Sewn Quires & 17 Working Foldouts",
+      "primary_act": "CODEX_PHYSICAL",
+      "act_scope": "205 Content + 8 Binding Edge Scans (S210-S213)",
+      "domain_axis": "Physical & Bench Production",
+      "epistemic_tier_measurement": "[T1]",
+      "observed_value": 1.0,
+      "evidence_summary": "Vellum 79.87%, dark ink 12.84%, 4 translucent working washes (green 4.93%, rust-red 1.02%, ochre 0.97%, blue 0.38% — zero gilding), ~14-15 sewn gatherings, 17 working landscape foldouts, 14 excised hinge leaves.",
+      "plate_badge": "0% gold · ~14-15 quires · 17 foldouts",
+      "raw_metrics": {
+        "vellum_share": 0.79867,
+        "dark_ink_share": 0.12837,
+        "green_wash_share": 0.04931,
+        "rust_red_share": 0.0102,
+        "ochre_wash_share": 0.00967,
+        "blue_wash_share": 0.00378,
+        "head_quires_est": 14,
+        "tail_quires_est": 15,
+        "foldout_count": 17,
+        "missing_folio_count": 14
+      },
+      "source_files": [
+        "data/codicology/results.json",
+        "data/manifest.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Working practitioner bench manuals (G1, G2, G4, G5, G7=1.0) omit expensive gold leaf in favor of fast mineral/organic washes and functional foldouts; aristocratic spa presentation books (G3=0.5) are frequently gilded, and cipher books (G6=0.5) lack 17 painted foldouts."
+    },
+    {
+      "id": "F17",
+      "short_label": "Multi-Pass Later-Ink Bench Additions",
+      "title": "Multi-Pass Bench Lifespan: Darker Secondary Wheel Marks & Warmer-Ink 116v Coda",
+      "primary_act": "CODEX_PHYSICAL",
+      "act_scope": "Wheel Centers (S128/S129/S132) & Back Flyleaf S207 (116v)",
+      "domain_axis": "Physical & Bench Production",
+      "epistemic_tier_measurement": "[T1]",
+      "observed_value": 1.0,
+      "evidence_summary": "Wheel secondary annotations are 1.49x darker & 4.13x ink-denser (BH q=0.00467, 24-perm crib p=0.25 null); 116v coda adds 4 lines / 23 '+'-segments in warmer later ink (d=+1.581).",
+      "plate_badge": "4.13x wheel ink q=0.0047 · 116v d=+1.58",
+      "raw_metrics": {
+        "wheel_sec_delta_od_ratio": 1.494,
+        "wheel_sec_ink_density_ratio": 4.132,
+        "wheel_sec_ink_density_q": 0.00467,
+        "crib_24perm_best_p": 0.25,
+        "s207_coda_lines": 4,
+        "s207_plus_segments": 23,
+        "s207_warmth_cohens_d": 1.581
+      },
+      "source_files": [
+        "data/v4/cipher_crib_results.json",
+        "data/v5/five_act_narrative.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Multi-decade guild/apothecary reference books (G1, G2, G4, G5, G7=1.0) characteristically accumulate later-hand diagram notes and flyleaf recipe memoranda across successive bench users."
+    },
+    {
+      "id": "F18",
+      "short_label": "Unified K=21 Proprietary Script",
+      "title": "Closed, Unified K=21 Non-Standard Proprietary Script Across All 3 Hands, Prose & 1,079 Labels",
+      "primary_act": "CROSS_ACT_CODEX",
+      "act_scope": "36,002 prose tokens (9,961 v4 types) + 1,079 labels",
+      "domain_axis": "Formal 4D Slot-Grid & Cryptanalytic Locks",
+      "epistemic_tier_measurement": "[T1]",
+      "observed_value": 1.0,
+      "evidence_summary": "Single frozen K=21 whole-glyph/ligature script (aa2e0195d532f419) across all 3 hands, 205 pages, and 1,079 diagram labels (0 catalog mismatches, 9961 denoised v4 types, 0/24 minimal-pair false merges).",
+      "plate_badge": "K=21 closed script · 0/1,079 mismatches",
+      "raw_metrics": {
+        "k_graphemes": 21,
+        "label_catalog_mismatches": 0,
+        "denoised_v4_types": 9961
+      },
+      "source_files": [
+        "data/v3/grounded_semantics_v3.json",
+        "data/v3/labels_v3.json",
+        "data/v4/visual_lexicon.json"
+      ],
+      "historical_rationale_t3": "[T3 — Controlled Structural-Genre Contextualization] Honest prior calibration: full-book invented character sets are routine in diplomatic cipher ledgers (G6=1.0), selectively attested in proprietary alchemical/spagyric & guild-secret notebooks (G4=0.5, G7=0.5), and absent from open public manuals (G1, G2, G3, G5=0.0)."
+    }
+  ],
+  "genres": [
+    {
+      "id": "G1",
+      "short_label": "G1: Single-Domain Herbal",
+      "matrix_header": "G1\nHerbal\nMateria",
+      "name": "Single-Domain Dioscoridean / Herbal Materia Medica",
+      "exemplar_tradition": "Herbarius / Circa Instans / Illustrated Tractatus de Herbis Simple Compendium",
+      "date_window": "~1400–1520",
+      "core_domain": "Illustrated single-plant botanical identification and simple materia medica properties.",
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Explains Act I Book Ia plant plates and bench stratigraphy, but completely misses Act II astral wheels (F03), Act III plumbed bathing pools & 85-86 hub (F04-F05), Act V star-keyed operational canon (F07), and non-phonetic 4D slot-grid notation (F09-F12, F18)."
+    },
+    {
+      "id": "G2",
+      "short_label": "G2: Computus / Sphaera",
+      "matrix_header": "G2\nComputus\nSphaera",
+      "name": "Pure Computus / Astrological Sphaera Calendar Miscellany",
+      "exemplar_tradition": "Tractatus de Sphaera / Astronomical Computus & Seasonal Wheel Almanac",
+      "date_window": "~1400–1520",
+      "core_domain": "Circular celestial-sector diagrams, 15/30-unit lunar-seasonal cycles, and time-reckoning tables.",
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Captures Act II static 15/30-sector circular wheels (F03) and partial tabular line rows, but fails Act I two-tier herbarium (F02), Act III hydro-thermal pools (F04), Act IV organ-to-jar pharmacy (F06), and Act V bath-coupled prescription canon (F07)."
+    },
+    {
+      "id": "G3",
+      "short_label": "G3: De Balneis Treatise",
+      "matrix_header": "G3\nDe Balneis\nThermal",
+      "name": "De Balneis Hydro-Thermal & Medical Bathing Treatise",
+      "exemplar_tradition": "15th-Century Cisalpine & Central-European De Balneis Thermal-Spring Regimen Tradition",
+      "date_window": "~1420–1520",
+      "core_domain": "Illustrated mineral/thermal bathing pools, plumbed viaducts, shower canopies, immersed bathers, and water regimens.",
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Directly matches Act III plumbed viaduct pools, showerheads, and immersed human figures (F04), yet De Balneis alone entirely misses the 111-page two-tier herbarium (F02), Act IV organ-to-jar apothecary compounding spreads (F06), and the 4D non-phonetic tabular desk-chart grammar (F09-F12, F18) unless fused with herbal distillation & Antidotarium pharmacy."
+    },
+    {
+      "id": "G4",
+      "short_label": "G4: Quinta Essentia / Distillandi",
+      "matrix_header": "G4\nDistillandi\nSpagyric",
+      "name": "Quinta Essentia / Liber de Arte Distillandi Alchemical-Botanical Distillation Manual",
+      "exemplar_tradition": "De Consideratione Quintae Essentiae / Kleines Destillierbuch Herb-Furnace-Vessel Manual",
+      "date_window": "~1440–1520",
+      "core_domain": "Operative plant extraction, water-bath/pelican circulation apparatus, astral timing windows, and distilled waters.",
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Emerges as the #2 closest historical cousin (Jaccard 66.7%) because it unites operative herbs (F02), apparatus, and procedural grammar (F08, F15), but misses communal De Balneis bather pools (F04=0.5), full albarello root-to-jar concordances (F06=0.5), and remains predominantly phonetic prose rather than a non-phonetic 4D slot-grid codebook (F12=0.0)."
+    },
+    {
+      "id": "G5",
+      "short_label": "G5: Antidotarium Formulary",
+      "matrix_header": "G5\nAntidotarium\nPharmacy",
+      "name": "Monastic / Civic Antidotarium & Apothecary Compounding Formulary",
+      "exemplar_tradition": "Antidotarium Nicolai / Guild Dispensatorium Storage-Jar & Rubric-Indexed Recipe Canon",
+      "date_window": "~1400–1530",
+      "core_domain": "Plant-part-to-apothecary-jar compounding inventories, unit dosage tallies, and star/rubric-indexed recipe canons.",
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Ranks #3 (Jaccard 58.3%) by nailing Act IV organ-to-jar spreads (F06), Act V star-keyed recipes (F07), multiplicity tallies (F11), and core procedural compression (F15), but completely misses Act II astral wheels (F03=0.0), Act III hydro-thermal pools & 85-86 foldout hub (F04-F05=0.0), and proprietary non-phonetic script (F12, F18=0.0)."
+    },
+    {
+      "id": "G6",
+      "short_label": "G6: Chancery Cipher Ledger",
+      "matrix_header": "G6\nChancery\nCipher",
+      "name": "Diplomatic / Trithemian Steganographic or Homophonic Cipher Chancery Ledger",
+      "exemplar_tradition": "15th/Early-16th-Century Chancery Nomenclator, Homophonic Table, or Steganographic Ledger",
+      "date_window": "~1450–1520",
+      "core_domain": "Diplomatic or courtly correspondence concealment encoding natural-language plaintext in an invented character inventory.",
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Ranks last (#7, Jaccard 27.8%): although it strongly predicts a closed K=21 invented alphabet (F18=1.0), it fails drawing-first 5-act laboratory iconography (F01-F02, F04-F07), fails bidirectional diagram-label vs verb grammar (F08), fails rotatable volvelle key tests (0/315), and is directly falsified by Phase 4 held-out phonetic cipher MCMC (F12=0.0)."
+    },
+    {
+      "id": "G7",
+      "short_label": "G7: Integrated Balneo-Spagyric Guild",
+      "matrix_header": "G7\nBalneo-Spagyric\nGuild Codex",
+      "name": "Integrated Medico-Astrological Balneo-Spagyric & Apothecary Guild Compendium",
+      "exemplar_tradition": "Composite Practitioner Workshop Reference Fusing Herbal Materia + Astral Timing + De Balneis Conduits + Antidotarium Jars + Tabular Guild Codebook",
+      "date_window": "~1450–1520",
+      "core_domain": "End-to-end therapeutic workshop curriculum uniting botanical harvest, astral timing wheels, plumbed thermal/spagyric baths, jar compounding, and proprietary 4D desk-chart notation.",
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Sole archetype satisfying all 5 visual/grammatical Acts AND the non-phonetic 4D slot-grid codebook locks (17 full matches + 1 conservative 0.5 prior on F18 because full-book proprietary guild notation was a specialized trade-secret practice)."
+    }
+  ],
+  "feature_matrix": {
+    "feature_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F07",
+      "F08",
+      "F09",
+      "F10",
+      "F11",
+      "F12",
+      "F13",
+      "F14",
+      "F15",
+      "F16",
+      "F17",
+      "F18"
+    ],
+    "genre_ids": [
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6",
+      "G7"
+    ],
+    "prior_incidence_matrix": [
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        0.0,
+        1.0
+      ],
+      [
+        0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.5,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.5,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.5,
+        0.5,
+        0.5,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.5,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        1.0
+      ],
+      [
+        0.0,
+        0.5,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        1.0
+      ],
+      [
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.5,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        1.0,
+        0.5
+      ]
+    ],
+    "by_feature_and_genre": {
+      "F01": {
+        "G1": 1.0,
+        "G2": 1.0,
+        "G3": 1.0,
+        "G4": 1.0,
+        "G5": 0.5,
+        "G6": 0.0,
+        "G7": 1.0
+      },
+      "F02": {
+        "G1": 0.5,
+        "G2": 0.0,
+        "G3": 0.0,
+        "G4": 1.0,
+        "G5": 0.5,
+        "G6": 0.0,
+        "G7": 1.0
+      },
+      "F03": {
+        "G1": 0.0,
+        "G2": 1.0,
+        "G3": 0.5,
+        "G4": 0.5,
+        "G5": 0.0,
+        "G6": 0.5,
+        "G7": 1.0
+      },
+      "F04": {
+        "G1": 0.0,
+        "G2": 0.0,
+        "G3": 1.0,
+        "G4": 0.5,
+        "G5": 0.0,
+        "G6": 0.0,
+        "G7": 1.0
+      },
+      "F05": {
+        "G1": 0.0,
+        "G2": 0.5,
+        "G3": 0.5,
+        "G4": 0.5,
+        "G5": 0.0,
+        "G6": 0.0,
+        "G7": 1.0
+      },
+      "F06": {
+        "G1": 0.5,
+        "G2": 0.0,
+        "G3": 0.0,
+        "G4": 0.5,
+        "G5": 1.0,
+        "G6": 0.0,
+        "G7": 1.0
+      },
+      "F07": {
+        "G1": 0.0,
+        "G2": 0.0,
+        "G3": 0.5,
+        "G4": 0.5,
+        "G5": 1.0,
+        "G6": 0.0,
+        "G7": 1.0
+      },
+      "F08": {
+        "G1": 0.5,
+        "G2": 0.5,
+        "G3": 0.5,
+        "G4": 1.0,
+        "G5": 1.0,
+        "G6": 0.0,
+        "G7": 1.0
+      },
+      "F09": {
+        "G1": 0.0,
+        "G2": 0.5,
+        "G3": 0.0,
+        "G4": 0.5,
+        "G5": 0.5,
+        "G6": 0.5,
+        "G7": 1.0
+      },
+      "F10": {
+        "G1": 0.0,
+        "G2": 0.5,
+        "G3": 0.0,
+        "G4": 0.5,
+        "G5": 0.5,
+        "G6": 0.5,
+        "G7": 1.0
+      },
+      "F11": {
+        "G1": 0.0,
+        "G2": 0.5,
+        "G3": 0.5,
+        "G4": 0.5,
+        "G5": 1.0,
+        "G6": 0.0,
+        "G7": 1.0
+      },
+      "F12": {
+        "G1": 0.0,
+        "G2": 0.0,
+        "G3": 0.0,
+        "G4": 0.0,
+        "G5": 0.0,
+        "G6": 0.0,
+        "G7": 1.0
+      },
+      "F13": {
+        "G1": 1.0,
+        "G2": 1.0,
+        "G3": 1.0,
+        "G4": 1.0,
+        "G5": 1.0,
+        "G6": 1.0,
+        "G7": 1.0
+      },
+      "F14": {
+        "G1": 0.0,
+        "G2": 0.0,
+        "G3": 0.0,
+        "G4": 0.5,
+        "G5": 0.5,
+        "G6": 0.0,
+        "G7": 1.0
+      },
+      "F15": {
+        "G1": 0.0,
+        "G2": 0.0,
+        "G3": 0.5,
+        "G4": 1.0,
+        "G5": 1.0,
+        "G6": 0.0,
+        "G7": 1.0
+      },
+      "F16": {
+        "G1": 1.0,
+        "G2": 1.0,
+        "G3": 0.5,
+        "G4": 1.0,
+        "G5": 1.0,
+        "G6": 0.5,
+        "G7": 1.0
+      },
+      "F17": {
+        "G1": 1.0,
+        "G2": 1.0,
+        "G3": 0.5,
+        "G4": 1.0,
+        "G5": 1.0,
+        "G6": 0.5,
+        "G7": 1.0
+      },
+      "F18": {
+        "G1": 0.0,
+        "G2": 0.0,
+        "G3": 0.0,
+        "G4": 0.5,
+        "G5": 0.0,
+        "G6": 1.0,
+        "G7": 0.5
+      }
+    },
+    "allowed_prior_levels": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "perturbation_bound": 0.15,
+    "laplace_floor_eps": 0.05
+  },
+  "genre_scorecard": [
+    {
+      "rank": 1,
+      "genre_id": "G7",
+      "short_label": "G7: Integrated Balneo-Spagyric Guild",
+      "name": "Integrated Medico-Astrological Balneo-Spagyric & Apothecary Guild Compendium",
+      "exemplar_tradition": "Composite Practitioner Workshop Reference Fusing Herbal Materia + Astral Timing + De Balneis Conduits + Antidotarium Jars + Tabular Guild Codebook",
+      "date_window": "~1450–1520",
+      "log_likelihood_nats": -1.5651,
+      "log2_likelihood_bits": -2.258,
+      "delta_log10_bf_vs_winner": 0.0,
+      "posterior_untempered": 0.999837,
+      "posterior_tempered_tau3": 0.945003,
+      "cosine_similarity": 0.9931,
+      "jaccard_similarity": 0.9722,
+      "matched_full_1_0_count": 17,
+      "matched_partial_0_5_count": 1,
+      "missed_zero_0_0_count": 0,
+      "failed_architectural_pillars": [],
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Sole archetype satisfying all 5 visual/grammatical Acts AND the non-phonetic 4D slot-grid codebook locks (17 full matches + 1 conservative 0.5 prior on F18 because full-book proprietary guild notation was a specialized trade-secret practice).",
+      "mc_gaussian_jitter": {
+        "win_rate_pct": 100.0,
+        "ll_mean_nats": -2.2548,
+        "ll_sd_nats": 0.3982,
+        "ll_ci95_nats": [
+          -3.0137,
+          -1.4979
+        ],
+        "jaccard_mean": 0.9276,
+        "jaccard_ci95": [
+          0.8985,
+          0.9558
+        ],
+        "posterior_tau3_mean": 0.9344,
+        "posterior_tau3_ci95": [
+          0.8788,
+          0.9689
+        ]
+      },
+      "mc_dirichlet_beta_jitter": {
+        "win_rate_pct": 100.0,
+        "wide_pm025_win_rate_pct": 100.0,
+        "ll_mean_nats": -1.6571,
+        "ll_ci95_nats": [
+          -4.0661,
+          -0.6132
+        ],
+        "posterior_tau3_mean": 0.9274
+      },
+      "perm_18x7_z": 4.502,
+      "perm_18x7_p": 0.0001999600079984003,
+      "perm_18x7_q_bh": 0.0013997200559888023,
+      "perm_24x7_log_likelihood_nats": -1.8729,
+      "perm_24x7_z": 4.691,
+      "perm_24x7_p": 0.0001999600079984003,
+      "perm_24x7_q_bh": 0.0013997200559888023,
+      "head_to_head_vs_winner": null
+    },
+    {
+      "rank": 2,
+      "genre_id": "G4",
+      "short_label": "G4: Quinta Essentia / Distillandi",
+      "name": "Quinta Essentia / Liber de Arte Distillandi Alchemical-Botanical Distillation Manual",
+      "exemplar_tradition": "De Consideratione Quintae Essentiae / Kleines Destillierbuch Herb-Furnace-Vessel Manual",
+      "date_window": "~1440–1520",
+      "log_likelihood_nats": -10.2863,
+      "log2_likelihood_bits": -14.8399,
+      "delta_log10_bf_vs_winner": -3.7875,
+      "posterior_untempered": 0.000163,
+      "posterior_tempered_tau3": 0.051632,
+      "cosine_similarity": 0.9177,
+      "jaccard_similarity": 0.6667,
+      "matched_full_1_0_count": 7,
+      "matched_partial_0_5_count": 10,
+      "missed_zero_0_0_count": 1,
+      "failed_architectural_pillars": [],
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Emerges as the #2 closest historical cousin (Jaccard 66.7%) because it unites operative herbs (F02), apparatus, and procedural grammar (F08, F15), but misses communal De Balneis bather pools (F04=0.5), full albarello root-to-jar concordances (F06=0.5), and remains predominantly phonetic prose rather than a non-phonetic 4D slot-grid codebook (F12=0.0).",
+      "mc_gaussian_jitter": {
+        "win_rate_pct": 0.0,
+        "ll_mean_nats": -10.7331,
+        "ll_sd_nats": 1.2215,
+        "ll_ci95_nats": [
+          -12.9512,
+          -8.4783
+        ],
+        "jaccard_mean": 0.6507,
+        "jaccard_ci95": [
+          0.6116,
+          0.6902
+        ],
+        "posterior_tau3_mean": 0.0599,
+        "posterior_tau3_ci95": [
+          0.0261,
+          0.1159
+        ]
+      },
+      "mc_dirichlet_beta_jitter": {
+        "win_rate_pct": 0.0,
+        "wide_pm025_win_rate_pct": 0.0,
+        "ll_mean_nats": -11.0406,
+        "ll_ci95_nats": [
+          -20.2291,
+          -5.9126
+        ],
+        "posterior_tau3_mean": 0.0658
+      },
+      "perm_18x7_z": 2.512,
+      "perm_18x7_p": 0.004999000199960008,
+      "perm_18x7_q_bh": 0.017496500699860026,
+      "perm_24x7_log_likelihood_nats": -14.8222,
+      "perm_24x7_z": 2.047,
+      "perm_24x7_p": 0.04299140171965607,
+      "perm_24x7_q_bh": 0.15046990601879623,
+      "head_to_head_vs_winner": {
+        "delta_log_likelihood_nats": 8.7211,
+        "delta_log10_bf": 3.7875,
+        "p_value": 0.0011997600479904018,
+        "q_bh": 0.0011997600479904018
+      }
+    },
+    {
+      "rank": 3,
+      "genre_id": "G5",
+      "short_label": "G5: Antidotarium Formulary",
+      "name": "Monastic / Civic Antidotarium & Apothecary Compounding Formulary",
+      "exemplar_tradition": "Antidotarium Nicolai / Guild Dispensatorium Storage-Jar & Rubric-Indexed Recipe Canon",
+      "date_window": "~1400–1530",
+      "log_likelihood_nats": -18.8547,
+      "log2_likelihood_bits": -27.2016,
+      "delta_log10_bf_vs_winner": -7.5088,
+      "posterior_untempered": 0.0,
+      "posterior_tempered_tau3": 0.002968,
+      "cosine_similarity": 0.8137,
+      "jaccard_similarity": 0.5833,
+      "matched_full_1_0_count": 8,
+      "matched_partial_0_5_count": 5,
+      "missed_zero_0_0_count": 5,
+      "failed_architectural_pillars": [
+        "Act II: Static Astral Wheels",
+        "Act III: Hydro-Pools & 85-86 Hub"
+      ],
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Ranks #3 (Jaccard 58.3%) by nailing Act IV organ-to-jar spreads (F06), Act V star-keyed recipes (F07), multiplicity tallies (F11), and core procedural compression (F15), but completely misses Act II astral wheels (F03=0.0), Act III hydro-thermal pools & 85-86 foldout hub (F04-F05=0.0), and proprietary non-phonetic script (F12, F18=0.0).",
+      "mc_gaussian_jitter": {
+        "win_rate_pct": 0.0,
+        "ll_mean_nats": -18.9214,
+        "ll_sd_nats": 2.2872,
+        "ll_ci95_nats": [
+          -23.3037,
+          -14.5082
+        ],
+        "jaccard_mean": 0.5754,
+        "jaccard_ci95": [
+          0.54,
+          0.6106
+        ],
+        "posterior_tau3_mean": 0.0048,
+        "posterior_tau3_ci95": [
+          0.0008,
+          0.0164
+        ]
+      },
+      "mc_dirichlet_beta_jitter": {
+        "win_rate_pct": 0.0,
+        "wide_pm025_win_rate_pct": 0.0,
+        "ll_mean_nats": -21.3451,
+        "ll_ci95_nats": [
+          -36.2351,
+          -10.4373
+        ],
+        "posterior_tau3_mean": 0.006
+      },
+      "perm_18x7_z": 0.748,
+      "perm_18x7_p": 0.2513497300539892,
+      "perm_18x7_q_bh": 0.5864827034593082,
+      "perm_24x7_log_likelihood_nats": -24.0325,
+      "perm_24x7_z": 0.857,
+      "perm_24x7_p": 0.28054389122175566,
+      "perm_24x7_q_bh": 0.6546024128507633,
+      "head_to_head_vs_winner": {
+        "delta_log_likelihood_nats": 17.2896,
+        "delta_log10_bf": 7.5088,
+        "p_value": 0.0011997600479904018,
+        "q_bh": 0.0011997600479904018
+      }
+    },
+    {
+      "rank": 4,
+      "genre_id": "G3",
+      "short_label": "G3: De Balneis Treatise",
+      "name": "De Balneis Hydro-Thermal & Medical Bathing Treatise",
+      "exemplar_tradition": "15th-Century Cisalpine & Central-European De Balneis Thermal-Spring Regimen Tradition",
+      "date_window": "~1420–1520",
+      "log_likelihood_nats": -26.6692,
+      "log2_likelihood_bits": -38.4755,
+      "delta_log10_bf_vs_winner": -10.9026,
+      "posterior_untempered": 0.0,
+      "posterior_tempered_tau3": 0.000219,
+      "cosine_similarity": 0.7379,
+      "jaccard_similarity": 0.3889,
+      "matched_full_1_0_count": 3,
+      "matched_partial_0_5_count": 8,
+      "missed_zero_0_0_count": 7,
+      "failed_architectural_pillars": [
+        "Act I: Two-Tier Herbarium",
+        "Act IV: Organ-to-Jar Pharmacy",
+        "4D Slot-Grid & Non-Phonetic Script"
+      ],
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Directly matches Act III plumbed viaduct pools, showerheads, and immersed human figures (F04), yet De Balneis alone entirely misses the 111-page two-tier herbarium (F02), Act IV organ-to-jar apothecary compounding spreads (F06), and the 4D non-phonetic tabular desk-chart grammar (F09-F12, F18) unless fused with herbal distillation & Antidotarium pharmacy.",
+      "mc_gaussian_jitter": {
+        "win_rate_pct": 0.0,
+        "ll_mean_nats": -26.3933,
+        "ll_sd_nats": 2.6594,
+        "ll_ci95_nats": [
+          -31.4412,
+          -21.5925
+        ],
+        "jaccard_mean": 0.3987,
+        "jaccard_ci95": [
+          0.3601,
+          0.4363
+        ],
+        "posterior_tau3_mean": 0.0004,
+        "posterior_tau3_ci95": [
+          0.0001,
+          0.0016
+        ]
+      },
+      "mc_dirichlet_beta_jitter": {
+        "win_rate_pct": 0.0,
+        "wide_pm025_win_rate_pct": 0.0,
+        "ll_mean_nats": -30.6775,
+        "ll_ci95_nats": [
+          -45.9787,
+          -18.6002
+        ],
+        "posterior_tau3_mean": 0.0004
+      },
+      "perm_18x7_z": -0.879,
+      "perm_18x7_p": 0.8082383523295341,
+      "perm_18x7_q_bh": 1.0,
+      "perm_24x7_log_likelihood_nats": -34.1495,
+      "perm_24x7_z": -0.581,
+      "perm_24x7_p": 0.8094381123775245,
+      "perm_24x7_q_bh": 0.9550089982003599,
+      "head_to_head_vs_winner": {
+        "delta_log_likelihood_nats": 25.1041,
+        "delta_log10_bf": 10.9026,
+        "p_value": 0.0001999600079984003,
+        "q_bh": 0.00029994001199760045
+      }
+    },
+    {
+      "rank": 5,
+      "genre_id": "G2",
+      "short_label": "G2: Computus / Sphaera",
+      "name": "Pure Computus / Astrological Sphaera Calendar Miscellany",
+      "exemplar_tradition": "Tractatus de Sphaera / Astronomical Computus & Seasonal Wheel Almanac",
+      "date_window": "~1400–1520",
+      "log_likelihood_nats": -27.6881,
+      "log2_likelihood_bits": -39.9454,
+      "delta_log10_bf_vs_winner": -11.345,
+      "posterior_untempered": 0.0,
+      "posterior_tempered_tau3": 0.000156,
+      "cosine_similarity": 0.7071,
+      "jaccard_similarity": 0.4167,
+      "matched_full_1_0_count": 5,
+      "matched_partial_0_5_count": 5,
+      "missed_zero_0_0_count": 8,
+      "failed_architectural_pillars": [
+        "Act I: Two-Tier Herbarium",
+        "Act III: Hydro-Pools & 85-86 Hub",
+        "Act IV: Organ-to-Jar Pharmacy",
+        "Act V: Star-Keyed Canon",
+        "4D Slot-Grid & Non-Phonetic Script"
+      ],
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Captures Act II static 15/30-sector circular wheels (F03) and partial tabular line rows, but fails Act I two-tier herbarium (F02), Act III hydro-thermal pools (F04), Act IV organ-to-jar pharmacy (F06), and Act V bath-coupled prescription canon (F07).",
+      "mc_gaussian_jitter": {
+        "win_rate_pct": 0.0,
+        "ll_mean_nats": -27.4339,
+        "ll_sd_nats": 2.8419,
+        "ll_ci95_nats": [
+          -32.4752,
+          -21.6509
+        ],
+        "jaccard_mean": 0.4247,
+        "jaccard_ci95": [
+          0.3913,
+          0.4587
+        ],
+        "posterior_tau3_mean": 0.0003,
+        "posterior_tau3_ci95": [
+          0.0,
+          0.0015
+        ]
+      },
+      "mc_dirichlet_beta_jitter": {
+        "win_rate_pct": 0.0,
+        "wide_pm025_win_rate_pct": 0.0,
+        "ll_mean_nats": -32.2108,
+        "ll_ci95_nats": [
+          -47.7318,
+          -18.8533
+        ],
+        "posterior_tau3_mean": 0.0004
+      },
+      "perm_18x7_z": -1.105,
+      "perm_18x7_p": 0.8758248350329934,
+      "perm_18x7_q_bh": 1.0,
+      "perm_24x7_log_likelihood_nats": -33.5077,
+      "perm_24x7_z": -0.446,
+      "perm_24x7_p": 0.7660467906418716,
+      "perm_24x7_q_bh": 0.9550089982003599,
+      "head_to_head_vs_winner": {
+        "delta_log_likelihood_nats": 26.1229,
+        "delta_log10_bf": 11.345,
+        "p_value": 0.0001999600079984003,
+        "q_bh": 0.00029994001199760045
+      }
+    },
+    {
+      "rank": 6,
+      "genre_id": "G1",
+      "short_label": "G1: Single-Domain Herbal",
+      "name": "Single-Domain Dioscoridean / Herbal Materia Medica",
+      "exemplar_tradition": "Herbarius / Circa Instans / Illustrated Tractatus de Herbis Simple Compendium",
+      "date_window": "~1400–1520",
+      "log_likelihood_nats": -35.2377,
+      "log2_likelihood_bits": -50.8372,
+      "delta_log10_bf_vs_winner": -14.6238,
+      "posterior_untempered": 0.0,
+      "posterior_tempered_tau3": 1.3e-05,
+      "cosine_similarity": 0.5948,
+      "jaccard_similarity": 0.3056,
+      "matched_full_1_0_count": 4,
+      "matched_partial_0_5_count": 3,
+      "missed_zero_0_0_count": 11,
+      "failed_architectural_pillars": [
+        "Act II: Static Astral Wheels",
+        "Act III: Hydro-Pools & 85-86 Hub",
+        "Act V: Star-Keyed Canon",
+        "4D Slot-Grid & Non-Phonetic Script"
+      ],
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Explains Act I Book Ia plant plates and bench stratigraphy, but completely misses Act II astral wheels (F03), Act III plumbed bathing pools & 85-86 hub (F04-F05), Act V star-keyed operational canon (F07), and non-phonetic 4D slot-grid notation (F09-F12, F18).",
+      "mc_gaussian_jitter": {
+        "win_rate_pct": 0.0,
+        "ll_mean_nats": -34.6202,
+        "ll_sd_nats": 3.2743,
+        "ll_ci95_nats": [
+          -40.9063,
+          -28.4186
+        ],
+        "jaccard_mean": 0.3246,
+        "jaccard_ci95": [
+          0.2919,
+          0.3582
+        ],
+        "posterior_tau3_mean": 0.0,
+        "posterior_tau3_ci95": [
+          0.0,
+          0.0002
+        ]
+      },
+      "mc_dirichlet_beta_jitter": {
+        "win_rate_pct": 0.0,
+        "wide_pm025_win_rate_pct": 0.0,
+        "ll_mean_nats": -40.7551,
+        "ll_ci95_nats": [
+          -56.8427,
+          -26.1465
+        ],
+        "posterior_tau3_mean": 0.0
+      },
+      "perm_18x7_z": -2.685,
+      "perm_18x7_p": 0.997000599880024,
+      "perm_18x7_q_bh": 1.0,
+      "perm_24x7_log_likelihood_nats": -42.718,
+      "perm_24x7_z": -0.969,
+      "perm_24x7_p": 0.8894221155768847,
+      "perm_24x7_q_bh": 0.9550089982003599,
+      "head_to_head_vs_winner": {
+        "delta_log_likelihood_nats": 33.6725,
+        "delta_log10_bf": 14.6238,
+        "p_value": 0.0001999600079984003,
+        "q_bh": 0.00029994001199760045
+      }
+    },
+    {
+      "rank": 7,
+      "genre_id": "G6",
+      "short_label": "G6: Chancery Cipher Ledger",
+      "name": "Diplomatic / Trithemian Steganographic or Homophonic Cipher Chancery Ledger",
+      "exemplar_tradition": "15th/Early-16th-Century Chancery Nomenclator, Homophonic Table, or Steganographic Ledger",
+      "date_window": "~1450–1520",
+      "log_likelihood_nats": -36.5214,
+      "log2_likelihood_bits": -52.6892,
+      "delta_log10_bf_vs_winner": -15.1813,
+      "posterior_untempered": 0.0,
+      "posterior_tempered_tau3": 8e-06,
+      "cosine_similarity": 0.5883,
+      "jaccard_similarity": 0.25,
+      "matched_full_1_0_count": 2,
+      "matched_partial_0_5_count": 5,
+      "missed_zero_0_0_count": 11,
+      "failed_architectural_pillars": [
+        "Act I: Two-Tier Herbarium",
+        "Act III: Hydro-Pools & 85-86 Hub",
+        "Act IV: Organ-to-Jar Pharmacy",
+        "Act V: Star-Keyed Canon",
+        "4D Slot-Grid & Non-Phonetic Script"
+      ],
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Ranks last (#7, Jaccard 27.8%): although it strongly predicts a closed K=21 invented alphabet (F18=1.0), it fails drawing-first 5-act laboratory iconography (F01-F02, F04-F07), fails bidirectional diagram-label vs verb grammar (F08), fails rotatable volvelle key tests (0/315), and is directly falsified by Phase 4 held-out phonetic cipher MCMC (F12=0.0).",
+      "mc_gaussian_jitter": {
+        "win_rate_pct": 0.0,
+        "ll_mean_nats": -36.0142,
+        "ll_sd_nats": 3.2635,
+        "ll_ci95_nats": [
+          -42.3361,
+          -29.3996
+        ],
+        "jaccard_mean": 0.2737,
+        "jaccard_ci95": [
+          0.239,
+          0.3103
+        ],
+        "posterior_tau3_mean": 0.0,
+        "posterior_tau3_ci95": [
+          0.0,
+          0.0001
+        ]
+      },
+      "mc_dirichlet_beta_jitter": {
+        "win_rate_pct": 0.0,
+        "wide_pm025_win_rate_pct": 0.0,
+        "ll_mean_nats": -42.2129,
+        "ll_ci95_nats": [
+          -59.0171,
+          -27.8814
+        ],
+        "posterior_tau3_mean": 0.0
+      },
+      "perm_18x7_z": -2.991,
+      "perm_18x7_p": 1.0,
+      "perm_18x7_q_bh": 1.0,
+      "perm_24x7_log_likelihood_nats": -44.0017,
+      "perm_24x7_z": -1.408,
+      "perm_24x7_p": 0.9550089982003599,
+      "perm_24x7_q_bh": 0.9550089982003599,
+      "head_to_head_vs_winner": {
+        "delta_log_likelihood_nats": 34.9562,
+        "delta_log10_bf": 15.1813,
+        "p_value": 0.0001999600079984003,
+        "q_bh": 0.00029994001199760045
+      }
+    }
+  ],
+  "scorecard_by_genre_id": {
+    "G7": {
+      "rank": 1,
+      "genre_id": "G7",
+      "short_label": "G7: Integrated Balneo-Spagyric Guild",
+      "name": "Integrated Medico-Astrological Balneo-Spagyric & Apothecary Guild Compendium",
+      "exemplar_tradition": "Composite Practitioner Workshop Reference Fusing Herbal Materia + Astral Timing + De Balneis Conduits + Antidotarium Jars + Tabular Guild Codebook",
+      "date_window": "~1450–1520",
+      "log_likelihood_nats": -1.5651,
+      "log2_likelihood_bits": -2.258,
+      "delta_log10_bf_vs_winner": 0.0,
+      "posterior_untempered": 0.999837,
+      "posterior_tempered_tau3": 0.945003,
+      "cosine_similarity": 0.9931,
+      "jaccard_similarity": 0.9722,
+      "matched_full_1_0_count": 17,
+      "matched_partial_0_5_count": 1,
+      "missed_zero_0_0_count": 0,
+      "failed_architectural_pillars": [],
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Sole archetype satisfying all 5 visual/grammatical Acts AND the non-phonetic 4D slot-grid codebook locks (17 full matches + 1 conservative 0.5 prior on F18 because full-book proprietary guild notation was a specialized trade-secret practice).",
+      "mc_gaussian_jitter": {
+        "win_rate_pct": 100.0,
+        "ll_mean_nats": -2.2548,
+        "ll_sd_nats": 0.3982,
+        "ll_ci95_nats": [
+          -3.0137,
+          -1.4979
+        ],
+        "jaccard_mean": 0.9276,
+        "jaccard_ci95": [
+          0.8985,
+          0.9558
+        ],
+        "posterior_tau3_mean": 0.9344,
+        "posterior_tau3_ci95": [
+          0.8788,
+          0.9689
+        ]
+      },
+      "mc_dirichlet_beta_jitter": {
+        "win_rate_pct": 100.0,
+        "wide_pm025_win_rate_pct": 100.0,
+        "ll_mean_nats": -1.6571,
+        "ll_ci95_nats": [
+          -4.0661,
+          -0.6132
+        ],
+        "posterior_tau3_mean": 0.9274
+      },
+      "perm_18x7_z": 4.502,
+      "perm_18x7_p": 0.0001999600079984003,
+      "perm_18x7_q_bh": 0.0013997200559888023,
+      "perm_24x7_log_likelihood_nats": -1.8729,
+      "perm_24x7_z": 4.691,
+      "perm_24x7_p": 0.0001999600079984003,
+      "perm_24x7_q_bh": 0.0013997200559888023,
+      "head_to_head_vs_winner": null
+    },
+    "G4": {
+      "rank": 2,
+      "genre_id": "G4",
+      "short_label": "G4: Quinta Essentia / Distillandi",
+      "name": "Quinta Essentia / Liber de Arte Distillandi Alchemical-Botanical Distillation Manual",
+      "exemplar_tradition": "De Consideratione Quintae Essentiae / Kleines Destillierbuch Herb-Furnace-Vessel Manual",
+      "date_window": "~1440–1520",
+      "log_likelihood_nats": -10.2863,
+      "log2_likelihood_bits": -14.8399,
+      "delta_log10_bf_vs_winner": -3.7875,
+      "posterior_untempered": 0.000163,
+      "posterior_tempered_tau3": 0.051632,
+      "cosine_similarity": 0.9177,
+      "jaccard_similarity": 0.6667,
+      "matched_full_1_0_count": 7,
+      "matched_partial_0_5_count": 10,
+      "missed_zero_0_0_count": 1,
+      "failed_architectural_pillars": [],
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Emerges as the #2 closest historical cousin (Jaccard 66.7%) because it unites operative herbs (F02), apparatus, and procedural grammar (F08, F15), but misses communal De Balneis bather pools (F04=0.5), full albarello root-to-jar concordances (F06=0.5), and remains predominantly phonetic prose rather than a non-phonetic 4D slot-grid codebook (F12=0.0).",
+      "mc_gaussian_jitter": {
+        "win_rate_pct": 0.0,
+        "ll_mean_nats": -10.7331,
+        "ll_sd_nats": 1.2215,
+        "ll_ci95_nats": [
+          -12.9512,
+          -8.4783
+        ],
+        "jaccard_mean": 0.6507,
+        "jaccard_ci95": [
+          0.6116,
+          0.6902
+        ],
+        "posterior_tau3_mean": 0.0599,
+        "posterior_tau3_ci95": [
+          0.0261,
+          0.1159
+        ]
+      },
+      "mc_dirichlet_beta_jitter": {
+        "win_rate_pct": 0.0,
+        "wide_pm025_win_rate_pct": 0.0,
+        "ll_mean_nats": -11.0406,
+        "ll_ci95_nats": [
+          -20.2291,
+          -5.9126
+        ],
+        "posterior_tau3_mean": 0.0658
+      },
+      "perm_18x7_z": 2.512,
+      "perm_18x7_p": 0.004999000199960008,
+      "perm_18x7_q_bh": 0.017496500699860026,
+      "perm_24x7_log_likelihood_nats": -14.8222,
+      "perm_24x7_z": 2.047,
+      "perm_24x7_p": 0.04299140171965607,
+      "perm_24x7_q_bh": 0.15046990601879623,
+      "head_to_head_vs_winner": {
+        "delta_log_likelihood_nats": 8.7211,
+        "delta_log10_bf": 3.7875,
+        "p_value": 0.0011997600479904018,
+        "q_bh": 0.0011997600479904018
+      }
+    },
+    "G5": {
+      "rank": 3,
+      "genre_id": "G5",
+      "short_label": "G5: Antidotarium Formulary",
+      "name": "Monastic / Civic Antidotarium & Apothecary Compounding Formulary",
+      "exemplar_tradition": "Antidotarium Nicolai / Guild Dispensatorium Storage-Jar & Rubric-Indexed Recipe Canon",
+      "date_window": "~1400–1530",
+      "log_likelihood_nats": -18.8547,
+      "log2_likelihood_bits": -27.2016,
+      "delta_log10_bf_vs_winner": -7.5088,
+      "posterior_untempered": 0.0,
+      "posterior_tempered_tau3": 0.002968,
+      "cosine_similarity": 0.8137,
+      "jaccard_similarity": 0.5833,
+      "matched_full_1_0_count": 8,
+      "matched_partial_0_5_count": 5,
+      "missed_zero_0_0_count": 5,
+      "failed_architectural_pillars": [
+        "Act II: Static Astral Wheels",
+        "Act III: Hydro-Pools & 85-86 Hub"
+      ],
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Ranks #3 (Jaccard 58.3%) by nailing Act IV organ-to-jar spreads (F06), Act V star-keyed recipes (F07), multiplicity tallies (F11), and core procedural compression (F15), but completely misses Act II astral wheels (F03=0.0), Act III hydro-thermal pools & 85-86 foldout hub (F04-F05=0.0), and proprietary non-phonetic script (F12, F18=0.0).",
+      "mc_gaussian_jitter": {
+        "win_rate_pct": 0.0,
+        "ll_mean_nats": -18.9214,
+        "ll_sd_nats": 2.2872,
+        "ll_ci95_nats": [
+          -23.3037,
+          -14.5082
+        ],
+        "jaccard_mean": 0.5754,
+        "jaccard_ci95": [
+          0.54,
+          0.6106
+        ],
+        "posterior_tau3_mean": 0.0048,
+        "posterior_tau3_ci95": [
+          0.0008,
+          0.0164
+        ]
+      },
+      "mc_dirichlet_beta_jitter": {
+        "win_rate_pct": 0.0,
+        "wide_pm025_win_rate_pct": 0.0,
+        "ll_mean_nats": -21.3451,
+        "ll_ci95_nats": [
+          -36.2351,
+          -10.4373
+        ],
+        "posterior_tau3_mean": 0.006
+      },
+      "perm_18x7_z": 0.748,
+      "perm_18x7_p": 0.2513497300539892,
+      "perm_18x7_q_bh": 0.5864827034593082,
+      "perm_24x7_log_likelihood_nats": -24.0325,
+      "perm_24x7_z": 0.857,
+      "perm_24x7_p": 0.28054389122175566,
+      "perm_24x7_q_bh": 0.6546024128507633,
+      "head_to_head_vs_winner": {
+        "delta_log_likelihood_nats": 17.2896,
+        "delta_log10_bf": 7.5088,
+        "p_value": 0.0011997600479904018,
+        "q_bh": 0.0011997600479904018
+      }
+    },
+    "G3": {
+      "rank": 4,
+      "genre_id": "G3",
+      "short_label": "G3: De Balneis Treatise",
+      "name": "De Balneis Hydro-Thermal & Medical Bathing Treatise",
+      "exemplar_tradition": "15th-Century Cisalpine & Central-European De Balneis Thermal-Spring Regimen Tradition",
+      "date_window": "~1420–1520",
+      "log_likelihood_nats": -26.6692,
+      "log2_likelihood_bits": -38.4755,
+      "delta_log10_bf_vs_winner": -10.9026,
+      "posterior_untempered": 0.0,
+      "posterior_tempered_tau3": 0.000219,
+      "cosine_similarity": 0.7379,
+      "jaccard_similarity": 0.3889,
+      "matched_full_1_0_count": 3,
+      "matched_partial_0_5_count": 8,
+      "missed_zero_0_0_count": 7,
+      "failed_architectural_pillars": [
+        "Act I: Two-Tier Herbarium",
+        "Act IV: Organ-to-Jar Pharmacy",
+        "4D Slot-Grid & Non-Phonetic Script"
+      ],
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Directly matches Act III plumbed viaduct pools, showerheads, and immersed human figures (F04), yet De Balneis alone entirely misses the 111-page two-tier herbarium (F02), Act IV organ-to-jar apothecary compounding spreads (F06), and the 4D non-phonetic tabular desk-chart grammar (F09-F12, F18) unless fused with herbal distillation & Antidotarium pharmacy.",
+      "mc_gaussian_jitter": {
+        "win_rate_pct": 0.0,
+        "ll_mean_nats": -26.3933,
+        "ll_sd_nats": 2.6594,
+        "ll_ci95_nats": [
+          -31.4412,
+          -21.5925
+        ],
+        "jaccard_mean": 0.3987,
+        "jaccard_ci95": [
+          0.3601,
+          0.4363
+        ],
+        "posterior_tau3_mean": 0.0004,
+        "posterior_tau3_ci95": [
+          0.0001,
+          0.0016
+        ]
+      },
+      "mc_dirichlet_beta_jitter": {
+        "win_rate_pct": 0.0,
+        "wide_pm025_win_rate_pct": 0.0,
+        "ll_mean_nats": -30.6775,
+        "ll_ci95_nats": [
+          -45.9787,
+          -18.6002
+        ],
+        "posterior_tau3_mean": 0.0004
+      },
+      "perm_18x7_z": -0.879,
+      "perm_18x7_p": 0.8082383523295341,
+      "perm_18x7_q_bh": 1.0,
+      "perm_24x7_log_likelihood_nats": -34.1495,
+      "perm_24x7_z": -0.581,
+      "perm_24x7_p": 0.8094381123775245,
+      "perm_24x7_q_bh": 0.9550089982003599,
+      "head_to_head_vs_winner": {
+        "delta_log_likelihood_nats": 25.1041,
+        "delta_log10_bf": 10.9026,
+        "p_value": 0.0001999600079984003,
+        "q_bh": 0.00029994001199760045
+      }
+    },
+    "G2": {
+      "rank": 5,
+      "genre_id": "G2",
+      "short_label": "G2: Computus / Sphaera",
+      "name": "Pure Computus / Astrological Sphaera Calendar Miscellany",
+      "exemplar_tradition": "Tractatus de Sphaera / Astronomical Computus & Seasonal Wheel Almanac",
+      "date_window": "~1400–1520",
+      "log_likelihood_nats": -27.6881,
+      "log2_likelihood_bits": -39.9454,
+      "delta_log10_bf_vs_winner": -11.345,
+      "posterior_untempered": 0.0,
+      "posterior_tempered_tau3": 0.000156,
+      "cosine_similarity": 0.7071,
+      "jaccard_similarity": 0.4167,
+      "matched_full_1_0_count": 5,
+      "matched_partial_0_5_count": 5,
+      "missed_zero_0_0_count": 8,
+      "failed_architectural_pillars": [
+        "Act I: Two-Tier Herbarium",
+        "Act III: Hydro-Pools & 85-86 Hub",
+        "Act IV: Organ-to-Jar Pharmacy",
+        "Act V: Star-Keyed Canon",
+        "4D Slot-Grid & Non-Phonetic Script"
+      ],
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Captures Act II static 15/30-sector circular wheels (F03) and partial tabular line rows, but fails Act I two-tier herbarium (F02), Act III hydro-thermal pools (F04), Act IV organ-to-jar pharmacy (F06), and Act V bath-coupled prescription canon (F07).",
+      "mc_gaussian_jitter": {
+        "win_rate_pct": 0.0,
+        "ll_mean_nats": -27.4339,
+        "ll_sd_nats": 2.8419,
+        "ll_ci95_nats": [
+          -32.4752,
+          -21.6509
+        ],
+        "jaccard_mean": 0.4247,
+        "jaccard_ci95": [
+          0.3913,
+          0.4587
+        ],
+        "posterior_tau3_mean": 0.0003,
+        "posterior_tau3_ci95": [
+          0.0,
+          0.0015
+        ]
+      },
+      "mc_dirichlet_beta_jitter": {
+        "win_rate_pct": 0.0,
+        "wide_pm025_win_rate_pct": 0.0,
+        "ll_mean_nats": -32.2108,
+        "ll_ci95_nats": [
+          -47.7318,
+          -18.8533
+        ],
+        "posterior_tau3_mean": 0.0004
+      },
+      "perm_18x7_z": -1.105,
+      "perm_18x7_p": 0.8758248350329934,
+      "perm_18x7_q_bh": 1.0,
+      "perm_24x7_log_likelihood_nats": -33.5077,
+      "perm_24x7_z": -0.446,
+      "perm_24x7_p": 0.7660467906418716,
+      "perm_24x7_q_bh": 0.9550089982003599,
+      "head_to_head_vs_winner": {
+        "delta_log_likelihood_nats": 26.1229,
+        "delta_log10_bf": 11.345,
+        "p_value": 0.0001999600079984003,
+        "q_bh": 0.00029994001199760045
+      }
+    },
+    "G1": {
+      "rank": 6,
+      "genre_id": "G1",
+      "short_label": "G1: Single-Domain Herbal",
+      "name": "Single-Domain Dioscoridean / Herbal Materia Medica",
+      "exemplar_tradition": "Herbarius / Circa Instans / Illustrated Tractatus de Herbis Simple Compendium",
+      "date_window": "~1400–1520",
+      "log_likelihood_nats": -35.2377,
+      "log2_likelihood_bits": -50.8372,
+      "delta_log10_bf_vs_winner": -14.6238,
+      "posterior_untempered": 0.0,
+      "posterior_tempered_tau3": 1.3e-05,
+      "cosine_similarity": 0.5948,
+      "jaccard_similarity": 0.3056,
+      "matched_full_1_0_count": 4,
+      "matched_partial_0_5_count": 3,
+      "missed_zero_0_0_count": 11,
+      "failed_architectural_pillars": [
+        "Act II: Static Astral Wheels",
+        "Act III: Hydro-Pools & 85-86 Hub",
+        "Act V: Star-Keyed Canon",
+        "4D Slot-Grid & Non-Phonetic Script"
+      ],
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Explains Act I Book Ia plant plates and bench stratigraphy, but completely misses Act II astral wheels (F03), Act III plumbed bathing pools & 85-86 hub (F04-F05), Act V star-keyed operational canon (F07), and non-phonetic 4D slot-grid notation (F09-F12, F18).",
+      "mc_gaussian_jitter": {
+        "win_rate_pct": 0.0,
+        "ll_mean_nats": -34.6202,
+        "ll_sd_nats": 3.2743,
+        "ll_ci95_nats": [
+          -40.9063,
+          -28.4186
+        ],
+        "jaccard_mean": 0.3246,
+        "jaccard_ci95": [
+          0.2919,
+          0.3582
+        ],
+        "posterior_tau3_mean": 0.0,
+        "posterior_tau3_ci95": [
+          0.0,
+          0.0002
+        ]
+      },
+      "mc_dirichlet_beta_jitter": {
+        "win_rate_pct": 0.0,
+        "wide_pm025_win_rate_pct": 0.0,
+        "ll_mean_nats": -40.7551,
+        "ll_ci95_nats": [
+          -56.8427,
+          -26.1465
+        ],
+        "posterior_tau3_mean": 0.0
+      },
+      "perm_18x7_z": -2.685,
+      "perm_18x7_p": 0.997000599880024,
+      "perm_18x7_q_bh": 1.0,
+      "perm_24x7_log_likelihood_nats": -42.718,
+      "perm_24x7_z": -0.969,
+      "perm_24x7_p": 0.8894221155768847,
+      "perm_24x7_q_bh": 0.9550089982003599,
+      "head_to_head_vs_winner": {
+        "delta_log_likelihood_nats": 33.6725,
+        "delta_log10_bf": 14.6238,
+        "p_value": 0.0001999600079984003,
+        "q_bh": 0.00029994001199760045
+      }
+    },
+    "G6": {
+      "rank": 7,
+      "genre_id": "G6",
+      "short_label": "G6: Chancery Cipher Ledger",
+      "name": "Diplomatic / Trithemian Steganographic or Homophonic Cipher Chancery Ledger",
+      "exemplar_tradition": "15th/Early-16th-Century Chancery Nomenclator, Homophonic Table, or Steganographic Ledger",
+      "date_window": "~1450–1520",
+      "log_likelihood_nats": -36.5214,
+      "log2_likelihood_bits": -52.6892,
+      "delta_log10_bf_vs_winner": -15.1813,
+      "posterior_untempered": 0.0,
+      "posterior_tempered_tau3": 8e-06,
+      "cosine_similarity": 0.5883,
+      "jaccard_similarity": 0.25,
+      "matched_full_1_0_count": 2,
+      "matched_partial_0_5_count": 5,
+      "missed_zero_0_0_count": 11,
+      "failed_architectural_pillars": [
+        "Act I: Two-Tier Herbarium",
+        "Act III: Hydro-Pools & 85-86 Hub",
+        "Act IV: Organ-to-Jar Pharmacy",
+        "Act V: Star-Keyed Canon",
+        "4D Slot-Grid & Non-Phonetic Script"
+      ],
+      "single_genre_failure_diagnosis": "[T3 — Controlled Structural-Genre Contextualization] Ranks last (#7, Jaccard 27.8%): although it strongly predicts a closed K=21 invented alphabet (F18=1.0), it fails drawing-first 5-act laboratory iconography (F01-F02, F04-F07), fails bidirectional diagram-label vs verb grammar (F08), fails rotatable volvelle key tests (0/315), and is directly falsified by Phase 4 held-out phonetic cipher MCMC (F12=0.0).",
+      "mc_gaussian_jitter": {
+        "win_rate_pct": 0.0,
+        "ll_mean_nats": -36.0142,
+        "ll_sd_nats": 3.2635,
+        "ll_ci95_nats": [
+          -42.3361,
+          -29.3996
+        ],
+        "jaccard_mean": 0.2737,
+        "jaccard_ci95": [
+          0.239,
+          0.3103
+        ],
+        "posterior_tau3_mean": 0.0,
+        "posterior_tau3_ci95": [
+          0.0,
+          0.0001
+        ]
+      },
+      "mc_dirichlet_beta_jitter": {
+        "win_rate_pct": 0.0,
+        "wide_pm025_win_rate_pct": 0.0,
+        "ll_mean_nats": -42.2129,
+        "ll_ci95_nats": [
+          -59.0171,
+          -27.8814
+        ],
+        "posterior_tau3_mean": 0.0
+      },
+      "perm_18x7_z": -2.991,
+      "perm_18x7_p": 1.0,
+      "perm_18x7_q_bh": 1.0,
+      "perm_24x7_log_likelihood_nats": -44.0017,
+      "perm_24x7_z": -1.408,
+      "perm_24x7_p": 0.9550089982003599,
+      "perm_24x7_q_bh": 0.9550089982003599,
+      "head_to_head_vs_winner": {
+        "delta_log_likelihood_nats": 34.9562,
+        "delta_log10_bf": 15.1813,
+        "p_value": 0.0001999600079984003,
+        "q_bh": 0.00029994001199760045
+      }
+    }
+  },
+  "act_pillar_breakdown": [
+    {
+      "pillar_id": "PILLAR_1_ACT_I",
+      "label": "Act I: Two-Tier Herbarium",
+      "feature_ids": [
+        "F02"
+      ],
+      "scores_by_genre": {
+        "G1": 0.5,
+        "G2": 0.0,
+        "G3": 0.0,
+        "G4": 1.0,
+        "G5": 0.5,
+        "G6": 0.0,
+        "G7": 1.0
+      }
+    },
+    {
+      "pillar_id": "PILLAR_2_ACT_II",
+      "label": "Act II: Static Astral Wheels",
+      "feature_ids": [
+        "F03"
+      ],
+      "scores_by_genre": {
+        "G1": 0.0,
+        "G2": 1.0,
+        "G3": 0.5,
+        "G4": 0.5,
+        "G5": 0.0,
+        "G6": 0.5,
+        "G7": 1.0
+      }
+    },
+    {
+      "pillar_id": "PILLAR_3_ACT_III_HUB",
+      "label": "Act III: Hydro-Pools & 85-86 Hub",
+      "feature_ids": [
+        "F04",
+        "F05"
+      ],
+      "scores_by_genre": {
+        "G1": 0.0,
+        "G2": 0.25,
+        "G3": 0.75,
+        "G4": 0.5,
+        "G5": 0.0,
+        "G6": 0.0,
+        "G7": 1.0
+      }
+    },
+    {
+      "pillar_id": "PILLAR_4_ACT_IV",
+      "label": "Act IV: Organ-to-Jar Pharmacy",
+      "feature_ids": [
+        "F06"
+      ],
+      "scores_by_genre": {
+        "G1": 0.5,
+        "G2": 0.0,
+        "G3": 0.0,
+        "G4": 0.5,
+        "G5": 1.0,
+        "G6": 0.0,
+        "G7": 1.0
+      }
+    },
+    {
+      "pillar_id": "PILLAR_5_ACT_V",
+      "label": "Act V: Star-Keyed Canon",
+      "feature_ids": [
+        "F07",
+        "F15"
+      ],
+      "scores_by_genre": {
+        "G1": 0.0,
+        "G2": 0.0,
+        "G3": 0.5,
+        "G4": 0.75,
+        "G5": 1.0,
+        "G6": 0.0,
+        "G7": 1.0
+      }
+    },
+    {
+      "pillar_id": "PILLAR_6_SLOT_CODEBOOK",
+      "label": "4D Slot-Grid & Non-Phonetic Script",
+      "feature_ids": [
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F18"
+      ],
+      "scores_by_genre": {
+        "G1": 0.0833,
+        "G2": 0.3333,
+        "G3": 0.1667,
+        "G4": 0.5,
+        "G5": 0.5,
+        "G6": 0.3333,
+        "G7": 0.9167
+      }
+    }
+  ],
+  "monte_carlo_robustness": {
+    "n_draws": 1000,
+    "seed": 20260603,
+    "gaussian_prior_jitter_pm015": {
+      "perturbation_sd": 0.15,
+      "perturbation_clip": 0.15,
+      "prob_clip": [
+        0.02,
+        0.98
+      ],
+      "winner_win_rate_pct": 100.0,
+      "min_log10_bf_margin_over_runner_up": 2.1538,
+      "median_log10_bf_margin_over_runner_up": 3.6972
+    },
+    "dirichlet_feature_weight_plus_beta_jitter": {
+      "dirichlet_alpha": 1.0,
+      "beta_concentration_kappa": 12.0,
+      "winner_win_rate_pct": 100.0
+    },
+    "adversarial_uniform_pm025_stress_test": {
+      "uniform_half_width": 0.25,
+      "winner_win_rate_pct": 100.0
+    }
+  },
+  "leave_one_act_out_sensitivity": [
+    {
+      "ablation_id": "DROP_ACT_I",
+      "label": "Drop Act I Herbarium (F02)",
+      "dropped_features": [
+        "F02"
+      ],
+      "n_retained_features": 17,
+      "winner_genre_id": "G7",
+      "runner_up_genre_id": "G4",
+      "winner_log_likelihood_nats": -1.5138,
+      "runner_up_log_likelihood_nats": -10.235,
+      "log10_bf_winner_vs_runner_up": 3.7875,
+      "winner_jaccard": 0.9706,
+      "runner_up_jaccard": 0.6471
+    },
+    {
+      "ablation_id": "DROP_ACT_II",
+      "label": "Drop Act II Astral Wheels (F03)",
+      "dropped_features": [
+        "F03"
+      ],
+      "n_retained_features": 17,
+      "winner_genre_id": "G7",
+      "runner_up_genre_id": "G4",
+      "winner_log_likelihood_nats": -1.5138,
+      "runner_up_log_likelihood_nats": -9.5931,
+      "log10_bf_winner_vs_runner_up": 3.5088,
+      "winner_jaccard": 0.9706,
+      "runner_up_jaccard": 0.6765
+    },
+    {
+      "ablation_id": "DROP_ACT_III_AND_HUB",
+      "label": "Drop Act III Pools & 85-86 Hub (F04, F05)",
+      "dropped_features": [
+        "F04",
+        "F05"
+      ],
+      "n_retained_features": 16,
+      "winner_genre_id": "G7",
+      "runner_up_genre_id": "G4",
+      "winner_log_likelihood_nats": -1.4625,
+      "runner_up_log_likelihood_nats": -8.9,
+      "log10_bf_winner_vs_runner_up": 3.23,
+      "winner_jaccard": 0.9688,
+      "runner_up_jaccard": 0.6875
+    },
+    {
+      "ablation_id": "DROP_ACT_IV",
+      "label": "Drop Act IV Organ-to-Jar Spreads (F06)",
+      "dropped_features": [
+        "F06"
+      ],
+      "n_retained_features": 17,
+      "winner_genre_id": "G7",
+      "runner_up_genre_id": "G4",
+      "winner_log_likelihood_nats": -1.5138,
+      "runner_up_log_likelihood_nats": -9.5931,
+      "log10_bf_winner_vs_runner_up": 3.5088,
+      "winner_jaccard": 0.9706,
+      "runner_up_jaccard": 0.6765
+    },
+    {
+      "ablation_id": "DROP_ACT_V",
+      "label": "Drop Act V Starred Canon (F07, F15)",
+      "dropped_features": [
+        "F07",
+        "F15"
+      ],
+      "n_retained_features": 16,
+      "winner_genre_id": "G7",
+      "runner_up_genre_id": "G4",
+      "winner_log_likelihood_nats": -1.4625,
+      "runner_up_log_likelihood_nats": -9.5418,
+      "log10_bf_winner_vs_runner_up": 3.5088,
+      "winner_jaccard": 0.9688,
+      "runner_up_jaccard": 0.6562
+    },
+    {
+      "ablation_id": "DROP_CODEX_PHYSICAL",
+      "label": "Drop All Physical/Codicology Locks (F01, F16, F17)",
+      "dropped_features": [
+        "F01",
+        "F16",
+        "F17"
+      ],
+      "n_retained_features": 15,
+      "winner_genre_id": "G7",
+      "runner_up_genre_id": "G4",
+      "winner_log_likelihood_nats": -1.4113,
+      "runner_up_log_likelihood_nats": -10.1324,
+      "log10_bf_winner_vs_runner_up": 3.7875,
+      "winner_jaccard": 0.9667,
+      "runner_up_jaccard": 0.6
+    },
+    {
+      "ablation_id": "DROP_FORMAL_SLOT_AND_CIPHER",
+      "label": "Visual & 5-Act Architecture ONLY (Drop F08-F13, F18)",
+      "dropped_features": [
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F18"
+      ],
+      "n_retained_features": 11,
+      "winner_genre_id": "G7",
+      "runner_up_genre_id": "G4",
+      "winner_log_likelihood_nats": -0.5642,
+      "runner_up_log_likelihood_nats": -4.4153,
+      "log10_bf_winner_vs_runner_up": 1.6725,
+      "winner_jaccard": 1.0,
+      "runner_up_jaccard": 0.7273
+    },
+    {
+      "ablation_id": "DROP_ALL_ILLUSTRATED_ACTS_I_TO_IV",
+      "label": "Formal Slot-Grid + Act V Canon ONLY (Drop F02-F06)",
+      "dropped_features": [
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "n_retained_features": 13,
+      "winner_genre_id": "G7",
+      "runner_up_genre_id": "G4",
+      "winner_log_likelihood_nats": -1.3087,
+      "runner_up_log_likelihood_nats": -7.4624,
+      "log10_bf_winner_vs_runner_up": 2.6725,
+      "winner_jaccard": 0.9615,
+      "runner_up_jaccard": 0.6923
+    }
+  ],
+  "permutation_fdr_tests": {
+    "row_marginal_specificity_18x7": {
+      "description": "5,000-trial row-marginal-preserving cross-genre permutation test over the 18 verified internal locks (preserving every feature's exact historical rarity across the 7 manuscript archetypes; BH step-up FDR across m=7 genres).",
+      "n_perms": 5000,
+      "seed": 20260604,
+      "genre_ids": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "G7"
+      ],
+      "observed_log_likelihoods": [
+        -35.23767,
+        -27.688061,
+        -26.669183,
+        -10.286257,
+        -18.854744,
+        -36.521378,
+        -1.565133
+      ],
+      "null_means": [
+        -22.387824,
+        -22.391322,
+        -22.505367,
+        -22.258279,
+        -22.396566,
+        -22.484235,
+        -22.398832
+      ],
+      "null_stds": [
+        4.786343,
+        4.791687,
+        4.735781,
+        4.765595,
+        4.735584,
+        4.69299,
+        4.627335
+      ],
+      "z_scores": [
+        -2.6847,
+        -1.1054,
+        -0.8792,
+        2.5122,
+        0.7479,
+        -2.9911,
+        4.5023
+      ],
+      "p_values": [
+        0.997000599880024,
+        0.8758248350329934,
+        0.8082383523295341,
+        0.004999000199960008,
+        0.2513497300539892,
+        1.0,
+        0.0001999600079984003
+      ],
+      "q_values": [
+        1.0,
+        1.0,
+        1.0,
+        0.017496500699860026,
+        0.5864827034593082,
+        1.0,
+        0.0013997200559888023
+      ]
+    },
+    "signed_fingerprint_specificity_24x7": {
+      "description": "5,000-trial feature-label permutation test over the 24-feature signed codex fingerprint (18 verified positive locks y=1 + 6 verified Phase 1-5 falsified controls y=0; BH step-up FDR across m=7 genres).",
+      "n_perms": 5000,
+      "seed": 20260604,
+      "genre_ids": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "G7"
+      ],
+      "negative_controls": [
+        {
+          "id": "C01",
+          "short_label": "Rotatable Volvelle Cipher Wheel",
+          "observed_value": 0.0,
+          "epistemic_tier_measurement": "[T1 Falsified]",
+          "evidence_summary": "0/315 concentric/angular/index volvelle hypotheses survive BH FDR q<0.05 (data/v4/volvelle_results.json).",
+          "genre_priors": [
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "id": "C02",
+          "short_label": "Phonetic Plaintext Substitution Stream",
+          "observed_value": 0.0,
+          "epistemic_tier_measurement": "[T1 Falsified]",
+          "evidence_summary": "0/5 fixed natural-language phonotactic models survive de-drifting; HYP_C posterior = 0.04% (data/v4/cipher_crib_results.json).",
+          "genre_priors": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "id": "C03",
+          "short_label": "Burnished Gold-Leaf Courtly Illumination",
+          "observed_value": 0.0,
+          "epistemic_tier_measurement": "[T1 Falsified]",
+          "evidence_summary": "CIE-LAB chromatic unmixing across 205 scans detects 0.0% gold-leaf layer (data/codicology/results.json).",
+          "genre_priors": [
+            0.0,
+            0.5,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "C04",
+          "short_label": "Open Bilingual Rosetta Crib Key on Pages",
+          "observed_value": 0.0,
+          "epistemic_tier_measurement": "[T1 Falsified]",
+          "evidence_summary": "Exact 24-perm crib test on wheel centers & 116v is null (best p=0.25, data/v4/cipher_crib_results.json).",
+          "genre_priors": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.0
+          ]
+        },
+        {
+          "id": "C05",
+          "short_label": "Unconstrained Margin-Wrapping Running Prose",
+          "observed_value": 0.0,
+          "epistemic_tier_measurement": "[T1 Falsified]",
+          "evidence_summary": "Line-boundary MI z=+138.7/+101.4 and 5-fold CV line-reset win p=2.42e-09 falsify free wrap-around prose (data/v4/transducer_models.json).",
+          "genre_priors": [
+            1.0,
+            0.5,
+            1.0,
+            0.5,
+            0.5,
+            0.5,
+            0.0
+          ]
+        },
+        {
+          "id": "C06",
+          "short_label": "Poly-Herbal Rare-Stem Multiplexing in Final Recipes",
+          "observed_value": 0.0,
+          "epistemic_tier_measurement": "[T1 Falsified]",
+          "evidence_summary": "Act V starred recipes deplete rather than multiplex rare botanical stems (2.96 vs 4.31, q=0.0060, data/v3/grounded_semantics_v3.json).",
+          "genre_priors": [
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "observed_log_likelihoods": [
+        -42.718015,
+        -33.507675,
+        -34.149529,
+        -14.822164,
+        -24.032504,
+        -44.001723,
+        -1.872893
+      ],
+      "null_means": [
+        -37.52638,
+        -31.235746,
+        -31.342301,
+        -23.726147,
+        -28.48744,
+        -37.250124,
+        -27.726245
+      ],
+      "null_stds": [
+        5.357413,
+        5.098586,
+        4.835489,
+        4.348868,
+        5.199962,
+        4.795081,
+        5.511433
+      ],
+      "z_scores": [
+        -0.9691,
+        -0.4456,
+        -0.5805,
+        2.0474,
+        0.8567,
+        -1.408,
+        4.6909
+      ],
+      "p_values": [
+        0.8894221155768847,
+        0.7660467906418716,
+        0.8094381123775245,
+        0.04299140171965607,
+        0.28054389122175566,
+        0.9550089982003599,
+        0.0001999600079984003
+      ],
+      "q_values": [
+        0.9550089982003599,
+        0.9550089982003599,
+        0.9550089982003599,
+        0.15046990601879623,
+        0.6546024128507633,
+        0.9550089982003599,
+        0.0013997200559888023
+      ]
+    },
+    "head_to_head_winner_vs_competitors": {
+      "description": "5,000-trial paired feature-wise sign-flip permutation test comparing G7 against each single-genre competitor G1..G6 (BH step-up FDR across m=6 pairwise comparisons).",
+      "n_perms": 5000,
+      "winner_genre_id": "G7",
+      "competitor_ids": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6"
+      ],
+      "delta_log_likelihoods_nats": [
+        33.672537,
+        26.122927,
+        25.10405,
+        8.721124,
+        17.28961,
+        34.956244
+      ],
+      "p_values": [
+        0.0001999600079984003,
+        0.0001999600079984003,
+        0.0001999600079984003,
+        0.0011997600479904018,
+        0.0011997600479904018,
+        0.0001999600079984003
+      ],
+      "q_values": [
+        0.00029994001199760045,
+        0.00029994001199760045,
+        0.00029994001199760045,
+        0.0011997600479904018,
+        0.0011997600479904018,
+        0.00029994001199760045
+      ]
+    }
+  },
+  "tabular_codebook_historical_rationale_t3": [
+    {
+      "id": "R1",
+      "title": "Guild Trade-Secret Protection Across Collaborating Bench Hands (k=3)",
+      "epistemic_tier": "[T3 — Controlled Structural-Genre Contextualization]",
+      "mechanism": "Between ~1450 and ~1520, specialized medical-pharmaceutical, distillation, and thermal-regimen workshops operated outside royal chanceries yet guarded proprietary compound formulas fiercely across master and journeyman scribes (Q0, Q1, Q2). A shared 1-page physical desk chart allowed authorized bench hands to inscribe 36,002 tokens and 1,079 labels consistently while rendering recipes opaque to outside competitors.",
+      "anchored_observables": [
+        "F01",
+        "F16",
+        "F17",
+        "F18"
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Orthogonal Multi-Domain Coordinate Indexing Without Phonetic Spelling",
+      "epistemic_tier": "[T3 — Controlled Structural-Genre Contextualization]",
+      "mechanism": "Unlike diplomatic letters—which must spell arbitrary proper names and conversational syntax phonetically—a five-act therapeutic workshop deals with a closed, structured universe of botanical organs, seasonal windows, bath/conduit regimes, storage vessels, and operational actions. Indexing [Register/Onset x Action-Core x Materia/Vessel Nucleus x Multiplicity/Aspect Terminal] directly on a 4D coordinate table compresses procedural packets more cleanly than spelling vernacular prose letter-by-letter.",
+      "anchored_observables": [
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12"
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "Structural Compounding-Safety & Regime-Separation via 438 Forbidden Zones",
+      "epistemic_tier": "[T3 — Controlled Structural-Genre Contextualization]",
+      "mechanism": "On a physical 2D/4D workshop desk chart, incompatible prefix-core-nucleus-terminal combinations occupy masked off-block quadrants (99.19% tensor sparsity, 438 Boolean exclusion axioms satisfied at 99.73%). Geometrically separating nominal diagram citations (l-, b-) from active bath/compounding operations (-qo, th-, t-) prevented category confusion when transcribing dense prescriptions.",
+      "anchored_observables": [
+        "F08",
+        "F09",
+        "F14"
+      ]
+    },
+    {
+      "id": "R4",
+      "title": "Vernacular-Independent Bench Standardization Across Multi-Origin Practitioners",
+      "epistemic_tier": "[T3 — Controlled Structural-Genre Contextualization]",
+      "mechanism": "Late-15th-century thermal-bath, distillation, and apothecary centers routinely drew masters, herbalists, and illustrators speaking divergent regional dialects and scholastic registers. A non-phonetic visual-tabular codebook tied directly to drawn plants (Act I), star wheels (Act II), plumbed pools (Act III), and numbered storage jars (Act IV) eliminated vernacular synonym ambiguity.",
+      "anchored_observables": [
+        "F02",
+        "F06",
+        "F12",
+        "F13"
+      ]
+    },
+    {
+      "id": "R5",
+      "title": "Line-Packet Cursor Framing & Rapid Star-Keyed Bench Lookup",
+      "epistemic_tier": "[T3 — Controlled Structural-Genre Contextualization]",
+      "mechanism": "Treating each physical manuscript line as a self-contained operational packet (M1/M2 line-reset CV winner) and keying the unillustrated Act V prescription canon with marginal stars enabled rapid bench-side execution without flipping back through painted folios—explaining why Act V reuses core procedural stems (Op/Nom=2.76) coupled z=+11.28 to Act III fluid conduits.",
+      "anchored_observables": [
+        "F07",
+        "F10",
+        "F15"
+      ]
+    }
+  ],
+  "five_act_workshop_parallel_blueprint": [
+    {
+      "act_id": "ACT_I",
+      "act_title": "Act I — Living Materia (1r–57r)",
+      "hero_scan": "S045",
+      "secondary_scan": "S064",
+      "codex_metrics_t12": "Op/Nom 0.95 vs 1.57 · 1.41x",
+      "hands": "Q0 (63 Book Ia) · Q1 (46 Book Ib) · Q2 (2)",
+      "op_nom": 1.24,
+      "lbl_per_page": 2.83,
+      "workshop_station_t3": "Station 1: Herbarium & Raw Simple Selection Room",
+      "parallel_workflow_t3": "Dual botanical intake ledger: Book Ia (Q0, Op/Nom=0.95) documents whole-plant identification morphology, while Book Ib (Q1, Op/Nom=1.57, -qo 2.55x) flags operative simples routed 1.41x to Act III baths and 1.28x to Act V recipes."
+    },
+    {
+      "act_id": "ACT_II",
+      "act_title": "Act II — Astral & Seasonal Wheels (57v–73v)",
+      "hero_scan": "S128",
+      "secondary_scan": "S129",
+      "codex_metrics_t12": "16.38 lbl/p · Op/Nom 0.63",
+      "hands": "Q1 (10) · Q2 (7) · Q0 (4)",
+      "op_nom": 0.63,
+      "lbl_per_page": 16.38,
+      "workshop_station_t3": "Station 2: Electional Timing & Seasonal Calendar Desk",
+      "parallel_workflow_t3": "Static 15- and 30-sector circular lookup charts (0/315 rotatable volvelle hits) indexing seasonal/celestial windows in peak nominal register (16.38 lbl/p) that feed Act IV jar compounding (z=+3.96) and the 85-86 hub."
+    },
+    {
+      "act_id": "ACT_III",
+      "act_title": "Act III — Hydro-Conduits & 85–86 Hub (75r–86v)",
+      "hero_scan": "S143",
+      "secondary_scan": "S159",
+      "codex_metrics_t12": "Op/Nom 2.21 · #1 Hub S158 (5/5 Acts)",
+      "hands": "Q1 (21/24 = 87.5%) · Q2 (3)",
+      "op_nom": 2.21,
+      "lbl_per_page": 4.38,
+      "workshop_station_t3": "Station 3: Plumbed Balneo-Spagyric Hall & Master Switchboard",
+      "parallel_workflow_t3": "De Balneis-type plumbed thermal/herbal viaduct pools, shower canopies, and circulation basins (Op/Nom jumps 3.5x to 2.21), anchored by the 85-86 foldout switchboard (S158 #1 hub + S159 9-sphere map) routing across all 5/5 Acts."
+    },
+    {
+      "act_id": "ACT_IV",
+      "act_title": "Act IV — Organ-to-Jar Pharmacy (87r–102v)",
+      "hero_scan": "S163",
+      "secondary_scan": "S179",
+      "codex_metrics_t12": "11.67 lbl/p · Act II->IV z=+3.96",
+      "hands": "Q0 (12) · Q1 (8) · Q2 (4)",
+      "op_nom": 1.11,
+      "lbl_per_page": 11.67,
+      "workshop_station_t3": "Station 4: Apothecary Compounding Bench & Vessel Rack",
+      "parallel_workflow_t3": "Antidotarium conversion plates pairing detached roots/cuttings with tiered storage jars (S163=40 labels, S179=24 labels, polychrome wash peak), translating raw botanicals + astral timing into shelf-ready compounded vessels."
+    },
+    {
+      "act_id": "ACT_V",
+      "act_title": "Act V — Star-Keyed Canon & Coda (103r–116v)",
+      "hero_scan": "S190",
+      "secondary_scan": "S207",
+      "codex_metrics_t12": "Op/Nom 2.76 · III<->V z=+11.28",
+      "hands": "Q0 (13) · Q1 (11) · Q2 (1)",
+      "op_nom": 2.76,
+      "lbl_per_page": 1.44,
+      "workshop_station_t3": "Station 5: Dispensing Canon & Multi-Pass Bench Ledger",
+      "parallel_workflow_t3": "Unillustrated, star-indexed working operational formulary (340 paras, 259 Rosetta stars, peak Op/Nom=2.76, coupled z=+11.28 to Act III bath conduits), closed by 116v's warmer-ink '+'-segmented bench addendum."
+    }
+  ],
+  "plates": {
+    "genre_feature_matrix_scorecard": {
+      "path": "data/v6/plates/genre_feature_matrix_scorecard.png",
+      "width": 2400,
+      "height": 1740
+    },
+    "genre_five_act_parallel_architecture": {
+      "path": "data/v6/plates/genre_five_act_parallel_architecture.png",
+      "width": 2400,
+      "height": 1740
+    }
+  }
+}

@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading the margins · Artifact 2002046</title>
+<style>
+:root {--paper:#f7f4ed;--ink:#222e2e;--muted:#5e6260;--accent:#963d2e;--green:#135f5b;--line:#d7d1c5;--wash:#e2ebe6}
+*{box-sizing:border-box} body{background:var(--paper);color:var(--ink);font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0}
+main{max-width:1410px;padding:24px clamp(18px,4vw,60px) 52px;margin:auto}
+h1,h2,h3,p,figure{margin:0} h1,h2,.stat strong{font:normal 45px/1.05 Georgia,serif;letter-spacing:-1.5px}
+h1{font-size:clamp(39px,4.5vw,65px)} h2{font-size:27px;letter-spacing:-.6px} p{max-width:72ch}
+a{color:var(--green);text-underline-offset:3px} button,select{font:inherit;color:inherit;cursor:pointer}
+button{background:none;border:0} button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #1d8382;outline-offset:2px}
+.top,.line,.nav,.legend,.header,.stats,.controls{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.top{padding-bottom:13px;border-bottom:1px solid var(--ink);margin-bottom:24px}
+.kicker,.top,.heading,.legend,.mono,.page,.tiny{font:12px/1.4 ui-monospace,Menlo,monospace}
+.kicker,.top,.heading{text-transform:uppercase;letter-spacing:1.2px;font-size:11px;font-weight:600}
+.kicker{color:var(--accent)}.top a{text-decoration:none}
+.header{align-items:flex-end;flex-wrap:wrap}.header p{margin-top:10px;font-size:16px;color:var(--muted);max-width:53ch}
+.stats{justify-content:flex-start;gap:clamp(15px,2.6vw,44px);padding:13px 0 4px}
+.stat strong{display:block;font-size:clamp(27px,2.7vw,39px);color:var(--accent);font-variant-numeric:lining-nums}
+.stat{font-size:13px;color:var(--muted)}.stat span{white-space:nowrap;display:block;margin-top:6px}
+.grid{display:grid;grid-template-columns:minmax(0,1.68fr) minmax(320px,1fr);gap:clamp(20px,3vw,44px);align-items:start;border-top:1px solid var(--line);padding-top:22px;margin-top:23px}
+.controls{flex-wrap:wrap;gap:10px}select,.small{background:transparent;padding:7px 10px;font-size:13px;border:1px solid #b6b2a8;border-radius:4px}
+.small:hover,select:hover{background:#ece7db} .legend{color:var(--muted);justify-content:flex-start;flex-wrap:wrap;gap:6px 17px;margin:14px 0}
+.legend span{display:flex;align-items:center;gap:6px}.dot{display:block;width:13px;height:13px;border:1.5px solid #948574;border-radius:50%;background:#fffbf2}
+.red{border-color:var(--accent);background:var(--accent)}.legend i{display:inline-block}.repeat{height:2px;background:#af772b;width:16px}
+.rail{display:grid;grid-template-columns:66px repeat(19,minmax(0,1fr)) 64px;align-items:center;border-bottom:1px solid #e4e0d7;min-height:32px}
+.heading{font-size:10px;color:var(--muted);border-top:1px solid var(--line);min-height:27px}.heading span:nth-child(2){grid-column:2/21}
+.end{grid-column:21;justify-self:end;text-align:right;padding-right:5px}.active{background:var(--wash)}.page{letter-spacing:.2px}
+.rail button{display:flex;align-items:center;justify-content:center;padding:0;position:relative;height:32px;width:100%}
+.rail button+button.same:before{content:"";height:2px;width:100%;background:#af772b;position:absolute;right:50%}
+.rail .dot{position:relative;width:clamp(11px,1.16vw,16px);height:auto;aspect-ratio:1}
+.rail button:hover .dot,.rail button[aria-pressed=true] .dot{outline:2px solid var(--green);outline-offset:3px}
+.name{padding-left:5px}.active .name,.active .end{color:var(--green);font-weight:700}.miss{color:var(--accent);font-weight:700}
+#rows{overflow:auto} .tail{font-size:13px;color:var(--muted);margin-top:12px}
+aside{position:sticky;top:16px;background:#fffdf8;border:1px solid var(--line);padding:18px;border-radius:7px;box-shadow:0 4px 13px #47311208}
+aside h2{margin:6px 0 12px} .nav{gap:4px}.nav button{padding:4px 10px;font-size:17px}
+#crop{aspect-ratio:1.34;overflow:hidden;position:relative;background:#ede8de;border-radius:3px}
+#scan{position:absolute;display:block;max-width:none}
+#crop:after{content:"";position:absolute;left:21%;top:50%;width:20%;aspect-ratio:1;transform:translate(-50%,-50%);border:1.5px solid #fff9eb;box-shadow:0 0 0 1px #13403999;border-radius:50%}
+figcaption{margin:8px 0 12px;display:flex;justify-content:space-between;gap:8px;color:var(--muted)}
+#reading{font-size:15px;min-height:66px} .status{color:var(--green);font-weight:600}
+.metrics{display:grid;grid-template-columns:1fr 1fr;line-height:1.5;gap:8px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin:12px 0}
+.metrics b{font:17px Georgia,serif;color:var(--ink);display:block;margin:4px 0}
+details{font-size:14px;color:var(--muted);margin-top:12px}summary{cursor:pointer;color:var(--green)}details p{margin-top:9px}
+footer{display:grid;grid-template-columns:repeat(3,1fr);gap:27px;border-top:1px solid var(--ink);margin-top:32px;padding:22px 0 5px}
+footer h2{font-size:22px;letter-spacing:-.3px;margin-bottom:10px}footer p{color:var(--muted);font-size:14px}
+dialog{width:min(98vw,1400px);max-width:none;max-height:94vh;padding:15px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:5px}
+dialog::backdrop{background:#122221a8}
+#gallery{min-width:790px;padding:9px 0 3px}
+#gallery>div{display:grid;grid-template-columns:54px repeat(19,1fr);align-items:center;gap:3px;margin-top:4px}
+#gallery button{aspect-ratio:1;position:relative;overflow:hidden;padding:0}
+#gallery button:after{content:"";position:absolute;inset:0;border-bottom:3px solid #cabba2}
+#gallery button.filled:after{border-color:var(--accent)}
+#gallery button:hover{outline:2px solid var(--green)}#gallery img{position:absolute;height:3125%;width:auto;pointer-events:none}
+#review{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:9px;margin-top:12px}
+#review a{display:block;text-decoration:none;font-size:11px}#review span{display:block;aspect-ratio:1;position:relative;overflow:hidden;margin-bottom:4px}
+#review img{position:absolute;height:1562.5%;width:auto}
+#review span:after{content:"";position:absolute;width:25%;height:25%;border:1px solid var(--green);border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%)}
+#review .missed span:after{border-color:var(--accent)}
+.scrollbox{overflow-x:auto}dialog .line{position:sticky;top:-15px;padding:8px 0;background:var(--paper);z-index:2}
+@media(max-width:1060px){.rail{grid-template-columns:48px repeat(19,minmax(0,1fr)) 49px}.page{font-size:11px}.grid{gap:16px}main{padding-inline:22px}.rail .dot{width:11px}}
+@media(max-width:850px){
+.grid{display:flex;flex-direction:column;gap:20px}.grid>section,aside{width:100%}aside{order:-1;position:static;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 18px}
+aside>.line,aside>details{grid-column:1/3}.rail .dot{width:13px}.metrics{margin-bottom:0}footer{grid-template-columns:1fr;gap:22px}
+#rows{max-height:395px}.stats{width:100%;justify-content:space-between;gap:6px}.tiny{font-size:11px}
+}
+@media(max-width:560px){
+main{padding:16px 12px 32px}.top{font-size:9px;letter-spacing:.5px;margin-bottom:18px}.header p{font-size:14px}.stats{padding:0 0 2px}
+.stat span{font-size:11px}.stat strong{font-size:25px}.grid{padding-top:14px;margin-top:17px}
+aside{padding:11px;gap:6px 12px}aside h2{font-size:21px;margin:3px 0}#crop{aspect-ratio:1.34} #reading{font-size:12px;min-height:0}
+.metrics{display:block;padding-top:6px;margin-top:6px;font-size:11px}.metrics b{display:inline;font:12px ui-monospace,monospace;margin-left:5px}
+figcaption{flex-direction:column;margin:5px 0;gap:2px} .rail{grid-template-columns:38px repeat(19,minmax(0,1fr)) 40px}
+.rail .dot{width:min(2.5vw,11px)}.page{font-size:10px}.name{padding-left:2px}.end{padding-right:2px}.heading{font-size:9px;letter-spacing:.4px}
+.rail button:hover .dot,.rail button[aria-pressed=true] .dot{outline-offset:1px}details{margin-top:4px;font-size:12px}
+.legend{font-size:10px;gap:10px}.controls h2{font-size:23px}.small,select{font-size:12px;padding:7px}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><span>Artifact 2002046 &nbsp; / &nbsp; Study 08</span><a href="rings.html">Study 09 · Folio 57v ↗</a><a href="../MARGIN_STUDY.md">Research notes ↗</a></div>
+<header class="header">
+<div><h1>Reading the margins</h1><p>How often do the colors of neighboring stars change? Select a mark to inspect its place in the original scan.</p></div>
+<div class="stats" aria-live="polite">
+<div class="stat"><strong id="total"></strong><span>color changes</span></div>
+<div class="stat"><strong id="perfect"></strong><span>perfect alternation</span></div>
+<div class="stat"><strong id="optimal"></strong><span>at maximum</span></div>
+</div>
+</header>
+<div class="grid">
+<section>
+<div class="controls"><h2>Page sequences</h2><select id="rule" aria-label="Color classification">
+<option value="eye">Visual labels</option><option value="10">Pixel cutoff 10</option><option value="12">Pixel cutoff 12</option><option value="15">Pixel cutoff 15</option></select>
+<button class="small" id="photos">Contact sheet</button>
+<button class="small" id="nextRepeat">Next repeat →</button></div>
+<div class="legend"><span><i class="dot red"></i>Red</span><span><i class="dot"></i>Other</span><span><i class="repeat"></i>Same color</span></div>
+<div id="rows">
+<div class="rail heading"><span class="name">Scan</span><span>Top to bottom →</span><span class="end" title="Observed changes / maximum possible">Obs/max</span></div>
+<div id="sequences"></div>
+</div>
+<p class="tail">Each row represents one page. Dots show order only. The maximum holds color counts and both ends of that row fixed. <a href="../data/scans/S207.jpg" target="_blank">S207</a> had no comparable marks.</p>
+</section>
+<aside aria-label="Mark inspector">
+<div class="line"><div><div id="location" class="kicker"></div><h2 id="number"></h2></div>
+<div class="nav"><button class="small" id="back" aria-label="Previous mark">←</button><button class="small" id="next" aria-label="Next mark">→</button></div></div>
+<figure><div id="crop"><img id="scan" alt=""></div><figcaption class="tiny"><span id="coord"></span><a id="original" target="_blank">Full scan ↗</a></figcaption></figure>
+<div><p id="reading" aria-live="polite"></p>
+<div class="metrics"><div>Red excess<b id="excess"></b></div><div>Outer red area<b id="outer"></b></div></div></div>
+<details><summary>How to check these readings</summary>
+<p>The white circle identifies the selected mark. Coordinates are pixels from the scan’s top left. Open the full scan to check for missed marks.</p>
+<p>Visual labels record apparent red, including dark centers. The pixel rules compare the red minus green value near the center with the surrounding square. The outer percentage measures excess red 12–24 pixels from the center using a fixed cutoff of 15.</p>
+<p>The neighbor check hides one interior label and guesses the opposite color when the two neighbors agree. It skips mixed neighbors and page ends.</p></details>
+</aside>
+</div>
+<footer>
+<section><h2>Can neighbors fill a gap?</h2><p id="guesses"></p></section>
+<section><h2>What happens at a page turn?</h2><p id="joins"></p></section>
+<section><h2>Does the writing predict a star?</h2><p>On nine reserved scans a test using only the central and right portions of the page got 34 of 96 heights right. Shifting the targets gave 33.6 on average. The rule did not generalize. A later study found a small <a href="../data/v9/rows/index.html">spacing difference around known marks</a>.</p></section>
+</footer>
+</main>
+<dialog id="sheet" aria-labelledby="gallerytitle">
+<div class="line"><h2 id="gallerytitle">The marks in scan order</h2><button class="small" id="close">Close</button></div>
+<p class="tail">Read each row from left to right. The underline shows the selected color rule. Choose any image for its page context.</p>
+<div class="scrollbox"><div id="gallery"></div></div>
+<details id="reviewDetails"><summary>Grayscale check · 76 extra candidates and 12 missed marks</summary>
+<p>Green circles locate additional peaks selected for review. Red circles locate visually counted marks that the detector missed. Select a patch to open the whole scan. Labels give scan number and pixel coordinates.</p>
+<div id="review"></div></details>
+</dialog>
+<script src="../data/v8/viewer.js"></script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const ids = Object.keys(marginPages).filter(s => marginPages[s].marks.length);
+const entries = ids.flatMap(s => marginPages[s].marks.map((_,i) => [s,i]));
+let sid='S194', index=4, colors={}, repeats=[];
+const key=(s,i)=>s+'-'+i;
+function predict(c,i) {
+  return i>0 && i<c.length-1 && c[i-1]===c[i+1] ? !c[i-1] : null;
+}
+function draw() {
+  const rule=el('rule').value;
+  let pairs=0,changes=0,perfect=0,optimal=0,joins=0,answered=0,correct=0,skipped=0;
+  repeats=[];
+  el('sequences').replaceChildren();
+  ids.forEach((s,k)=>{
+    const c=marginPages[s].marks.map(m=>rule==='eye'?!!m[2]:m[3]>=Number(rule));
+    colors[s]=c;
+    if(k && colors[ids[k-1]].at(-1)!==c[0]) joins++;
+    const row=document.createElement('div');
+    row.className='rail page';row.id='row'+s;
+    row.innerHTML='<span class="name">'+s+'</span>';
+    let observed=0;
+    c.forEach((red,i)=>{
+      const same=i>0 && red===c[i-1];
+      if(same) repeats.push([s,i]);
+      if(i>0 && !same) observed++;
+      const guess=predict(c,i);
+      if(guess!==null){answered++;if(guess===red)correct++}
+      else if(i>0 && i<c.length-1)skipped++;
+      const btn=document.createElement('button');
+      btn.id=key(s,i);btn.className=same?'same':'';
+      btn.title=s+' · '+(i+1)+' · '+(red?'red':'other');
+      btn.setAttribute('aria-label',btn.title);
+      btn.innerHTML='<i class="dot'+(red?' red':'')+'"></i>';
+      btn.onclick=()=>select(s,i);
+      btn.onkeydown=e=>{
+        if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+          e.preventDefault();move(e.key==='ArrowRight'?1:-1);el(key(sid,index)).focus();
+        }
+      };
+      row.append(btn);
+    });
+    const incident=2*c.filter(Boolean).length-Number(c[0])-Number(c.at(-1));
+    const max=Math.min(incident,2*(c.length-1)-incident);
+    pairs+=c.length-1;changes+=observed;
+    if(observed===max)optimal++;
+    if(observed===c.length-1)perfect++;
+    const label=document.createElement('span');
+    label.className='end'+(observed<max?' miss':'');label.textContent=observed+'/'+max;
+    row.append(label);el('sequences').append(row);
+  });
+  el('total').textContent=changes+' / '+pairs;
+  el('perfect').textContent=perfect+' / '+ids.length;
+  el('optimal').textContent=optimal+' / '+ids.length;
+  el('guesses').textContent='When the neighbors agree, guessing the opposite color gets '+correct+' of '+answered+' interior marks right. The rule skips '+skipped+' with mixed neighbors. This reuses the same pages.';
+  el('joins').textContent='Color changes at '+joins+' of '+(ids.length-1)+' joins in scan order, including one gap in foliation. A single uninterrupted alternation would change at every join.';
+  select(sid,index,false);
+}
+function select(s,i,reveal=true){
+  const old=el(key(sid,index));
+  old.setAttribute('aria-pressed','false');el('row'+sid).classList.remove('active');
+  sid=s;index=i;
+  const active=el(key(s,i)),page=marginPages[s],c=colors[s],m=page.marks[i];
+  active.setAttribute('aria-pressed','true');el('row'+s).classList.add('active');
+  const rows=el('rows');
+  if(reveal && rows.scrollHeight>rows.clientHeight){
+    rows.scrollTop+=active.getBoundingClientRect().top-rows.getBoundingClientRect().top-rows.clientHeight/2;
+  }
+  el('location').textContent=s+'  /  Folio '+page.folio;
+  el('number').textContent='Mark '+(i+1)+' of '+c.length;
+  const src='../data/scans/'+s+'.jpg',img=el('scan');
+  img.alt=s+', margin detail, mark '+(i+1);
+  if(img.getAttribute('src')!==src) img.src=src;
+  const position=()=>{
+    img.style.width=(img.naturalWidth/340*100)+'%';
+    img.style.left=(21-m[0]/340*100)+'%';
+    img.style.top=(50-m[1]/340*134)+'%';
+  };
+  img.onload=position;if(img.complete)position();
+  el('original').href=src;
+  el('coord').textContent='x '+m[0]+'  ·  y '+m[1];
+  el('excess').textContent=m[3].toFixed(1);
+  el('outer').textContent=m[4].toFixed(1)+'%';
+  const guess=predict(c,i);
+  const note=i===0||i===c.length-1?'This is a page endpoint.':guess===null?'The two neighbors differ, so the rule makes no guess.':
+    guess===c[i]?'Both neighbors have the opposite color. The guess is correct.':'All three marks have the same color. The guess fails here.';
+  el('reading').innerHTML='<span class="status">'+(c[i]?'Red. ':'Other. ')+'</span>'+note+(c[i]!==!!m[2]?' The pixel rule differs from the visual label.':'');
+}
+function move(step){
+  const k=entries.findIndex(([s,i])=>s===sid&&i===index);
+  select(...entries[(k+step+entries.length)%entries.length]);
+}
+el('back').onclick=()=>move(-1);
+el('next').onclick=()=>move(1);
+el('nextRepeat').onclick=()=>{
+  const target=repeats.find(([s,i])=>s>sid||(s===sid&&i>index))||repeats[0];
+  if(target)select(...target);
+};
+el('rule').onchange=draw;
+el('photos').onclick=()=>{
+  const gallery=el('gallery');
+  gallery.replaceChildren();
+  ids.forEach(s=>{
+    const row=document.createElement('div');
+    row.innerHTML='<span class="mono">'+s+'</span>';
+    marginPages[s].marks.forEach(([x,y],i)=>{
+      const button=document.createElement('button'), tile=document.createElement('img');
+      tile.src='../data/scans/'+s+'.jpg';
+      tile.alt=s+' mark '+(i+1);
+      tile.style.left=(50-x/64*100)+'%';
+      tile.style.top=(50-y/64*100)+'%';
+      if(colors[s][i])button.className='filled';
+      button.append(tile);
+      button.onclick=()=>{
+        el('sheet').close();select(s,i);
+        el('location').scrollIntoView({block:'nearest'});
+      };
+      row.append(button);
+    });
+    gallery.append(row);
+  });
+  el('sheet').showModal();
+  el('sheet').scrollTop=0;
+};
+el('close').onclick=()=>el('sheet').close();
+el('reviewDetails').ontoggle=()=>{
+  const host=el('review');
+  if(host.children.length || !el('reviewDetails').open)return;
+  for(const missed of [false,true]){
+    for(const [s,page] of Object.entries(marginPages)){
+      const points=missed?page.missed.map(n=>page.marks[n-1]):page.review;
+      for(const [x,y] of points){
+        const link=document.createElement('a'), tile=document.createElement('img'), box=document.createElement('span');
+        link.href='../data/scans/'+s+'.jpg';link.target='_blank';
+        link.className=missed?'missed':'';
+        tile.src=link.href;tile.alt=missed?'Missed mark':'Extra candidate';
+        tile.style.left=(50-x/128*100)+'%';
+        tile.style.top=(50-y/128*100)+'%';
+        box.append(tile);link.append(box,s+' · '+x+', '+y);host.append(link);
+      }
+    }
+  }
+};
+draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,4209 @@
+{
+  "total_words_sampled": 4611,
+  "num_clusters_audited": 154,
+  "num_tight_clusters_cos_ge_088": 137,
+  "mean_modal_purity_all": 0.0997,
+  "mean_char_sim_all": 0.3242,
+  "mean_modal_purity_tight": 0.0971,
+  "mean_char_sim_tight": 0.3336,
+  "clusters": [
+    {
+      "cluster_id": "WC137",
+      "size": 45,
+      "modal_text": "thao",
+      "modal_count": 6,
+      "modal_purity": 0.1333,
+      "mean_char_similarity": 0.5289,
+      "mean_visual_cosine": 0.9407,
+      "top_variants": [
+        {
+          "text": "thao",
+          "count": 6
+        },
+        {
+          "text": "thaf",
+          "count": 3
+        },
+        {
+          "text": "tht",
+          "count": 2
+        },
+        {
+          "text": "thiqo",
+          "count": 2
+        },
+        {
+          "text": "thiio",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S009_L000_W02",
+        "S121_L015_W00",
+        "S136_L025_W01",
+        "S136_L062_W06",
+        "S137_L014_W02",
+        "S138_L025_W00",
+        "S139_L058_W03",
+        "S141_L015_W09"
+      ],
+      "distinct_pages": 27
+    },
+    {
+      "cluster_id": "WC082",
+      "size": 39,
+      "modal_text": "thqo",
+      "modal_count": 2,
+      "modal_purity": 0.0513,
+      "mean_char_similarity": 0.4056,
+      "mean_visual_cosine": 0.9371,
+      "top_variants": [
+        {
+          "text": "thqo",
+          "count": 2
+        },
+        {
+          "text": "tkci",
+          "count": 2
+        },
+        {
+          "text": "thao",
+          "count": 2
+        },
+        {
+          "text": "thucc",
+          "count": 2
+        },
+        {
+          "text": "thp",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S112_L023_W08",
+        "S136_L025_W02",
+        "S136_L043_W02",
+        "S137_L003_W03_a",
+        "S137_L012_W02",
+        "S138_L006_W03",
+        "S142_L039_W00",
+        "S145_L008_W04"
+      ],
+      "distinct_pages": 20
+    },
+    {
+      "cluster_id": "WC151",
+      "size": 56,
+      "modal_text": "thaqo",
+      "modal_count": 7,
+      "modal_purity": 0.125,
+      "mean_char_similarity": 0.56,
+      "mean_visual_cosine": 0.9329,
+      "top_variants": [
+        {
+          "text": "thaqo",
+          "count": 7
+        },
+        {
+          "text": "thiqo",
+          "count": 3
+        },
+        {
+          "text": "aehiqo",
+          "count": 2
+        },
+        {
+          "text": "tkqo",
+          "count": 2
+        },
+        {
+          "text": "oehiqo",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S024_L007_W00",
+        "S038_L000_W01",
+        "S052_L011_W01",
+        "S061_L007_W01_b",
+        "S064_L009_W00",
+        "S078_L002_W02",
+        "S081_L034_W01",
+        "S086_L005_W03"
+      ],
+      "distinct_pages": 37
+    },
+    {
+      "cluster_id": "WC077",
+      "size": 52,
+      "modal_text": "kiqo",
+      "modal_count": 8,
+      "modal_purity": 0.1538,
+      "mean_char_similarity": 0.5375,
+      "mean_visual_cosine": 0.9321,
+      "top_variants": [
+        {
+          "text": "kiqo",
+          "count": 8
+        },
+        {
+          "text": "aao",
+          "count": 3
+        },
+        {
+          "text": "kao",
+          "count": 3
+        },
+        {
+          "text": "kaqo",
+          "count": 3
+        },
+        {
+          "text": "kian",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S030_L026_W02",
+        "S062_L008_W00",
+        "S076_L002_W01",
+        "S078_L006_W03",
+        "S108_L043_W01",
+        "S136_L009_W03",
+        "S137_L033_W08",
+        "S138_L019_W06"
+      ],
+      "distinct_pages": 30
+    },
+    {
+      "cluster_id": "WC002",
+      "size": 55,
+      "modal_text": "eha",
+      "modal_count": 6,
+      "modal_purity": 0.1091,
+      "mean_char_similarity": 0.367,
+      "mean_visual_cosine": 0.9312,
+      "top_variants": [
+        {
+          "text": "eha",
+          "count": 6
+        },
+        {
+          "text": "ehef",
+          "count": 3
+        },
+        {
+          "text": "iko",
+          "count": 2
+        },
+        {
+          "text": "ehio",
+          "count": 2
+        },
+        {
+          "text": "ehuf",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S018_L007_W03",
+        "S021_L001_W02",
+        "S024_L005_W06",
+        "S029_L007_W00_b",
+        "S063_L006_W05",
+        "S066_L001_W07",
+        "S077_L014_W00",
+        "S079_L004_W00"
+      ],
+      "distinct_pages": 41
+    },
+    {
+      "cluster_id": "WC015",
+      "size": 43,
+      "modal_text": "ehao",
+      "modal_count": 4,
+      "modal_purity": 0.093,
+      "mean_char_similarity": 0.4779,
+      "mean_visual_cosine": 0.9312,
+      "top_variants": [
+        {
+          "text": "ehao",
+          "count": 4
+        },
+        {
+          "text": "ehiqo",
+          "count": 3
+        },
+        {
+          "text": "eko",
+          "count": 2
+        },
+        {
+          "text": "eht",
+          "count": 2
+        },
+        {
+          "text": "kao",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S015_L019_W04",
+        "S022_L006_W03",
+        "S048_L011_W04",
+        "S069_L002_W02",
+        "S079_L003_W03",
+        "S083_L006_W05",
+        "S087_L011_W00",
+        "S089_L004_W05"
+      ],
+      "distinct_pages": 30
+    },
+    {
+      "cluster_id": "WC048",
+      "size": 45,
+      "modal_text": "eha",
+      "modal_count": 5,
+      "modal_purity": 0.1111,
+      "mean_char_similarity": 0.4619,
+      "mean_visual_cosine": 0.9308,
+      "top_variants": [
+        {
+          "text": "eha",
+          "count": 5
+        },
+        {
+          "text": "ehuf",
+          "count": 2
+        },
+        {
+          "text": "ehai",
+          "count": 2
+        },
+        {
+          "text": "eta",
+          "count": 2
+        },
+        {
+          "text": "inpa",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S005_L011_W01",
+        "S018_L027_W07",
+        "S039_L003_W01",
+        "S051_L001_W08",
+        "S101_L006_W03",
+        "S114_L002_W04",
+        "S116_L002_W02",
+        "S121_L013_W02"
+      ],
+      "distinct_pages": 30
+    },
+    {
+      "cluster_id": "WC008",
+      "size": 51,
+      "modal_text": "thuccd",
+      "modal_count": 4,
+      "modal_purity": 0.0784,
+      "mean_char_similarity": 0.5334,
+      "mean_visual_cosine": 0.9305,
+      "top_variants": [
+        {
+          "text": "thuccd",
+          "count": 4
+        },
+        {
+          "text": "thucd",
+          "count": 4
+        },
+        {
+          "text": "aehucd",
+          "count": 3
+        },
+        {
+          "text": "tkcd",
+          "count": 2
+        },
+        {
+          "text": "thul",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S037_L007_W03",
+        "S088_L013_W05",
+        "S096_L004_W04",
+        "S100_L012_W08",
+        "S116_L043_W01",
+        "S117_L001_W09",
+        "S120_L004_W05",
+        "S136_L040_W03"
+      ],
+      "distinct_pages": 34
+    },
+    {
+      "cluster_id": "WC094",
+      "size": 43,
+      "modal_text": "okqo",
+      "modal_count": 2,
+      "modal_purity": 0.0465,
+      "mean_char_similarity": 0.2089,
+      "mean_visual_cosine": 0.9303,
+      "top_variants": [
+        {
+          "text": "okqo",
+          "count": 2
+        },
+        {
+          "text": "ohiqo",
+          "count": 2
+        },
+        {
+          "text": "ehaf",
+          "count": 2
+        },
+        {
+          "text": "ehpo",
+          "count": 1
+        },
+        {
+          "text": "nhiiqo",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S032_L004_W03",
+        "S062_L007_W06",
+        "S067_L023_W00",
+        "S068_L028_W00",
+        "S078_L014_W04",
+        "S079_L004_W10",
+        "S088_L005_W02",
+        "S092_L004_W06"
+      ],
+      "distinct_pages": 29
+    },
+    {
+      "cluster_id": "WC099",
+      "size": 7,
+      "modal_text": "gac",
+      "modal_count": 1,
+      "modal_purity": 0.1429,
+      "mean_char_similarity": 0.25,
+      "mean_visual_cosine": 0.9297,
+      "top_variants": [
+        {
+          "text": "gac",
+          "count": 1
+        },
+        {
+          "text": "bbi",
+          "count": 1
+        },
+        {
+          "text": "ehtn",
+          "count": 1
+        },
+        {
+          "text": "gkao",
+          "count": 1
+        },
+        {
+          "text": "krem",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S077_L014_W07",
+        "S117_L038_W01",
+        "S158_L002_W04",
+        "S161_L023_W02",
+        "S165_L053_W01",
+        "S189_L021_W08",
+        "S197_L064_W01"
+      ],
+      "distinct_pages": 7
+    },
+    {
+      "cluster_id": "WC027",
+      "size": 10,
+      "modal_text": "bbp",
+      "modal_count": 2,
+      "modal_purity": 0.2,
+      "mean_char_similarity": 0.485,
+      "mean_visual_cosine": 0.9278,
+      "top_variants": [
+        {
+          "text": "bbp",
+          "count": 2
+        },
+        {
+          "text": "bbpa",
+          "count": 1
+        },
+        {
+          "text": "bbire",
+          "count": 1
+        },
+        {
+          "text": "bbek",
+          "count": 1
+        },
+        {
+          "text": "bsie",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S005_L022_W10_b",
+        "S018_L025_W01_c",
+        "S032_L008_W03_b",
+        "S033_L004_W07",
+        "S065_L018_W01_a",
+        "S102_L008_W02",
+        "S113_L014_W01",
+        "S145_L037_W04"
+      ],
+      "distinct_pages": 9
+    },
+    {
+      "cluster_id": "WC133",
+      "size": 47,
+      "modal_text": "ef",
+      "modal_count": 23,
+      "modal_purity": 0.4894,
+      "mean_char_similarity": 0.6773,
+      "mean_visual_cosine": 0.9262,
+      "top_variants": [
+        {
+          "text": "ef",
+          "count": 23
+        },
+        {
+          "text": "uf",
+          "count": 5
+        },
+        {
+          "text": "af",
+          "count": 4
+        },
+        {
+          "text": "eg",
+          "count": 3
+        },
+        {
+          "text": "tg",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S019_L016_W01",
+        "S035_L010_W04",
+        "S049_L004_W00",
+        "S054_L005_W05",
+        "S068_L005_W01",
+        "S068_L029_W01",
+        "S071_L015_W03",
+        "S072_L002_W07_a"
+      ],
+      "distinct_pages": 36
+    },
+    {
+      "cluster_id": "WC055",
+      "size": 49,
+      "modal_text": "thaqo",
+      "modal_count": 7,
+      "modal_purity": 0.1429,
+      "mean_char_similarity": 0.5182,
+      "mean_visual_cosine": 0.9256,
+      "top_variants": [
+        {
+          "text": "thaqo",
+          "count": 7
+        },
+        {
+          "text": "tbkqo",
+          "count": 2
+        },
+        {
+          "text": "thpef",
+          "count": 1
+        },
+        {
+          "text": "eham",
+          "count": 1
+        },
+        {
+          "text": "eikiqo",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S010_L004_W00_a",
+        "S035_L016_W00",
+        "S086_L011_W05",
+        "S088_L011_W03",
+        "S100_L006_W02",
+        "S127_L039_W04",
+        "S136_L069_W02",
+        "S137_L035_W03"
+      ],
+      "distinct_pages": 31
+    },
+    {
+      "cluster_id": "WC098",
+      "size": 34,
+      "modal_text": "tho",
+      "modal_count": 5,
+      "modal_purity": 0.1471,
+      "mean_char_similarity": 0.4284,
+      "mean_visual_cosine": 0.9255,
+      "top_variants": [
+        {
+          "text": "tho",
+          "count": 5
+        },
+        {
+          "text": "pho",
+          "count": 2
+        },
+        {
+          "text": "oeha",
+          "count": 2
+        },
+        {
+          "text": "tha",
+          "count": 2
+        },
+        {
+          "text": "tbsp",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S029_L006_W03",
+        "S042_L004_W03",
+        "S083_L014_W02",
+        "S086_L003_W09",
+        "S104_L004_W04_b",
+        "S106_L040_W02",
+        "S119_L019_W02",
+        "S125_L001_W01_b"
+      ],
+      "distinct_pages": 28
+    },
+    {
+      "cluster_id": "WC010",
+      "size": 35,
+      "modal_text": "oehao",
+      "modal_count": 2,
+      "modal_purity": 0.0571,
+      "mean_char_similarity": 0.3237,
+      "mean_visual_cosine": 0.9247,
+      "top_variants": [
+        {
+          "text": "oehao",
+          "count": 2
+        },
+        {
+          "text": "thiio",
+          "count": 2
+        },
+        {
+          "text": "tht",
+          "count": 2
+        },
+        {
+          "text": "efhao",
+          "count": 2
+        },
+        {
+          "text": "thain",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S017_L005_W01",
+        "S025_L011_W01",
+        "S037_L005_W04",
+        "S037_L010_W01",
+        "S046_L004_W03",
+        "S069_L007_W02",
+        "S074_L002_W03",
+        "S100_L004_W04"
+      ],
+      "distinct_pages": 25
+    },
+    {
+      "cluster_id": "WC085",
+      "size": 46,
+      "modal_text": "thaqo",
+      "modal_count": 2,
+      "modal_purity": 0.0435,
+      "mean_char_similarity": 0.2989,
+      "mean_visual_cosine": 0.9222,
+      "top_variants": [
+        {
+          "text": "thaqo",
+          "count": 2
+        },
+        {
+          "text": "ehp",
+          "count": 1
+        },
+        {
+          "text": "ohef",
+          "count": 1
+        },
+        {
+          "text": "onbir",
+          "count": 1
+        },
+        {
+          "text": "kiib",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S015_L021_W01",
+        "S036_L009_W02",
+        "S039_L004_W00",
+        "S062_L004_W00",
+        "S066_L002_W09",
+        "S080_L003_W02",
+        "S086_L013_W03",
+        "S086_L014_W04"
+      ],
+      "distinct_pages": 24
+    },
+    {
+      "cluster_id": "WC117",
+      "size": 41,
+      "modal_text": "ehuccd",
+      "modal_count": 3,
+      "modal_purity": 0.0732,
+      "mean_char_similarity": 0.4698,
+      "mean_visual_cosine": 0.9218,
+      "top_variants": [
+        {
+          "text": "ehuccd",
+          "count": 3
+        },
+        {
+          "text": "ehucc",
+          "count": 2
+        },
+        {
+          "text": "ehaqo",
+          "count": 2
+        },
+        {
+          "text": "ehuccc",
+          "count": 2
+        },
+        {
+          "text": "ehiiqi",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S013_L002_W05",
+        "S024_L006_W05",
+        "S027_L001_W03",
+        "S066_L000_W06",
+        "S073_L004_W04",
+        "S104_L004_W09",
+        "S111_L021_W00",
+        "S119_L019_W01"
+      ],
+      "distinct_pages": 27
+    },
+    {
+      "cluster_id": "WC032",
+      "size": 7,
+      "modal_text": "ebpo",
+      "modal_count": 1,
+      "modal_purity": 0.1429,
+      "mean_char_similarity": 0.2857,
+      "mean_visual_cosine": 0.9218,
+      "top_variants": [
+        {
+          "text": "ebpo",
+          "count": 1
+        },
+        {
+          "text": "iia",
+          "count": 1
+        },
+        {
+          "text": "iief",
+          "count": 1
+        },
+        {
+          "text": "aiio",
+          "count": 1
+        },
+        {
+          "text": "po",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S015_L026_W00",
+        "S016_L005_W02_b",
+        "S107_L006_W02",
+        "S144_L041_W06",
+        "S152_L003_W03",
+        "S192_L042_W01",
+        "S206_L057_W04"
+      ],
+      "distinct_pages": 7
+    },
+    {
+      "cluster_id": "WC033",
+      "size": 39,
+      "modal_text": "eht",
+      "modal_count": 2,
+      "modal_purity": 0.0513,
+      "mean_char_similarity": 0.3485,
+      "mean_visual_cosine": 0.9217,
+      "top_variants": [
+        {
+          "text": "eht",
+          "count": 2
+        },
+        {
+          "text": "ehua",
+          "count": 2
+        },
+        {
+          "text": "etcd",
+          "count": 2
+        },
+        {
+          "text": "oka",
+          "count": 2
+        },
+        {
+          "text": "ekef",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S014_L013_W01",
+        "S028_L011_W08",
+        "S036_L017_W03",
+        "S063_L006_W04",
+        "S066_L005_W09",
+        "S066_L005_W13",
+        "S081_L033_W03",
+        "S096_L001_W08"
+      ],
+      "distinct_pages": 31
+    },
+    {
+      "cluster_id": "WC114",
+      "size": 31,
+      "modal_text": "tkccd",
+      "modal_count": 3,
+      "modal_purity": 0.0968,
+      "mean_char_similarity": 0.4209,
+      "mean_visual_cosine": 0.9211,
+      "top_variants": [
+        {
+          "text": "tkccd",
+          "count": 3
+        },
+        {
+          "text": "efhucd",
+          "count": 2
+        },
+        {
+          "text": "thuccd",
+          "count": 2
+        },
+        {
+          "text": "ofhiwcccn",
+          "count": 1
+        },
+        {
+          "text": "tbbpt",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S012_L001_W02",
+        "S017_L009_W00",
+        "S079_L004_W07",
+        "S109_L009_W02",
+        "S116_L006_W00",
+        "S136_L061_W07",
+        "S140_L030_W01",
+        "S141_L041_W02"
+      ],
+      "distinct_pages": 21
+    },
+    {
+      "cluster_id": "WC087",
+      "size": 30,
+      "modal_text": "hao",
+      "modal_count": 2,
+      "modal_purity": 0.0667,
+      "mean_char_similarity": 0.3744,
+      "mean_visual_cosine": 0.9207,
+      "top_variants": [
+        {
+          "text": "hao",
+          "count": 2
+        },
+        {
+          "text": "hucd",
+          "count": 2
+        },
+        {
+          "text": "hpo",
+          "count": 1
+        },
+        {
+          "text": "bhaa",
+          "count": 1
+        },
+        {
+          "text": "ghia",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S012_L006_W02_b",
+        "S028_L006_W00",
+        "S028_L013_W02",
+        "S037_L006_W05",
+        "S040_L011_W07",
+        "S079_L000_W05_b",
+        "S092_L009_W00",
+        "S097_L002_W02"
+      ],
+      "distinct_pages": 24
+    },
+    {
+      "cluster_id": "WC009",
+      "size": 38,
+      "modal_text": "piqo",
+      "modal_count": 7,
+      "modal_purity": 0.1842,
+      "mean_char_similarity": 0.5368,
+      "mean_visual_cosine": 0.9205,
+      "top_variants": [
+        {
+          "text": "piqo",
+          "count": 7
+        },
+        {
+          "text": "iiiqo",
+          "count": 5
+        },
+        {
+          "text": "efqo",
+          "count": 2
+        },
+        {
+          "text": "tqo",
+          "count": 2
+        },
+        {
+          "text": "aqin",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S030_L013_W03",
+        "S069_L007_W01",
+        "S078_L005_W00",
+        "S080_L016_W03",
+        "S086_L010_W00",
+        "S088_L008_W04",
+        "S092_L003_W07",
+        "S100_L001_W03"
+      ],
+      "distinct_pages": 36
+    },
+    {
+      "cluster_id": "WC105",
+      "size": 25,
+      "modal_text": "ohia",
+      "modal_count": 1,
+      "modal_purity": 0.04,
+      "mean_char_similarity": 0.284,
+      "mean_visual_cosine": 0.9199,
+      "top_variants": [
+        {
+          "text": "ohia",
+          "count": 1
+        },
+        {
+          "text": "ebskb",
+          "count": 1
+        },
+        {
+          "text": "ebbio",
+          "count": 1
+        },
+        {
+          "text": "gnqo",
+          "count": 1
+        },
+        {
+          "text": "ebbag",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S026_L002_W05",
+        "S045_L001_W04",
+        "S063_L002_W04",
+        "S078_L006_W05",
+        "S078_L008_W05",
+        "S140_L004_W01",
+        "S142_L010_W06",
+        "S142_L015_W05"
+      ],
+      "distinct_pages": 18
+    },
+    {
+      "cluster_id": "WC063",
+      "size": 46,
+      "modal_text": "thef",
+      "modal_count": 6,
+      "modal_purity": 0.1304,
+      "mean_char_similarity": 0.4403,
+      "mean_visual_cosine": 0.9196,
+      "top_variants": [
+        {
+          "text": "thef",
+          "count": 6
+        },
+        {
+          "text": "tha",
+          "count": 3
+        },
+        {
+          "text": "thum",
+          "count": 2
+        },
+        {
+          "text": "tbsef",
+          "count": 2
+        },
+        {
+          "text": "thio",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S007_L004_W06",
+        "S023_L009_W05",
+        "S030_L007_W01",
+        "S046_L005_W06_b",
+        "S080_L008_W04",
+        "S080_L016_W06",
+        "S087_L003_W04",
+        "S091_L002_W04_a"
+      ],
+      "distinct_pages": 31
+    },
+    {
+      "cluster_id": "WC054",
+      "size": 40,
+      "modal_text": "taa",
+      "modal_count": 3,
+      "modal_purity": 0.075,
+      "mean_char_similarity": 0.2875,
+      "mean_visual_cosine": 0.9189,
+      "top_variants": [
+        {
+          "text": "taa",
+          "count": 3
+        },
+        {
+          "text": "etqo",
+          "count": 2
+        },
+        {
+          "text": "itbie",
+          "count": 1
+        },
+        {
+          "text": "gkiam",
+          "count": 1
+        },
+        {
+          "text": "ehaem",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S014_L005_W00",
+        "S015_L026_W01",
+        "S026_L000_W05",
+        "S030_L020_W01",
+        "S044_L004_W04",
+        "S057_L009_W11",
+        "S072_L007_W01",
+        "S077_L007_W02"
+      ],
+      "distinct_pages": 33
+    },
+    {
+      "cluster_id": "WC130",
+      "size": 53,
+      "modal_text": "hi",
+      "modal_count": 4,
+      "modal_purity": 0.0755,
+      "mean_char_similarity": 0.2931,
+      "mean_visual_cosine": 0.9187,
+      "top_variants": [
+        {
+          "text": "hi",
+          "count": 4
+        },
+        {
+          "text": "ehuf",
+          "count": 2
+        },
+        {
+          "text": "ehucg",
+          "count": 2
+        },
+        {
+          "text": "ehio",
+          "count": 2
+        },
+        {
+          "text": "ohef",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S027_L017_W03",
+        "S035_L007_W05_b",
+        "S042_L016_W00",
+        "S045_L004_W01",
+        "S053_L015_W06",
+        "S061_L001_W07",
+        "S082_L022_W04",
+        "S093_L001_W00"
+      ],
+      "distinct_pages": 36
+    },
+    {
+      "cluster_id": "WC159",
+      "size": 46,
+      "modal_text": "thum",
+      "modal_count": 3,
+      "modal_purity": 0.0652,
+      "mean_char_similarity": 0.2672,
+      "mean_visual_cosine": 0.9184,
+      "top_variants": [
+        {
+          "text": "thum",
+          "count": 3
+        },
+        {
+          "text": "thaf",
+          "count": 2
+        },
+        {
+          "text": "tbhal",
+          "count": 2
+        },
+        {
+          "text": "aheg",
+          "count": 1
+        },
+        {
+          "text": "eug",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S026_L002_W03",
+        "S048_L008_W02",
+        "S049_L013_W02",
+        "S082_L030_W05",
+        "S087_L015_W04",
+        "S093_L001_W07_a",
+        "S093_L002_W02",
+        "S116_L042_W07"
+      ],
+      "distinct_pages": 35
+    },
+    {
+      "cluster_id": "WC088",
+      "size": 49,
+      "modal_text": "tho",
+      "modal_count": 4,
+      "modal_purity": 0.0816,
+      "mean_char_similarity": 0.3367,
+      "mean_visual_cosine": 0.9175,
+      "top_variants": [
+        {
+          "text": "tho",
+          "count": 4
+        },
+        {
+          "text": "tk",
+          "count": 4
+        },
+        {
+          "text": "igiho",
+          "count": 2
+        },
+        {
+          "text": "piho",
+          "count": 2
+        },
+        {
+          "text": "the",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S048_L013_W01",
+        "S058_L001_W08",
+        "S062_L004_W08",
+        "S068_L008_W03",
+        "S069_L002_W01",
+        "S078_L002_W01",
+        "S078_L014_W02",
+        "S081_L037_W01"
+      ],
+      "distinct_pages": 35
+    },
+    {
+      "cluster_id": "WC026",
+      "size": 43,
+      "modal_text": "thuc",
+      "modal_count": 2,
+      "modal_purity": 0.0465,
+      "mean_char_similarity": 0.3267,
+      "mean_visual_cosine": 0.9174,
+      "top_variants": [
+        {
+          "text": "thuc",
+          "count": 2
+        },
+        {
+          "text": "thp",
+          "count": 2
+        },
+        {
+          "text": "tahaf",
+          "count": 1
+        },
+        {
+          "text": "oehao",
+          "count": 1
+        },
+        {
+          "text": "thspa",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S008_L022_W03",
+        "S037_L005_W03",
+        "S041_L004_W06_b",
+        "S068_L030_W01",
+        "S068_L031_W01",
+        "S075_L012_W02",
+        "S079_L004_W09",
+        "S082_L033_W02"
+      ],
+      "distinct_pages": 36
+    },
+    {
+      "cluster_id": "WC095",
+      "size": 16,
+      "modal_text": "aabspem",
+      "modal_count": 2,
+      "modal_purity": 0.125,
+      "mean_char_similarity": 0.3333,
+      "mean_visual_cosine": 0.9172,
+      "top_variants": [
+        {
+          "text": "aabspem",
+          "count": 2
+        },
+        {
+          "text": "pedpam",
+          "count": 1
+        },
+        {
+          "text": "aahpef",
+          "count": 1
+        },
+        {
+          "text": "aehuccd",
+          "count": 1
+        },
+        {
+          "text": "aasbccccc",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S017_L008_W01",
+        "S022_L006_W01",
+        "S046_L006_W02",
+        "S046_L008_W04",
+        "S051_L000_W09",
+        "S060_L017_W00",
+        "S081_L031_W00",
+        "S089_L000_W06"
+      ],
+      "distinct_pages": 15
+    },
+    {
+      "cluster_id": "WC144",
+      "size": 33,
+      "modal_text": "hua",
+      "modal_count": 1,
+      "modal_purity": 0.0303,
+      "mean_char_similarity": 0.2066,
+      "mean_visual_cosine": 0.9166,
+      "top_variants": [
+        {
+          "text": "hua",
+          "count": 1
+        },
+        {
+          "text": "biie",
+          "count": 1
+        },
+        {
+          "text": "bbacna",
+          "count": 1
+        },
+        {
+          "text": "kcccd",
+          "count": 1
+        },
+        {
+          "text": "hpe",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S020_L007_W01_b",
+        "S021_L001_W06",
+        "S033_L016_W00_c",
+        "S066_L003_W00",
+        "S079_L018_W02",
+        "S080_L016_W02",
+        "S104_L001_W01",
+        "S112_L008_W01"
+      ],
+      "distinct_pages": 29
+    },
+    {
+      "cluster_id": "WC022",
+      "size": 25,
+      "modal_text": "haqo",
+      "modal_count": 3,
+      "modal_purity": 0.12,
+      "mean_char_similarity": 0.52,
+      "mean_visual_cosine": 0.9161,
+      "top_variants": [
+        {
+          "text": "haqo",
+          "count": 3
+        },
+        {
+          "text": "bbaqo",
+          "count": 2
+        },
+        {
+          "text": "biqo",
+          "count": 2
+        },
+        {
+          "text": "bbpo",
+          "count": 1
+        },
+        {
+          "text": "bpofo",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S017_L004_W05",
+        "S044_L002_W01",
+        "S067_L019_W00",
+        "S079_L001_W04",
+        "S079_L014_W00_a",
+        "S120_L022_W09",
+        "S125_L023_W00",
+        "S136_L024_W01"
+      ],
+      "distinct_pages": 20
+    },
+    {
+      "cluster_id": "WC025",
+      "size": 11,
+      "modal_text": "ebbe",
+      "modal_count": 2,
+      "modal_purity": 0.1818,
+      "mean_char_similarity": 0.5,
+      "mean_visual_cosine": 0.916,
+      "top_variants": [
+        {
+          "text": "ebbe",
+          "count": 2
+        },
+        {
+          "text": "ebba",
+          "count": 1
+        },
+        {
+          "text": "ebbo",
+          "count": 1
+        },
+        {
+          "text": "bbe",
+          "count": 1
+        },
+        {
+          "text": "ensa",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S006_L016_W00",
+        "S009_L019_W04",
+        "S044_L026_W03",
+        "S048_L026_W03",
+        "S072_L005_W05",
+        "S075_L028_W00",
+        "S103_L024_W01",
+        "S116_L017_W03"
+      ],
+      "distinct_pages": 11
+    },
+    {
+      "cluster_id": "WC069",
+      "size": 46,
+      "modal_text": "thefqo",
+      "modal_count": 2,
+      "modal_purity": 0.0435,
+      "mean_char_similarity": 0.3697,
+      "mean_visual_cosine": 0.9151,
+      "top_variants": [
+        {
+          "text": "thefqo",
+          "count": 2
+        },
+        {
+          "text": "qufpqo",
+          "count": 2
+        },
+        {
+          "text": "thpko",
+          "count": 2
+        },
+        {
+          "text": "tkkqo",
+          "count": 1
+        },
+        {
+          "text": "lpipiqo",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S046_L004_W00",
+        "S046_L010_W03",
+        "S066_L000_W05",
+        "S092_L010_W07",
+        "S102_L004_W00",
+        "S120_L004_W03",
+        "S120_L023_W04",
+        "S138_L008_W00"
+      ],
+      "distinct_pages": 29
+    },
+    {
+      "cluster_id": "WC089",
+      "size": 32,
+      "modal_text": "ehia",
+      "modal_count": 1,
+      "modal_purity": 0.0312,
+      "mean_char_similarity": 0.2696,
+      "mean_visual_cosine": 0.9149,
+      "top_variants": [
+        {
+          "text": "ehia",
+          "count": 1
+        },
+        {
+          "text": "irnharem",
+          "count": 1
+        },
+        {
+          "text": "hehaief",
+          "count": 1
+        },
+        {
+          "text": "ebba",
+          "count": 1
+        },
+        {
+          "text": "ebsucc",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S008_L015_W02",
+        "S022_L005_W06",
+        "S036_L006_W04",
+        "S041_L006_W02",
+        "S042_L002_W02",
+        "S097_L014_W01",
+        "S104_L001_W02",
+        "S116_L047_W00"
+      ],
+      "distinct_pages": 25
+    },
+    {
+      "cluster_id": "WC150",
+      "size": 25,
+      "modal_text": "aqo",
+      "modal_count": 3,
+      "modal_purity": 0.12,
+      "mean_char_similarity": 0.46,
+      "mean_visual_cosine": 0.9143,
+      "top_variants": [
+        {
+          "text": "aqo",
+          "count": 3
+        },
+        {
+          "text": "aqin",
+          "count": 2
+        },
+        {
+          "text": "aiqo",
+          "count": 2
+        },
+        {
+          "text": "pqo",
+          "count": 2
+        },
+        {
+          "text": "pea",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S010_L002_W08",
+        "S020_L002_W00_a",
+        "S058_L010_W03",
+        "S069_L010_W04",
+        "S078_L013_W02",
+        "S086_L003_W04",
+        "S087_L002_W02_b",
+        "S138_L004_W08"
+      ],
+      "distinct_pages": 21
+    },
+    {
+      "cluster_id": "WC028",
+      "size": 28,
+      "modal_text": "pqo",
+      "modal_count": 2,
+      "modal_purity": 0.0714,
+      "mean_char_similarity": 0.3333,
+      "mean_visual_cosine": 0.9139,
+      "top_variants": [
+        {
+          "text": "pqo",
+          "count": 2
+        },
+        {
+          "text": "aiqo",
+          "count": 2
+        },
+        {
+          "text": "kqo",
+          "count": 2
+        },
+        {
+          "text": "kiqo",
+          "count": 2
+        },
+        {
+          "text": "ka",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S015_L008_W05_a",
+        "S086_L012_W05",
+        "S127_L033_W03",
+        "S136_L035_W01",
+        "S137_L053_W01",
+        "S138_L002_W08",
+        "S138_L022_W01",
+        "S141_L045_W07"
+      ],
+      "distinct_pages": 24
+    },
+    {
+      "cluster_id": "WC120",
+      "size": 8,
+      "modal_text": "bb",
+      "modal_count": 2,
+      "modal_purity": 0.25,
+      "mean_char_similarity": 0.6458,
+      "mean_visual_cosine": 0.9138,
+      "top_variants": [
+        {
+          "text": "bb",
+          "count": 2
+        },
+        {
+          "text": "bs",
+          "count": 1
+        },
+        {
+          "text": "bl",
+          "count": 1
+        },
+        {
+          "text": "blb",
+          "count": 1
+        },
+        {
+          "text": "cb",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S004_L006_W07",
+        "S022_L001_W06_b",
+        "S046_L030_W03",
+        "S054_L011_W00",
+        "S141_L006_W00",
+        "S167_L018_W01",
+        "S173_L031_W01",
+        "S180_L026_W01"
+      ],
+      "distinct_pages": 8
+    },
+    {
+      "cluster_id": "WC154",
+      "size": 39,
+      "modal_text": "ebiqi",
+      "modal_count": 1,
+      "modal_purity": 0.0256,
+      "mean_char_similarity": 0.2504,
+      "mean_visual_cosine": 0.9131,
+      "top_variants": [
+        {
+          "text": "ebiqi",
+          "count": 1
+        },
+        {
+          "text": "pibsaqo",
+          "count": 1
+        },
+        {
+          "text": "thia",
+          "count": 1
+        },
+        {
+          "text": "eiqiiigc",
+          "count": 1
+        },
+        {
+          "text": "iabhkuc",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S004_L015_W04_b",
+        "S011_L022_W03",
+        "S052_L010_W01",
+        "S063_L003_W07",
+        "S078_L003_W04",
+        "S083_L004_W03",
+        "S099_L009_W02",
+        "S100_L001_W08"
+      ],
+      "distinct_pages": 34
+    },
+    {
+      "cluster_id": "WC018",
+      "size": 52,
+      "modal_text": "quccd",
+      "modal_count": 8,
+      "modal_purity": 0.1538,
+      "mean_char_similarity": 0.6083,
+      "mean_visual_cosine": 0.9124,
+      "top_variants": [
+        {
+          "text": "quccd",
+          "count": 8
+        },
+        {
+          "text": "qucd",
+          "count": 4
+        },
+        {
+          "text": "quad",
+          "count": 3
+        },
+        {
+          "text": "quca",
+          "count": 2
+        },
+        {
+          "text": "quccc",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S004_L025_W00",
+        "S006_L026_W04",
+        "S006_L032_W03",
+        "S011_L005_W00",
+        "S017_L004_W03",
+        "S017_L010_W02",
+        "S018_L020_W03_c",
+        "S019_L010_W00"
+      ],
+      "distinct_pages": 44
+    },
+    {
+      "cluster_id": "WC157",
+      "size": 21,
+      "modal_text": "accd",
+      "modal_count": 2,
+      "modal_purity": 0.0952,
+      "mean_char_similarity": 0.5,
+      "mean_visual_cosine": 0.9119,
+      "top_variants": [
+        {
+          "text": "accd",
+          "count": 2
+        },
+        {
+          "text": "acd",
+          "count": 2
+        },
+        {
+          "text": "uccd",
+          "count": 2
+        },
+        {
+          "text": "ucca",
+          "count": 1
+        },
+        {
+          "text": "td",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S010_L011_W04",
+        "S018_L030_W01_c",
+        "S018_L032_W00_b",
+        "S043_L003_W05",
+        "S060_L003_W08",
+        "S060_L017_W06",
+        "S084_L002_W03",
+        "S084_L021_W03_b"
+      ],
+      "distinct_pages": 18
+    },
+    {
+      "cluster_id": "WC016",
+      "size": 36,
+      "modal_text": "ehaqo",
+      "modal_count": 2,
+      "modal_purity": 0.0556,
+      "mean_char_similarity": 0.3728,
+      "mean_visual_cosine": 0.9115,
+      "top_variants": [
+        {
+          "text": "ehaqo",
+          "count": 2
+        },
+        {
+          "text": "ebsefqe",
+          "count": 1
+        },
+        {
+          "text": "ahaele",
+          "count": 1
+        },
+        {
+          "text": "kgrem",
+          "count": 1
+        },
+        {
+          "text": "ohirem",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S006_L019_W03",
+        "S011_L012_W06",
+        "S038_L009_W01",
+        "S038_L015_W01",
+        "S060_L016_W02",
+        "S064_L017_W00_a",
+        "S068_L008_W00",
+        "S077_L005_W03"
+      ],
+      "distinct_pages": 28
+    },
+    {
+      "cluster_id": "WC131",
+      "size": 13,
+      "modal_text": "aia",
+      "modal_count": 1,
+      "modal_purity": 0.0769,
+      "mean_char_similarity": 0.2289,
+      "mean_visual_cosine": 0.911,
+      "top_variants": [
+        {
+          "text": "aia",
+          "count": 1
+        },
+        {
+          "text": "pspe",
+          "count": 1
+        },
+        {
+          "text": "cnhpo",
+          "count": 1
+        },
+        {
+          "text": "tbpef",
+          "count": 1
+        },
+        {
+          "text": "egpiief",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S018_L028_W02",
+        "S033_L000_W03",
+        "S073_L008_W01",
+        "S143_L023_W00",
+        "S146_L000_W05",
+        "S158_L067_W03",
+        "S171_L047_W00",
+        "S184_L024_W05"
+      ],
+      "distinct_pages": 11
+    },
+    {
+      "cluster_id": "WC073",
+      "size": 45,
+      "modal_text": "ehuccd",
+      "modal_count": 4,
+      "modal_purity": 0.0889,
+      "mean_char_similarity": 0.4864,
+      "mean_visual_cosine": 0.9101,
+      "top_variants": [
+        {
+          "text": "ehuccd",
+          "count": 4
+        },
+        {
+          "text": "ohuccd",
+          "count": 2
+        },
+        {
+          "text": "ehacd",
+          "count": 2
+        },
+        {
+          "text": "ehuad",
+          "count": 2
+        },
+        {
+          "text": "obbeccre",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S013_L000_W06",
+        "S032_L013_W01",
+        "S033_L012_W01",
+        "S039_L013_W04",
+        "S039_L015_W05",
+        "S056_L014_W04",
+        "S059_L016_W03",
+        "S067_L015_W05"
+      ],
+      "distinct_pages": 34
+    },
+    {
+      "cluster_id": "WC086",
+      "size": 46,
+      "modal_text": "bsa",
+      "modal_count": 2,
+      "modal_purity": 0.0435,
+      "mean_char_similarity": 0.2065,
+      "mean_visual_cosine": 0.9098,
+      "top_variants": [
+        {
+          "text": "bsa",
+          "count": 2
+        },
+        {
+          "text": "hao",
+          "count": 2
+        },
+        {
+          "text": "hem",
+          "count": 2
+        },
+        {
+          "text": "ba",
+          "count": 2
+        },
+        {
+          "text": "bg",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S005_L019_W03_b",
+        "S010_L001_W09",
+        "S012_L006_W01",
+        "S020_L002_W00_b",
+        "S027_L008_W00",
+        "S033_L016_W01_b",
+        "S046_L006_W01",
+        "S051_L000_W04"
+      ],
+      "distinct_pages": 40
+    },
+    {
+      "cluster_id": "WC030",
+      "size": 34,
+      "modal_text": "obhpuck",
+      "modal_count": 1,
+      "modal_purity": 0.0294,
+      "mean_char_similarity": 0.186,
+      "mean_visual_cosine": 0.9096,
+      "top_variants": [
+        {
+          "text": "obhpuck",
+          "count": 1
+        },
+        {
+          "text": "ebbehaccd",
+          "count": 1
+        },
+        {
+          "text": "kruca",
+          "count": 1
+        },
+        {
+          "text": "ehufiggn",
+          "count": 1
+        },
+        {
+          "text": "equccc",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S006_L017_W03",
+        "S008_L013_W00",
+        "S022_L007_W03",
+        "S027_L015_W01",
+        "S040_L001_W03",
+        "S043_L000_W05",
+        "S045_L020_W00",
+        "S047_L000_W01"
+      ],
+      "distinct_pages": 29
+    },
+    {
+      "cluster_id": "WC012",
+      "size": 56,
+      "modal_text": "ehiaqo",
+      "modal_count": 3,
+      "modal_purity": 0.0536,
+      "mean_char_similarity": 0.4355,
+      "mean_visual_cosine": 0.909,
+      "top_variants": [
+        {
+          "text": "ehiaqo",
+          "count": 3
+        },
+        {
+          "text": "ehaqo",
+          "count": 2
+        },
+        {
+          "text": "ehirew",
+          "count": 1
+        },
+        {
+          "text": "haftg",
+          "count": 1
+        },
+        {
+          "text": "okedoq",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S037_L010_W00",
+        "S068_L025_W01",
+        "S073_L016_W01",
+        "S075_L001_W01",
+        "S087_L007_W02",
+        "S093_L005_W07",
+        "S093_L010_W03",
+        "S096_L000_W04"
+      ],
+      "distinct_pages": 36
+    },
+    {
+      "cluster_id": "WC102",
+      "size": 34,
+      "modal_text": "pko",
+      "modal_count": 4,
+      "modal_purity": 0.1176,
+      "mean_char_similarity": 0.3882,
+      "mean_visual_cosine": 0.909,
+      "top_variants": [
+        {
+          "text": "pko",
+          "count": 4
+        },
+        {
+          "text": "ako",
+          "count": 3
+        },
+        {
+          "text": "kk",
+          "count": 2
+        },
+        {
+          "text": "iiego",
+          "count": 1
+        },
+        {
+          "text": "irao",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S042_L007_W02",
+        "S068_L009_W01",
+        "S099_L021_W01",
+        "S123_L015_W00_a",
+        "S125_L003_W03",
+        "S134_L047_W01",
+        "S136_L059_W05",
+        "S138_L022_W04"
+      ],
+      "distinct_pages": 24
+    },
+    {
+      "cluster_id": "WC049",
+      "size": 37,
+      "modal_text": "ebsaqo",
+      "modal_count": 3,
+      "modal_purity": 0.0811,
+      "mean_char_similarity": 0.3266,
+      "mean_visual_cosine": 0.9088,
+      "top_variants": [
+        {
+          "text": "ebsaqo",
+          "count": 3
+        },
+        {
+          "text": "ehicccd",
+          "count": 2
+        },
+        {
+          "text": "kref",
+          "count": 1
+        },
+        {
+          "text": "ebbpi",
+          "count": 1
+        },
+        {
+          "text": "ikieg",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S008_L001_W02",
+        "S030_L028_W00",
+        "S035_L016_W04",
+        "S073_L005_W05",
+        "S076_L009_W01",
+        "S088_L015_W00",
+        "S108_L006_W01",
+        "S116_L042_W02"
+      ],
+      "distinct_pages": 30
+    },
+    {
+      "cluster_id": "WC047",
+      "size": 37,
+      "modal_text": "quc",
+      "modal_count": 3,
+      "modal_purity": 0.0811,
+      "mean_char_similarity": 0.3878,
+      "mean_visual_cosine": 0.9082,
+      "top_variants": [
+        {
+          "text": "quc",
+          "count": 3
+        },
+        {
+          "text": "qar",
+          "count": 2
+        },
+        {
+          "text": "quf",
+          "count": 2
+        },
+        {
+          "text": "qa",
+          "count": 2
+        },
+        {
+          "text": "hnhucb",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S009_L001_W06_b",
+        "S010_L000_W00",
+        "S011_L000_W06_a",
+        "S028_L004_W01",
+        "S041_L011_W03",
+        "S044_L003_W03",
+        "S044_L022_W02",
+        "S046_L002_W04"
+      ],
+      "distinct_pages": 33
+    },
+    {
+      "cluster_id": "WC003",
+      "size": 36,
+      "modal_text": "pef",
+      "modal_count": 14,
+      "modal_purity": 0.3889,
+      "mean_char_similarity": 0.6963,
+      "mean_visual_cosine": 0.9079,
+      "top_variants": [
+        {
+          "text": "pef",
+          "count": 14
+        },
+        {
+          "text": "pem",
+          "count": 5
+        },
+        {
+          "text": "peg",
+          "count": 2
+        },
+        {
+          "text": "pief",
+          "count": 1
+        },
+        {
+          "text": "pec",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S006_L031_W02",
+        "S007_L011_W03",
+        "S010_L011_W01",
+        "S016_L016_W03",
+        "S017_L004_W06",
+        "S018_L007_W02",
+        "S021_L001_W03",
+        "S022_L011_W00"
+      ],
+      "distinct_pages": 32
+    },
+    {
+      "cluster_id": "WC035",
+      "size": 41,
+      "modal_text": "speqef",
+      "modal_count": 1,
+      "modal_purity": 0.0244,
+      "mean_char_similarity": 0.235,
+      "mean_visual_cosine": 0.9073,
+      "top_variants": [
+        {
+          "text": "speqef",
+          "count": 1
+        },
+        {
+          "text": "kfkbia",
+          "count": 1
+        },
+        {
+          "text": "hiiiiequf",
+          "count": 1
+        },
+        {
+          "text": "hpemer",
+          "count": 1
+        },
+        {
+          "text": "bbaiaccd",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S022_L001_W04",
+        "S030_L016_W01",
+        "S040_L004_W00",
+        "S056_L011_W04",
+        "S060_L014_W04",
+        "S078_L009_W00",
+        "S091_L014_W03",
+        "S097_L008_W02"
+      ],
+      "distinct_pages": 34
+    },
+    {
+      "cluster_id": "WC136",
+      "size": 51,
+      "modal_text": "quf",
+      "modal_count": 4,
+      "modal_purity": 0.0784,
+      "mean_char_similarity": 0.3056,
+      "mean_visual_cosine": 0.907,
+      "top_variants": [
+        {
+          "text": "quf",
+          "count": 4
+        },
+        {
+          "text": "lem",
+          "count": 2
+        },
+        {
+          "text": "qer",
+          "count": 2
+        },
+        {
+          "text": "um",
+          "count": 2
+        },
+        {
+          "text": "qum",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S006_L019_W02",
+        "S018_L005_W01",
+        "S022_L009_W05",
+        "S025_L014_W02",
+        "S038_L006_W04",
+        "S045_L013_W02",
+        "S047_L012_W09",
+        "S053_L012_W01"
+      ],
+      "distinct_pages": 42
+    },
+    {
+      "cluster_id": "WC091",
+      "size": 36,
+      "modal_text": "ef",
+      "modal_count": 4,
+      "modal_purity": 0.1111,
+      "mean_char_similarity": 0.294,
+      "mean_visual_cosine": 0.9064,
+      "top_variants": [
+        {
+          "text": "ef",
+          "count": 4
+        },
+        {
+          "text": "qef",
+          "count": 2
+        },
+        {
+          "text": "gaa",
+          "count": 1
+        },
+        {
+          "text": "af",
+          "count": 1
+        },
+        {
+          "text": "qar",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S034_L017_W03",
+        "S035_L016_W08",
+        "S062_L010_W05",
+        "S073_L011_W04",
+        "S075_L001_W04",
+        "S086_L018_W00",
+        "S086_L026_W00",
+        "S087_L012_W07_c"
+      ],
+      "distinct_pages": 30
+    },
+    {
+      "cluster_id": "WC118",
+      "size": 35,
+      "modal_text": "eka",
+      "modal_count": 2,
+      "modal_purity": 0.0571,
+      "mean_char_similarity": 0.2537,
+      "mean_visual_cosine": 0.9064,
+      "top_variants": [
+        {
+          "text": "eka",
+          "count": 2
+        },
+        {
+          "text": "eht",
+          "count": 2
+        },
+        {
+          "text": "ehucc",
+          "count": 1
+        },
+        {
+          "text": "etao",
+          "count": 1
+        },
+        {
+          "text": "ebsem",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S011_L014_W00",
+        "S012_L002_W06",
+        "S022_L013_W02",
+        "S027_L017_W01",
+        "S035_L018_W02",
+        "S039_L001_W03",
+        "S046_L006_W05",
+        "S053_L009_W01"
+      ],
+      "distinct_pages": 29
+    },
+    {
+      "cluster_id": "WC142",
+      "size": 56,
+      "modal_text": "kio",
+      "modal_count": 4,
+      "modal_purity": 0.0714,
+      "mean_char_similarity": 0.3051,
+      "mean_visual_cosine": 0.9063,
+      "top_variants": [
+        {
+          "text": "kio",
+          "count": 4
+        },
+        {
+          "text": "ko",
+          "count": 3
+        },
+        {
+          "text": "ka",
+          "count": 2
+        },
+        {
+          "text": "po",
+          "count": 2
+        },
+        {
+          "text": "qe",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S004_L026_W01_a",
+        "S004_L037_W07",
+        "S007_L009_W01",
+        "S025_L017_W00",
+        "S028_L003_W02",
+        "S030_L006_W01",
+        "S032_L010_W01",
+        "S035_L020_W02"
+      ],
+      "distinct_pages": 43
+    },
+    {
+      "cluster_id": "WC128",
+      "size": 13,
+      "modal_text": "qucd",
+      "modal_count": 1,
+      "modal_purity": 0.0769,
+      "mean_char_similarity": 0.3692,
+      "mean_visual_cosine": 0.9062,
+      "top_variants": [
+        {
+          "text": "qucd",
+          "count": 1
+        },
+        {
+          "text": "geccd",
+          "count": 1
+        },
+        {
+          "text": "aik",
+          "count": 1
+        },
+        {
+          "text": "ario",
+          "count": 1
+        },
+        {
+          "text": "aa",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S005_L014_W02",
+        "S066_L002_W00",
+        "S070_L003_W01",
+        "S111_L006_W02",
+        "S117_L074_W06",
+        "S137_L001_W06",
+        "S139_L058_W07",
+        "S141_L033_W03"
+      ],
+      "distinct_pages": 13
+    },
+    {
+      "cluster_id": "WC158",
+      "size": 13,
+      "modal_text": "aalka",
+      "modal_count": 1,
+      "modal_purity": 0.0769,
+      "mean_char_similarity": 0.2,
+      "mean_visual_cosine": 0.9061,
+      "top_variants": [
+        {
+          "text": "aalka",
+          "count": 1
+        },
+        {
+          "text": "efqucc",
+          "count": 1
+        },
+        {
+          "text": "iia",
+          "count": 1
+        },
+        {
+          "text": "qpiqn",
+          "count": 1
+        },
+        {
+          "text": "gkqo",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S125_L040_W01",
+        "S136_L054_W02_b",
+        "S137_L019_W01",
+        "S141_L049_W00",
+        "S142_L041_W00",
+        "S145_L027_W01",
+        "S145_L038_W00",
+        "S145_L046_W00"
+      ],
+      "distinct_pages": 11
+    },
+    {
+      "cluster_id": "WC124",
+      "size": 36,
+      "modal_text": "eg",
+      "modal_count": 4,
+      "modal_purity": 0.1111,
+      "mean_char_similarity": 0.3171,
+      "mean_visual_cosine": 0.9059,
+      "top_variants": [
+        {
+          "text": "eg",
+          "count": 4
+        },
+        {
+          "text": "el",
+          "count": 4
+        },
+        {
+          "text": "ef",
+          "count": 3
+        },
+        {
+          "text": "ccd",
+          "count": 3
+        },
+        {
+          "text": "em",
+          "count": 3
+        }
+      ],
+      "sample_word_ids": [
+        "S008_L017_W00",
+        "S035_L008_W01",
+        "S041_L010_W00",
+        "S045_L017_W00",
+        "S053_L006_W01_b",
+        "S066_L007_W06",
+        "S079_L020_W02",
+        "S087_L000_W04"
+      ],
+      "distinct_pages": 32
+    },
+    {
+      "cluster_id": "WC062",
+      "size": 15,
+      "modal_text": "pia",
+      "modal_count": 2,
+      "modal_purity": 0.1333,
+      "mean_char_similarity": 0.4989,
+      "mean_visual_cosine": 0.905,
+      "top_variants": [
+        {
+          "text": "pia",
+          "count": 2
+        },
+        {
+          "text": "pem",
+          "count": 2
+        },
+        {
+          "text": "aia",
+          "count": 2
+        },
+        {
+          "text": "pie",
+          "count": 1
+        },
+        {
+          "text": "piriaa",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S006_L032_W02",
+        "S007_L002_W01",
+        "S007_L015_W01",
+        "S018_L011_W03",
+        "S040_L014_W01",
+        "S041_L008_W04",
+        "S052_L009_W00",
+        "S098_L009_W01"
+      ],
+      "distinct_pages": 12
+    },
+    {
+      "cluster_id": "WC112",
+      "size": 33,
+      "modal_text": "aikio",
+      "modal_count": 1,
+      "modal_purity": 0.0303,
+      "mean_char_similarity": 0.2722,
+      "mean_visual_cosine": 0.9046,
+      "top_variants": [
+        {
+          "text": "aikio",
+          "count": 1
+        },
+        {
+          "text": "aanbbpo",
+          "count": 1
+        },
+        {
+          "text": "pigirg",
+          "count": 1
+        },
+        {
+          "text": "aegtem",
+          "count": 1
+        },
+        {
+          "text": "pkio",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S016_L022_W03",
+        "S018_L007_W01",
+        "S033_L009_W04",
+        "S038_L015_W00",
+        "S039_L004_W01",
+        "S040_L001_W02",
+        "S055_L008_W00",
+        "S056_L008_W00"
+      ],
+      "distinct_pages": 30
+    },
+    {
+      "cluster_id": "WC139",
+      "size": 30,
+      "modal_text": "qaiqo",
+      "modal_count": 2,
+      "modal_purity": 0.0667,
+      "mean_char_similarity": 0.4308,
+      "mean_visual_cosine": 0.9044,
+      "top_variants": [
+        {
+          "text": "qaiqo",
+          "count": 2
+        },
+        {
+          "text": "giiiqo",
+          "count": 2
+        },
+        {
+          "text": "hpiqo",
+          "count": 1
+        },
+        {
+          "text": "iiiqo",
+          "count": 1
+        },
+        {
+          "text": "hiiqo",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S052_L011_W00",
+        "S078_L010_W01",
+        "S081_L019_W01",
+        "S087_L007_W01",
+        "S092_L005_W07",
+        "S103_L004_W00",
+        "S110_L007_W02",
+        "S136_L071_W00"
+      ],
+      "distinct_pages": 26
+    },
+    {
+      "cluster_id": "WC123",
+      "size": 31,
+      "modal_text": "iria",
+      "modal_count": 2,
+      "modal_purity": 0.0645,
+      "mean_char_similarity": 0.2608,
+      "mean_visual_cosine": 0.904,
+      "top_variants": [
+        {
+          "text": "iria",
+          "count": 2
+        },
+        {
+          "text": "pio",
+          "count": 2
+        },
+        {
+          "text": "ka",
+          "count": 2
+        },
+        {
+          "text": "kiq",
+          "count": 2
+        },
+        {
+          "text": "kia",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S004_L029_W00",
+        "S008_L005_W03",
+        "S065_L003_W03",
+        "S090_L001_W00",
+        "S116_L047_W06",
+        "S133_L009_W03",
+        "S136_L033_W01",
+        "S137_L015_W00"
+      ],
+      "distinct_pages": 25
+    },
+    {
+      "cluster_id": "WC079",
+      "size": 24,
+      "modal_text": "ufeg",
+      "modal_count": 2,
+      "modal_purity": 0.0833,
+      "mean_char_similarity": 0.1587,
+      "mean_visual_cosine": 0.9039,
+      "top_variants": [
+        {
+          "text": "ufeg",
+          "count": 2
+        },
+        {
+          "text": "equcc",
+          "count": 1
+        },
+        {
+          "text": "ria",
+          "count": 1
+        },
+        {
+          "text": "efqon",
+          "count": 1
+        },
+        {
+          "text": "elebc",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S029_L002_W07",
+        "S039_L015_W00",
+        "S067_L018_W06",
+        "S078_L001_W05",
+        "S082_L031_W04",
+        "S087_L010_W02",
+        "S092_L000_W05",
+        "S116_L039_W00"
+      ],
+      "distinct_pages": 23
+    },
+    {
+      "cluster_id": "WC014",
+      "size": 20,
+      "modal_text": "ga",
+      "modal_count": 2,
+      "modal_purity": 0.1,
+      "mean_char_similarity": 0.2,
+      "mean_visual_cosine": 0.9038,
+      "top_variants": [
+        {
+          "text": "ga",
+          "count": 2
+        },
+        {
+          "text": "geb",
+          "count": 2
+        },
+        {
+          "text": "kn",
+          "count": 1
+        },
+        {
+          "text": "ak",
+          "count": 1
+        },
+        {
+          "text": "he",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S007_L022_W01",
+        "S035_L024_W02",
+        "S082_L012_W01",
+        "S117_L046_W00",
+        "S121_L006_W05",
+        "S126_L013_W00",
+        "S147_L037_W00",
+        "S152_L022_W04"
+      ],
+      "distinct_pages": 19
+    },
+    {
+      "cluster_id": "WC056",
+      "size": 44,
+      "modal_text": "ef",
+      "modal_count": 18,
+      "modal_purity": 0.4091,
+      "mean_char_similarity": 0.5689,
+      "mean_visual_cosine": 0.9036,
+      "top_variants": [
+        {
+          "text": "ef",
+          "count": 18
+        },
+        {
+          "text": "uf",
+          "count": 2
+        },
+        {
+          "text": "eg",
+          "count": 2
+        },
+        {
+          "text": "em",
+          "count": 2
+        },
+        {
+          "text": "qo",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S019_L027_W01",
+        "S023_L013_W00",
+        "S032_L024_W01",
+        "S033_L013_W00",
+        "S054_L006_W06",
+        "S059_L007_W01",
+        "S060_L011_W01",
+        "S082_L013_W01"
+      ],
+      "distinct_pages": 35
+    },
+    {
+      "cluster_id": "WC090",
+      "size": 23,
+      "modal_text": "thpef",
+      "modal_count": 1,
+      "modal_purity": 0.0435,
+      "mean_char_similarity": 0.2312,
+      "mean_visual_cosine": 0.9035,
+      "top_variants": [
+        {
+          "text": "thpef",
+          "count": 1
+        },
+        {
+          "text": "aeqpo",
+          "count": 1
+        },
+        {
+          "text": "itnhpe",
+          "count": 1
+        },
+        {
+          "text": "otpcn",
+          "count": 1
+        },
+        {
+          "text": "oehucc",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S036_L004_W01",
+        "S041_L006_W05",
+        "S045_L012_W00",
+        "S046_L001_W06",
+        "S065_L015_W04",
+        "S089_L003_W03",
+        "S108_L001_W02",
+        "S116_L001_W00"
+      ],
+      "distinct_pages": 22
+    },
+    {
+      "cluster_id": "WC031",
+      "size": 20,
+      "modal_text": "paad",
+      "modal_count": 1,
+      "modal_purity": 0.05,
+      "mean_char_similarity": 0.2907,
+      "mean_visual_cosine": 0.9032,
+      "top_variants": [
+        {
+          "text": "paad",
+          "count": 1
+        },
+        {
+          "text": "peccd",
+          "count": 1
+        },
+        {
+          "text": "qefquccdn",
+          "count": 1
+        },
+        {
+          "text": "pefeqin",
+          "count": 1
+        },
+        {
+          "text": "qeleccd",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S006_L022_W01",
+        "S024_L003_W07",
+        "S036_L011_W01",
+        "S040_L012_W06",
+        "S047_L018_W01",
+        "S064_L016_W00",
+        "S080_L003_W06",
+        "S090_L004_W08"
+      ],
+      "distinct_pages": 19
+    },
+    {
+      "cluster_id": "WC068",
+      "size": 23,
+      "modal_text": "ikefqu",
+      "modal_count": 1,
+      "modal_purity": 0.0435,
+      "mean_char_similarity": 0.1709,
+      "mean_visual_cosine": 0.903,
+      "top_variants": [
+        {
+          "text": "ikefqu",
+          "count": 1
+        },
+        {
+          "text": "qiwccbba",
+          "count": 1
+        },
+        {
+          "text": "lpeqa",
+          "count": 1
+        },
+        {
+          "text": "aiiiiko",
+          "count": 1
+        },
+        {
+          "text": "ebhcfaiqe",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S010_L009_W04",
+        "S051_L002_W07",
+        "S060_L016_W07",
+        "S063_L006_W03",
+        "S069_L013_W05",
+        "S086_L009_W09",
+        "S093_L008_W03",
+        "S097_L019_W02"
+      ],
+      "distinct_pages": 22
+    },
+    {
+      "cluster_id": "WC043",
+      "size": 32,
+      "modal_text": "pik",
+      "modal_count": 3,
+      "modal_purity": 0.0938,
+      "mean_char_similarity": 0.3115,
+      "mean_visual_cosine": 0.9028,
+      "top_variants": [
+        {
+          "text": "pik",
+          "count": 3
+        },
+        {
+          "text": "piqe",
+          "count": 3
+        },
+        {
+          "text": "iieqo",
+          "count": 2
+        },
+        {
+          "text": "kiqo",
+          "count": 2
+        },
+        {
+          "text": "etqo",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S004_L016_W04",
+        "S024_L006_W07",
+        "S028_L011_W03",
+        "S035_L017_W05_b",
+        "S079_L020_W03",
+        "S098_L023_W04",
+        "S116_L041_W05",
+        "S117_L008_W02"
+      ],
+      "distinct_pages": 25
+    },
+    {
+      "cluster_id": "WC053",
+      "size": 11,
+      "modal_text": "itob",
+      "modal_count": 1,
+      "modal_purity": 0.0909,
+      "mean_char_similarity": 0.3636,
+      "mean_visual_cosine": 0.9026,
+      "top_variants": [
+        {
+          "text": "itob",
+          "count": 1
+        },
+        {
+          "text": "aar",
+          "count": 1
+        },
+        {
+          "text": "oa",
+          "count": 1
+        },
+        {
+          "text": "to",
+          "count": 1
+        },
+        {
+          "text": "aao",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S023_L006_W00",
+        "S025_L011_W02",
+        "S026_L013_W00",
+        "S058_L010_W04",
+        "S060_L004_W02",
+        "S060_L016_W03",
+        "S084_L012_W00",
+        "S145_L015_W04"
+      ],
+      "distinct_pages": 9
+    },
+    {
+      "cluster_id": "WC013",
+      "size": 31,
+      "modal_text": "eb",
+      "modal_count": 7,
+      "modal_purity": 0.2258,
+      "mean_char_similarity": 0.5296,
+      "mean_visual_cosine": 0.9024,
+      "top_variants": [
+        {
+          "text": "eb",
+          "count": 7
+        },
+        {
+          "text": "ebb",
+          "count": 6
+        },
+        {
+          "text": "eh",
+          "count": 4
+        },
+        {
+          "text": "en",
+          "count": 2
+        },
+        {
+          "text": "ob",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S022_L004_W09",
+        "S044_L019_W04",
+        "S053_L003_W05",
+        "S053_L004_W05",
+        "S064_L007_W02",
+        "S070_L021_W01_a",
+        "S075_L005_W00",
+        "S089_L002_W03_a"
+      ],
+      "distinct_pages": 28
+    },
+    {
+      "cluster_id": "WC109",
+      "size": 40,
+      "modal_text": "pief",
+      "modal_count": 2,
+      "modal_purity": 0.05,
+      "mean_char_similarity": 0.2562,
+      "mean_visual_cosine": 0.9019,
+      "top_variants": [
+        {
+          "text": "pief",
+          "count": 2
+        },
+        {
+          "text": "ire",
+          "count": 1
+        },
+        {
+          "text": "lael",
+          "count": 1
+        },
+        {
+          "text": "peg",
+          "count": 1
+        },
+        {
+          "text": "ia",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S005_L014_W01_a",
+        "S008_L004_W01",
+        "S011_L012_W01",
+        "S015_L028_W01",
+        "S016_L003_W03",
+        "S024_L005_W01",
+        "S052_L006_W03",
+        "S084_L028_W01"
+      ],
+      "distinct_pages": 32
+    },
+    {
+      "cluster_id": "WC019",
+      "size": 19,
+      "modal_text": "kg",
+      "modal_count": 3,
+      "modal_purity": 0.1579,
+      "mean_char_similarity": 0.307,
+      "mean_visual_cosine": 0.9019,
+      "top_variants": [
+        {
+          "text": "kg",
+          "count": 3
+        },
+        {
+          "text": "ak",
+          "count": 2
+        },
+        {
+          "text": "kk",
+          "count": 2
+        },
+        {
+          "text": "qi",
+          "count": 1
+        },
+        {
+          "text": "bab",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S065_L008_W02",
+        "S099_L032_W02",
+        "S120_L008_W04",
+        "S124_L034_W01",
+        "S124_L045_W01_a",
+        "S147_L001_W00",
+        "S155_L005_W02",
+        "S187_L011_W00"
+      ],
+      "distinct_pages": 14
+    },
+    {
+      "cluster_id": "WC039",
+      "size": 38,
+      "modal_text": "eha",
+      "modal_count": 3,
+      "modal_purity": 0.0789,
+      "mean_char_similarity": 0.3531,
+      "mean_visual_cosine": 0.9017,
+      "top_variants": [
+        {
+          "text": "eha",
+          "count": 3
+        },
+        {
+          "text": "ehe",
+          "count": 2
+        },
+        {
+          "text": "eh",
+          "count": 2
+        },
+        {
+          "text": "ak",
+          "count": 2
+        },
+        {
+          "text": "ebsa",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S004_L006_W01",
+        "S006_L009_W02",
+        "S010_L004_W01",
+        "S014_L004_W02",
+        "S014_L010_W01",
+        "S021_L002_W02_a",
+        "S033_L008_W03",
+        "S034_L004_W02"
+      ],
+      "distinct_pages": 30
+    },
+    {
+      "cluster_id": "WC145",
+      "size": 39,
+      "modal_text": "pa",
+      "modal_count": 8,
+      "modal_purity": 0.2051,
+      "mean_char_similarity": 0.4701,
+      "mean_visual_cosine": 0.9012,
+      "top_variants": [
+        {
+          "text": "pa",
+          "count": 8
+        },
+        {
+          "text": "pio",
+          "count": 5
+        },
+        {
+          "text": "pe",
+          "count": 3
+        },
+        {
+          "text": "pie",
+          "count": 2
+        },
+        {
+          "text": "iae",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S006_L032_W00",
+        "S007_L005_W02_a",
+        "S018_L013_W00",
+        "S018_L023_W10",
+        "S023_L007_W00_a",
+        "S038_L010_W02",
+        "S049_L002_W02",
+        "S054_L013_W02_a"
+      ],
+      "distinct_pages": 25
+    },
+    {
+      "cluster_id": "WC017",
+      "size": 21,
+      "modal_text": "pem",
+      "modal_count": 2,
+      "modal_purity": 0.0952,
+      "mean_char_similarity": 0.4127,
+      "mean_visual_cosine": 0.9012,
+      "top_variants": [
+        {
+          "text": "pem",
+          "count": 2
+        },
+        {
+          "text": "pam",
+          "count": 2
+        },
+        {
+          "text": "per",
+          "count": 1
+        },
+        {
+          "text": "pek",
+          "count": 1
+        },
+        {
+          "text": "ier",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S007_L002_W04",
+        "S008_L022_W06",
+        "S009_L017_W04",
+        "S019_L034_W00",
+        "S032_L008_W01",
+        "S063_L009_W07",
+        "S082_L023_W03",
+        "S084_L018_W05"
+      ],
+      "distinct_pages": 20
+    },
+    {
+      "cluster_id": "WC074",
+      "size": 10,
+      "modal_text": "cca",
+      "modal_count": 1,
+      "modal_purity": 0.1,
+      "mean_char_similarity": 0.3,
+      "mean_visual_cosine": 0.9005,
+      "top_variants": [
+        {
+          "text": "cca",
+          "count": 1
+        },
+        {
+          "text": "huccd",
+          "count": 1
+        },
+        {
+          "text": "ucca",
+          "count": 1
+        },
+        {
+          "text": "qufec",
+          "count": 1
+        },
+        {
+          "text": "iucca",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S014_L022_W02",
+        "S077_L013_W00",
+        "S079_L002_W06",
+        "S086_L004_W00",
+        "S113_L017_W01",
+        "S158_L020_W09",
+        "S163_L043_W00",
+        "S164_L016_W02_b"
+      ],
+      "distinct_pages": 10
+    },
+    {
+      "cluster_id": "WC005",
+      "size": 41,
+      "modal_text": "ikeqccccf",
+      "modal_count": 1,
+      "modal_purity": 0.0244,
+      "mean_char_similarity": 0.1504,
+      "mean_visual_cosine": 0.9003,
+      "top_variants": [
+        {
+          "text": "ikeqccccf",
+          "count": 1
+        },
+        {
+          "text": "ehtqucd",
+          "count": 1
+        },
+        {
+          "text": "qucccde",
+          "count": 1
+        },
+        {
+          "text": "ohiiiqcnho",
+          "count": 1
+        },
+        {
+          "text": "lbeaa",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S018_L024_W06",
+        "S067_L012_W04",
+        "S079_L026_W02",
+        "S086_L012_W00",
+        "S086_L014_W07",
+        "S097_L007_W05",
+        "S116_L011_W05",
+        "S116_L034_W01"
+      ],
+      "distinct_pages": 30
+    },
+    {
+      "cluster_id": "WC148",
+      "size": 42,
+      "modal_text": "piko",
+      "modal_count": 2,
+      "modal_purity": 0.0476,
+      "mean_char_similarity": 0.3617,
+      "mean_visual_cosine": 0.8998,
+      "top_variants": [
+        {
+          "text": "piko",
+          "count": 2
+        },
+        {
+          "text": "peqe",
+          "count": 1
+        },
+        {
+          "text": "pebef",
+          "count": 1
+        },
+        {
+          "text": "pefgo",
+          "count": 1
+        },
+        {
+          "text": "tko",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S007_L007_W01",
+        "S028_L000_W02",
+        "S040_L001_W00",
+        "S044_L028_W02",
+        "S056_L014_W03",
+        "S065_L014_W07",
+        "S078_L013_W06",
+        "S078_L016_W03"
+      ],
+      "distinct_pages": 33
+    },
+    {
+      "cluster_id": "WC061",
+      "size": 39,
+      "modal_text": "ka",
+      "modal_count": 3,
+      "modal_purity": 0.0769,
+      "mean_char_similarity": 0.1944,
+      "mean_visual_cosine": 0.8997,
+      "top_variants": [
+        {
+          "text": "ka",
+          "count": 3
+        },
+        {
+          "text": "aa",
+          "count": 2
+        },
+        {
+          "text": "pq",
+          "count": 2
+        },
+        {
+          "text": "pa",
+          "count": 2
+        },
+        {
+          "text": "iie",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S004_L004_W02_b",
+        "S009_L000_W03",
+        "S010_L002_W01",
+        "S028_L009_W02_a",
+        "S038_L001_W08",
+        "S042_L008_W01",
+        "S057_L002_W01",
+        "S062_L011_W01"
+      ],
+      "distinct_pages": 36
+    },
+    {
+      "cluster_id": "WC125",
+      "size": 46,
+      "modal_text": "hpef",
+      "modal_count": 2,
+      "modal_purity": 0.0435,
+      "mean_char_similarity": 0.2657,
+      "mean_visual_cosine": 0.8994,
+      "top_variants": [
+        {
+          "text": "hpef",
+          "count": 2
+        },
+        {
+          "text": "bbpeqc",
+          "count": 1
+        },
+        {
+          "text": "bbeqcw",
+          "count": 1
+        },
+        {
+          "text": "hpae",
+          "count": 1
+        },
+        {
+          "text": "bsitq",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S005_L012_W00_b",
+        "S011_L021_W00_b",
+        "S016_L009_W02",
+        "S017_L011_W01",
+        "S021_L009_W06",
+        "S024_L001_W00",
+        "S032_L008_W00",
+        "S047_L009_W00"
+      ],
+      "distinct_pages": 39
+    },
+    {
+      "cluster_id": "WC100",
+      "size": 23,
+      "modal_text": "lgao",
+      "modal_count": 1,
+      "modal_purity": 0.0435,
+      "mean_char_similarity": 0.2543,
+      "mean_visual_cosine": 0.8992,
+      "top_variants": [
+        {
+          "text": "lgao",
+          "count": 1
+        },
+        {
+          "text": "tiib",
+          "count": 1
+        },
+        {
+          "text": "eaqcn",
+          "count": 1
+        },
+        {
+          "text": "ege",
+          "count": 1
+        },
+        {
+          "text": "qulo",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S020_L004_W01",
+        "S036_L016_W04",
+        "S050_L000_W01_b",
+        "S080_L020_W02",
+        "S089_L001_W04",
+        "S093_L011_W01",
+        "S097_L000_W05",
+        "S121_L011_W01"
+      ],
+      "distinct_pages": 20
+    },
+    {
+      "cluster_id": "WC083",
+      "size": 13,
+      "modal_text": "qc",
+      "modal_count": 2,
+      "modal_purity": 0.1538,
+      "mean_char_similarity": 0.3846,
+      "mean_visual_cosine": 0.899,
+      "top_variants": [
+        {
+          "text": "qc",
+          "count": 2
+        },
+        {
+          "text": "qa",
+          "count": 2
+        },
+        {
+          "text": "qib",
+          "count": 1
+        },
+        {
+          "text": "ec",
+          "count": 1
+        },
+        {
+          "text": "qu",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S005_L019_W04_a",
+        "S023_L007_W02",
+        "S062_L013_W04",
+        "S077_L012_W07",
+        "S085_L026_W06",
+        "S095_L003_W06",
+        "S098_L029_W00_b",
+        "S117_L021_W05"
+      ],
+      "distinct_pages": 12
+    },
+    {
+      "cluster_id": "WC020",
+      "size": 34,
+      "modal_text": "kga",
+      "modal_count": 1,
+      "modal_purity": 0.0294,
+      "mean_char_similarity": 0.2015,
+      "mean_visual_cosine": 0.8989,
+      "top_variants": [
+        {
+          "text": "kga",
+          "count": 1
+        },
+        {
+          "text": "aaio",
+          "count": 1
+        },
+        {
+          "text": "ikef",
+          "count": 1
+        },
+        {
+          "text": "kkef",
+          "count": 1
+        },
+        {
+          "text": "ltuf",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S006_L009_W01",
+        "S007_L010_W01",
+        "S035_L005_W02",
+        "S035_L019_W03",
+        "S048_L028_W04",
+        "S056_L005_W02",
+        "S059_L004_W05",
+        "S059_L006_W03"
+      ],
+      "distinct_pages": 28
+    },
+    {
+      "cluster_id": "WC108",
+      "size": 27,
+      "modal_text": "iiec",
+      "modal_count": 1,
+      "modal_purity": 0.037,
+      "mean_char_similarity": 0.1891,
+      "mean_visual_cosine": 0.8987,
+      "top_variants": [
+        {
+          "text": "iiec",
+          "count": 1
+        },
+        {
+          "text": "abgkaa",
+          "count": 1
+        },
+        {
+          "text": "paiert",
+          "count": 1
+        },
+        {
+          "text": "pekao",
+          "count": 1
+        },
+        {
+          "text": "kaiqo",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S008_L015_W00",
+        "S015_L016_W00",
+        "S016_L002_W03",
+        "S031_L009_W02",
+        "S111_L006_W04",
+        "S117_L027_W02",
+        "S120_L015_W00",
+        "S121_L000_W06"
+      ],
+      "distinct_pages": 23
+    },
+    {
+      "cluster_id": "WC007",
+      "size": 33,
+      "modal_text": "ie",
+      "modal_count": 3,
+      "modal_purity": 0.0909,
+      "mean_char_similarity": 0.2409,
+      "mean_visual_cosine": 0.8985,
+      "top_variants": [
+        {
+          "text": "ie",
+          "count": 3
+        },
+        {
+          "text": "quf",
+          "count": 3
+        },
+        {
+          "text": "qef",
+          "count": 2
+        },
+        {
+          "text": "aef",
+          "count": 2
+        },
+        {
+          "text": "lef",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S004_L010_W01_b",
+        "S008_L002_W00",
+        "S013_L010_W00",
+        "S017_L004_W08",
+        "S018_L005_W00",
+        "S018_L032_W02",
+        "S024_L026_W00",
+        "S035_L011_W01"
+      ],
+      "distinct_pages": 30
+    },
+    {
+      "cluster_id": "WC066",
+      "size": 35,
+      "modal_text": "kaem",
+      "modal_count": 2,
+      "modal_purity": 0.0571,
+      "mean_char_similarity": 0.3184,
+      "mean_visual_cosine": 0.898,
+      "top_variants": [
+        {
+          "text": "kaem",
+          "count": 2
+        },
+        {
+          "text": "peqe",
+          "count": 1
+        },
+        {
+          "text": "epem",
+          "count": 1
+        },
+        {
+          "text": "gtaeem",
+          "count": 1
+        },
+        {
+          "text": "trem",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S005_L017_W01",
+        "S007_L007_W02",
+        "S022_L002_W01",
+        "S036_L017_W01",
+        "S047_L005_W02",
+        "S073_L010_W03",
+        "S079_L023_W02",
+        "S098_L021_W03"
+      ],
+      "distinct_pages": 34
+    },
+    {
+      "cluster_id": "WC101",
+      "size": 24,
+      "modal_text": "quccd",
+      "modal_count": 3,
+      "modal_purity": 0.125,
+      "mean_char_similarity": 0.6861,
+      "mean_visual_cosine": 0.8978,
+      "top_variants": [
+        {
+          "text": "quccd",
+          "count": 3
+        },
+        {
+          "text": "luccd",
+          "count": 3
+        },
+        {
+          "text": "uccd",
+          "count": 2
+        },
+        {
+          "text": "qulg",
+          "count": 1
+        },
+        {
+          "text": "qacd",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S044_L005_W02",
+        "S044_L006_W00",
+        "S078_L002_W09",
+        "S080_L016_W07",
+        "S093_L003_W07",
+        "S112_L014_W10",
+        "S136_L051_W00_a",
+        "S136_L062_W04"
+      ],
+      "distinct_pages": 19
+    },
+    {
+      "cluster_id": "WC138",
+      "size": 34,
+      "modal_text": "iiito",
+      "modal_count": 2,
+      "modal_purity": 0.0588,
+      "mean_char_similarity": 0.3231,
+      "mean_visual_cosine": 0.8974,
+      "top_variants": [
+        {
+          "text": "iiito",
+          "count": 2
+        },
+        {
+          "text": "igiko",
+          "count": 2
+        },
+        {
+          "text": "paho",
+          "count": 2
+        },
+        {
+          "text": "aeha",
+          "count": 1
+        },
+        {
+          "text": "irpk",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S004_L023_W04",
+        "S075_L018_W01",
+        "S077_L012_W00",
+        "S087_L015_W01",
+        "S095_L013_W02",
+        "S099_L045_W03",
+        "S108_L002_W01",
+        "S120_L033_W02"
+      ],
+      "distinct_pages": 26
+    },
+    {
+      "cluster_id": "WC029",
+      "size": 21,
+      "modal_text": "em",
+      "modal_count": 7,
+      "modal_purity": 0.3333,
+      "mean_char_similarity": 0.5794,
+      "mean_visual_cosine": 0.8972,
+      "top_variants": [
+        {
+          "text": "em",
+          "count": 7
+        },
+        {
+          "text": "eg",
+          "count": 4
+        },
+        {
+          "text": "ef",
+          "count": 3
+        },
+        {
+          "text": "ei",
+          "count": 1
+        },
+        {
+          "text": "it",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S004_L019_W02",
+        "S020_L019_W00_a",
+        "S031_L012_W01",
+        "S035_L010_W00",
+        "S047_L014_W05",
+        "S047_L017_W03",
+        "S064_L017_W01",
+        "S066_L013_W01"
+      ],
+      "distinct_pages": 18
+    },
+    {
+      "cluster_id": "WC155",
+      "size": 24,
+      "modal_text": "pam",
+      "modal_count": 1,
+      "modal_purity": 0.0417,
+      "mean_char_similarity": 0.2292,
+      "mean_visual_cosine": 0.897,
+      "top_variants": [
+        {
+          "text": "pam",
+          "count": 1
+        },
+        {
+          "text": "peg",
+          "count": 1
+        },
+        {
+          "text": "aeg",
+          "count": 1
+        },
+        {
+          "text": "aan",
+          "count": 1
+        },
+        {
+          "text": "aad",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S031_L010_W01",
+        "S075_L013_W01",
+        "S084_L021_W00",
+        "S090_L006_W01",
+        "S098_L022_W05_a",
+        "S117_L022_W00",
+        "S117_L024_W00",
+        "S138_L028_W00"
+      ],
+      "distinct_pages": 20
+    },
+    {
+      "cluster_id": "WC110",
+      "size": 24,
+      "modal_text": "peca",
+      "modal_count": 1,
+      "modal_purity": 0.0417,
+      "mean_char_similarity": 0.1333,
+      "mean_visual_cosine": 0.8966,
+      "top_variants": [
+        {
+          "text": "peca",
+          "count": 1
+        },
+        {
+          "text": "gpa",
+          "count": 1
+        },
+        {
+          "text": "raiic",
+          "count": 1
+        },
+        {
+          "text": "hpeg",
+          "count": 1
+        },
+        {
+          "text": "qpio",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S005_L018_W02",
+        "S018_L011_W06",
+        "S035_L003_W02",
+        "S041_L006_W00",
+        "S107_L006_W01",
+        "S116_L050_W00",
+        "S138_L045_W00",
+        "S142_L044_W00"
+      ],
+      "distinct_pages": 21
+    },
+    {
+      "cluster_id": "WC113",
+      "size": 20,
+      "modal_text": "gt",
+      "modal_count": 2,
+      "modal_purity": 0.1,
+      "mean_char_similarity": 0.1792,
+      "mean_visual_cosine": 0.8965,
+      "top_variants": [
+        {
+          "text": "gt",
+          "count": 2
+        },
+        {
+          "text": "aa",
+          "count": 2
+        },
+        {
+          "text": "qt",
+          "count": 1
+        },
+        {
+          "text": "qucc",
+          "count": 1
+        },
+        {
+          "text": "tbb",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S026_L006_W00",
+        "S044_L018_W00",
+        "S046_L011_W01",
+        "S046_L032_W01",
+        "S047_L022_W02",
+        "S054_L012_W06",
+        "S058_L001_W00",
+        "S058_L011_W02"
+      ],
+      "distinct_pages": 18
+    },
+    {
+      "cluster_id": "WC046",
+      "size": 33,
+      "modal_text": "itbsem",
+      "modal_count": 1,
+      "modal_purity": 0.0303,
+      "mean_char_similarity": 0.1168,
+      "mean_visual_cosine": 0.8962,
+      "top_variants": [
+        {
+          "text": "itbsem",
+          "count": 1
+        },
+        {
+          "text": "aiikib",
+          "count": 1
+        },
+        {
+          "text": "biccain",
+          "count": 1
+        },
+        {
+          "text": "tka",
+          "count": 1
+        },
+        {
+          "text": "ulehiccrb",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S013_L006_W00",
+        "S052_L005_W01",
+        "S068_L015_W05",
+        "S075_L000_W02",
+        "S100_L006_W08",
+        "S105_L012_W00",
+        "S108_L044_W04",
+        "S112_L021_W00_a"
+      ],
+      "distinct_pages": 30
+    },
+    {
+      "cluster_id": "WC058",
+      "size": 17,
+      "modal_text": "tkpiii",
+      "modal_count": 1,
+      "modal_purity": 0.0588,
+      "mean_char_similarity": 0.1807,
+      "mean_visual_cosine": 0.8961,
+      "top_variants": [
+        {
+          "text": "tkpiii",
+          "count": 1
+        },
+        {
+          "text": "qienhqa",
+          "count": 1
+        },
+        {
+          "text": "aabbiccqo",
+          "count": 1
+        },
+        {
+          "text": "ieleul",
+          "count": 1
+        },
+        {
+          "text": "oahiiqo",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S015_L002_W03",
+        "S029_L005_W08",
+        "S042_L009_W02",
+        "S085_L011_W00_b",
+        "S121_L009_W03",
+        "S125_L061_W01",
+        "S145_L038_W06",
+        "S154_L019_W05"
+      ],
+      "distinct_pages": 15
+    },
+    {
+      "cluster_id": "WC111",
+      "size": 18,
+      "modal_text": "eccc",
+      "modal_count": 1,
+      "modal_purity": 0.0556,
+      "mean_char_similarity": 0.2299,
+      "mean_visual_cosine": 0.8958,
+      "top_variants": [
+        {
+          "text": "eccc",
+          "count": 1
+        },
+        {
+          "text": "auawa",
+          "count": 1
+        },
+        {
+          "text": "pall",
+          "count": 1
+        },
+        {
+          "text": "puccd",
+          "count": 1
+        },
+        {
+          "text": "ipefer",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S005_L006_W04",
+        "S010_L002_W04",
+        "S016_L006_W02",
+        "S060_L004_W09",
+        "S144_L023_W00",
+        "S156_L026_W01",
+        "S158_L054_W00",
+        "S185_L009_W01"
+      ],
+      "distinct_pages": 16
+    },
+    {
+      "cluster_id": "WC092",
+      "size": 44,
+      "modal_text": "quccd",
+      "modal_count": 4,
+      "modal_purity": 0.0909,
+      "mean_char_similarity": 0.5188,
+      "mean_visual_cosine": 0.8951,
+      "top_variants": [
+        {
+          "text": "quccd",
+          "count": 4
+        },
+        {
+          "text": "quccc",
+          "count": 2
+        },
+        {
+          "text": "qaad",
+          "count": 2
+        },
+        {
+          "text": "ebcg",
+          "count": 1
+        },
+        {
+          "text": "qucfa",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S004_L009_W00_b",
+        "S008_L001_W03",
+        "S009_L000_W07",
+        "S020_L000_W07",
+        "S020_L010_W00",
+        "S021_L004_W03",
+        "S021_L014_W02",
+        "S037_L001_W06_a"
+      ],
+      "distinct_pages": 37
+    },
+    {
+      "cluster_id": "WC149",
+      "size": 44,
+      "modal_text": "lucd",
+      "modal_count": 3,
+      "modal_purity": 0.0682,
+      "mean_char_similarity": 0.4295,
+      "mean_visual_cosine": 0.895,
+      "top_variants": [
+        {
+          "text": "lucd",
+          "count": 3
+        },
+        {
+          "text": "uccd",
+          "count": 3
+        },
+        {
+          "text": "quad",
+          "count": 3
+        },
+        {
+          "text": "qucd",
+          "count": 2
+        },
+        {
+          "text": "acca",
+          "count": 2
+        }
+      ],
+      "sample_word_ids": [
+        "S006_L024_W02",
+        "S009_L000_W01",
+        "S015_L008_W00",
+        "S017_L008_W06",
+        "S023_L001_W09",
+        "S027_L006_W01",
+        "S051_L004_W07",
+        "S066_L007_W03"
+      ],
+      "distinct_pages": 34
+    },
+    {
+      "cluster_id": "WC129",
+      "size": 25,
+      "modal_text": "efqo",
+      "modal_count": 2,
+      "modal_purity": 0.08,
+      "mean_char_similarity": 0.2057,
+      "mean_visual_cosine": 0.8948,
+      "top_variants": [
+        {
+          "text": "efqo",
+          "count": 2
+        },
+        {
+          "text": "elef",
+          "count": 2
+        },
+        {
+          "text": "fhum",
+          "count": 1
+        },
+        {
+          "text": "iii",
+          "count": 1
+        },
+        {
+          "text": "treg",
+          "count": 1
+        }
+      ],
+      "sample_word_ids": [
+        "S026_L010_W00",
+        "S046_L005_W06_a",
+        "S053_L006_W05",
+        "S055_L012_W01",
+        "S069_L013_W00",
+        "S070_L016_W01_a",
+        "S078_L004_W07",
+        "S080_L013_W00"
+      ],
+      "distinct_pages": 18
+    }
+  ]
+}

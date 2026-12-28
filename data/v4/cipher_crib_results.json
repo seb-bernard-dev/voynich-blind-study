@@ -1,0 +1,2981 @@
+{
+  "metadata": {
+    "version": "v4_crib_breaker",
+    "corpus_path": "data/v4/corpus_v4.json",
+    "labels_path": "data/v4/labels_v4.json",
+    "dedrifted_path": "data/v4/dedrifted_stream.json",
+    "prefer_v4_tokens": true,
+    "seed": 20260404,
+    "n_train_scans": 164,
+    "n_test_scans": 41,
+    "train_test_scan_overlap": 0,
+    "n_surrogates": 1000,
+    "real_restarts": 20,
+    "runtime_seconds": 21.48
+  },
+  "internal_crib_forensics": {
+    "wheel_center_inscriptions": [
+      {
+        "crib_id": "S128_CENTER",
+        "scan_id": "S128",
+        "folio": "70v (part)",
+        "location_desc": "between central paired fish",
+        "word_bbox": [
+          929,
+          882,
+          72,
+          34
+        ],
+        "context_bbox": [
+          870,
+          825,
+          250,
+          190
+        ],
+        "ink_features": {
+          "width_px": 72,
+          "height_px": 34,
+          "aspect_ratio": 2.118,
+          "ink_px": 328,
+          "ink_density": 0.134,
+          "mean_delta_od": 0.1818,
+          "p90_delta_od": 0.2521,
+          "connected_components": 12,
+          "vertical_stroke_peaks": 8,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 7.34,
+          "asc_ratio": 0.2104,
+          "desc_ratio": 0.3232,
+          "ink_rgb_mean": [
+            118.4,
+            101.4,
+            84.9
+          ],
+          "chrom_diff_rb": 33.46
+        },
+        "visual_profile": {
+          "initial_group": "arch_multi",
+          "has_tall_asc": false,
+          "has_desc": true,
+          "has_overline": false,
+          "visual_stroke_estimate": 5
+        },
+        "excluded_overlapping_labels": [],
+        "nearest_primary_label": {
+          "text": "r ai",
+          "dist_px": 249.6,
+          "bbox": [
+            709,
+            885,
+            13,
+            44
+          ]
+        },
+        "inner_ring_nearest_word": "inbgc",
+        "inner_ring_modal_word": "inbgc",
+        "inner_ring_sample": [
+          "inbgc",
+          "ehibccc",
+          "hebg",
+          "qemug",
+          "bka",
+          "giaf",
+          "drenthihnl",
+          "aiernrqb"
+        ],
+        "inner_ring_mean_len": 5.833
+      },
+      {
+        "crib_id": "S129_CENTER",
+        "scan_id": "S129",
+        "folio": "70v (part)",
+        "location_desc": "under central horned quadruped",
+        "word_bbox": [
+          885,
+          945,
+          76,
+          36
+        ],
+        "context_bbox": [
+          790,
+          855,
+          235,
+          190
+        ],
+        "ink_features": {
+          "width_px": 76,
+          "height_px": 36,
+          "aspect_ratio": 2.111,
+          "ink_px": 465,
+          "ink_density": 0.17,
+          "mean_delta_od": 0.1916,
+          "p90_delta_od": 0.2688,
+          "connected_components": 8,
+          "vertical_stroke_peaks": 9,
+          "loop_count": 2,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 12.96,
+          "asc_ratio": 0.0516,
+          "desc_ratio": 0.2452,
+          "ink_rgb_mean": [
+            117.6,
+            96.7,
+            75.4
+          ],
+          "chrom_diff_rb": 42.18
+        },
+        "visual_profile": {
+          "initial_group": "loop_oval",
+          "has_tall_asc": true,
+          "has_desc": false,
+          "has_overline": false,
+          "visual_stroke_estimate": 5
+        },
+        "excluded_overlapping_labels": [],
+        "nearest_primary_label": {
+          "text": "iua",
+          "dist_px": 221.5,
+          "bbox": [
+            813,
+            1156,
+            34,
+            16
+          ]
+        },
+        "inner_ring_nearest_word": "kk",
+        "inner_ring_modal_word": "kk",
+        "inner_ring_sample": [
+          "kk",
+          "sbreit",
+          "are",
+          "kk",
+          "akk",
+          "gkeg",
+          "rk",
+          "k"
+        ],
+        "inner_ring_mean_len": 3.417
+      },
+      {
+        "crib_id": "S132_LEFT",
+        "scan_id": "S132",
+        "folio": "72v (part)",
+        "location_desc": "under left-medallion quadruped",
+        "word_bbox": [
+          720,
+          648,
+          46,
+          28
+        ],
+        "context_bbox": [
+          675,
+          555,
+          175,
+          160
+        ],
+        "ink_features": {
+          "width_px": 46,
+          "height_px": 28,
+          "aspect_ratio": 1.643,
+          "ink_px": 128,
+          "ink_density": 0.0994,
+          "mean_delta_od": 0.1945,
+          "p90_delta_od": 0.2734,
+          "connected_components": 9,
+          "vertical_stroke_peaks": 5,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 1.13,
+          "asc_ratio": 0.1953,
+          "desc_ratio": 0.0938,
+          "ink_rgb_mean": [
+            115.9,
+            94.6,
+            75.8
+          ],
+          "chrom_diff_rb": 40.16
+        },
+        "visual_profile": {
+          "initial_group": "loop_oval",
+          "has_tall_asc": true,
+          "has_desc": true,
+          "has_overline": false,
+          "visual_stroke_estimate": 5
+        },
+        "excluded_overlapping_labels": [
+          {
+            "label_id": "L0590",
+            "text": "okb",
+            "bbox": [
+              723,
+              652,
+              43,
+              23
+            ],
+            "iou": 0.768,
+            "dist_to_sec_px": 2.1
+          }
+        ],
+        "nearest_primary_label": {
+          "text": "ta",
+          "dist_px": 53.8,
+          "bbox": [
+            756,
+            700,
+            36,
+            12
+          ]
+        },
+        "inner_ring_nearest_word": "a",
+        "inner_ring_modal_word": "a",
+        "inner_ring_sample": [
+          "a",
+          "accc",
+          "c"
+        ],
+        "inner_ring_mean_len": 2.0
+      },
+      {
+        "crib_id": "S132_RIGHT",
+        "scan_id": "S132",
+        "folio": "72v (part)",
+        "location_desc": "beside right-medallion star-bearing figure",
+        "word_bbox": [
+          1464,
+          613,
+          55,
+          31
+        ],
+        "context_bbox": [
+          1415,
+          520,
+          185,
+          165
+        ],
+        "ink_features": {
+          "width_px": 55,
+          "height_px": 31,
+          "aspect_ratio": 1.774,
+          "ink_px": 264,
+          "ink_density": 0.1548,
+          "mean_delta_od": 0.1981,
+          "p90_delta_od": 0.2684,
+          "connected_components": 9,
+          "vertical_stroke_peaks": 8,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 2.54,
+          "asc_ratio": 0.1061,
+          "desc_ratio": 0.3447,
+          "ink_rgb_mean": [
+            114.1,
+            94.9,
+            77.9
+          ],
+          "chrom_diff_rb": 36.21
+        },
+        "visual_profile": {
+          "initial_group": "loop_oval",
+          "has_tall_asc": false,
+          "has_desc": true,
+          "has_overline": true,
+          "visual_stroke_estimate": 5
+        },
+        "excluded_overlapping_labels": [
+          {
+            "label_id": "L0587",
+            "text": "bta",
+            "bbox": [
+              1465,
+              616,
+              52,
+              27
+            ],
+            "iou": 0.823,
+            "dist_to_sec_px": 1.1
+          }
+        ],
+        "nearest_primary_label": {
+          "text": "baicc",
+          "dist_px": 118.1,
+          "bbox": [
+            1572,
+            660,
+            51,
+            41
+          ]
+        },
+        "inner_ring_nearest_word": "bbe",
+        "inner_ring_modal_word": "bbe",
+        "inner_ring_sample": [
+          "bbe",
+          "ehe",
+          "qa"
+        ],
+        "inner_ring_mean_len": 2.667
+      }
+    ],
+    "s207_block_bbox": [
+      310,
+      82,
+      1010,
+      240
+    ],
+    "s207_segment_count": 23,
+    "s207_plus_mark_count": 13,
+    "s207_ring_mark_count": 2,
+    "s207_plus_marks": [
+      {
+        "line_idx": 1,
+        "center": [
+          351,
+          206
+        ],
+        "ink_px": 5,
+        "mean_delta_od": 0.1218
+      },
+      {
+        "line_idx": 1,
+        "center": [
+          633,
+          198
+        ],
+        "ink_px": 59,
+        "mean_delta_od": 0.1298
+      },
+      {
+        "line_idx": 1,
+        "center": [
+          783,
+          196
+        ],
+        "ink_px": 53,
+        "mean_delta_od": 0.197
+      },
+      {
+        "line_idx": 1,
+        "center": [
+          845,
+          196
+        ],
+        "ink_px": 72,
+        "mean_delta_od": 0.141
+      },
+      {
+        "line_idx": 1,
+        "center": [
+          998,
+          194
+        ],
+        "ink_px": 43,
+        "mean_delta_od": 0.1407
+      },
+      {
+        "line_idx": 1,
+        "center": [
+          1192,
+          196
+        ],
+        "ink_px": 17,
+        "mean_delta_od": 0.1302
+      },
+      {
+        "line_idx": 1,
+        "center": [
+          1270,
+          196
+        ],
+        "ink_px": 24,
+        "mean_delta_od": 0.1336
+      },
+      {
+        "line_idx": 2,
+        "center": [
+          392,
+          244
+        ],
+        "ink_px": 0,
+        "mean_delta_od": 0.0
+      },
+      {
+        "line_idx": 2,
+        "center": [
+          508,
+          240
+        ],
+        "ink_px": 9,
+        "mean_delta_od": 0.1606
+      },
+      {
+        "line_idx": 2,
+        "center": [
+          608,
+          238
+        ],
+        "ink_px": 31,
+        "mean_delta_od": 0.1769
+      },
+      {
+        "line_idx": 2,
+        "center": [
+          702,
+          238
+        ],
+        "ink_px": 65,
+        "mean_delta_od": 0.1956
+      },
+      {
+        "line_idx": 2,
+        "center": [
+          798,
+          236
+        ],
+        "ink_px": 63,
+        "mean_delta_od": 0.1394
+      },
+      {
+        "line_idx": 2,
+        "center": [
+          904,
+          232
+        ],
+        "ink_px": 13,
+        "mean_delta_od": 0.1386
+      }
+    ],
+    "s207_ring_marks": [
+      [
+        674,
+        294
+      ],
+      [
+        872,
+        290
+      ]
+    ],
+    "s207_segments": [
+      {
+        "seg_id": "S207_L0_01",
+        "line_idx": 0,
+        "bbox": [
+          332,
+          95,
+          134,
+          39
+        ],
+        "delim_before": null,
+        "delim_after": "space",
+        "ink_features": {
+          "width_px": 134,
+          "height_px": 39,
+          "aspect_ratio": 3.436,
+          "ink_px": 585,
+          "ink_density": 0.1119,
+          "mean_delta_od": 0.202,
+          "p90_delta_od": 0.3227,
+          "connected_components": 19,
+          "vertical_stroke_peaks": 9,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 2.31,
+          "asc_ratio": 0.2068,
+          "desc_ratio": 0.4444,
+          "ink_rgb_mean": [
+            102.5,
+            73.1,
+            50.0
+          ],
+          "chrom_diff_rb": 52.47
+        }
+      },
+      {
+        "seg_id": "S207_L0_02",
+        "line_idx": 0,
+        "bbox": [
+          482,
+          104,
+          74,
+          26
+        ],
+        "delim_before": "space",
+        "delim_after": "space",
+        "ink_features": {
+          "width_px": 74,
+          "height_px": 26,
+          "aspect_ratio": 2.846,
+          "ink_px": 195,
+          "ink_density": 0.1014,
+          "mean_delta_od": 0.1873,
+          "p90_delta_od": 0.2771,
+          "connected_components": 6,
+          "vertical_stroke_peaks": 7,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 5.05,
+          "asc_ratio": 0.0051,
+          "desc_ratio": 0.3077,
+          "ink_rgb_mean": [
+            115.4,
+            82.7,
+            55.8
+          ],
+          "chrom_diff_rb": 59.52
+        }
+      },
+      {
+        "seg_id": "S207_L0_03",
+        "line_idx": 0,
+        "bbox": [
+          572,
+          100,
+          108,
+          32
+        ],
+        "delim_before": "space",
+        "delim_after": "eol",
+        "ink_features": {
+          "width_px": 108,
+          "height_px": 32,
+          "aspect_ratio": 3.375,
+          "ink_px": 322,
+          "ink_density": 0.0932,
+          "mean_delta_od": 0.1848,
+          "p90_delta_od": 0.2771,
+          "connected_components": 18,
+          "vertical_stroke_peaks": 8,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 10.39,
+          "asc_ratio": 0.0932,
+          "desc_ratio": 0.2764,
+          "ink_rgb_mean": [
+            112.3,
+            80.6,
+            54.9
+          ],
+          "chrom_diff_rb": 57.4
+        }
+      },
+      {
+        "seg_id": "S207_L1_01",
+        "line_idx": 1,
+        "bbox": [
+          374,
+          186,
+          100,
+          40
+        ],
+        "delim_before": "+",
+        "delim_after": "space",
+        "ink_features": {
+          "width_px": 100,
+          "height_px": 40,
+          "aspect_ratio": 2.5,
+          "ink_px": 294,
+          "ink_density": 0.0735,
+          "mean_delta_od": 0.1819,
+          "p90_delta_od": 0.2846,
+          "connected_components": 15,
+          "vertical_stroke_peaks": 11,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 1.15,
+          "asc_ratio": 0.0748,
+          "desc_ratio": 0.5374,
+          "ink_rgb_mean": [
+            111.7,
+            87.4,
+            64.0
+          ],
+          "chrom_diff_rb": 47.71
+        }
+      },
+      {
+        "seg_id": "S207_L1_02",
+        "line_idx": 1,
+        "bbox": [
+          484,
+          174,
+          128,
+          42
+        ],
+        "delim_before": "space",
+        "delim_after": "+",
+        "ink_features": {
+          "width_px": 128,
+          "height_px": 42,
+          "aspect_ratio": 3.048,
+          "ink_px": 570,
+          "ink_density": 0.106,
+          "mean_delta_od": 0.2248,
+          "p90_delta_od": 0.3688,
+          "connected_components": 16,
+          "vertical_stroke_peaks": 9,
+          "loop_count": 1,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": -0.99,
+          "asc_ratio": 0.1368,
+          "desc_ratio": 0.5053,
+          "ink_rgb_mean": [
+            102.2,
+            78.8,
+            58.8
+          ],
+          "chrom_diff_rb": 43.48
+        }
+      },
+      {
+        "seg_id": "S207_L1_03",
+        "line_idx": 1,
+        "bbox": [
+          656,
+          170,
+          96,
+          46
+        ],
+        "delim_before": "+",
+        "delim_after": "+",
+        "ink_features": {
+          "width_px": 96,
+          "height_px": 46,
+          "aspect_ratio": 2.087,
+          "ink_px": 417,
+          "ink_density": 0.0944,
+          "mean_delta_od": 0.2153,
+          "p90_delta_od": 0.3279,
+          "connected_components": 10,
+          "vertical_stroke_peaks": 5,
+          "loop_count": 1,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 1.19,
+          "asc_ratio": 0.1127,
+          "desc_ratio": 0.482,
+          "ink_rgb_mean": [
+            110.2,
+            85.5,
+            64.6
+          ],
+          "chrom_diff_rb": 45.59
+        }
+      },
+      {
+        "seg_id": "S207_L1_04",
+        "line_idx": 1,
+        "bbox": [
+          802,
+          190,
+          26,
+          20
+        ],
+        "delim_before": "+",
+        "delim_after": "+",
+        "ink_features": {
+          "width_px": 26,
+          "height_px": 20,
+          "aspect_ratio": 1.3,
+          "ink_px": 39,
+          "ink_density": 0.075,
+          "mean_delta_od": 0.157,
+          "p90_delta_od": 0.2153,
+          "connected_components": 5,
+          "vertical_stroke_peaks": 2,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 10.65,
+          "asc_ratio": 0.2564,
+          "desc_ratio": 0.3077,
+          "ink_rgb_mean": [
+            118.8,
+            92.8,
+            67.8
+          ],
+          "chrom_diff_rb": 51.0
+        }
+      },
+      {
+        "seg_id": "S207_L1_05",
+        "line_idx": 1,
+        "bbox": [
+          862,
+          186,
+          40,
+          24
+        ],
+        "delim_before": "+",
+        "delim_after": "space",
+        "ink_features": {
+          "width_px": 40,
+          "height_px": 24,
+          "aspect_ratio": 1.667,
+          "ink_px": 201,
+          "ink_density": 0.2094,
+          "mean_delta_od": 0.2242,
+          "p90_delta_od": 0.3405,
+          "connected_components": 5,
+          "vertical_stroke_peaks": 3,
+          "loop_count": 2,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": -10.16,
+          "asc_ratio": 0.1791,
+          "desc_ratio": 0.3134,
+          "ink_rgb_mean": [
+            93.7,
+            72.9,
+            57.3
+          ],
+          "chrom_diff_rb": 36.36
+        }
+      },
+      {
+        "seg_id": "S207_L1_06",
+        "line_idx": 1,
+        "bbox": [
+          918,
+          188,
+          60,
+          24
+        ],
+        "delim_before": "space",
+        "delim_after": "+",
+        "ink_features": {
+          "width_px": 60,
+          "height_px": 24,
+          "aspect_ratio": 2.5,
+          "ink_px": 257,
+          "ink_density": 0.1785,
+          "mean_delta_od": 0.1656,
+          "p90_delta_od": 0.2394,
+          "connected_components": 6,
+          "vertical_stroke_peaks": 6,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 0.62,
+          "asc_ratio": 0.2879,
+          "desc_ratio": 0.3152,
+          "ink_rgb_mean": [
+            117.6,
+            92.8,
+            68.4
+          ],
+          "chrom_diff_rb": 49.16
+        }
+      },
+      {
+        "seg_id": "S207_L1_07",
+        "line_idx": 1,
+        "bbox": [
+          1024,
+          176,
+          124,
+          38
+        ],
+        "delim_before": "+",
+        "delim_after": "+",
+        "ink_features": {
+          "width_px": 124,
+          "height_px": 38,
+          "aspect_ratio": 3.263,
+          "ink_px": 339,
+          "ink_density": 0.0719,
+          "mean_delta_od": 0.1655,
+          "p90_delta_od": 0.2417,
+          "connected_components": 17,
+          "vertical_stroke_peaks": 10,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 15.05,
+          "asc_ratio": 0.0354,
+          "desc_ratio": 0.1888,
+          "ink_rgb_mean": [
+            127.5,
+            101.1,
+            74.7
+          ],
+          "chrom_diff_rb": 52.8
+        }
+      },
+      {
+        "seg_id": "S207_L1_08",
+        "line_idx": 1,
+        "bbox": [
+          1214,
+          188,
+          36,
+          24
+        ],
+        "delim_before": "+",
+        "delim_after": "+",
+        "ink_features": {
+          "width_px": 36,
+          "height_px": 24,
+          "aspect_ratio": 1.5,
+          "ink_px": 39,
+          "ink_density": 0.0451,
+          "mean_delta_od": 0.1576,
+          "p90_delta_od": 0.2129,
+          "connected_components": 3,
+          "vertical_stroke_peaks": 1,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 13.84,
+          "asc_ratio": 0.5897,
+          "desc_ratio": 0.1026,
+          "ink_rgb_mean": [
+            130.7,
+            104.7,
+            75.6
+          ],
+          "chrom_diff_rb": 55.13
+        }
+      },
+      {
+        "seg_id": "S207_L2_01",
+        "line_idx": 2,
+        "bbox": [
+          354,
+          232,
+          26,
+          30
+        ],
+        "delim_before": "bol",
+        "delim_after": "+",
+        "ink_features": {
+          "width_px": 26,
+          "height_px": 30,
+          "aspect_ratio": 0.867,
+          "ink_px": 59,
+          "ink_density": 0.0756,
+          "mean_delta_od": 0.1728,
+          "p90_delta_od": 0.2637,
+          "connected_components": 2,
+          "vertical_stroke_peaks": 1,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 24.04,
+          "asc_ratio": 0.339,
+          "desc_ratio": 0.661,
+          "ink_rgb_mean": [
+            111.1,
+            86.6,
+            64.1
+          ],
+          "chrom_diff_rb": 46.98
+        }
+      },
+      {
+        "seg_id": "S207_L2_02",
+        "line_idx": 2,
+        "bbox": [
+          406,
+          234,
+          86,
+          26
+        ],
+        "delim_before": "+",
+        "delim_after": "+",
+        "ink_features": {
+          "width_px": 86,
+          "height_px": 26,
+          "aspect_ratio": 3.308,
+          "ink_px": 131,
+          "ink_density": 0.0586,
+          "mean_delta_od": 0.1694,
+          "p90_delta_od": 0.2449,
+          "connected_components": 6,
+          "vertical_stroke_peaks": 6,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 19.22,
+          "asc_ratio": 0.2977,
+          "desc_ratio": 0.4198,
+          "ink_rgb_mean": [
+            122.5,
+            97.4,
+            73.0
+          ],
+          "chrom_diff_rb": 49.58
+        }
+      },
+      {
+        "seg_id": "S207_L2_03",
+        "line_idx": 2,
+        "bbox": [
+          528,
+          234,
+          70,
+          26
+        ],
+        "delim_before": "+",
+        "delim_after": "+",
+        "ink_features": {
+          "width_px": 70,
+          "height_px": 26,
+          "aspect_ratio": 2.692,
+          "ink_px": 146,
+          "ink_density": 0.0802,
+          "mean_delta_od": 0.1678,
+          "p90_delta_od": 0.2546,
+          "connected_components": 8,
+          "vertical_stroke_peaks": 4,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 8.57,
+          "asc_ratio": 0.3082,
+          "desc_ratio": 0.0685,
+          "ink_rgb_mean": [
+            118.8,
+            93.9,
+            71.6
+          ],
+          "chrom_diff_rb": 47.17
+        }
+      },
+      {
+        "seg_id": "S207_L2_04",
+        "line_idx": 2,
+        "bbox": [
+          638,
+          234,
+          48,
+          26
+        ],
+        "delim_before": "+",
+        "delim_after": "+",
+        "ink_features": {
+          "width_px": 48,
+          "height_px": 26,
+          "aspect_ratio": 1.846,
+          "ink_px": 87,
+          "ink_density": 0.0697,
+          "mean_delta_od": 0.135,
+          "p90_delta_od": 0.1802,
+          "connected_components": 3,
+          "vertical_stroke_peaks": 1,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": -2.39,
+          "asc_ratio": 0.4828,
+          "desc_ratio": 0.1954,
+          "ink_rgb_mean": [
+            123.1,
+            98.0,
+            76.7
+          ],
+          "chrom_diff_rb": 46.4
+        }
+      },
+      {
+        "seg_id": "S207_L2_05",
+        "line_idx": 2,
+        "bbox": [
+          722,
+          228,
+          64,
+          30
+        ],
+        "delim_before": "+",
+        "delim_after": "+",
+        "ink_features": {
+          "width_px": 64,
+          "height_px": 30,
+          "aspect_ratio": 2.133,
+          "ink_px": 87,
+          "ink_density": 0.0453,
+          "mean_delta_od": 0.1238,
+          "p90_delta_od": 0.1789,
+          "connected_components": 7,
+          "vertical_stroke_peaks": 5,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 11.11,
+          "asc_ratio": 0.3908,
+          "desc_ratio": 0.1494,
+          "ink_rgb_mean": [
+            130.5,
+            105.2,
+            81.0
+          ],
+          "chrom_diff_rb": 49.45
+        }
+      },
+      {
+        "seg_id": "S207_L2_06",
+        "line_idx": 2,
+        "bbox": [
+          814,
+          224,
+          74,
+          34
+        ],
+        "delim_before": "+",
+        "delim_after": "+",
+        "ink_features": {
+          "width_px": 74,
+          "height_px": 34,
+          "aspect_ratio": 2.176,
+          "ink_px": 71,
+          "ink_density": 0.0282,
+          "mean_delta_od": 0.125,
+          "p90_delta_od": 0.1743,
+          "connected_components": 6,
+          "vertical_stroke_peaks": 3,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": -9.78,
+          "asc_ratio": 0.5493,
+          "desc_ratio": 0.0282,
+          "ink_rgb_mean": [
+            122.3,
+            99.8,
+            77.0
+          ],
+          "chrom_diff_rb": 45.25
+        }
+      },
+      {
+        "seg_id": "S207_L3_01",
+        "line_idx": 3,
+        "bbox": [
+          350,
+          286,
+          40,
+          28
+        ],
+        "delim_before": "bol",
+        "delim_after": "space",
+        "ink_features": {
+          "width_px": 40,
+          "height_px": 28,
+          "aspect_ratio": 1.429,
+          "ink_px": 83,
+          "ink_density": 0.0741,
+          "mean_delta_od": 0.1981,
+          "p90_delta_od": 0.2743,
+          "connected_components": 5,
+          "vertical_stroke_peaks": 4,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 6.08,
+          "asc_ratio": 0.0241,
+          "desc_ratio": 0.8916,
+          "ink_rgb_mean": [
+            104.1,
+            79.7,
+            59.0
+          ],
+          "chrom_diff_rb": 45.13
+        }
+      },
+      {
+        "seg_id": "S207_L3_02",
+        "line_idx": 3,
+        "bbox": [
+          406,
+          276,
+          62,
+          34
+        ],
+        "delim_before": "space",
+        "delim_after": "space",
+        "ink_features": {
+          "width_px": 62,
+          "height_px": 34,
+          "aspect_ratio": 1.824,
+          "ink_px": 131,
+          "ink_density": 0.0621,
+          "mean_delta_od": 0.1492,
+          "p90_delta_od": 0.2204,
+          "connected_components": 5,
+          "vertical_stroke_peaks": 6,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 21.93,
+          "asc_ratio": 0.0763,
+          "desc_ratio": 0.9237,
+          "ink_rgb_mean": [
+            129.2,
+            102.5,
+            79.2
+          ],
+          "chrom_diff_rb": 49.92
+        }
+      },
+      {
+        "seg_id": "S207_L3_03",
+        "line_idx": 3,
+        "bbox": [
+          484,
+          274,
+          152,
+          42
+        ],
+        "delim_before": "space",
+        "delim_after": "o",
+        "ink_features": {
+          "width_px": 152,
+          "height_px": 42,
+          "aspect_ratio": 3.619,
+          "ink_px": 630,
+          "ink_density": 0.0987,
+          "mean_delta_od": 0.1955,
+          "p90_delta_od": 0.294,
+          "connected_components": 22,
+          "vertical_stroke_peaks": 17,
+          "loop_count": 1,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 7.93,
+          "asc_ratio": 0.1111,
+          "desc_ratio": 0.427,
+          "ink_rgb_mean": [
+            113.7,
+            89.9,
+            67.5
+          ],
+          "chrom_diff_rb": 46.19
+        }
+      },
+      {
+        "seg_id": "S207_L3_04",
+        "line_idx": 3,
+        "bbox": [
+          696,
+          286,
+          44,
+          24
+        ],
+        "delim_before": "o",
+        "delim_after": "space",
+        "ink_features": {
+          "width_px": 44,
+          "height_px": 24,
+          "aspect_ratio": 1.833,
+          "ink_px": 65,
+          "ink_density": 0.0616,
+          "mean_delta_od": 0.1366,
+          "p90_delta_od": 0.1746,
+          "connected_components": 8,
+          "vertical_stroke_peaks": 4,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": -6.67,
+          "asc_ratio": 0.2615,
+          "desc_ratio": 0.1231,
+          "ink_rgb_mean": [
+            124.3,
+            101.0,
+            76.6
+          ],
+          "chrom_diff_rb": 47.72
+        }
+      },
+      {
+        "seg_id": "S207_L3_05",
+        "line_idx": 3,
+        "bbox": [
+          752,
+          278,
+          50,
+          32
+        ],
+        "delim_before": "space",
+        "delim_after": "space",
+        "ink_features": {
+          "width_px": 50,
+          "height_px": 32,
+          "aspect_ratio": 1.562,
+          "ink_px": 186,
+          "ink_density": 0.1163,
+          "mean_delta_od": 0.1712,
+          "p90_delta_od": 0.2412,
+          "connected_components": 7,
+          "vertical_stroke_peaks": 5,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 12.89,
+          "asc_ratio": 0.1613,
+          "desc_ratio": 0.086,
+          "ink_rgb_mean": [
+            112.0,
+            88.4,
+            68.6
+          ],
+          "chrom_diff_rb": 43.4
+        }
+      },
+      {
+        "seg_id": "S207_L3_06",
+        "line_idx": 3,
+        "bbox": [
+          812,
+          272,
+          48,
+          36
+        ],
+        "delim_before": "space",
+        "delim_after": "o",
+        "ink_features": {
+          "width_px": 48,
+          "height_px": 36,
+          "aspect_ratio": 1.333,
+          "ink_px": 162,
+          "ink_density": 0.0938,
+          "mean_delta_od": 0.1747,
+          "p90_delta_od": 0.2504,
+          "connected_components": 8,
+          "vertical_stroke_peaks": 5,
+          "loop_count": 0,
+          "stroke_width_est": 2.0,
+          "mean_slant_deg": 13.57,
+          "asc_ratio": 0.1296,
+          "desc_ratio": 0.0617,
+          "ink_rgb_mean": [
+            113.6,
+            92.3,
+            70.3
+          ],
+          "chrom_diff_rb": 43.35
+        }
+      }
+    ],
+    "physical_ink_comparison": {
+      "mean_delta_od": {
+        "wheel_secondary_mean": 0.1915,
+        "same_scan_primary_mean": 0.1282,
+        "s207_hybrid_mean": 0.1733,
+        "sec_vs_pri_ratio": 1.494,
+        "sec_vs_pri_mannwhitney_p": 0.002167039693882358,
+        "sec_vs_pri_bh_q": 0.004669429308473249
+      },
+      "p90_delta_od": {
+        "wheel_secondary_mean": 0.2657,
+        "same_scan_primary_mean": 0.1697,
+        "s207_hybrid_mean": 0.2548,
+        "sec_vs_pri_ratio": 1.565,
+        "sec_vs_pri_mannwhitney_p": 0.002801657585083949,
+        "sec_vs_pri_bh_q": 0.004669429308473249
+      },
+      "stroke_width_est": {
+        "wheel_secondary_mean": 2.0,
+        "same_scan_primary_mean": 1.6,
+        "s207_hybrid_mean": 2.0,
+        "sec_vs_pri_ratio": 1.25,
+        "sec_vs_pri_mannwhitney_p": 0.36853633578785394,
+        "sec_vs_pri_bh_q": 0.4606704197348174
+      },
+      "ink_density": {
+        "wheel_secondary_mean": 0.1396,
+        "same_scan_primary_mean": 0.0338,
+        "s207_hybrid_mean": 0.088,
+        "sec_vs_pri_ratio": 4.132,
+        "sec_vs_pri_mannwhitney_p": 0.002167039693882358,
+        "sec_vs_pri_bh_q": 0.004669429308473249
+      },
+      "height_px": {
+        "wheel_secondary_mean": 32.25,
+        "same_scan_primary_mean": 39.2,
+        "s207_hybrid_mean": 31.4348,
+        "sec_vs_pri_ratio": 0.823,
+        "sec_vs_pri_mannwhitney_p": 0.8160471771333021,
+        "sec_vs_pri_bh_q": 0.8160471771333021
+      }
+    },
+    "exact_24perm_crib_tests": {
+      "nearest_primary_label": {
+        "primary_texts": [
+          "r ai",
+          "iua",
+          "ta",
+          "baicc"
+        ],
+        "secondary_stroke_peaks_alg": [
+          8,
+          9,
+          5,
+          8
+        ],
+        "secondary_initial_groups": [
+          "arch_multi",
+          "loop_oval",
+          "loop_oval",
+          "loop_oval"
+        ],
+        "true_pairing_alg": {
+          "combined_score": 0.6543,
+          "length_regularity": 0.8086,
+          "length_ratio_cv": 0.2367,
+          "slot_consistency": 0.5,
+          "stroke_len_corr": 0.5963
+        },
+        "exact_24perm_p_alg": 0.25,
+        "exact_24perm_rank_alg": 6,
+        "perm_score_min_max_alg": [
+          0.5708,
+          0.6809
+        ],
+        "true_pairing_vis": {
+          "combined_score": 0.6289,
+          "length_regularity": 0.7579,
+          "length_ratio_cv": 0.3194,
+          "slot_consistency": 0.5,
+          "stroke_len_corr": 0.0
+        },
+        "exact_24perm_p_vis": 1.0,
+        "exact_24perm_rank_vis": 24,
+        "bootstrap_10k_p_alg": 0.225177,
+        "bootstrap_null_mean": 0.5994,
+        "bootstrap_null_p95": 0.7213,
+        "exact_24perm_bh_q": 0.333333
+      },
+      "inner_ring_nearest_word": {
+        "primary_texts": [
+          "inbgc",
+          "kk",
+          "a",
+          "bbe"
+        ],
+        "secondary_stroke_peaks_alg": [
+          8,
+          9,
+          5,
+          8
+        ],
+        "secondary_initial_groups": [
+          "arch_multi",
+          "loop_oval",
+          "loop_oval",
+          "loop_oval"
+        ],
+        "true_pairing_alg": {
+          "combined_score": 0.5886,
+          "length_regularity": 0.6771,
+          "length_ratio_cv": 0.4768,
+          "slot_consistency": 0.5,
+          "stroke_len_corr": 0.5071
+        },
+        "exact_24perm_p_alg": 0.333333,
+        "exact_24perm_rank_alg": 8,
+        "perm_score_min_max_alg": [
+          0.5288,
+          0.6078
+        ],
+        "true_pairing_vis": {
+          "combined_score": 0.5751,
+          "length_regularity": 0.6503,
+          "length_ratio_cv": 0.5378,
+          "slot_consistency": 0.5,
+          "stroke_len_corr": 0.0
+        },
+        "exact_24perm_p_vis": 1.0,
+        "exact_24perm_rank_vis": 24,
+        "bootstrap_10k_p_alg": 0.545745,
+        "bootstrap_null_mean": 0.5999,
+        "bootstrap_null_p95": 0.7249,
+        "exact_24perm_bh_q": 0.333333
+      },
+      "inner_ring_modal_word": {
+        "primary_texts": [
+          "inbgc",
+          "kk",
+          "a",
+          "bbe"
+        ],
+        "secondary_stroke_peaks_alg": [
+          8,
+          9,
+          5,
+          8
+        ],
+        "secondary_initial_groups": [
+          "arch_multi",
+          "loop_oval",
+          "loop_oval",
+          "loop_oval"
+        ],
+        "true_pairing_alg": {
+          "combined_score": 0.5886,
+          "length_regularity": 0.6771,
+          "length_ratio_cv": 0.4768,
+          "slot_consistency": 0.5,
+          "stroke_len_corr": 0.5071
+        },
+        "exact_24perm_p_alg": 0.333333,
+        "exact_24perm_rank_alg": 8,
+        "perm_score_min_max_alg": [
+          0.5288,
+          0.6078
+        ],
+        "true_pairing_vis": {
+          "combined_score": 0.5751,
+          "length_regularity": 0.6503,
+          "length_ratio_cv": 0.5378,
+          "slot_consistency": 0.5,
+          "stroke_len_corr": 0.0
+        },
+        "exact_24perm_p_vis": 1.0,
+        "exact_24perm_rank_vis": 24,
+        "bootstrap_10k_p_alg": 0.543346,
+        "bootstrap_null_mean": 0.5998,
+        "bootstrap_null_p95": 0.7247,
+        "exact_24perm_bh_q": 0.333333
+      }
+    },
+    "best_reference": "nearest_primary_label",
+    "best_exact_24perm_p": 0.25,
+    "any_significant_crib_mapping": false,
+    "secondary_script_physically_distinct": true,
+    "same_scan_primary_label_sample_n": 24,
+    "crib_verdict": "NULL: no consistent 4-wheel secondary-to-primary crib mapping (best exact 24-perm p = 0.2500, BH q = 0.3333, bootstrap p = 0.2252); secondary wheel marks show ink DeltaOD ratio 1.49x and stroke-width ratio 1.25x vs same-scan primary labels \u2014 consistent with a separate secondary annotation pass, NOT an aligned bi-script Rosetta crib."
+  },
+  "synthetic_positive_controls": {
+    "CV_SYLLABIC": {
+      "true_archetype_wins_heldout": true,
+      "predicted_best_archetype": "CV_SYLLABIC",
+      "heldout_ce_by_archetype": {
+        "CV_SYLLABIC": 3.93338,
+        "CVC_SONORITY": 4.19793,
+        "AGGLUTINATIVE_HARMONY": 4.08815,
+        "TRICONSONANTAL_ROOT_TEMPLATE": 4.099,
+        "STATEFUL_SLOT_GRID": 5.25962
+      },
+      "latent_purity": 0.9428,
+      "tier_recovery_accuracy": 1.0
+    },
+    "CVC_SONORITY": {
+      "true_archetype_wins_heldout": true,
+      "predicted_best_archetype": "CVC_SONORITY",
+      "heldout_ce_by_archetype": {
+        "CV_SYLLABIC": 4.90756,
+        "CVC_SONORITY": 4.45757,
+        "AGGLUTINATIVE_HARMONY": 4.85223,
+        "TRICONSONANTAL_ROOT_TEMPLATE": 4.78665,
+        "STATEFUL_SLOT_GRID": 5.45343
+      },
+      "latent_purity": 0.8273,
+      "tier_recovery_accuracy": 1.0
+    },
+    "AGGLUTINATIVE_HARMONY": {
+      "true_archetype_wins_heldout": true,
+      "predicted_best_archetype": "AGGLUTINATIVE_HARMONY",
+      "heldout_ce_by_archetype": {
+        "CV_SYLLABIC": 4.20757,
+        "CVC_SONORITY": 4.42985,
+        "AGGLUTINATIVE_HARMONY": 4.17761,
+        "TRICONSONANTAL_ROOT_TEMPLATE": 4.24643,
+        "STATEFUL_SLOT_GRID": 5.50655
+      },
+      "latent_purity": 0.8914,
+      "tier_recovery_accuracy": 0.6496
+    },
+    "TRICONSONANTAL_ROOT_TEMPLATE": {
+      "true_archetype_wins_heldout": true,
+      "predicted_best_archetype": "TRICONSONANTAL_ROOT_TEMPLATE",
+      "heldout_ce_by_archetype": {
+        "CV_SYLLABIC": 4.36825,
+        "CVC_SONORITY": 4.45388,
+        "AGGLUTINATIVE_HARMONY": 4.32852,
+        "TRICONSONANTAL_ROOT_TEMPLATE": 4.26136,
+        "STATEFUL_SLOT_GRID": 5.64674
+      },
+      "latent_purity": 0.7073,
+      "tier_recovery_accuracy": 1.0
+    },
+    "STATEFUL_SLOT_GRID": {
+      "true_archetype_wins_heldout": true,
+      "predicted_best_archetype": "STATEFUL_SLOT_GRID",
+      "heldout_ce_by_archetype": {
+        "CV_SYLLABIC": 4.95876,
+        "CVC_SONORITY": 4.88,
+        "AGGLUTINATIVE_HARMONY": 4.93812,
+        "TRICONSONANTAL_ROOT_TEMPLATE": 5.1435,
+        "STATEFUL_SLOT_GRID": 3.89322
+      },
+      "latent_purity": 0.9299,
+      "tier_recovery_accuracy": 1.0
+    }
+  },
+  "streams": {
+    "raw_corpus": {
+      "stream_label": "raw_corpus",
+      "alphabet_size": 21,
+      "alphabet": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w"
+      ],
+      "n_train_words": 29813,
+      "n_test_words": 6189,
+      "n_train_syms": 117723,
+      "n_test_syms": 23121,
+      "real_restarts": 20,
+      "real_steps": 600,
+      "surrogate_budget": {
+        "n_surrogates": 1000,
+        "restarts": 6,
+        "steps": 260
+      },
+      "archetypes": {
+        "CV_SYLLABIC": {
+          "M": 10,
+          "family": "natural_phonotactic",
+          "description": "Strict alternating open-syllable CV grammar (6 C, 4 V, #->C, C->V, V->C/#).",
+          "heldout_20r": {
+            "ce_bits_per_sym": 5.45858,
+            "ce_trans_bits": 4.67648,
+            "ce_emit_bits": 0.7821,
+            "unigram_ce_bits": 5.00891,
+            "emp_bigram_ce_bits": 3.96522,
+            "gain_over_unigram_bits": -0.44967,
+            "gap_to_emp_bigram_bits": 1.49336,
+            "bic_gain_vs_unigram": -14402.78037,
+            "n_test_syms": 23121,
+            "n_test_words": 6189
+          },
+          "heldout_matched_budget": {
+            "ce_bits_per_sym": 5.48649,
+            "ce_trans_bits": 4.70483,
+            "ce_emit_bits": 0.78166,
+            "unigram_ce_bits": 5.00891,
+            "emp_bigram_ce_bits": 3.96522,
+            "gain_over_unigram_bits": -0.47758,
+            "gap_to_emp_bigram_bits": 1.52127,
+            "bic_gain_vs_unigram": -15297.29818,
+            "n_test_syms": 23121,
+            "n_test_words": 6189
+          },
+          "phi_20r": [
+            0,
+            7,
+            5,
+            6,
+            1,
+            7,
+            6,
+            6,
+            8,
+            3,
+            6,
+            7,
+            7,
+            9,
+            4,
+            2,
+            9,
+            4,
+            3,
+            2,
+            4
+          ],
+          "latent_to_ciphertext": {
+            "C0": [
+              "a"
+            ],
+            "C1": [
+              "e"
+            ],
+            "C2": [
+              "q",
+              "u"
+            ],
+            "C3": [
+              "k",
+              "t"
+            ],
+            "C4": [
+              "p",
+              "s",
+              "w"
+            ],
+            "C5": [
+              "c"
+            ],
+            "V0": [
+              "d",
+              "g",
+              "h",
+              "l"
+            ],
+            "V1": [
+              "b",
+              "f",
+              "m",
+              "n"
+            ],
+            "V2": [
+              "i"
+            ],
+            "V3": [
+              "o",
+              "r"
+            ]
+          },
+          "extra_diagnostics": {},
+          "null_shuffled": {
+            "n": 1000,
+            "ce_mean": 5.87279,
+            "ce_std": 0.01391,
+            "ce_p05": 5.8484,
+            "bic_mean": -28839.2,
+            "p_ce": 0.000999,
+            "p_bic": 0.000999,
+            "z_ce_improvement": 27.778,
+            "bh_q_ce": 0.000999,
+            "bh_q_bic": 0.000999
+          },
+          "null_markov1": {
+            "n": 1000,
+            "ce_mean": 5.37691,
+            "ce_std": 0.03606,
+            "ce_p05": 5.32758,
+            "gap_to_bg_mean": 1.52769,
+            "gap_to_bg_std": 0.03574,
+            "p_ce": 0.995005,
+            "p_bic": 0.721279,
+            "p_gap_to_bg": 0.473526,
+            "z_gap_improvement": 0.18,
+            "bh_q_gap_to_bg": 0.473526,
+            "bh_q_bic": 0.721279
+          }
+        },
+        "CVC_SONORITY": {
+          "M": 12,
+          "family": "natural_phonotactic",
+          "description": "Closed-syllable CVC sonority-sequencing grammar (4 O, 4 S, 4 V; inflectional sonorant codas).",
+          "heldout_20r": {
+            "ce_bits_per_sym": 5.12234,
+            "ce_trans_bits": 4.58897,
+            "ce_emit_bits": 0.53337,
+            "unigram_ce_bits": 5.00891,
+            "emp_bigram_ce_bits": 3.96522,
+            "gain_over_unigram_bits": -0.11343,
+            "gap_to_emp_bigram_bits": 1.15712,
+            "bic_gain_vs_unigram": -3625.45294,
+            "n_test_syms": 23121,
+            "n_test_words": 6189
+          },
+          "heldout_matched_budget": {
+            "ce_bits_per_sym": 5.15135,
+            "ce_trans_bits": 4.61207,
+            "ce_emit_bits": 0.53928,
+            "unigram_ce_bits": 5.00891,
+            "emp_bigram_ce_bits": 3.96522,
+            "gain_over_unigram_bits": -0.14244,
+            "gap_to_emp_bigram_bits": 1.18614,
+            "bic_gain_vs_unigram": -4555.40285,
+            "n_test_syms": 23121,
+            "n_test_words": 6189
+          },
+          "phi_20r": [
+            4,
+            3,
+            11,
+            5,
+            0,
+            8,
+            5,
+            8,
+            9,
+            2,
+            10,
+            6,
+            6,
+            7,
+            6,
+            10,
+            5,
+            8,
+            1,
+            1,
+            2
+          ],
+          "latent_to_ciphertext": {
+            "O0": [
+              "e"
+            ],
+            "O1": [
+              "t",
+              "u"
+            ],
+            "O2": [
+              "k",
+              "w"
+            ],
+            "O3": [
+              "b"
+            ],
+            "S0": [
+              "a"
+            ],
+            "S1": [
+              "d",
+              "g",
+              "r"
+            ],
+            "S2": [
+              "m",
+              "n",
+              "p"
+            ],
+            "S3": [
+              "o"
+            ],
+            "V0": [
+              "f",
+              "h",
+              "s"
+            ],
+            "V1": [
+              "i"
+            ],
+            "V2": [
+              "l",
+              "q"
+            ],
+            "V3": [
+              "c"
+            ]
+          },
+          "extra_diagnostics": {},
+          "null_shuffled": {
+            "n": 1000,
+            "ce_mean": 5.46318,
+            "ce_std": 0.01396,
+            "ce_p05": 5.44067,
+            "bic_mean": -15710.09,
+            "p_ce": 0.000999,
+            "p_bic": 0.000999,
+            "z_ce_improvement": 22.345,
+            "bh_q_ce": 0.000999,
+            "bh_q_bic": 0.000999
+          },
+          "null_markov1": {
+            "n": 1000,
+            "ce_mean": 5.10093,
+            "ce_std": 0.04637,
+            "ce_p05": 5.02677,
+            "gap_to_bg_mean": 1.25171,
+            "gap_to_bg_std": 0.04724,
+            "p_ce": 0.858142,
+            "p_bic": 0.295704,
+            "p_gap_to_bg": 0.077922,
+            "z_gap_improvement": 1.388,
+            "bh_q_gap_to_bg": 0.12987,
+            "bh_q_bic": 0.49284
+          }
+        },
+        "AGGLUTINATIVE_HARMONY": {
+          "M": 12,
+          "family": "natural_phonotactic",
+          "description": "Agglutinative vowel-harmony grammar (6 C, 3 front Vf, 3 back Vb) with exact lag-2 harmony bonus.",
+          "heldout_20r": {
+            "ce_bits_per_sym": 5.27139,
+            "ce_trans_bits": 4.7378,
+            "ce_emit_bits": 0.53358,
+            "unigram_ce_bits": 5.00891,
+            "emp_bigram_ce_bits": 3.96522,
+            "gain_over_unigram_bits": -0.26248,
+            "gap_to_emp_bigram_bits": 1.30617,
+            "bic_gain_vs_unigram": -8402.75529,
+            "n_test_syms": 23121,
+            "n_test_words": 6189
+          },
+          "heldout_matched_budget": {
+            "ce_bits_per_sym": 5.26035,
+            "ce_trans_bits": 4.72762,
+            "ce_emit_bits": 0.53273,
+            "unigram_ce_bits": 5.00891,
+            "emp_bigram_ce_bits": 3.96522,
+            "gain_over_unigram_bits": -0.25144,
+            "gap_to_emp_bigram_bits": 1.29513,
+            "bic_gain_vs_unigram": -8048.9312,
+            "n_test_syms": 23121,
+            "n_test_words": 6189
+          },
+          "phi_20r": [
+            3,
+            8,
+            7,
+            5,
+            0,
+            11,
+            6,
+            6,
+            9,
+            1,
+            11,
+            7,
+            5,
+            4,
+            1,
+            10,
+            5,
+            0,
+            2,
+            2,
+            8
+          ],
+          "latent_to_ciphertext": {
+            "C0": [
+              "e",
+              "s"
+            ],
+            "C1": [
+              "k",
+              "p"
+            ],
+            "C2": [
+              "t",
+              "u"
+            ],
+            "C3": [
+              "a"
+            ],
+            "C4": [
+              "o"
+            ],
+            "C5": [
+              "d",
+              "n",
+              "r"
+            ],
+            "Vf0": [
+              "g",
+              "h"
+            ],
+            "Vf1": [
+              "c",
+              "m"
+            ],
+            "Vf2": [
+              "b",
+              "w"
+            ],
+            "Vb0": [
+              "i"
+            ],
+            "Vb1": [
+              "q"
+            ],
+            "Vb2": [
+              "f",
+              "l"
+            ]
+          },
+          "extra_diagnostics": {
+            "lag2_vowel_harmony_rate": 0.5928
+          },
+          "null_shuffled": {
+            "n": 1000,
+            "ce_mean": 5.59638,
+            "ce_std": 0.01382,
+            "ce_p05": 5.5746,
+            "bic_mean": -19979.48,
+            "p_ce": 0.000999,
+            "p_bic": 0.000999,
+            "z_ce_improvement": 24.323,
+            "bh_q_ce": 0.000999,
+            "bh_q_bic": 0.000999
+          },
+          "null_markov1": {
+            "n": 1000,
+            "ce_mean": 5.21261,
+            "ce_std": 0.04272,
+            "ce_p05": 5.15423,
+            "gap_to_bg_mean": 1.36339,
+            "gap_to_bg_std": 0.04252,
+            "p_ce": 0.864136,
+            "p_bic": 0.201798,
+            "p_gap_to_bg": 0.01998,
+            "z_gap_improvement": 1.605,
+            "bh_q_gap_to_bg": 0.04995,
+            "bh_q_bic": 0.49284
+          }
+        },
+        "TRICONSONANTAL_ROOT_TEMPLATE": {
+          "M": 11,
+          "family": "natural_phonotactic",
+          "description": "Root-and-template grammar (7 root R, 4 template T) with 3-consonant template skeleton scoring.",
+          "heldout_20r": {
+            "ce_bits_per_sym": 5.40884,
+            "ce_trans_bits": 4.71508,
+            "ce_emit_bits": 0.69377,
+            "unigram_ce_bits": 5.00891,
+            "emp_bigram_ce_bits": 3.96522,
+            "gain_over_unigram_bits": -0.39993,
+            "gap_to_emp_bigram_bits": 1.44363,
+            "bic_gain_vs_unigram": -12808.61292,
+            "n_test_syms": 23121,
+            "n_test_words": 6189
+          },
+          "heldout_matched_budget": {
+            "ce_bits_per_sym": 5.38451,
+            "ce_trans_bits": 4.69886,
+            "ce_emit_bits": 0.68565,
+            "unigram_ce_bits": 5.00891,
+            "emp_bigram_ce_bits": 3.96522,
+            "gain_over_unigram_bits": -0.37559,
+            "gap_to_emp_bigram_bits": 1.41929,
+            "bic_gain_vs_unigram": -12028.46196,
+            "n_test_syms": 23121,
+            "n_test_words": 6189
+          },
+          "phi_20r": [
+            0,
+            8,
+            9,
+            6,
+            3,
+            7,
+            1,
+            10,
+            4,
+            7,
+            7,
+            7,
+            6,
+            2,
+            9,
+            8,
+            7,
+            6,
+            5,
+            1,
+            6
+          ],
+          "latent_to_ciphertext": {
+            "R0": [
+              "a"
+            ],
+            "R1": [
+              "g",
+              "u"
+            ],
+            "R2": [
+              "o"
+            ],
+            "R3": [
+              "e"
+            ],
+            "R4": [
+              "i"
+            ],
+            "R5": [
+              "t"
+            ],
+            "R6": [
+              "d",
+              "n",
+              "s",
+              "w"
+            ],
+            "T0": [
+              "f",
+              "k",
+              "l",
+              "m",
+              "r"
+            ],
+            "T1": [
+              "b",
+              "q"
+            ],
+            "T2": [
+              "c",
+              "p"
+            ],
+            "T3": [
+              "h"
+            ]
+          },
+          "extra_diagnostics": {
+            "tri_consonant_rate": 0.2214,
+            "skeleton_type_token_ratio": 0.1502
+          },
+          "null_shuffled": {
+            "n": 1000,
+            "ce_mean": 5.75133,
+            "ce_std": 0.01386,
+            "ce_p05": 5.72977,
+            "bic_mean": -24945.95,
+            "p_ce": 0.000999,
+            "p_bic": 0.000999,
+            "z_ce_improvement": 26.468,
+            "bh_q_ce": 0.000999,
+            "bh_q_bic": 0.000999
+          },
+          "null_markov1": {
+            "n": 1000,
+            "ce_mean": 5.34938,
+            "ce_std": 0.04918,
+            "ce_p05": 5.28493,
+            "gap_to_bg_mean": 1.50016,
+            "gap_to_bg_std": 0.04858,
+            "p_ce": 0.799201,
+            "p_bic": 0.107892,
+            "p_gap_to_bg": 0.008991,
+            "z_gap_improvement": 1.665,
+            "bh_q_gap_to_bg": 0.044955,
+            "bh_q_bic": 0.49284
+          }
+        },
+        "STATEFUL_SLOT_GRID": {
+          "M": 12,
+          "family": "formal_slot_grid",
+          "description": "Formal acyclic 4-tier coordinate slot lattice (T0->T1->T2->T3-># with rare self-loops).",
+          "heldout_20r": {
+            "ce_bits_per_sym": 5.1701,
+            "ce_trans_bits": 4.60917,
+            "ce_emit_bits": 0.56093,
+            "unigram_ce_bits": 5.00891,
+            "emp_bigram_ce_bits": 3.96522,
+            "gain_over_unigram_bits": -0.16119,
+            "gap_to_emp_bigram_bits": 1.20488,
+            "bic_gain_vs_unigram": -5156.30838,
+            "n_test_syms": 23121,
+            "n_test_words": 6189
+          },
+          "heldout_matched_budget": {
+            "ce_bits_per_sym": 5.1581,
+            "ce_trans_bits": 4.58652,
+            "ce_emit_bits": 0.57159,
+            "unigram_ce_bits": 5.00891,
+            "emp_bigram_ce_bits": 3.96522,
+            "gain_over_unigram_bits": -0.14919,
+            "gap_to_emp_bigram_bits": 1.19289,
+            "bic_gain_vs_unigram": -4771.6971,
+            "n_test_syms": 23121,
+            "n_test_words": 6189
+          },
+          "phi_20r": [
+            6,
+            3,
+            11,
+            9,
+            0,
+            3,
+            9,
+            5,
+            7,
+            4,
+            4,
+            9,
+            9,
+            10,
+            1,
+            8,
+            9,
+            4,
+            2,
+            6,
+            10
+          ],
+          "latent_to_ciphertext": {
+            "T0_0": [
+              "e"
+            ],
+            "T0_1": [
+              "p"
+            ],
+            "T0_2": [
+              "t"
+            ],
+            "T1_0": [
+              "b",
+              "f"
+            ],
+            "T1_1": [
+              "k",
+              "l",
+              "s"
+            ],
+            "T1_2": [
+              "h"
+            ],
+            "T2_0": [
+              "a",
+              "u"
+            ],
+            "T2_1": [
+              "i"
+            ],
+            "T2_2": [
+              "q"
+            ],
+            "T3_0": [
+              "d",
+              "g",
+              "m",
+              "n",
+              "r"
+            ],
+            "T3_1": [
+              "o",
+              "w"
+            ],
+            "T3_2": [
+              "c"
+            ]
+          },
+          "extra_diagnostics": {},
+          "null_shuffled": {
+            "n": 1000,
+            "ce_mean": 5.95322,
+            "ce_std": 0.01797,
+            "ce_p05": 5.92571,
+            "bic_mean": -31417.3,
+            "p_ce": 0.000999,
+            "p_bic": 0.000999,
+            "z_ce_improvement": 44.248,
+            "bh_q_ce": 0.000999,
+            "bh_q_bic": 0.000999
+          },
+          "null_markov1": {
+            "n": 1000,
+            "ce_mean": 5.05463,
+            "ce_std": 0.05814,
+            "ce_p05": 4.97172,
+            "gap_to_bg_mean": 1.20541,
+            "gap_to_bg_std": 0.05739,
+            "p_ce": 0.956044,
+            "p_bic": 0.682318,
+            "p_gap_to_bg": 0.438561,
+            "z_gap_improvement": 0.218,
+            "bh_q_gap_to_bg": 0.473526,
+            "bh_q_bic": 0.721279
+          }
+        }
+      },
+      "masked_topology_heldout": {
+        "CV_SYLLABIC": {
+          "ce_bits_per_sym": 4.30959,
+          "gain_over_unigram_bits": 0.69932,
+          "gap_to_emp_bigram_bits": 0.34437,
+          "mask_density": 0.5667,
+          "allowed_edge_mass_train": 0.6867,
+          "allowed_edge_mass_test": 0.6945,
+          "edge_enrichment_ratio": 1.2255
+        },
+        "CVC_SONORITY": {
+          "ce_bits_per_sym": 4.26959,
+          "gain_over_unigram_bits": 0.73932,
+          "gap_to_emp_bigram_bits": 0.30437,
+          "mask_density": 0.7143,
+          "allowed_edge_mass_train": 0.7446,
+          "allowed_edge_mass_test": 0.7459,
+          "edge_enrichment_ratio": 1.0443
+        },
+        "AGGLUTINATIVE_HARMONY": {
+          "ce_bits_per_sym": 4.22719,
+          "gain_over_unigram_bits": 0.78172,
+          "gap_to_emp_bigram_bits": 0.26197,
+          "mask_density": 0.8929,
+          "allowed_edge_mass_train": 0.9159,
+          "allowed_edge_mass_test": 0.919,
+          "edge_enrichment_ratio": 1.0292
+        },
+        "TRICONSONANTAL_ROOT_TEMPLATE": {
+          "ce_bits_per_sym": 4.33368,
+          "gain_over_unigram_bits": 0.67523,
+          "gap_to_emp_bigram_bits": 0.36846,
+          "mask_density": 0.5455,
+          "allowed_edge_mass_train": 0.699,
+          "allowed_edge_mass_test": 0.6971,
+          "edge_enrichment_ratio": 1.2781
+        },
+        "STATEFUL_SLOT_GRID": {
+          "ce_bits_per_sym": 4.15946,
+          "gain_over_unigram_bits": 0.84945,
+          "gap_to_emp_bigram_bits": 0.19425,
+          "mask_density": 0.6786,
+          "allowed_edge_mass_train": 0.7947,
+          "allowed_edge_mass_test": 0.7983,
+          "edge_enrichment_ratio": 1.1765
+        }
+      },
+      "masked_topology_winner": "STATEFUL_SLOT_GRID",
+      "masked_topology_winner_ce_bits": 4.15946,
+      "verbose_digram": {
+        "h_even_to_odd_bits": 3.1324,
+        "h_odd_to_even_bits": 3.075,
+        "parity_asymmetry_bits": 0.0574,
+        "digram_even_ce_bits": 3.5151,
+        "digram_odd_ce_bits": 3.4854,
+        "digram_phase_gap_bits": -0.0296,
+        "unigram_no_bound_ce_bits": 4.0657
+      },
+      "winner_archetype": "CVC_SONORITY",
+      "winner_ce_bits": 5.12234,
+      "best_natural_archetype": "CVC_SONORITY",
+      "best_natural_ce_bits": 5.12234,
+      "slot_grid_beats_all_natural": false,
+      "slot_grid_margin_over_best_natural_bits": -0.04776
+    },
+    "dedrifted_stream": {
+      "stream_label": "dedrifted_stream",
+      "alphabet_size": 21,
+      "alphabet": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w"
+      ],
+      "n_train_words": 29813,
+      "n_test_words": 6189,
+      "n_train_syms": 104286,
+      "n_test_syms": 20783,
+      "real_restarts": 20,
+      "real_steps": 600,
+      "surrogate_budget": {
+        "n_surrogates": 1000,
+        "restarts": 6,
+        "steps": 260
+      },
+      "archetypes": {
+        "CV_SYLLABIC": {
+          "M": 10,
+          "family": "natural_phonotactic",
+          "description": "Strict alternating open-syllable CV grammar (6 C, 4 V, #->C, C->V, V->C/#).",
+          "heldout_20r": {
+            "ce_bits_per_sym": 5.59987,
+            "ce_trans_bits": 4.83135,
+            "ce_emit_bits": 0.76852,
+            "unigram_ce_bits": 5.07865,
+            "emp_bigram_ce_bits": 4.06535,
+            "gain_over_unigram_bits": -0.52122,
+            "gap_to_emp_bigram_bits": 1.53452,
+            "bic_gain_vs_unigram": -15006.91744,
+            "n_test_syms": 20783,
+            "n_test_words": 6189
+          },
+          "heldout_matched_budget": {
+            "ce_bits_per_sym": 5.628,
+            "ce_trans_bits": 4.81077,
+            "ce_emit_bits": 0.81723,
+            "unigram_ce_bits": 5.07865,
+            "emp_bigram_ce_bits": 4.06535,
+            "gain_over_unigram_bits": -0.54935,
+            "gap_to_emp_bigram_bits": 1.56265,
+            "bic_gain_vs_unigram": -15817.32863,
+            "n_test_syms": 20783,
+            "n_test_words": 6189
+          },
+          "phi_20r": [
+            6,
+            2,
+            5,
+            7,
+            8,
+            3,
+            2,
+            0,
+            9,
+            3,
+            4,
+            0,
+            6,
+            7,
+            4,
+            1,
+            0,
+            0,
+            1,
+            7,
+            0
+          ],
+          "latent_to_ciphertext": {
+            "C0": [
+              "h",
+              "m",
+              "r",
+              "s",
+              "w"
+            ],
+            "C1": [
+              "q",
+              "t"
+            ],
+            "C2": [
+              "b",
+              "g"
+            ],
+            "C3": [
+              "f",
+              "k"
+            ],
+            "C4": [
+              "l",
+              "p"
+            ],
+            "C5": [
+              "c"
+            ],
+            "V0": [
+              "a",
+              "n"
+            ],
+            "V1": [
+              "d",
+              "o",
+              "u"
+            ],
+            "V2": [
+              "e"
+            ],
+            "V3": [
+              "i"
+            ]
+          },
+          "extra_diagnostics": {},
+          "null_shuffled": {
+            "n": 1000,
+            "ce_mean": 5.95795,
+            "ce_std": 0.01453,
+            "ce_p05": 5.93459,
+            "bic_mean": -26367.01,
+            "p_ce": 0.000999,
+            "p_bic": 0.000999,
+            "z_ce_improvement": 22.705,
+            "bh_q_ce": 0.000999,
+            "bh_q_bic": 0.000999
+          },
+          "null_markov1": {
+            "n": 1000,
+            "ce_mean": 5.52314,
+            "ce_std": 0.03507,
+            "ce_p05": 5.47881,
+            "gap_to_bg_mean": 1.53684,
+            "gap_to_bg_std": 0.03474,
+            "p_ce": 0.997003,
+            "p_bic": 0.76024,
+            "p_gap_to_bg": 0.794206,
+            "z_gap_improvement": -0.743,
+            "bh_q_gap_to_bg": 0.93007,
+            "bh_q_bic": 0.936064
+          }
+        },
+        "CVC_SONORITY": {
+          "M": 12,
+          "family": "natural_phonotactic",
+          "description": "Closed-syllable CVC sonority-sequencing grammar (4 O, 4 S, 4 V; inflectional sonorant codas).",
+          "heldout_20r": {
+            "ce_bits_per_sym": 5.24677,
+            "ce_trans_bits": 4.67943,
+            "ce_emit_bits": 0.56735,
+            "unigram_ce_bits": 5.07865,
+            "emp_bigram_ce_bits": 4.06535,
+            "gain_over_unigram_bits": -0.16812,
+            "gap_to_emp_bigram_bits": 1.18142,
+            "bic_gain_vs_unigram": -4833.64113,
+            "n_test_syms": 20783,
+            "n_test_words": 6189
+          },
+          "heldout_matched_budget": {
+            "ce_bits_per_sym": 5.3164,
+            "ce_trans_bits": 4.77728,
+            "ce_emit_bits": 0.53912,
+            "unigram_ce_bits": 5.07865,
+            "emp_bigram_ce_bits": 4.06535,
+            "gain_over_unigram_bits": -0.23775,
+            "gap_to_emp_bigram_bits": 1.25104,
+            "bic_gain_vs_unigram": -6839.57636,
+            "n_test_syms": 20783,
+            "n_test_words": 6189
+          },
+          "phi_20r": [
+            4,
+            2,
+            9,
+            5,
+            0,
+            10,
+            5,
+            9,
+            8,
+            7,
+            10,
+            10,
+            6,
+            11,
+            1,
+            6,
+            5,
+            11,
+            3,
+            1,
+            2
+          ],
+          "latent_to_ciphertext": {
+            "O0": [
+              "e"
+            ],
+            "O1": [
+              "p",
+              "u"
+            ],
+            "O2": [
+              "b",
+              "w"
+            ],
+            "O3": [
+              "t"
+            ],
+            "S0": [
+              "a"
+            ],
+            "S1": [
+              "d",
+              "g",
+              "r"
+            ],
+            "S2": [
+              "n",
+              "q"
+            ],
+            "S3": [
+              "k"
+            ],
+            "V0": [
+              "i"
+            ],
+            "V1": [
+              "c",
+              "h"
+            ],
+            "V2": [
+              "f",
+              "l",
+              "m"
+            ],
+            "V3": [
+              "o",
+              "s"
+            ]
+          },
+          "extra_diagnostics": {},
+          "null_shuffled": {
+            "n": 1000,
+            "ce_mean": 5.53425,
+            "ce_std": 0.0158,
+            "ce_p05": 5.50957,
+            "bic_mean": -14159.66,
+            "p_ce": 0.000999,
+            "p_bic": 0.000999,
+            "z_ce_improvement": 13.787,
+            "bh_q_ce": 0.000999,
+            "bh_q_bic": 0.000999
+          },
+          "null_markov1": {
+            "n": 1000,
+            "ce_mean": 5.21214,
+            "ce_std": 0.04549,
+            "ce_p05": 5.13866,
+            "gap_to_bg_mean": 1.22584,
+            "gap_to_bg_std": 0.04583,
+            "p_ce": 0.986014,
+            "p_bic": 0.769231,
+            "p_gap_to_bg": 0.723277,
+            "z_gap_improvement": -0.55,
+            "bh_q_gap_to_bg": 0.93007,
+            "bh_q_bic": 0.936064
+          }
+        },
+        "AGGLUTINATIVE_HARMONY": {
+          "M": 12,
+          "family": "natural_phonotactic",
+          "description": "Agglutinative vowel-harmony grammar (6 C, 3 front Vf, 3 back Vb) with exact lag-2 harmony bonus.",
+          "heldout_20r": {
+            "ce_bits_per_sym": 5.35863,
+            "ce_trans_bits": 4.81057,
+            "ce_emit_bits": 0.54806,
+            "unigram_ce_bits": 5.07865,
+            "emp_bigram_ce_bits": 4.06535,
+            "gain_over_unigram_bits": -0.27998,
+            "gap_to_emp_bigram_bits": 1.29327,
+            "bic_gain_vs_unigram": -8056.3332,
+            "n_test_syms": 20783,
+            "n_test_words": 6189
+          },
+          "heldout_matched_budget": {
+            "ce_bits_per_sym": 5.35761,
+            "ce_trans_bits": 4.81467,
+            "ce_emit_bits": 0.54294,
+            "unigram_ce_bits": 5.07865,
+            "emp_bigram_ce_bits": 4.06535,
+            "gain_over_unigram_bits": -0.27896,
+            "gap_to_emp_bigram_bits": 1.29226,
+            "bic_gain_vs_unigram": -8027.03048,
+            "n_test_syms": 20783,
+            "n_test_words": 6189
+          },
+          "phi_20r": [
+            3,
+            10,
+            6,
+            2,
+            1,
+            7,
+            7,
+            9,
+            11,
+            5,
+            10,
+            6,
+            0,
+            8,
+            0,
+            0,
+            4,
+            2,
+            2,
+            4,
+            8
+          ],
+          "latent_to_ciphertext": {
+            "C0": [
+              "n",
+              "p",
+              "q"
+            ],
+            "C1": [
+              "e"
+            ],
+            "C2": [
+              "d",
+              "s",
+              "t"
+            ],
+            "C3": [
+              "a"
+            ],
+            "C4": [
+              "r",
+              "u"
+            ],
+            "C5": [
+              "k"
+            ],
+            "Vf0": [
+              "c",
+              "m"
+            ],
+            "Vf1": [
+              "f",
+              "g"
+            ],
+            "Vf2": [
+              "o",
+              "w"
+            ],
+            "Vb0": [
+              "h"
+            ],
+            "Vb1": [
+              "b",
+              "l"
+            ],
+            "Vb2": [
+              "i"
+            ]
+          },
+          "extra_diagnostics": {
+            "lag2_vowel_harmony_rate": 0.5884
+          },
+          "null_shuffled": {
+            "n": 1000,
+            "ce_mean": 5.66699,
+            "ce_std": 0.01415,
+            "ce_p05": 5.64282,
+            "bic_mean": -17983.92,
+            "p_ce": 0.000999,
+            "p_bic": 0.000999,
+            "z_ce_improvement": 21.87,
+            "bh_q_ce": 0.000999,
+            "bh_q_bic": 0.000999
+          },
+          "null_markov1": {
+            "n": 1000,
+            "ce_mean": 5.31874,
+            "ce_std": 0.04163,
+            "ce_p05": 5.26152,
+            "gap_to_bg_mean": 1.33245,
+            "gap_to_bg_std": 0.04162,
+            "p_ce": 0.827173,
+            "p_bic": 0.203796,
+            "p_gap_to_bg": 0.155844,
+            "z_gap_improvement": 0.966,
+            "bh_q_gap_to_bg": 0.38961,
+            "bh_q_bic": 0.509491
+          }
+        },
+        "TRICONSONANTAL_ROOT_TEMPLATE": {
+          "M": 11,
+          "family": "natural_phonotactic",
+          "description": "Root-and-template grammar (7 root R, 4 template T) with 3-consonant template skeleton scoring.",
+          "heldout_20r": {
+            "ce_bits_per_sym": 5.49507,
+            "ce_trans_bits": 4.82992,
+            "ce_emit_bits": 0.66515,
+            "unigram_ce_bits": 5.07865,
+            "emp_bigram_ce_bits": 4.06535,
+            "gain_over_unigram_bits": -0.41642,
+            "gap_to_emp_bigram_bits": 1.42971,
+            "bic_gain_vs_unigram": -11987.34033,
+            "n_test_syms": 20783,
+            "n_test_words": 6189
+          },
+          "heldout_matched_budget": {
+            "ce_bits_per_sym": 5.46309,
+            "ce_trans_bits": 4.7606,
+            "ce_emit_bits": 0.70249,
+            "unigram_ce_bits": 5.07865,
+            "emp_bigram_ce_bits": 4.06535,
+            "gain_over_unigram_bits": -0.38444,
+            "gap_to_emp_bigram_bits": 1.39774,
+            "bic_gain_vs_unigram": -11066.12017,
+            "n_test_syms": 20783,
+            "n_test_words": 6189
+          },
+          "phi_20r": [
+            0,
+            9,
+            7,
+            3,
+            6,
+            8,
+            2,
+            7,
+            1,
+            10,
+            10,
+            9,
+            4,
+            4,
+            3,
+            8,
+            9,
+            4,
+            5,
+            2,
+            5
+          ],
+          "latent_to_ciphertext": {
+            "R0": [
+              "a"
+            ],
+            "R1": [
+              "i"
+            ],
+            "R2": [
+              "g",
+              "u"
+            ],
+            "R3": [
+              "d",
+              "p"
+            ],
+            "R4": [
+              "n",
+              "o",
+              "s"
+            ],
+            "R5": [
+              "t",
+              "w"
+            ],
+            "R6": [
+              "e"
+            ],
+            "T0": [
+              "c",
+              "h"
+            ],
+            "T1": [
+              "f",
+              "q"
+            ],
+            "T2": [
+              "b",
+              "m",
+              "r"
+            ],
+            "T3": [
+              "k",
+              "l"
+            ]
+          },
+          "extra_diagnostics": {
+            "tri_consonant_rate": 0.1797,
+            "skeleton_type_token_ratio": 0.1421
+          },
+          "null_shuffled": {
+            "n": 1000,
+            "ce_mean": 5.81523,
+            "ce_std": 0.01492,
+            "ce_p05": 5.79111,
+            "bic_mean": -22254.91,
+            "p_ce": 0.000999,
+            "p_bic": 0.000999,
+            "z_ce_improvement": 23.608,
+            "bh_q_ce": 0.000999,
+            "bh_q_bic": 0.000999
+          },
+          "null_markov1": {
+            "n": 1000,
+            "ce_mean": 5.44811,
+            "ce_std": 0.04511,
+            "ce_p05": 5.38411,
+            "gap_to_bg_mean": 1.46182,
+            "gap_to_bg_std": 0.04472,
+            "p_ce": 0.691309,
+            "p_bic": 0.047952,
+            "p_gap_to_bg": 0.046953,
+            "z_gap_improvement": 1.433,
+            "bh_q_gap_to_bg": 0.234765,
+            "bh_q_bic": 0.23976
+          }
+        },
+        "STATEFUL_SLOT_GRID": {
+          "M": 12,
+          "family": "formal_slot_grid",
+          "description": "Formal acyclic 4-tier coordinate slot lattice (T0->T1->T2->T3-># with rare self-loops).",
+          "heldout_20r": {
+            "ce_bits_per_sym": 5.28685,
+            "ce_trans_bits": 4.74055,
+            "ce_emit_bits": 0.5463,
+            "unigram_ce_bits": 5.07865,
+            "emp_bigram_ce_bits": 4.06535,
+            "gain_over_unigram_bits": -0.2082,
+            "gap_to_emp_bigram_bits": 1.2215,
+            "bic_gain_vs_unigram": -5988.30335,
+            "n_test_syms": 20783,
+            "n_test_words": 6189
+          },
+          "heldout_matched_budget": {
+            "ce_bits_per_sym": 5.39681,
+            "ce_trans_bits": 4.84781,
+            "ce_emit_bits": 0.549,
+            "unigram_ce_bits": 5.07865,
+            "emp_bigram_ce_bits": 4.06535,
+            "gain_over_unigram_bits": -0.31816,
+            "gap_to_emp_bigram_bits": 1.33146,
+            "bic_gain_vs_unigram": -9156.50804,
+            "n_test_syms": 20783,
+            "n_test_words": 6189
+          },
+          "phi_20r": [
+            7,
+            3,
+            9,
+            11,
+            0,
+            10,
+            11,
+            5,
+            6,
+            3,
+            4,
+            9,
+            9,
+            10,
+            1,
+            4,
+            8,
+            4,
+            2,
+            8,
+            9
+          ],
+          "latent_to_ciphertext": {
+            "T0_0": [
+              "e"
+            ],
+            "T0_1": [
+              "p"
+            ],
+            "T0_2": [
+              "t"
+            ],
+            "T1_0": [
+              "b",
+              "k"
+            ],
+            "T1_1": [
+              "l",
+              "q",
+              "s"
+            ],
+            "T1_2": [
+              "h"
+            ],
+            "T2_0": [
+              "i"
+            ],
+            "T2_1": [
+              "a"
+            ],
+            "T2_2": [
+              "r",
+              "u"
+            ],
+            "T3_0": [
+              "c",
+              "m",
+              "n",
+              "w"
+            ],
+            "T3_1": [
+              "f",
+              "o"
+            ],
+            "T3_2": [
+              "d",
+              "g"
+            ]
+          },
+          "extra_diagnostics": {},
+          "null_shuffled": {
+            "n": 1000,
+            "ce_mean": 6.03979,
+            "ce_std": 0.02017,
+            "ce_p05": 6.00925,
+            "bic_mean": -28724.75,
+            "p_ce": 0.000999,
+            "p_bic": 0.000999,
+            "z_ce_improvement": 31.874,
+            "bh_q_ce": 0.000999,
+            "bh_q_bic": 0.000999
+          },
+          "null_markov1": {
+            "n": 1000,
+            "ce_mean": 5.23828,
+            "ce_std": 0.05302,
+            "ce_p05": 5.15987,
+            "gap_to_bg_mean": 1.25199,
+            "gap_to_bg_std": 0.05211,
+            "p_ce": 0.994006,
+            "p_bic": 0.936064,
+            "p_gap_to_bg": 0.93007,
+            "z_gap_improvement": -1.525,
+            "bh_q_gap_to_bg": 0.93007,
+            "bh_q_bic": 0.936064
+          }
+        }
+      },
+      "masked_topology_heldout": {
+        "CV_SYLLABIC": {
+          "ce_bits_per_sym": 4.41503,
+          "gain_over_unigram_bits": 0.66362,
+          "gap_to_emp_bigram_bits": 0.34968,
+          "mask_density": 0.5667,
+          "allowed_edge_mass_train": 0.6847,
+          "allowed_edge_mass_test": 0.686,
+          "edge_enrichment_ratio": 1.2105
+        },
+        "CVC_SONORITY": {
+          "ce_bits_per_sym": 4.28381,
+          "gain_over_unigram_bits": 0.79484,
+          "gap_to_emp_bigram_bits": 0.21846,
+          "mask_density": 0.7143,
+          "allowed_edge_mass_train": 0.8055,
+          "allowed_edge_mass_test": 0.8086,
+          "edge_enrichment_ratio": 1.1321
+        },
+        "AGGLUTINATIVE_HARMONY": {
+          "ce_bits_per_sym": 4.35671,
+          "gain_over_unigram_bits": 0.72194,
+          "gap_to_emp_bigram_bits": 0.29135,
+          "mask_density": 0.8929,
+          "allowed_edge_mass_train": 0.9387,
+          "allowed_edge_mass_test": 0.9443,
+          "edge_enrichment_ratio": 1.0576
+        },
+        "TRICONSONANTAL_ROOT_TEMPLATE": {
+          "ce_bits_per_sym": 4.29497,
+          "gain_over_unigram_bits": 0.78368,
+          "gap_to_emp_bigram_bits": 0.22961,
+          "mask_density": 0.5455,
+          "allowed_edge_mass_train": 0.7413,
+          "allowed_edge_mass_test": 0.7432,
+          "edge_enrichment_ratio": 1.3626
+        },
+        "STATEFUL_SLOT_GRID": {
+          "ce_bits_per_sym": 4.28303,
+          "gain_over_unigram_bits": 0.79562,
+          "gap_to_emp_bigram_bits": 0.21768,
+          "mask_density": 0.6786,
+          "allowed_edge_mass_train": 0.8532,
+          "allowed_edge_mass_test": 0.8529,
+          "edge_enrichment_ratio": 1.2569
+        }
+      },
+      "masked_topology_winner": "STATEFUL_SLOT_GRID",
+      "masked_topology_winner_ce_bits": 4.28303,
+      "verbose_digram": {
+        "h_even_to_odd_bits": 3.1295,
+        "h_odd_to_even_bits": 3.0676,
+        "parity_asymmetry_bits": 0.0618,
+        "digram_even_ce_bits": 3.5177,
+        "digram_odd_ce_bits": 3.4901,
+        "digram_phase_gap_bits": -0.0276,
+        "unigram_no_bound_ce_bits": 4.0699
+      },
+      "winner_archetype": "CVC_SONORITY",
+      "winner_ce_bits": 5.24677,
+      "best_natural_archetype": "CVC_SONORITY",
+      "best_natural_ce_bits": 5.24677,
+      "slot_grid_beats_all_natural": false,
+      "slot_grid_margin_over_best_natural_bits": -0.04008
+    }
+  },
+  "verdict_bullets": [
+    "Internal Bi-Script Crib Test: NULL: no consistent 4-wheel secondary-to-primary crib mapping (best exact 24-perm p = 0.2500, BH q = 0.3333, bootstrap p = 0.2252); secondary wheel marks show ink DeltaOD ratio 1.49x and stroke-width ratio 1.25x vs same-scan primary labels \u2014 consistent with a separate secondary annotation pass, NOT an aligned bi-script Rosetta crib.",
+    "Synthetic Positive Controls: 5/5 true generating homophonic ciphers won held-out 20% test CE blind.",
+    "Fixed Canonical Archetypes (uniform floor eps=0.08): CVC_SONORITY achieved lowest held-out CE (5.1223 bits/sym; unigram=5.0089, empBG=3.9652). Largest gain over freq-matched shuffled null: STATEFUL_SLOT_GRID (+0.7951 bits/sym)!",
+    "Zero-Bias Masked-Topology EM: winner STATEFUL_SLOT_GRID (4.1595 bits/sym); highest density-adjusted allowed-edge enrichment: TRICONSONANTAL_ROOT_TEMPLATE (1.28x over random edges, 69.7% test mass in 54.5% mask).",
+    "1,000-Surrogate Markov-1 Null (raw, pure structural excess): natural archetypes beating Markov-1 null at BH q<0.05: ['AGGLUTINATIVE_HARMONY', 'TRICONSONANTAL_ROOT_TEMPLATE'].",
+    "De-drifted stream winner: CVC_SONORITY (5.2468 bits/sym); natural archetypes beating Markov-1 null at BH q<0.05: NONE; gap-to-empirical-bigram shift for Slot-Grid = -0.0166 bits/sym.",
+    "Overall Cryptanalytic Verdict: At least one natural-language archetype passed BH FDR q<0.05 vs Markov-1 null; inspect JSON table."
+  ],
+  "overall_winner_raw": "CVC_SONORITY",
+  "overall_winner_dedrifted": "CVC_SONORITY",
+  "natural_beats_markov1_raw": [
+    "AGGLUTINATIVE_HARMONY",
+    "TRICONSONANTAL_ROOT_TEMPLATE"
+  ],
+  "slot_grid_beats_all_natural_raw": false
+}

@@ -1,0 +1,6455 @@
+{
+  "metadata": {
+    "phase": "Phase 7",
+    "frontier": 2,
+    "title": "Forensic & De-Drifted Network Tomography of the 14 Excised Ghost Folios",
+    "script": "src/ghost_folio_tomography_v7.py",
+    "generated_utc": "2026-12-23T00:13:39Z",
+    "seed": 20261222,
+    "n_boundary_permutations": 10000,
+    "n_deletion_trials": 1000,
+    "strict_zero_reference_firewall": true,
+    "zero_hardcoded_alphabets": true,
+    "zero_fabricated_translations": true,
+    "runtime_seconds": 18.4
+  },
+  "accounting_ledger": {
+    "total_codex_folios": 116,
+    "surviving_numbered_folios": 102,
+    "surviving_numbered_scans": 204,
+    "unnumbered_flyleaf_scans": [
+      "S208"
+    ],
+    "total_content_scans": 205,
+    "missing_folios": [
+      12,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      74,
+      91,
+      92,
+      97,
+      98,
+      109,
+      110
+    ],
+    "missing_folio_count": 14,
+    "missing_page_count": 28,
+    "missing_codex_fraction": 0.12069,
+    "n_excision_sites": 6,
+    "block_sizes": [
+      1,
+      6,
+      1,
+      2,
+      2,
+      2
+    ],
+    "matches_manifest_exactly": true,
+    "codex_half_asymmetry": {
+      "folios_1_to_58_missing": 1,
+      "folios_1_to_58_rate": 0.01724,
+      "folios_59_to_116_missing": 13,
+      "folios_59_to_116_rate": 0.22414,
+      "second_vs_first_half_ratio": 13.0
+    },
+    "quire_mechanics_partition": {
+      "quire_center_bifolium_sites": [
+        "G1 (f.12 in Quire 2)",
+        "G2 (ff.59-64 = 3 center bifolia of Quire 8)",
+        "G6 (ff.109-110 = center bifolium of Quire 20)"
+      ],
+      "quire_center_missing_folios": 9,
+      "quire_boundary_hinge_sites": [
+        "G3 (f.74 closing Quire 12)",
+        "G4 (ff.91-92 opening after Sig '15')",
+        "G5 (ff.97-98 opening after Sig '17')"
+      ],
+      "quire_boundary_missing_folios": 5
+    },
+    "total_lost_corpus_estimates": {
+      "full_28_page_flanking_interpolated_words_mean": 5505.4,
+      "full_28_page_flanking_interpolated_words_ci95": [
+        4412.3,
+        6598.6
+      ],
+      "sparse_diagram_keyquire_28_page_words_mean": 4515.5,
+      "non_act5_catalog_sites_g1_to_g5_24_pages_words_mean": 3576.2,
+      "single_face_14_page_equivalent_words": 2752.7,
+      "full_28_page_lost_labels_mean": 223.4,
+      "full_28_page_lost_labels_ci95": [
+        139.9,
+        307.0
+      ]
+    }
+  },
+  "codex_spine_116": [
+    {
+      "folio_num": 1,
+      "status": "surviving",
+      "scan_ids": [
+        "S004",
+        "S005"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "dense_text_starred",
+      "regime": "G3",
+      "quill": "Q0",
+      "words": 459,
+      "labels": 1,
+      "op_to_nom_ratio": 0.2272,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 2,
+      "status": "surviving",
+      "scan_ids": [
+        "S006",
+        "S007"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 226,
+      "labels": 6,
+      "op_to_nom_ratio": 1.1297,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 3,
+      "status": "surviving",
+      "scan_ids": [
+        "S008",
+        "S009"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G1",
+      "quill": "Q0",
+      "words": 199,
+      "labels": 10,
+      "op_to_nom_ratio": 1.2585,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 4,
+      "status": "surviving",
+      "scan_ids": [
+        "S010",
+        "S011"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "dense_text_starred",
+      "regime": "G1",
+      "quill": "Q0",
+      "words": 181,
+      "labels": 4,
+      "op_to_nom_ratio": 0.6649,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 5,
+      "status": "surviving",
+      "scan_ids": [
+        "S012",
+        "S013"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G1",
+      "quill": "Q0",
+      "words": 148,
+      "labels": 4,
+      "op_to_nom_ratio": 0.9556,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 6,
+      "status": "surviving",
+      "scan_ids": [
+        "S014",
+        "S015"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G1",
+      "quill": "Q0",
+      "words": 227,
+      "labels": 6,
+      "op_to_nom_ratio": 0.6985,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 7,
+      "status": "surviving",
+      "scan_ids": [
+        "S016",
+        "S017"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 158,
+      "labels": 2,
+      "op_to_nom_ratio": 0.9852,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 8,
+      "status": "surviving",
+      "scan_ids": [
+        "S018",
+        "S019"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G1",
+      "quill": "Q0",
+      "words": 362,
+      "labels": 19,
+      "op_to_nom_ratio": 0.4386,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 9,
+      "status": "surviving",
+      "scan_ids": [
+        "S020",
+        "S021"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G1",
+      "quill": "Q0",
+      "words": 224,
+      "labels": 6,
+      "op_to_nom_ratio": 0.9027,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 10,
+      "status": "surviving",
+      "scan_ids": [
+        "S022",
+        "S023"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 170,
+      "labels": 1,
+      "op_to_nom_ratio": 0.9735,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 11,
+      "status": "surviving",
+      "scan_ids": [
+        "S024",
+        "S025"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "miniature_grid_catalog",
+      "regime": "G0",
+      "quill": "Q1",
+      "words": 157,
+      "labels": 1,
+      "op_to_nom_ratio": 1.1185,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 12,
+      "status": "excised",
+      "site_id": "G1",
+      "predicted_genre": "botanical_single",
+      "predicted_regime": "G0",
+      "predicted_quill": "Q1",
+      "predicted_words": 159.8,
+      "predicted_labels": 1.3,
+      "predicted_op_to_nom": 1.081
+    },
+    {
+      "folio_num": 13,
+      "status": "surviving",
+      "scan_ids": [
+        "S026",
+        "S027"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q1",
+      "words": 156,
+      "labels": 2,
+      "op_to_nom_ratio": 1.1301,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 14,
+      "status": "surviving",
+      "scan_ids": [
+        "S028",
+        "S029"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 163,
+      "labels": 1,
+      "op_to_nom_ratio": 1.0284,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 15,
+      "status": "surviving",
+      "scan_ids": [
+        "S030",
+        "S031"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 163,
+      "labels": 6,
+      "op_to_nom_ratio": 1.0709,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 16,
+      "status": "surviving",
+      "scan_ids": [
+        "S032",
+        "S033"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 198,
+      "labels": 4,
+      "op_to_nom_ratio": 1.0606,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 17,
+      "status": "surviving",
+      "scan_ids": [
+        "S034",
+        "S035"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G3",
+      "quill": "Q2",
+      "words": 240,
+      "labels": 6,
+      "op_to_nom_ratio": 0.8607,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 18,
+      "status": "surviving",
+      "scan_ids": [
+        "S036",
+        "S037"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q1",
+      "words": 179,
+      "labels": 1,
+      "op_to_nom_ratio": 1.688,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 19,
+      "status": "surviving",
+      "scan_ids": [
+        "S038",
+        "S039"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q1",
+      "words": 153,
+      "labels": 1,
+      "op_to_nom_ratio": 0.7515,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 20,
+      "status": "surviving",
+      "scan_ids": [
+        "S040",
+        "S041"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "dense_text_starred",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 168,
+      "labels": 7,
+      "op_to_nom_ratio": 1.126,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 21,
+      "status": "surviving",
+      "scan_ids": [
+        "S042",
+        "S043"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "dense_text_starred",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 168,
+      "labels": 3,
+      "op_to_nom_ratio": 1.0331,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 22,
+      "status": "surviving",
+      "scan_ids": [
+        "S044",
+        "S045"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "dense_text_starred",
+      "regime": "G0",
+      "quill": "Q1",
+      "words": 229,
+      "labels": 7,
+      "op_to_nom_ratio": 1.0725,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 23,
+      "status": "surviving",
+      "scan_ids": [
+        "S046",
+        "S047"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q1",
+      "words": 241,
+      "labels": 2,
+      "op_to_nom_ratio": 1.1036,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 24,
+      "status": "surviving",
+      "scan_ids": [
+        "S048",
+        "S049"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G1",
+      "quill": "Q0",
+      "words": 158,
+      "labels": 11,
+      "op_to_nom_ratio": 0.8647,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 25,
+      "status": "surviving",
+      "scan_ids": [
+        "S050",
+        "S051"
+      ],
+      "act": "Act I",
+      "subbook": "Ia_Botanical_Q0",
+      "genre": "botanical_single",
+      "regime": "G1",
+      "quill": "Q0",
+      "words": 147,
+      "labels": 3,
+      "op_to_nom_ratio": 0.4658,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 26,
+      "status": "surviving",
+      "scan_ids": [
+        "S052",
+        "S053"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G2",
+      "quill": "Q0",
+      "words": 223,
+      "labels": 6,
+      "op_to_nom_ratio": 0.9497,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 27,
+      "status": "surviving",
+      "scan_ids": [
+        "S054",
+        "S055"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G1",
+      "quill": "Q1",
+      "words": 178,
+      "labels": 14,
+      "op_to_nom_ratio": 0.6477,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 28,
+      "status": "surviving",
+      "scan_ids": [
+        "S056",
+        "S057"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 160,
+      "labels": 2,
+      "op_to_nom_ratio": 0.8675,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 29,
+      "status": "surviving",
+      "scan_ids": [
+        "S058",
+        "S059"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 183,
+      "labels": 6,
+      "op_to_nom_ratio": 0.9379,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 30,
+      "status": "surviving",
+      "scan_ids": [
+        "S060",
+        "S061"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 187,
+      "labels": 11,
+      "op_to_nom_ratio": 0.6166,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 31,
+      "status": "surviving",
+      "scan_ids": [
+        "S062",
+        "S063"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G4",
+      "quill": "Q0",
+      "words": 216,
+      "labels": 8,
+      "op_to_nom_ratio": 0.799,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 32,
+      "status": "surviving",
+      "scan_ids": [
+        "S064",
+        "S065"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q1",
+      "words": 184,
+      "labels": 9,
+      "op_to_nom_ratio": 0.6983,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 33,
+      "status": "surviving",
+      "scan_ids": [
+        "S066",
+        "S067"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G2",
+      "quill": "Q0",
+      "words": 195,
+      "labels": 4,
+      "op_to_nom_ratio": 1.2384,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 34,
+      "status": "surviving",
+      "scan_ids": [
+        "S068",
+        "S069"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "miniature_grid_catalog",
+      "regime": "G2",
+      "quill": "Q1",
+      "words": 260,
+      "labels": 1,
+      "op_to_nom_ratio": 1.2581,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 35,
+      "status": "surviving",
+      "scan_ids": [
+        "S070",
+        "S071"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G1",
+      "quill": "Q1",
+      "words": 212,
+      "labels": 13,
+      "op_to_nom_ratio": 0.3216,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 36,
+      "status": "surviving",
+      "scan_ids": [
+        "S072",
+        "S073"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 146,
+      "labels": 5,
+      "op_to_nom_ratio": 0.8321,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 37,
+      "status": "surviving",
+      "scan_ids": [
+        "S074",
+        "S075"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 182,
+      "labels": 8,
+      "op_to_nom_ratio": 0.988,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 38,
+      "status": "surviving",
+      "scan_ids": [
+        "S076",
+        "S077"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G1",
+      "quill": "Q0",
+      "words": 134,
+      "labels": 4,
+      "op_to_nom_ratio": 0.1862,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 39,
+      "status": "surviving",
+      "scan_ids": [
+        "S078",
+        "S079"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 276,
+      "labels": 4,
+      "op_to_nom_ratio": 1.1106,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 40,
+      "status": "surviving",
+      "scan_ids": [
+        "S080",
+        "S081"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G2",
+      "quill": "Q1",
+      "words": 242,
+      "labels": 2,
+      "op_to_nom_ratio": 1.2983,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 41,
+      "status": "surviving",
+      "scan_ids": [
+        "S082",
+        "S083"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G3",
+      "quill": "Q1",
+      "words": 173,
+      "labels": 0,
+      "op_to_nom_ratio": 0.4311,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 42,
+      "status": "surviving",
+      "scan_ids": [
+        "S084",
+        "S085"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 374,
+      "labels": 19,
+      "op_to_nom_ratio": 0.3604,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 43,
+      "status": "surviving",
+      "scan_ids": [
+        "S086",
+        "S087"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "miniature_grid_catalog",
+      "regime": "G2",
+      "quill": "Q1",
+      "words": 308,
+      "labels": 0,
+      "op_to_nom_ratio": 1.1912,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 44,
+      "status": "surviving",
+      "scan_ids": [
+        "S088",
+        "S089"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q1",
+      "words": 195,
+      "labels": 5,
+      "op_to_nom_ratio": 1.2649,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 45,
+      "status": "surviving",
+      "scan_ids": [
+        "S090",
+        "S091"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "miniature_grid_catalog",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 209,
+      "labels": 4,
+      "op_to_nom_ratio": 0.7934,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 46,
+      "status": "surviving",
+      "scan_ids": [
+        "S092",
+        "S093"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G2",
+      "quill": "Q1",
+      "words": 260,
+      "labels": 0,
+      "op_to_nom_ratio": 0.992,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 47,
+      "status": "surviving",
+      "scan_ids": [
+        "S094",
+        "S095"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G1",
+      "quill": "Q0",
+      "words": 171,
+      "labels": 31,
+      "op_to_nom_ratio": 0.5176,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 48,
+      "status": "surviving",
+      "scan_ids": [
+        "S096",
+        "S097"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G2",
+      "quill": "Q1",
+      "words": 188,
+      "labels": 0,
+      "op_to_nom_ratio": 0.9883,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 49,
+      "status": "surviving",
+      "scan_ids": [
+        "S098",
+        "S099"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G1",
+      "quill": "Q0",
+      "words": 428,
+      "labels": 6,
+      "op_to_nom_ratio": 0.3348,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 50,
+      "status": "surviving",
+      "scan_ids": [
+        "S100",
+        "S101"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "conduit_figures",
+      "regime": "G2",
+      "quill": "Q1",
+      "words": 209,
+      "labels": 1,
+      "op_to_nom_ratio": 1.5755,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 51,
+      "status": "surviving",
+      "scan_ids": [
+        "S102",
+        "S103"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q1",
+      "words": 189,
+      "labels": 3,
+      "op_to_nom_ratio": 1.6299,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 52,
+      "status": "surviving",
+      "scan_ids": [
+        "S104",
+        "S105"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G1",
+      "quill": "Q1",
+      "words": 152,
+      "labels": 2,
+      "op_to_nom_ratio": 0.9149,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 53,
+      "status": "surviving",
+      "scan_ids": [
+        "S106",
+        "S107"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "miniature_grid_catalog",
+      "regime": "G0",
+      "quill": "Q1",
+      "words": 209,
+      "labels": 1,
+      "op_to_nom_ratio": 1.366,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 54,
+      "status": "surviving",
+      "scan_ids": [
+        "S108",
+        "S109"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "radial_wheel",
+      "regime": "G0",
+      "quill": "Q1",
+      "words": 267,
+      "labels": 5,
+      "op_to_nom_ratio": 1.2341,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 55,
+      "status": "surviving",
+      "scan_ids": [
+        "S110",
+        "S111"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "miniature_grid_catalog",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 216,
+      "labels": 4,
+      "op_to_nom_ratio": 1.3758,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 56,
+      "status": "surviving",
+      "scan_ids": [
+        "S112",
+        "S113"
+      ],
+      "act": "Act I",
+      "subbook": "Ib_Botanical_Q1",
+      "genre": "botanical_single",
+      "regime": "G1",
+      "quill": "Q1",
+      "words": 233,
+      "labels": 14,
+      "op_to_nom_ratio": 0.4321,
+      "quire_signature": "7 (56v bottom-right, closes Quire 7 [ff.1-56: seven 8-leaf gatherings])"
+    },
+    {
+      "folio_num": 57,
+      "status": "surviving",
+      "scan_ids": [
+        "S114",
+        "S115"
+      ],
+      "act": "Act II",
+      "subbook": "IIa_StarIndex_Hinge_57v_58v",
+      "genre": "botanical_single",
+      "regime": "G3",
+      "quill": "Q1",
+      "words": 185,
+      "labels": 15,
+      "op_to_nom_ratio": 0.3957,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 58,
+      "status": "surviving",
+      "scan_ids": [
+        "S116",
+        "S117"
+      ],
+      "act": "Act II",
+      "subbook": "IIa_StarIndex_Hinge_57v_58v",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q0",
+      "words": 664,
+      "labels": 0,
+      "op_to_nom_ratio": 0.7668,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 59,
+      "status": "excised",
+      "site_id": "G2",
+      "predicted_genre": "botanical_single",
+      "predicted_regime": "G3",
+      "predicted_quill": "Q1",
+      "predicted_words": 295.0,
+      "predicted_labels": 20.7,
+      "predicted_op_to_nom": 0.539
+    },
+    {
+      "folio_num": 60,
+      "status": "excised",
+      "site_id": "G2",
+      "predicted_genre": "botanical_single",
+      "predicted_regime": "G3",
+      "predicted_quill": "Q1",
+      "predicted_words": 295.0,
+      "predicted_labels": 20.7,
+      "predicted_op_to_nom": 0.539
+    },
+    {
+      "folio_num": 61,
+      "status": "excised",
+      "site_id": "G2",
+      "predicted_genre": "botanical_single",
+      "predicted_regime": "G3",
+      "predicted_quill": "Q1",
+      "predicted_words": 295.0,
+      "predicted_labels": 20.7,
+      "predicted_op_to_nom": 0.539
+    },
+    {
+      "folio_num": 62,
+      "status": "excised",
+      "site_id": "G2",
+      "predicted_genre": "botanical_single",
+      "predicted_regime": "G3",
+      "predicted_quill": "Q1",
+      "predicted_words": 295.0,
+      "predicted_labels": 20.7,
+      "predicted_op_to_nom": 0.539
+    },
+    {
+      "folio_num": 63,
+      "status": "excised",
+      "site_id": "G2",
+      "predicted_genre": "botanical_single",
+      "predicted_regime": "G3",
+      "predicted_quill": "Q1",
+      "predicted_words": 295.0,
+      "predicted_labels": 20.7,
+      "predicted_op_to_nom": 0.539
+    },
+    {
+      "folio_num": 64,
+      "status": "excised",
+      "site_id": "G2",
+      "predicted_genre": "botanical_single",
+      "predicted_regime": "G3",
+      "predicted_quill": "Q1",
+      "predicted_words": 295.0,
+      "predicted_labels": 20.7,
+      "predicted_op_to_nom": 0.539
+    },
+    {
+      "folio_num": 65,
+      "status": "surviving",
+      "scan_ids": [
+        "S118",
+        "S119"
+      ],
+      "act": "Act II",
+      "subbook": "IIb_Cosmic_Wheels",
+      "genre": "botanical_single",
+      "regime": "G3",
+      "quill": "Q1",
+      "words": 99,
+      "labels": 2,
+      "op_to_nom_ratio": 0.4087,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 66,
+      "status": "surviving",
+      "scan_ids": [
+        "S120",
+        "S121"
+      ],
+      "act": "Act II",
+      "subbook": "IIb_Cosmic_Wheels",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 423,
+      "labels": 2,
+      "op_to_nom_ratio": 0.6674,
+      "quire_signature": "8 (66v bottom-right, closes 10-leaf Quire 8 [ff.57-66] surrounding excised ff.59-64)"
+    },
+    {
+      "folio_num": 67,
+      "status": "surviving",
+      "scan_ids": [
+        "S122",
+        "S123"
+      ],
+      "act": "Act II",
+      "subbook": "IIb_Cosmic_Wheels",
+      "genre": "radial_wheel",
+      "regime": "G3",
+      "quill": "Q1",
+      "words": 139,
+      "labels": 32,
+      "op_to_nom_ratio": 0.2398,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 68,
+      "status": "surviving",
+      "scan_ids": [
+        "S124",
+        "S125"
+      ],
+      "act": "Act II",
+      "subbook": "IIb_Cosmic_Wheels",
+      "genre": "radial_wheel",
+      "regime": "G3",
+      "quill": "Q2",
+      "words": 368,
+      "labels": 61,
+      "op_to_nom_ratio": 0.4881,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 69,
+      "status": "surviving",
+      "scan_ids": [
+        "S126",
+        "S127"
+      ],
+      "act": "Act II",
+      "subbook": "IIb_Cosmic_Wheels",
+      "genre": "dense_text_starred",
+      "regime": "G3",
+      "quill": "Q0",
+      "words": 256,
+      "labels": 72,
+      "op_to_nom_ratio": 0.3559,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 70,
+      "status": "surviving",
+      "scan_ids": [
+        "S128",
+        "S129"
+      ],
+      "act": "Act II",
+      "subbook": "IIb_Cosmic_Wheels",
+      "genre": "dense_text_starred",
+      "regime": "G3",
+      "quill": "Q1",
+      "words": 114,
+      "labels": 44,
+      "op_to_nom_ratio": 0.4656,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 71,
+      "status": "surviving",
+      "scan_ids": [
+        "S130",
+        "S131"
+      ],
+      "act": "Act II",
+      "subbook": "IIb_Cosmic_Wheels",
+      "genre": "dense_text_starred",
+      "regime": "G3",
+      "quill": "Q0",
+      "words": 120,
+      "labels": 24,
+      "op_to_nom_ratio": 0.3504,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 72,
+      "status": "surviving",
+      "scan_ids": [
+        "S132",
+        "S133"
+      ],
+      "act": "Act II",
+      "subbook": "IIb_Cosmic_Wheels",
+      "genre": "radial_wheel",
+      "regime": "G3",
+      "quill": "Q2",
+      "words": 249,
+      "labels": 68,
+      "op_to_nom_ratio": 0.2218,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 73,
+      "status": "surviving",
+      "scan_ids": [
+        "S134",
+        "S135"
+      ],
+      "act": "Act II",
+      "subbook": "IIb_Cosmic_Wheels",
+      "genre": "dense_text_starred",
+      "regime": "G3",
+      "quill": "Q1",
+      "words": 217,
+      "labels": 32,
+      "op_to_nom_ratio": 0.2532,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 74,
+      "status": "excised",
+      "site_id": "G3",
+      "predicted_genre": "dense_text_starred",
+      "predicted_regime": "G3",
+      "predicted_quill": "Q1",
+      "predicted_words": 462.0,
+      "predicted_labels": 24.5,
+      "predicted_op_to_nom": 0.655
+    },
+    {
+      "folio_num": 75,
+      "status": "surviving",
+      "scan_ids": [
+        "S136",
+        "S137"
+      ],
+      "act": "Act III",
+      "subbook": "IIIa_HydroThermal_Baths",
+      "genre": "conduit_figures",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 616,
+      "labels": 6,
+      "op_to_nom_ratio": 1.6127,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 76,
+      "status": "surviving",
+      "scan_ids": [
+        "S138",
+        "S139"
+      ],
+      "act": "Act III",
+      "subbook": "IIIa_HydroThermal_Baths",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 857,
+      "labels": 3,
+      "op_to_nom_ratio": 2.1401,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 77,
+      "status": "surviving",
+      "scan_ids": [
+        "S140",
+        "S141"
+      ],
+      "act": "Act III",
+      "subbook": "IIIa_HydroThermal_Baths",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 704,
+      "labels": 5,
+      "op_to_nom_ratio": 1.8688,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 78,
+      "status": "surviving",
+      "scan_ids": [
+        "S142",
+        "S143"
+      ],
+      "act": "Act III",
+      "subbook": "IIIa_HydroThermal_Baths",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 483,
+      "labels": 5,
+      "op_to_nom_ratio": 1.8062,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 79,
+      "status": "surviving",
+      "scan_ids": [
+        "S144",
+        "S145"
+      ],
+      "act": "Act III",
+      "subbook": "IIIa_HydroThermal_Baths",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 722,
+      "labels": 1,
+      "op_to_nom_ratio": 2.0632,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 80,
+      "status": "surviving",
+      "scan_ids": [
+        "S146",
+        "S147"
+      ],
+      "act": "Act III",
+      "subbook": "IIIa_HydroThermal_Baths",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 767,
+      "labels": 0,
+      "op_to_nom_ratio": 2.2782,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 81,
+      "status": "surviving",
+      "scan_ids": [
+        "S148",
+        "S149"
+      ],
+      "act": "Act III",
+      "subbook": "IIIa_HydroThermal_Baths",
+      "genre": "botanical_single",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 376,
+      "labels": 4,
+      "op_to_nom_ratio": 2.0736,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 82,
+      "status": "surviving",
+      "scan_ids": [
+        "S150",
+        "S151"
+      ],
+      "act": "Act III",
+      "subbook": "IIIa_HydroThermal_Baths",
+      "genre": "conduit_figures",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 578,
+      "labels": 7,
+      "op_to_nom_ratio": 1.8907,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 83,
+      "status": "surviving",
+      "scan_ids": [
+        "S152",
+        "S153"
+      ],
+      "act": "Act III",
+      "subbook": "IIIa_HydroThermal_Baths",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 596,
+      "labels": 6,
+      "op_to_nom_ratio": 2.1597,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 84,
+      "status": "surviving",
+      "scan_ids": [
+        "S154",
+        "S155"
+      ],
+      "act": "Act III",
+      "subbook": "IIIa_HydroThermal_Baths",
+      "genre": "botanical_single",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 530,
+      "labels": 6,
+      "op_to_nom_ratio": 1.9429,
+      "quire_signature": "13 (84v bottom-right, closes 10-leaf Quire 13 [ff.75-84] opening after excised f.74)"
+    },
+    {
+      "folio_num": 85,
+      "status": "surviving",
+      "scan_ids": [
+        "S156",
+        "S157",
+        "S159"
+      ],
+      "act": "Act III",
+      "subbook": "IIIb_Switchboard_85_86",
+      "genre": "dense_text_starred",
+      "regime": "G3",
+      "quill": "Q2",
+      "words": 752,
+      "labels": 62,
+      "op_to_nom_ratio": 0.7166,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 86,
+      "status": "surviving",
+      "scan_ids": [
+        "S158"
+      ],
+      "act": "Act III",
+      "subbook": "IIIb_Switchboard_85_86",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q2",
+      "words": 642,
+      "labels": 0,
+      "op_to_nom_ratio": 1.1022,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 87,
+      "status": "surviving",
+      "scan_ids": [
+        "S160",
+        "S161"
+      ],
+      "act": "Act IV",
+      "subbook": "IVa_JarCatalog_1",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 203,
+      "labels": 8,
+      "op_to_nom_ratio": 0.8713,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 88,
+      "status": "surviving",
+      "scan_ids": [
+        "S162",
+        "S163"
+      ],
+      "act": "Act IV",
+      "subbook": "IVa_JarCatalog_1",
+      "genre": "miniature_grid_catalog",
+      "regime": "G1",
+      "quill": "Q0",
+      "words": 341,
+      "labels": 62,
+      "op_to_nom_ratio": 0.4797,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 89,
+      "status": "surviving",
+      "scan_ids": [
+        "S164",
+        "S165"
+      ],
+      "act": "Act IV",
+      "subbook": "IVa_JarCatalog_1",
+      "genre": "miniature_grid_catalog",
+      "regime": "G3",
+      "quill": "Q0",
+      "words": 305,
+      "labels": 49,
+      "op_to_nom_ratio": 0.4304,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 90,
+      "status": "surviving",
+      "scan_ids": [
+        "S166",
+        "S167"
+      ],
+      "act": "Act IV",
+      "subbook": "IVb_Pharma_Herbs",
+      "genre": "miniature_grid_catalog",
+      "regime": "G1",
+      "quill": "Q0",
+      "words": 201,
+      "labels": 5,
+      "op_to_nom_ratio": 0.7801,
+      "quire_signature": "15 (90v bottom-right, closes Quire 15 right before excised ff.91-92)"
+    },
+    {
+      "folio_num": 91,
+      "status": "excised",
+      "site_id": "G4",
+      "predicted_genre": "miniature_grid_catalog",
+      "predicted_regime": "G1",
+      "predicted_quill": "Q0",
+      "predicted_words": 266.0,
+      "predicted_labels": 12.3,
+      "predicted_op_to_nom": 0.791
+    },
+    {
+      "folio_num": 92,
+      "status": "excised",
+      "site_id": "G4",
+      "predicted_genre": "miniature_grid_catalog",
+      "predicted_regime": "G1",
+      "predicted_quill": "Q0",
+      "predicted_words": 266.0,
+      "predicted_labels": 12.3,
+      "predicted_op_to_nom": 0.791
+    },
+    {
+      "folio_num": 93,
+      "status": "surviving",
+      "scan_ids": [
+        "S168",
+        "S169"
+      ],
+      "act": "Act IV",
+      "subbook": "IVb_Pharma_Herbs",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q1",
+      "words": 286,
+      "labels": 5,
+      "op_to_nom_ratio": 1.0389,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 94,
+      "status": "surviving",
+      "scan_ids": [
+        "S170",
+        "S171"
+      ],
+      "act": "Act IV",
+      "subbook": "IVb_Pharma_Herbs",
+      "genre": "botanical_single",
+      "regime": "G4",
+      "quill": "Q0",
+      "words": 302,
+      "labels": 0,
+      "op_to_nom_ratio": 0.9439,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 95,
+      "status": "surviving",
+      "scan_ids": [
+        "S172",
+        "S173"
+      ],
+      "act": "Act IV",
+      "subbook": "IVb_Pharma_Herbs",
+      "genre": "botanical_single",
+      "regime": "G3",
+      "quill": "Q0",
+      "words": 279,
+      "labels": 3,
+      "op_to_nom_ratio": 0.9831,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 96,
+      "status": "surviving",
+      "scan_ids": [
+        "S174",
+        "S175"
+      ],
+      "act": "Act IV",
+      "subbook": "IVb_Pharma_Herbs",
+      "genre": "botanical_single",
+      "regime": "G0",
+      "quill": "Q1",
+      "words": 188,
+      "labels": 7,
+      "op_to_nom_ratio": 0.9477,
+      "quire_signature": "17 (96v bottom-right, closes Quire 17 [ff.91-96] right before excised ff.97-98)"
+    },
+    {
+      "folio_num": 97,
+      "status": "excised",
+      "site_id": "G5",
+      "predicted_genre": "miniature_grid_catalog",
+      "predicted_regime": "G0",
+      "predicted_quill": "Q0",
+      "predicted_words": 326.2,
+      "predicted_labels": 23.4,
+      "predicted_op_to_nom": 0.98
+    },
+    {
+      "folio_num": 98,
+      "status": "excised",
+      "site_id": "G5",
+      "predicted_genre": "miniature_grid_catalog",
+      "predicted_regime": "G0",
+      "predicted_quill": "Q0",
+      "predicted_words": 326.2,
+      "predicted_labels": 23.4,
+      "predicted_op_to_nom": 0.98
+    },
+    {
+      "folio_num": 99,
+      "status": "surviving",
+      "scan_ids": [
+        "S176",
+        "S177"
+      ],
+      "act": "Act IV",
+      "subbook": "IVc_JarCatalog_2",
+      "genre": "miniature_grid_catalog",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 478,
+      "labels": 45,
+      "op_to_nom_ratio": 1.272,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 100,
+      "status": "surviving",
+      "scan_ids": [
+        "S178",
+        "S179"
+      ],
+      "act": "Act IV",
+      "subbook": "IVc_JarCatalog_2",
+      "genre": "miniature_grid_catalog",
+      "regime": "G0",
+      "quill": "Q0",
+      "words": 351,
+      "labels": 35,
+      "op_to_nom_ratio": 0.6692,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 101,
+      "status": "surviving",
+      "scan_ids": [
+        "S180",
+        "S181"
+      ],
+      "act": "Act IV",
+      "subbook": "IVc_JarCatalog_2",
+      "genre": "miniature_grid_catalog",
+      "regime": "G1",
+      "quill": "Q1",
+      "words": 459,
+      "labels": 24,
+      "op_to_nom_ratio": 0.676,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 102,
+      "status": "surviving",
+      "scan_ids": [
+        "S182",
+        "S183"
+      ],
+      "act": "Act IV",
+      "subbook": "IVc_JarCatalog_2",
+      "genre": "botanical_single",
+      "regime": "G3",
+      "quill": "Q1",
+      "words": 422,
+      "labels": 37,
+      "op_to_nom_ratio": 0.624,
+      "quire_signature": "19 (102v bottom-right, closes Quire 19 [ff.97-102] before 14-leaf Act V Quire 20 [ff.103-116])"
+    },
+    {
+      "folio_num": 103,
+      "status": "surviving",
+      "scan_ids": [
+        "S184",
+        "S185"
+      ],
+      "act": "Act V",
+      "subbook": "V_Star_Recipe_Canon",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q0",
+      "words": 779,
+      "labels": 4,
+      "op_to_nom_ratio": 1.7041,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 104,
+      "status": "surviving",
+      "scan_ids": [
+        "S186",
+        "S187"
+      ],
+      "act": "Act V",
+      "subbook": "V_Star_Recipe_Canon",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 883,
+      "labels": 0,
+      "op_to_nom_ratio": 2.6613,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 105,
+      "status": "surviving",
+      "scan_ids": [
+        "S188",
+        "S189"
+      ],
+      "act": "Act V",
+      "subbook": "V_Star_Recipe_Canon",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 688,
+      "labels": 5,
+      "op_to_nom_ratio": 1.8976,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 106,
+      "status": "surviving",
+      "scan_ids": [
+        "S190",
+        "S191"
+      ],
+      "act": "Act V",
+      "subbook": "V_Star_Recipe_Canon",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q0",
+      "words": 872,
+      "labels": 6,
+      "op_to_nom_ratio": 1.8508,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 107,
+      "status": "surviving",
+      "scan_ids": [
+        "S192",
+        "S193"
+      ],
+      "act": "Act V",
+      "subbook": "V_Star_Recipe_Canon",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 938,
+      "labels": 0,
+      "op_to_nom_ratio": 2.2117,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 108,
+      "status": "surviving",
+      "scan_ids": [
+        "S194",
+        "S195"
+      ],
+      "act": "Act V",
+      "subbook": "V_Star_Recipe_Canon",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 991,
+      "labels": 2,
+      "op_to_nom_ratio": 2.6,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 109,
+      "status": "excised",
+      "site_id": "G6",
+      "predicted_genre": "dense_text_starred",
+      "predicted_regime": "G4",
+      "predicted_quill": "Q1",
+      "predicted_words": 964.6,
+      "predicted_labels": 1.1,
+      "predicted_op_to_nom": 1.974
+    },
+    {
+      "folio_num": 110,
+      "status": "excised",
+      "site_id": "G6",
+      "predicted_genre": "dense_text_starred",
+      "predicted_regime": "G4",
+      "predicted_quill": "Q1",
+      "predicted_words": 964.6,
+      "predicted_labels": 1.1,
+      "predicted_op_to_nom": 1.974
+    },
+    {
+      "folio_num": 111,
+      "status": "surviving",
+      "scan_ids": [
+        "S196",
+        "S197"
+      ],
+      "act": "Act V",
+      "subbook": "V_Star_Recipe_Canon",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q0",
+      "words": 1056,
+      "labels": 1,
+      "op_to_nom_ratio": 1.7136,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 112,
+      "status": "surviving",
+      "scan_ids": [
+        "S198",
+        "S199"
+      ],
+      "act": "Act V",
+      "subbook": "V_Star_Recipe_Canon",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q0",
+      "words": 795,
+      "labels": 1,
+      "op_to_nom_ratio": 1.4089,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 113,
+      "status": "surviving",
+      "scan_ids": [
+        "S200",
+        "S201"
+      ],
+      "act": "Act V",
+      "subbook": "V_Star_Recipe_Canon",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q0",
+      "words": 1004,
+      "labels": 0,
+      "op_to_nom_ratio": 2.3707,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 114,
+      "status": "surviving",
+      "scan_ids": [
+        "S202",
+        "S203"
+      ],
+      "act": "Act V",
+      "subbook": "V_Star_Recipe_Canon",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q0",
+      "words": 747,
+      "labels": 10,
+      "op_to_nom_ratio": 2.281,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 115,
+      "status": "surviving",
+      "scan_ids": [
+        "S204",
+        "S205"
+      ],
+      "act": "Act V",
+      "subbook": "V_Star_Recipe_Canon",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 855,
+      "labels": 1,
+      "op_to_nom_ratio": 1.9548,
+      "quire_signature": null
+    },
+    {
+      "folio_num": 116,
+      "status": "surviving",
+      "scan_ids": [
+        "S206",
+        "S207"
+      ],
+      "act": "Act V",
+      "subbook": "V_Star_Recipe_Canon",
+      "genre": "dense_text_starred",
+      "regime": "G4",
+      "quill": "Q1",
+      "words": 486,
+      "labels": 6,
+      "op_to_nom_ratio": 1.5651,
+      "quire_signature": null
+    }
+  ],
+  "flanking_forensics": {
+    "n_flanking_and_quire_scans_visually_inspected": 26,
+    "inspected_scans": [
+      {
+        "scan_id": "S023",
+        "folio": "10v",
+        "act": "Act I",
+        "subbook": "Ia_Botanical_Q0",
+        "quill": "Q0",
+        "regime": "G0",
+        "genre": "botanical_single",
+        "words": 69,
+        "lines": 18,
+        "labels": 0,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 1.0656,
+        "quire_signature": null,
+        "visual_observation": "Hand Q0 single nodding twin-bell blue flower herb before Q1 insert ff.11-13."
+      },
+      {
+        "scan_id": "S024",
+        "folio": "11r",
+        "act": "Act I",
+        "subbook": "Ia_Botanical_Q0",
+        "quill": "Q1",
+        "regime": "G0",
+        "genre": "miniature_grid_catalog",
+        "words": 94,
+        "lines": 26,
+        "labels": 0,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 1.1481,
+        "quire_signature": null,
+        "visual_observation": "Hand Q1 bushy blue-floret triple-stalk plant; secondary ink '6' at outer top-right."
+      },
+      {
+        "scan_id": "S025",
+        "folio": "11v",
+        "act": "Act I",
+        "subbook": "Ia_Botanical_Q0",
+        "quill": "Q1",
+        "regime": "G0",
+        "genre": "botanical_single",
+        "words": 63,
+        "lines": 19,
+        "labels": 1,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 1.0727,
+        "quire_signature": null,
+        "visual_observation": "Left flank of G1: green/brown cone-scaled plant with blue crest, 2-col base text (Q1)."
+      },
+      {
+        "scan_id": "S026",
+        "folio": "13r",
+        "act": "Act I",
+        "subbook": "Ia_Botanical_Q0",
+        "quill": "Q1",
+        "regime": "G0",
+        "genre": "botanical_single",
+        "words": 84,
+        "lines": 19,
+        "labels": 0,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 1.386,
+        "quire_signature": null,
+        "visual_observation": "Right flank of G1: bulbous rust-red collared root, serrated green/ochre leaves; secondary '16' top-right."
+      },
+      {
+        "scan_id": "S113",
+        "folio": "56v",
+        "act": "Act I",
+        "subbook": "Ib_Botanical_Q1",
+        "quill": "Q0",
+        "regime": "G1",
+        "genre": "botanical_single",
+        "words": 118,
+        "lines": 31,
+        "labels": 7,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.3277,
+        "quire_signature": "7 (56v bottom-right, closes Quire 7 [ff.1-56: seven 8-leaf gatherings])",
+        "visual_observation": "Penultimate Act I herb bearing inked Quire Signature '7' at bottom-right."
+      },
+      {
+        "scan_id": "S114",
+        "folio": "57r",
+        "act": "Act I",
+        "subbook": "Ib_Botanical_Q1",
+        "quill": "Q1",
+        "regime": "G3",
+        "genre": "botanical_single",
+        "words": 115,
+        "lines": 25,
+        "labels": 8,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.297,
+        "quire_signature": null,
+        "visual_observation": "Final whole-plant botanical page of Act I (Q1, Regime G3, Op/Nom=0.30)."
+      },
+      {
+        "scan_id": "S115",
+        "folio": "57v",
+        "act": "Act II",
+        "subbook": "IIa_StarIndex_Hinge_57v_58v",
+        "quill": "Q1",
+        "regime": "G3",
+        "genre": "radial_wheel",
+        "words": 70,
+        "lines": 4,
+        "labels": 7,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.6338,
+        "quire_signature": null,
+        "visual_observation": "4-head concentric wheel with isolated single-glyph ring; #1 codex wet-ink offset onto 58r (NCC=0.3733)."
+      },
+      {
+        "scan_id": "S116",
+        "folio": "58r",
+        "act": "Act II",
+        "subbook": "IIa_StarIndex_Hinge_57v_58v",
+        "quill": "Q0",
+        "regime": "G4",
+        "genre": "dense_text_starred",
+        "words": 338,
+        "lines": 54,
+        "labels": 0,
+        "verified_marginal_stars": 3,
+        "op_to_nom_ratio": 0.9794,
+        "quire_signature": null,
+        "visual_observation": "Anomalous unillustrated prose recto with 3 large 7-pointed left-margin stars (Q0, G4, 338 words, Op/Nom=0.98)."
+      },
+      {
+        "scan_id": "S117",
+        "folio": "58v",
+        "act": "Act II",
+        "subbook": "IIa_StarIndex_Hinge_57v_58v",
+        "quill": "Q0",
+        "regime": "G1",
+        "genre": "dense_text_starred",
+        "words": 326,
+        "lines": 80,
+        "labels": 0,
+        "verified_marginal_stars": 1,
+        "op_to_nom_ratio": 0.5737,
+        "quire_signature": null,
+        "visual_observation": "Left flank of G2: 1 top-left 7-pointed star + 3 unstarred paragraphs; #1 codex stem betweenness hub (bc=0.0732); ragged gutter cut stub."
+      },
+      {
+        "scan_id": "S118",
+        "folio": "65r",
+        "act": "Act II",
+        "subbook": "IIb_Cosmic_Wheels",
+        "quill": "Q1",
+        "regime": "G3",
+        "genre": "botanical_single",
+        "words": 33,
+        "lines": 18,
+        "labels": 1,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.2727,
+        "quire_signature": null,
+        "visual_observation": "Right flank of G2: prominent 5-ridge torn/cut vellum stub bundle on left spine; star-flower herb with 3-word root label."
+      },
+      {
+        "scan_id": "S119",
+        "folio": "65v",
+        "act": "Act II",
+        "subbook": "IIb_Cosmic_Wheels",
+        "quill": "Q1",
+        "regime": "G3",
+        "genre": "conduit_figures",
+        "words": 66,
+        "lines": 24,
+        "labels": 1,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.4699,
+        "quire_signature": null,
+        "visual_observation": "Branching green discs with blue crown bloom & split base prose; 66r glyph-index visible across right fold."
+      },
+      {
+        "scan_id": "S120",
+        "folio": "66r",
+        "act": "Act II",
+        "subbook": "IIb_Cosmic_Wheels",
+        "quill": "Q1",
+        "regime": "G4",
+        "genre": "dense_text_starred",
+        "words": 301,
+        "lines": 37,
+        "labels": 0,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.7072,
+        "quire_signature": null,
+        "visual_observation": "Conjugate partner of 57v: vertical 2-col left-margin key table pairing 15 index words with 27 single glyphs; #2 codex orphan-pointer leaf."
+      },
+      {
+        "scan_id": "S121",
+        "folio": "66v",
+        "act": "Act II",
+        "subbook": "IIb_Cosmic_Wheels",
+        "quill": "Q1",
+        "regime": "G3",
+        "genre": "botanical_single",
+        "words": 122,
+        "lines": 18,
+        "labels": 2,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.568,
+        "quire_signature": "8 (66v bottom-right, closes 10-leaf Quire 8 [ff.57-66] surrounding excised ff.59-64)",
+        "visual_observation": "Banded-leaf red-root herb bearing inked Quire Signature '8' at bottom-right (proving ff.57-66 was a 10-leaf quinion)."
+      },
+      {
+        "scan_id": "S135",
+        "folio": "73v",
+        "act": "Act II",
+        "subbook": "IIb_Cosmic_Wheels",
+        "quill": "Q2",
+        "regime": "G3",
+        "genre": "radial_wheel",
+        "words": 66,
+        "lines": 10,
+        "labels": 20,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.3506,
+        "quire_signature": null,
+        "visual_observation": "Left flank of G3: closing Act II wheel (central blue crossbow figure, 30 star-nymph sectors, Q2, Op/Nom=0.35)."
+      },
+      {
+        "scan_id": "S136",
+        "folio": "75r",
+        "act": "Act III",
+        "subbook": "IIIa_HydroThermal_Baths",
+        "quill": "Q1",
+        "regime": "G4",
+        "genre": "conduit_figures",
+        "words": 331,
+        "lines": 73,
+        "labels": 3,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 1.8052,
+        "quire_signature": null,
+        "visual_observation": "Right flank of G3: opening Act III hydro-thermal cascade canopy & pools (Q1, G4, Op/Nom=1.80: 5.1x register jump!)."
+      },
+      {
+        "scan_id": "S155",
+        "folio": "84v",
+        "act": "Act III",
+        "subbook": "IIIa_HydroThermal_Baths",
+        "quill": "Q1",
+        "regime": "G4",
+        "genre": "dense_text_starred",
+        "words": 295,
+        "lines": 45,
+        "labels": 3,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 2.0391,
+        "quire_signature": "13 (84v bottom-right, closes 10-leaf Quire 13 [ff.75-84] opening after excised f.74)",
+        "visual_observation": "Twin blue-pool hydro-thermal page bearing Quire Signature '13' at bottom-right (ff.75-84 = 10-leaf Quire 13)."
+      },
+      {
+        "scan_id": "S167",
+        "folio": "90v (part)",
+        "act": "Act IV",
+        "subbook": "IVb_Pharma_Herbs",
+        "quill": "Q1",
+        "regime": "G1",
+        "genre": "botanical_single",
+        "words": 124,
+        "lines": 35,
+        "labels": 2,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.7025,
+        "quire_signature": "15 (90v bottom-right, closes Quire 15 right before excised ff.91-92)",
+        "visual_observation": "Left flank of G4: blue-tri-flower serrated herb bearing inked Quire Signature '15' at bottom-right."
+      },
+      {
+        "scan_id": "S168",
+        "folio": "93r",
+        "act": "Act IV",
+        "subbook": "IVb_Pharma_Herbs",
+        "quill": "Q1",
+        "regime": "G0",
+        "genre": "botanical_single",
+        "words": 183,
+        "lines": 50,
+        "labels": 5,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.9422,
+        "quire_signature": null,
+        "visual_observation": "Right flank of G4: dotted dome-head herb with drooping green leaves & red roots; sharp 9-ridge spine stub."
+      },
+      {
+        "scan_id": "S169",
+        "folio": "93v",
+        "act": "Act IV",
+        "subbook": "IVb_Pharma_Herbs",
+        "quill": "Q0",
+        "regime": "G0",
+        "genre": "botanical_single",
+        "words": 103,
+        "lines": 30,
+        "labels": 0,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 1.2353,
+        "quire_signature": null,
+        "visual_observation": "4-tuber pod plant with red berry clusters (Hand Q0, Regime G0)."
+      },
+      {
+        "scan_id": "S175",
+        "folio": "96v",
+        "act": "Act IV",
+        "subbook": "IVb_Pharma_Herbs",
+        "quill": "Q0",
+        "regime": "G1",
+        "genre": "botanical_single",
+        "words": 68,
+        "lines": 24,
+        "labels": 6,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.5211,
+        "quire_signature": "17 (96v bottom-right, closes Quire 17 [ff.91-96] right before excised ff.97-98)",
+        "visual_observation": "Left flank of G5: ivy-leaf red-raceme herb bearing Quire Signature '17' at bottom-right and sharp vertical cut stub."
+      },
+      {
+        "scan_id": "S176",
+        "folio": "99r",
+        "act": "Act IV",
+        "subbook": "IVc_JarCatalog_2",
+        "quill": "Q0",
+        "regime": "G0",
+        "genre": "miniature_grid_catalog",
+        "words": 237,
+        "lines": 52,
+        "labels": 23,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 1.078,
+        "quire_signature": null,
+        "visual_observation": "Right flank of G5: abrupt jump to 4 red-painted apothecary jars + 23 micro-labeled root/organ rows (#3 orphan-pointer leaf)."
+      },
+      {
+        "scan_id": "S177",
+        "folio": "99v",
+        "act": "Act IV",
+        "subbook": "IVc_JarCatalog_2",
+        "quill": "Q1",
+        "regime": "G0",
+        "genre": "miniature_grid_catalog",
+        "words": 241,
+        "lines": 64,
+        "labels": 22,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 1.5029,
+        "quire_signature": null,
+        "visual_observation": "4 polychrome red/blue banded apothecary jars + 22 labeled pharmaceutical root specimens (Op/Nom=1.50)."
+      },
+      {
+        "scan_id": "S183",
+        "folio": "102v (part)",
+        "act": "Act IV",
+        "subbook": "IVc_JarCatalog_2",
+        "quill": "Q0",
+        "regime": "G1",
+        "genre": "miniature_grid_catalog",
+        "words": 176,
+        "lines": 45,
+        "labels": 15,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.7834,
+        "quire_signature": "19 (102v bottom-right, closes Quire 19 [ff.97-102] before 14-leaf Act V Quire 20 [ff.103-116])",
+        "visual_observation": "Closing Act IV 2-jar root catalog page bearing Quire Signature '19' at bottom-right."
+      },
+      {
+        "scan_id": "S194",
+        "folio": "108r",
+        "act": "Act V",
+        "subbook": "V_Star_Recipe_Canon",
+        "quill": "Q1",
+        "regime": "G4",
+        "genre": "dense_text_starred",
+        "words": 455,
+        "lines": 57,
+        "labels": 1,
+        "verified_marginal_stars": 15,
+        "op_to_nom_ratio": 2.738,
+        "quire_signature": null,
+        "visual_observation": "Act V star-recipe recto (15 left-margin stars alternating rust-red wash and unpainted ink; Op/Nom=2.74)."
+      },
+      {
+        "scan_id": "S195",
+        "folio": "108v",
+        "act": "Act V",
+        "subbook": "V_Star_Recipe_Canon",
+        "quill": "Q0",
+        "regime": "G4",
+        "genre": "dense_text_starred",
+        "words": 536,
+        "lines": 64,
+        "labels": 1,
+        "verified_marginal_stars": 16,
+        "op_to_nom_ratio": 2.4801,
+        "quire_signature": null,
+        "visual_observation": "Left flank of G6: 16 left-margin stars (536 words, Op/Nom=2.48) facing center-quire excision fold."
+      },
+      {
+        "scan_id": "S196",
+        "folio": "111r",
+        "act": "Act V",
+        "subbook": "V_Star_Recipe_Canon",
+        "quill": "Q0",
+        "regime": "G4",
+        "genre": "dense_text_starred",
+        "words": 506,
+        "lines": 59,
+        "labels": 0,
+        "verified_marginal_stars": 16,
+        "op_to_nom_ratio": 1.7961,
+        "quire_signature": null,
+        "visual_observation": "Right flank of G6: 16 left-margin stars (506 words, Op/Nom=1.80) with two stacked cut vellum stubs in left spine crease."
+      }
+    ],
+    "gutter_stub_comparison": {
+      "excised_openings_count": 6,
+      "intact_nonfoldout_openings_count": 83,
+      "excised_mean_stub_ridges": 7.333,
+      "excised_std_stub_ridges": 2.134,
+      "intact_mean_stub_ridges": 5.651,
+      "intact_std_stub_ridges": 2.645,
+      "ridge_count_ratio_excised_vs_intact": 1.298,
+      "ridge_mannwhitney_p_one_sided": 0.0548,
+      "excised_mean_ridge_prominence": 10.918,
+      "intact_mean_ridge_prominence": 8.266,
+      "prominence_mannwhitney_p_one_sided": 0.22816
+    },
+    "wet_offset_and_quire8_anchor": {
+      "codex_rank1_wet_offset_pair": {
+        "left_folio": "57v",
+        "right_folio": "58r",
+        "left_scan": "S115",
+        "right_scan": "S116",
+        "ncc_left_from_right": 0.4583,
+        "ncc_right_from_left": 0.2882,
+        "ncc_sym": 0.3733,
+        "shift": [
+          8,
+          20
+        ],
+        "missing_between": []
+      },
+      "intact_vs_gap_offset_mannwhitney_p": 0.4774,
+      "quire8_symmetric_collation": {
+        "preceding_quire7_signature_scan": "S113 (56v, inked signature '7')",
+        "closing_quire8_signature_scan": "S121 (66v, inked signature '8')",
+        "original_leaf_count": 10,
+        "surviving_outer_bifolia": [
+          "f.57 <-> f.66 (57v single-glyph wheel ring <-> 66r 2-col left-margin 27-glyph + 15-word key table)",
+          "f.58 <-> f.65 (58r 3-star + 58v 1-star unillustrated concordance #1 stem hub <-> 65r-65v star-herb)"
+        ],
+        "excised_inner_bifolia": [
+          "f.59 <-> f.64",
+          "f.60 <-> f.63",
+          "f.61 <-> f.62"
+        ],
+        "conjugate_folio_sum_invariant": 123
+      }
+    }
+  },
+  "boundary_permutation_proof": {
+    "n_permutations": 10000,
+    "seed": 20261222,
+    "block_sizes_preserved": [
+      1,
+      6,
+      1,
+      2,
+      2,
+      2
+    ],
+    "n_codex_leaves_total": 116,
+    "n_surviving_leaves": 102,
+    "n_interior_openings": 101,
+    "n_tests": 7,
+    "n_significant_fdr_005": 7,
+    "p_values": [
+      0.00039996000399960006,
+      0.0005999400059994001,
+      0.0011998800119988001,
+      0.027497250274972504,
+      0.027597240275972403,
+      0.026497350264973504,
+      0.025697430256974303
+    ],
+    "q_values": [
+      0.0020997900209979003,
+      0.0020997900209979003,
+      0.0027997200279972004,
+      0.027597240275972403,
+      0.027597240275972403,
+      0.027597240275972403,
+      0.027597240275972403
+    ],
+    "tests": [
+      {
+        "test_id": "B1_subbook_hinge_concentration_weighted",
+        "description": "Fraction of 14 missing folios excised at macro sub-book transition hinges",
+        "folio_weighted": true,
+        "observed": 0.78571,
+        "null_mean": 0.08854,
+        "null_std": 0.14092,
+        "null_ci95": [
+          0.0,
+          0.5
+        ],
+        "z_score": 4.9475,
+        "p_value": 0.0004,
+        "q_fdr": 0.0021,
+        "significant_fdr_005": true
+      },
+      {
+        "test_id": "B2_subbook_hinge_site_rate_unweighted",
+        "description": "Fraction of 6 excision sites falling at macro sub-book transition hinges",
+        "folio_weighted": false,
+        "observed": 0.66667,
+        "null_mean": 0.0892,
+        "null_std": 0.11298,
+        "null_ci95": [
+          0.0,
+          0.33333
+        ],
+        "z_score": 5.111,
+        "p_value": 0.0006,
+        "q_fdr": 0.0021,
+        "significant_fdr_005": true
+      },
+      {
+        "test_id": "B3_strict_facing_subbook_boundary_weighted",
+        "description": "Fraction of 14 missing folios across strict facing-page sub-book switches",
+        "folio_weighted": true,
+        "observed": 0.64286,
+        "null_mean": 0.05787,
+        "null_std": 0.11484,
+        "null_ci95": [
+          0.0,
+          0.42857
+        ],
+        "z_score": 5.094,
+        "p_value": 0.0012,
+        "q_fdr": 0.0028,
+        "significant_fdr_005": true
+      },
+      {
+        "test_id": "B4_multimodal_boundary_score_weighted",
+        "description": "Folio-weighted 8-axis standardized boundary discontinuity score",
+        "folio_weighted": true,
+        "observed": 0.79513,
+        "null_mean": -0.00342,
+        "null_std": 0.2815,
+        "null_ci95": [
+          -0.36478,
+          0.82788
+        ],
+        "z_score": 2.8367,
+        "p_value": 0.027497,
+        "q_fdr": 0.027597,
+        "significant_fdr_005": true
+      },
+      {
+        "test_id": "B5_unsupervised_step_discontinuity_weighted",
+        "description": "Label-free 6-axis step discontinuity (genre, regime, words, labels, Op/Nom, quill PCA)",
+        "folio_weighted": true,
+        "observed": 0.61169,
+        "null_mean": -0.00281,
+        "null_std": 0.27649,
+        "null_ci95": [
+          -0.41288,
+          0.64884
+        ],
+        "z_score": 2.2225,
+        "p_value": 0.027597,
+        "q_fdr": 0.027597,
+        "significant_fdr_005": true
+      },
+      {
+        "test_id": "B6_word_density_cliff_jump_weighted",
+        "description": "Folio-weighted page word-count cliff |delta words/page| across gap openings",
+        "folio_weighted": true,
+        "observed": 182.85714,
+        "null_mean": 71.80934,
+        "null_std": 46.25507,
+        "null_ci95": [
+          20.5,
+          189.94821
+        ],
+        "z_score": 2.4008,
+        "p_value": 0.026497,
+        "q_fdr": 0.027597,
+        "significant_fdr_005": true
+      },
+      {
+        "test_id": "B7_post_act1_operational_half_concentration",
+        "description": "Concentration of excised leaves in the post-Act-I half of the codex (ff.58-116)",
+        "folio_weighted": true,
+        "observed": 0.92857,
+        "null_mean": 0.44727,
+        "null_std": 0.24874,
+        "null_ci95": [
+          0.0,
+          0.92857
+        ],
+        "z_score": 1.9349,
+        "p_value": 0.025697,
+        "q_fdr": 0.027597,
+        "significant_fdr_005": true
+      }
+    ],
+    "null_histograms": {
+      "B1_subbook_hinge_concentration_weighted": {
+        "counts": [
+          5599,
+          0,
+          1203,
+          0,
+          1822,
+          0,
+          300,
+          0,
+          175,
+          0,
+          24,
+          0,
+          579,
+          0,
+          106,
+          0,
+          142,
+          0,
+          26,
+          0,
+          21,
+          3
+        ],
+        "bin_edges": [
+          0.0,
+          0.0357,
+          0.0714,
+          0.1071,
+          0.1429,
+          0.1786,
+          0.2143,
+          0.25,
+          0.2857,
+          0.3214,
+          0.3571,
+          0.3929,
+          0.4286,
+          0.4643,
+          0.5,
+          0.5357,
+          0.5714,
+          0.6071,
+          0.6429,
+          0.6786,
+          0.7143,
+          0.75,
+          0.7857
+        ],
+        "observed": 0.78571
+      },
+      "B5_unsupervised_step_discontinuity_weighted": {
+        "counts": [
+          67,
+          287,
+          743,
+          1286,
+          1679,
+          1709,
+          1311,
+          1004,
+          723,
+          453,
+          291,
+          145,
+          74,
+          67,
+          33,
+          12,
+          17,
+          31,
+          40,
+          13,
+          7,
+          8
+        ],
+        "bin_edges": [
+          -0.5864,
+          -0.4886,
+          -0.3907,
+          -0.2929,
+          -0.1951,
+          -0.0972,
+          0.0006,
+          0.0984,
+          0.1963,
+          0.2941,
+          0.3919,
+          0.4898,
+          0.5876,
+          0.6854,
+          0.7833,
+          0.8811,
+          0.9789,
+          1.0768,
+          1.1746,
+          1.2724,
+          1.3703,
+          1.4681,
+          1.5659
+        ],
+        "observed": 0.61169
+      }
+    }
+  },
+  "orphan_stem_tomography": {
+    "deletion_calibration_1000": {
+      "n_trials": 1000,
+      "seed": 20261299,
+      "observed_surviving_zero_catalog_orphan_stems": 153,
+      "observed_high_likelihood_catalog_candidates": 114,
+      "uniform_14_folio_deletion": {
+        "newly_orphaned_stems_down_ge2_mean": 11.945,
+        "newly_orphaned_stems_down_ge2_std": 5.176,
+        "newly_orphaned_stems_down_ge2_ci95": [
+          3.0,
+          23.0
+        ],
+        "newly_orphaned_stems_down_ge1_mean": 39.118,
+        "newly_orphaned_stems_down_ge1_std": 12.54,
+        "newly_orphaned_stems_down_ge1_ci95": [
+          16.98,
+          66.02
+        ],
+        "cross_act_p005_edge_loss_pct_mean": 25.54,
+        "s158_hub_degree_drop_mean": 2.422,
+        "s117_hub_degree_drop_mean": 2.139
+      },
+      "held_out_block_1_6_1_2_2_2_recovery_benchmark": {
+        "newly_orphaned_stems_down_ge2_mean": 12.295,
+        "newly_orphaned_stems_down_ge2_ci95": [
+          2.0,
+          28.0
+        ],
+        "genre_recovery_accuracy": 0.6209,
+        "genre_majority_baseline": 0.5185,
+        "quill_recovery_accuracy": 0.5563,
+        "quill_majority_baseline": 0.4881,
+        "regime_recovery_accuracy": 0.4994,
+        "regime_majority_baseline": 0.3052,
+        "word_count_14folio_pearson_r": 0.8492,
+        "word_count_14folio_mae": 551.15,
+        "word_count_naive_baseline_mae": 1109.9,
+        "word_count_residual_std": 719.11,
+        "label_count_14folio_pearson_r": 0.3384,
+        "label_count_14folio_mae": 59.06,
+        "label_count_naive_baseline_mae": 63.09,
+        "label_count_residual_std": 80.53,
+        "orphan_stem_routing_n_tested": 166793,
+        "orphan_stem_routing_top1_accuracy": 0.3218,
+        "orphan_stem_routing_uniform_baseline": 0.1667,
+        "orphan_stem_routing_size_prior_baseline": 0.2531,
+        "orphan_stem_routing_top2_accuracy": 0.5466
+      }
+    },
+    "key_quire_hypothesis_tests": {
+      "n_permutations": 10000,
+      "tests": [
+        {
+          "test_id": "K1_f58_concordance_stem_betweenness",
+          "description": "58v (S117) #1 codex de-drifted stem betweenness centrality vs 10,000 folio draws",
+          "observed": 0.040996,
+          "null_mean": 0.013027,
+          "null_std": 0.018699,
+          "z_score": 1.4958,
+          "p_value": 0.092291,
+          "q_fdr": 0.092291
+        },
+        {
+          "test_id": "K2_quire8_f58_f66_dangling_orphan_pointer_pair",
+          "description": "Quire 8 surviving frame (f.58 Rank #1 + f.66 Rank #2) dangling downstream stems vs 78 catalog folios",
+          "observed": 22.5,
+          "null_mean": 5.0609,
+          "null_std": 3.0817,
+          "z_score": 5.659,
+          "p_value": 0.0003,
+          "q_fdr": 0.0012
+        },
+        {
+          "test_id": "K3_site_g3_act2_act3_chasm_discontinuity",
+          "description": "Site G3 (73v<->75r, excised f.74) label-free step discontinuity (#1 non-foldout in codex)",
+          "observed": 1.7735,
+          "null_mean": 0.0104,
+          "null_std": 0.5703,
+          "z_score": 3.0918,
+          "p_value": 0.023098,
+          "q_fdr": 0.030797
+        },
+        {
+          "test_id": "K4_site_g5_f99_f100_jar_resumption_orphan_pair",
+          "description": "Site G5 right-flank jar resumption (f.99 Rank #3 + f.100 Rank #4) dangling downstream stems",
+          "observed": 14.0,
+          "null_mean": 5.0609,
+          "null_std": 3.0817,
+          "z_score": 2.9008,
+          "p_value": 0.017798,
+          "q_fdr": 0.030797
+        }
+      ],
+      "top_dangling_orphan_pointer_folios_of_78": [
+        {
+          "folio_num": 58,
+          "rare_stem_count": 104,
+          "exclusive_downstream_stems_count": 23,
+          "exclusive_act5_stems_count": 16,
+          "exclusive_downstream_rate": 0.2212,
+          "sample_stems": [
+            "agi",
+            "aiel",
+            "alu",
+            "bkcm",
+            "brii",
+            "eihu",
+            "elefq",
+            "fht",
+            "fhuccd",
+            "giii",
+            "glucd",
+            "ihio"
+          ],
+          "rank_of_78": 1
+        },
+        {
+          "folio_num": 66,
+          "rare_stem_count": 82,
+          "exclusive_downstream_stems_count": 22,
+          "exclusive_act5_stems_count": 14,
+          "exclusive_downstream_rate": 0.2683,
+          "sample_stems": [
+            "aebbkae",
+            "aiehaa",
+            "bpiqo",
+            "ebsebbiko",
+            "fbhcd",
+            "fem",
+            "fkik",
+            "gpi",
+            "hca",
+            "hpqul",
+            "iig",
+            "iihi"
+          ],
+          "rank_of_78": 2
+        },
+        {
+          "folio_num": 99,
+          "rare_stem_count": 88,
+          "exclusive_downstream_stems_count": 14,
+          "exclusive_act5_stems_count": 12,
+          "exclusive_downstream_rate": 0.1591,
+          "sample_stems": [
+            "bik",
+            "bsua",
+            "efaa",
+            "efkio",
+            "ehaqug",
+            "ekk",
+            "etafeehafakiieg",
+            "feccd",
+            "fhiaf",
+            "kluc",
+            "lug",
+            "qeae"
+          ],
+          "rank_of_78": 3
+        },
+        {
+          "folio_num": 100,
+          "rare_stem_count": 77,
+          "exclusive_downstream_stems_count": 14,
+          "exclusive_act5_stems_count": 11,
+          "exclusive_downstream_rate": 0.1818,
+          "sample_stems": [
+            "befa",
+            "beguc",
+            "efa",
+            "efigie",
+            "efpe",
+            "eger",
+            "eleg",
+            "geha",
+            "iefp",
+            "kpi",
+            "ktel",
+            "pehi"
+          ],
+          "rank_of_78": 4
+        },
+        {
+          "folio_num": 34,
+          "rare_stem_count": 43,
+          "exclusive_downstream_stems_count": 14,
+          "exclusive_act5_stems_count": 9,
+          "exclusive_downstream_rate": 0.3256,
+          "sample_stems": [
+            "aiokqo",
+            "aot",
+            "aql",
+            "bhaa",
+            "etag",
+            "hulef",
+            "il",
+            "irt",
+            "lrq",
+            "ohcccd",
+            "ohu",
+            "pqicf"
+          ],
+          "rank_of_78": 5
+        },
+        {
+          "folio_num": 43,
+          "rare_stem_count": 58,
+          "exclusive_downstream_stems_count": 12,
+          "exclusive_act5_stems_count": 5,
+          "exclusive_downstream_rate": 0.2069,
+          "sample_stems": [
+            "efhiiqe",
+            "ehaqothocg",
+            "elpi",
+            "enhao",
+            "ento",
+            "iqo",
+            "lbe",
+            "lhb",
+            "qkiiq",
+            "qqcd",
+            "rtg",
+            "ufpq"
+          ],
+          "rank_of_78": 6
+        },
+        {
+          "folio_num": 39,
+          "rare_stem_count": 50,
+          "exclusive_downstream_stems_count": 11,
+          "exclusive_act5_stems_count": 8,
+          "exclusive_downstream_rate": 0.22,
+          "sample_stems": [
+            "aefk",
+            "bbucd",
+            "efhuf",
+            "ehew",
+            "ettpq",
+            "haqi",
+            "hugcd",
+            "ica",
+            "igiho",
+            "klbo",
+            "ufaiq"
+          ],
+          "rank_of_78": 7
+        },
+        {
+          "folio_num": 46,
+          "rare_stem_count": 52,
+          "exclusive_downstream_stems_count": 11,
+          "exclusive_act5_stems_count": 4,
+          "exclusive_downstream_rate": 0.2115,
+          "sample_stems": [
+            "aecc",
+            "befuccd",
+            "behbiqo",
+            "eluccc",
+            "gii",
+            "igit",
+            "iiquc",
+            "kck",
+            "pkuc",
+            "qoba",
+            "thcf"
+          ],
+          "rank_of_78": 8
+        },
+        {
+          "folio_num": 40,
+          "rare_stem_count": 45,
+          "exclusive_downstream_stems_count": 10,
+          "exclusive_act5_stems_count": 8,
+          "exclusive_downstream_rate": 0.2222,
+          "sample_stems": [
+            "bucc",
+            "buf",
+            "ehiq",
+            "elef",
+            "fhi",
+            "irk",
+            "kad",
+            "kgib",
+            "ucle",
+            "ufq"
+          ],
+          "rank_of_78": 9
+        },
+        {
+          "folio_num": 50,
+          "rare_stem_count": 41,
+          "exclusive_downstream_stems_count": 10,
+          "exclusive_act5_stems_count": 8,
+          "exclusive_downstream_rate": 0.2439,
+          "sample_stems": [
+            "abhai",
+            "efhpehaqo",
+            "efhucc",
+            "ehad",
+            "ehicc",
+            "fhuca",
+            "htg",
+            "klug",
+            "pgto",
+            "qucl"
+          ],
+          "rank_of_78": 10
+        },
+        {
+          "folio_num": 101,
+          "rare_stem_count": 77,
+          "exclusive_downstream_stems_count": 10,
+          "exclusive_act5_stems_count": 6,
+          "exclusive_downstream_rate": 0.1299,
+          "sample_stems": [
+            "akire",
+            "aquccc",
+            "egiri",
+            "enka",
+            "feh",
+            "keq",
+            "khi",
+            "kic",
+            "kqeccc",
+            "tcf"
+          ],
+          "rank_of_78": 11
+        },
+        {
+          "folio_num": 51,
+          "rare_stem_count": 42,
+          "exclusive_downstream_stems_count": 9,
+          "exclusive_act5_stems_count": 6,
+          "exclusive_downstream_rate": 0.2143,
+          "sample_stems": [
+            "aiqa",
+            "bspaqem",
+            "fqucc",
+            "gs",
+            "iat",
+            "ohkeqak",
+            "pak",
+            "paquccd",
+            "qob"
+          ],
+          "rank_of_78": 12
+        }
+      ],
+      "act3_zero_catalog_orphan_profile_ff75_84": [
+        {
+          "folio_num": 75,
+          "rare_stem_count": 81,
+          "zero_catalog_orphan_count": 32,
+          "zero_catalog_orphan_rate": 0.3951,
+          "sample_stems": [
+            "aiq",
+            "aoeh",
+            "art",
+            "bsul",
+            "efhiqotha",
+            "ehclkao",
+            "faao",
+            "faiqo",
+            "fbk",
+            "fpako"
+          ]
+        },
+        {
+          "folio_num": 76,
+          "rare_stem_count": 101,
+          "zero_catalog_orphan_count": 31,
+          "zero_catalog_orphan_rate": 0.3069,
+          "sample_stems": [
+            "aecd",
+            "alu",
+            "aquc",
+            "aqud",
+            "bbec",
+            "ebko",
+            "efki",
+            "ehefp",
+            "eihaq",
+            "enhia"
+          ]
+        },
+        {
+          "folio_num": 77,
+          "rare_stem_count": 89,
+          "zero_catalog_orphan_count": 21,
+          "zero_catalog_orphan_rate": 0.236,
+          "sample_stems": [
+            "cdeh",
+            "fhp",
+            "fka",
+            "gah",
+            "geka",
+            "haccd",
+            "hefq",
+            "huca",
+            "iqug",
+            "lahpiqo"
+          ]
+        },
+        {
+          "folio_num": 78,
+          "rare_stem_count": 51,
+          "zero_catalog_orphan_count": 13,
+          "zero_catalog_orphan_rate": 0.2549,
+          "sample_stems": [
+            "aiq",
+            "eaabkk",
+            "efhiqotha",
+            "efki",
+            "faiqo",
+            "hqgn",
+            "iecd",
+            "igiqo",
+            "kgcd",
+            "laik"
+          ]
+        },
+        {
+          "folio_num": 79,
+          "rare_stem_count": 97,
+          "zero_catalog_orphan_count": 25,
+          "zero_catalog_orphan_rate": 0.2577,
+          "sample_stems": [
+            "aet",
+            "bbec",
+            "bhip",
+            "bkcm",
+            "efki",
+            "elt",
+            "fbbe",
+            "gehucd",
+            "ghqi",
+            "hucc"
+          ]
+        },
+        {
+          "folio_num": 80,
+          "rare_stem_count": 93,
+          "zero_catalog_orphan_count": 22,
+          "zero_catalog_orphan_rate": 0.2366,
+          "sample_stems": [
+            "ahucd",
+            "atcdaehao",
+            "brii",
+            "efht",
+            "efkccd",
+            "fhiccg",
+            "fpq",
+            "gecc",
+            "gehucd",
+            "ghucc"
+          ]
+        },
+        {
+          "folio_num": 81,
+          "rare_stem_count": 49,
+          "zero_catalog_orphan_count": 12,
+          "zero_catalog_orphan_rate": 0.2449,
+          "sample_stems": [
+            "efel",
+            "fht",
+            "huca",
+            "itao",
+            "kakcf",
+            "kto",
+            "ofhiqo",
+            "oht",
+            "pquc",
+            "qkq"
+          ]
+        },
+        {
+          "folio_num": 82,
+          "rare_stem_count": 78,
+          "zero_catalog_orphan_count": 23,
+          "zero_catalog_orphan_rate": 0.2949,
+          "sample_stems": [
+            "aiq",
+            "akf",
+            "bhae",
+            "efkccd",
+            "elt",
+            "eosi",
+            "fkg",
+            "fpako",
+            "gao",
+            "giii"
+          ]
+        },
+        {
+          "folio_num": 83,
+          "rare_stem_count": 85,
+          "zero_catalog_orphan_count": 29,
+          "zero_catalog_orphan_rate": 0.3412,
+          "sample_stems": [
+            "ahpi",
+            "ahucd",
+            "akf",
+            "art",
+            "atcdaehao",
+            "ehclkao",
+            "ehiccg",
+            "elefq",
+            "elt",
+            "faiqo"
+          ]
+        },
+        {
+          "folio_num": 84,
+          "rare_stem_count": 66,
+          "zero_catalog_orphan_count": 18,
+          "zero_catalog_orphan_rate": 0.2727,
+          "sample_stems": [
+            "aigi",
+            "ehefp",
+            "ehub",
+            "fkg",
+            "hefq",
+            "hiqucd",
+            "hpiq",
+            "iecd",
+            "igiko",
+            "lefha"
+          ]
+        }
+      ]
+    },
+    "top_candidate_orphan_stems": [
+      {
+        "stem": "bhpie",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 1,
+        "switchboard_85_86_df": 1,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 1.0,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S157",
+          "S200"
+        ],
+        "top_surfaces": [
+          "bhpie"
+        ],
+        "primary_routed_site": "G4",
+        "primary_routing_share": 0.1759,
+        "primary_routing_score": 0.3612,
+        "site_routing_shares": {
+          "G1": 0.1489,
+          "G2": 0.171,
+          "G3": 0.1663,
+          "G4": 0.1759,
+          "G5": 0.1639,
+          "G6": 0.1739
+        }
+      },
+      {
+        "stem": "bsicb",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 1,
+        "switchboard_85_86_df": 1,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.5,
+        "catalog_citation_score": 1.0,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S158",
+          "S200"
+        ],
+        "top_surfaces": [
+          "bsicba",
+          "ebsicb"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.182,
+        "primary_routing_score": 0.3952,
+        "site_routing_shares": {
+          "G1": 0.1331,
+          "G2": 0.182,
+          "G3": 0.1643,
+          "G4": 0.1773,
+          "G5": 0.1634,
+          "G6": 0.18
+        }
+      },
+      {
+        "stem": "ihio",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 1,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 1,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 1.0,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S116",
+          "S185"
+        ],
+        "top_surfaces": [
+          "ihio"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.3476,
+        "primary_routing_score": 0.8672,
+        "site_routing_shares": {
+          "G1": 0.1089,
+          "G2": 0.3476,
+          "G3": 0.1431,
+          "G4": 0.133,
+          "G5": 0.128,
+          "G6": 0.1393
+        }
+      },
+      {
+        "stem": "iikqi",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 1,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 1,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 1.0,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S116",
+          "S184"
+        ],
+        "top_surfaces": [
+          "iikqi",
+          "iikqib"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.3559,
+        "primary_routing_score": 0.8557,
+        "site_routing_shares": {
+          "G1": 0.1079,
+          "G2": 0.3559,
+          "G3": 0.1373,
+          "G4": 0.1338,
+          "G5": 0.1203,
+          "G6": 0.1449
+        }
+      },
+      {
+        "stem": "ipek",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 1,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 1,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.5,
+        "catalog_citation_score": 1.0,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S116",
+          "S187"
+        ],
+        "top_surfaces": [
+          "gipeki",
+          "ipek"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.3504,
+        "primary_routing_score": 0.8932,
+        "site_routing_shares": {
+          "G1": 0.116,
+          "G2": 0.3504,
+          "G3": 0.1363,
+          "G4": 0.133,
+          "G5": 0.1286,
+          "G6": 0.1356
+        }
+      },
+      {
+        "stem": "ipn",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 0,
+        "switchboard_85_86_df": 2,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.5,
+        "catalog_citation_score": 1.0,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S157",
+          "S158"
+        ],
+        "top_surfaces": [
+          "ipnf",
+          "bipng"
+        ],
+        "primary_routed_site": "G4",
+        "primary_routing_share": 0.1859,
+        "primary_routing_score": 0.4102,
+        "site_routing_shares": {
+          "G1": 0.1333,
+          "G2": 0.1775,
+          "G3": 0.168,
+          "G4": 0.1859,
+          "G5": 0.1637,
+          "G6": 0.1716
+        }
+      },
+      {
+        "stem": "icf",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 1,
+        "switchboard_85_86_df": 1,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 0.5,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.875,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S158",
+          "S201"
+        ],
+        "top_surfaces": [
+          "aaicf",
+          "icfo"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.1873,
+        "primary_routing_score": 0.4206,
+        "site_routing_shares": {
+          "G1": 0.1281,
+          "G2": 0.1873,
+          "G3": 0.1673,
+          "G4": 0.1734,
+          "G5": 0.1615,
+          "G6": 0.1825
+        }
+      },
+      {
+        "stem": "ufhao",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 1,
+        "switchboard_85_86_df": 1,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 0.5,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.875,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S158",
+          "S197"
+        ],
+        "top_surfaces": [
+          "qufhao",
+          "ufhaof"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2428,
+        "primary_routing_score": 0.5742,
+        "site_routing_shares": {
+          "G1": 0.1215,
+          "G2": 0.1666,
+          "G3": 0.1534,
+          "G4": 0.1667,
+          "G5": 0.1491,
+          "G6": 0.2428
+        }
+      },
+      {
+        "stem": "glucd",
+        "page_df": 3,
+        "total_occurrences": 3,
+        "downstream_df": 3,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 1,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.3333,
+        "nom_surface_fraction": 0.6667,
+        "line_initial_rate": 0.3333,
+        "catalog_citation_score": 0.7667,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S117",
+          "S185",
+          "S206"
+        ],
+        "top_surfaces": [
+          "glucd",
+          "tglucd"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.3001,
+        "primary_routing_score": 0.7713,
+        "site_routing_shares": {
+          "G1": 0.1076,
+          "G2": 0.3001,
+          "G3": 0.1539,
+          "G4": 0.148,
+          "G5": 0.1416,
+          "G6": 0.1487
+        }
+      },
+      {
+        "stem": "fhuccd",
+        "page_df": 6,
+        "total_occurrences": 6,
+        "downstream_df": 5,
+        "act5_df": 4,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 1,
+        "act3_bath_df": 1,
+        "pure_downstream_zero_bath": false,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 0.0,
+        "line_initial_rate": 0.1667,
+        "catalog_citation_score": 0.75,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S117",
+          "S138",
+          "S190",
+          "S192",
+          "S197",
+          "S201"
+        ],
+        "top_surfaces": [
+          "fhuccd"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.2349,
+        "primary_routing_score": 0.7047,
+        "site_routing_shares": {
+          "G1": 0.095,
+          "G2": 0.2349,
+          "G3": 0.2021,
+          "G4": 0.1248,
+          "G5": 0.1202,
+          "G6": 0.223
+        }
+      },
+      {
+        "stem": "ufem",
+        "page_df": 4,
+        "total_occurrences": 5,
+        "downstream_df": 4,
+        "act5_df": 3,
+        "switchboard_85_86_df": 1,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 0.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.75,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S158",
+          "S194",
+          "S196",
+          "S200"
+        ],
+        "top_surfaces": [
+          "ufem"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2628,
+        "primary_routing_score": 0.6244,
+        "site_routing_shares": {
+          "G1": 0.1186,
+          "G2": 0.1629,
+          "G3": 0.1573,
+          "G4": 0.1561,
+          "G5": 0.1422,
+          "G6": 0.2628
+        }
+      },
+      {
+        "stem": "eriaf",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 1,
+        "switchboard_85_86_df": 1,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 0.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.75,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S158",
+          "S201"
+        ],
+        "top_surfaces": [
+          "eriaf"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.1873,
+        "primary_routing_score": 0.4206,
+        "site_routing_shares": {
+          "G1": 0.1281,
+          "G2": 0.1873,
+          "G3": 0.1673,
+          "G4": 0.1734,
+          "G5": 0.1615,
+          "G6": 0.1825
+        }
+      },
+      {
+        "stem": "hula",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 1,
+        "switchboard_85_86_df": 1,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 0.0,
+        "line_initial_rate": 0.5,
+        "catalog_citation_score": 0.75,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S158",
+          "S200"
+        ],
+        "top_surfaces": [
+          "hulaf",
+          "hulaa"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.182,
+        "primary_routing_score": 0.3952,
+        "site_routing_shares": {
+          "G1": 0.1331,
+          "G2": 0.182,
+          "G3": 0.1643,
+          "G4": 0.1773,
+          "G5": 0.1634,
+          "G6": 0.18
+        }
+      },
+      {
+        "stem": "qoa",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 1,
+        "switchboard_85_86_df": 1,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 0.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.75,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S159",
+          "S194"
+        ],
+        "top_surfaces": [
+          "hqoae"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2414,
+        "primary_routing_score": 0.4817,
+        "site_routing_shares": {
+          "G1": 0.1367,
+          "G2": 0.1612,
+          "G3": 0.1612,
+          "G4": 0.1527,
+          "G5": 0.1468,
+          "G6": 0.2414
+        }
+      },
+      {
+        "stem": "giii",
+        "page_df": 3,
+        "total_occurrences": 4,
+        "downstream_df": 2,
+        "act5_df": 1,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 1,
+        "act3_bath_df": 1,
+        "pure_downstream_zero_bath": false,
+        "op_surface_fraction": 0.5,
+        "nom_surface_fraction": 0.75,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.7125,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S116",
+          "S151",
+          "S206"
+        ],
+        "top_surfaces": [
+          "giiiqo",
+          "egiiiio",
+          "egiii"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.331,
+        "primary_routing_score": 0.8498,
+        "site_routing_shares": {
+          "G1": 0.1152,
+          "G2": 0.331,
+          "G3": 0.1434,
+          "G4": 0.1354,
+          "G5": 0.131,
+          "G6": 0.144
+        }
+      },
+      {
+        "stem": "haccd",
+        "page_df": 4,
+        "total_occurrences": 4,
+        "downstream_df": 3,
+        "act5_df": 3,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 1,
+        "pure_downstream_zero_bath": false,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.5,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S141",
+          "S188",
+          "S192",
+          "S202"
+        ],
+        "top_surfaces": [
+          "ghaccd",
+          "bhaccd"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2302,
+        "primary_routing_score": 0.5091,
+        "site_routing_shares": {
+          "G1": 0.1364,
+          "G2": 0.161,
+          "G3": 0.1597,
+          "G4": 0.1574,
+          "G5": 0.1553,
+          "G6": 0.2302
+        }
+      },
+      {
+        "stem": "hqib",
+        "page_df": 4,
+        "total_occurrences": 4,
+        "downstream_df": 4,
+        "act5_df": 4,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.25,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S190",
+          "S198",
+          "S199",
+          "S202"
+        ],
+        "top_surfaces": [
+          "hqib"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2915,
+        "primary_routing_score": 0.7265,
+        "site_routing_shares": {
+          "G1": 0.1192,
+          "G2": 0.151,
+          "G3": 0.1459,
+          "G4": 0.1523,
+          "G5": 0.1401,
+          "G6": 0.2915
+        }
+      },
+      {
+        "stem": "lucc",
+        "page_df": 3,
+        "total_occurrences": 4,
+        "downstream_df": 2,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 1,
+        "pure_downstream_zero_bath": false,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.5,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S145",
+          "S195",
+          "S199"
+        ],
+        "top_surfaces": [
+          "lucc"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2666,
+        "primary_routing_score": 0.6389,
+        "site_routing_shares": {
+          "G1": 0.1211,
+          "G2": 0.1599,
+          "G3": 0.1554,
+          "G4": 0.1532,
+          "G5": 0.1438,
+          "G6": 0.2666
+        }
+      },
+      {
+        "stem": "bbaiq",
+        "page_df": 3,
+        "total_occurrences": 3,
+        "downstream_df": 3,
+        "act5_df": 3,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S193",
+          "S195",
+          "S202"
+        ],
+        "top_surfaces": [
+          "bbaiq",
+          "bbaiqa",
+          "bbaiqef"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.3036,
+        "primary_routing_score": 0.7269,
+        "site_routing_shares": {
+          "G1": 0.115,
+          "G2": 0.1452,
+          "G3": 0.1507,
+          "G4": 0.1455,
+          "G5": 0.14,
+          "G6": 0.3036
+        }
+      },
+      {
+        "stem": "gah",
+        "page_df": 3,
+        "total_occurrences": 3,
+        "downstream_df": 2,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 1,
+        "pure_downstream_zero_bath": false,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.3333,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S140",
+          "S199",
+          "S205"
+        ],
+        "top_surfaces": [
+          "igaho",
+          "egahb",
+          "ggah"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2231,
+        "primary_routing_score": 0.495,
+        "site_routing_shares": {
+          "G1": 0.1345,
+          "G2": 0.1633,
+          "G3": 0.1645,
+          "G4": 0.1622,
+          "G5": 0.1525,
+          "G6": 0.2231
+        }
+      },
+      {
+        "stem": "lefka",
+        "page_df": 3,
+        "total_occurrences": 3,
+        "downstream_df": 2,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 1,
+        "pure_downstream_zero_bath": false,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.3333,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S137",
+          "S184",
+          "S195"
+        ],
+        "top_surfaces": [
+          "lefka"
+        ],
+        "primary_routed_site": "G3",
+        "primary_routing_share": 0.2452,
+        "primary_routing_score": 0.6002,
+        "site_routing_shares": {
+          "G1": 0.1129,
+          "G2": 0.1495,
+          "G3": 0.2452,
+          "G4": 0.1423,
+          "G5": 0.1316,
+          "G6": 0.2185
+        }
+      },
+      {
+        "stem": "lswn",
+        "page_df": 3,
+        "total_occurrences": 3,
+        "downstream_df": 3,
+        "act5_df": 3,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 1.0,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S186",
+          "S190",
+          "S203"
+        ],
+        "top_surfaces": [
+          "lswn"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2149,
+        "primary_routing_score": 0.487,
+        "site_routing_shares": {
+          "G1": 0.1408,
+          "G2": 0.1708,
+          "G3": 0.168,
+          "G4": 0.1592,
+          "G5": 0.1463,
+          "G6": 0.2149
+        }
+      },
+      {
+        "stem": "qeccc",
+        "page_df": 3,
+        "total_occurrences": 3,
+        "downstream_df": 2,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 1,
+        "pure_downstream_zero_bath": false,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S145",
+          "S190",
+          "S199"
+        ],
+        "top_surfaces": [
+          "qeccc"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2221,
+        "primary_routing_score": 0.5205,
+        "site_routing_shares": {
+          "G1": 0.1331,
+          "G2": 0.1672,
+          "G3": 0.1646,
+          "G4": 0.1619,
+          "G5": 0.1511,
+          "G6": 0.2221
+        }
+      },
+      {
+        "stem": "bbpk",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S201",
+          "S203"
+        ],
+        "top_surfaces": [
+          "bbpko",
+          "bbpkaa"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2172,
+        "primary_routing_score": 0.462,
+        "site_routing_shares": {
+          "G1": 0.1287,
+          "G2": 0.1809,
+          "G3": 0.1639,
+          "G4": 0.1583,
+          "G5": 0.151,
+          "G6": 0.2172
+        }
+      },
+      {
+        "stem": "befpiq",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S191",
+          "S205"
+        ],
+        "top_surfaces": [
+          "bbefpiq",
+          "befpiq"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.1977,
+        "primary_routing_score": 0.4363,
+        "site_routing_shares": {
+          "G1": 0.1504,
+          "G2": 0.1683,
+          "G3": 0.1671,
+          "G4": 0.1662,
+          "G5": 0.1503,
+          "G6": 0.1977
+        }
+      },
+      {
+        "stem": "bpqucd",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S202",
+          "S205"
+        ],
+        "top_surfaces": [
+          "bbpqucd",
+          "gbpqucd"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2085,
+        "primary_routing_score": 0.3877,
+        "site_routing_shares": {
+          "G1": 0.1487,
+          "G2": 0.1551,
+          "G3": 0.1684,
+          "G4": 0.1636,
+          "G5": 0.1557,
+          "G6": 0.2085
+        }
+      },
+      {
+        "stem": "bskq",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 1.0,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S186",
+          "S191"
+        ],
+        "top_surfaces": [
+          "bskqef",
+          "bskqi"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.1948,
+        "primary_routing_score": 0.4311,
+        "site_routing_shares": {
+          "G1": 0.1476,
+          "G2": 0.1733,
+          "G3": 0.1661,
+          "G4": 0.1651,
+          "G5": 0.1531,
+          "G6": 0.1948
+        }
+      },
+      {
+        "stem": "bspeqfi",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S187",
+          "S201"
+        ],
+        "top_surfaces": [
+          "bspeqfi"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2061,
+        "primary_routing_score": 0.4548,
+        "site_routing_shares": {
+          "G1": 0.1328,
+          "G2": 0.1805,
+          "G3": 0.167,
+          "G4": 0.1551,
+          "G5": 0.1585,
+          "G6": 0.2061
+        }
+      },
+      {
+        "stem": "gequcc",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.5,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S190",
+          "S193"
+        ],
+        "top_surfaces": [
+          "igequcca",
+          "ggequccg"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2551,
+        "primary_routing_score": 0.6032,
+        "site_routing_shares": {
+          "G1": 0.1385,
+          "G2": 0.1563,
+          "G3": 0.1543,
+          "G4": 0.1539,
+          "G5": 0.1419,
+          "G6": 0.2551
+        }
+      },
+      {
+        "stem": "ghab",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S196",
+          "S199"
+        ],
+        "top_surfaces": [
+          "ghaba",
+          "ghabb"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.3131,
+        "primary_routing_score": 0.7818,
+        "site_routing_shares": {
+          "G1": 0.1165,
+          "G2": 0.1489,
+          "G3": 0.146,
+          "G4": 0.1484,
+          "G5": 0.1271,
+          "G6": 0.3131
+        }
+      },
+      {
+        "stem": "uff",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.7,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S184",
+          "S196"
+        ],
+        "top_surfaces": [
+          "luffk",
+          "quffef"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2839,
+        "primary_routing_score": 0.6245,
+        "site_routing_shares": {
+          "G1": 0.116,
+          "G2": 0.1574,
+          "G3": 0.1645,
+          "G4": 0.1507,
+          "G5": 0.1274,
+          "G6": 0.2839
+        }
+      },
+      {
+        "stem": "fht",
+        "page_df": 8,
+        "total_occurrences": 8,
+        "downstream_df": 7,
+        "act5_df": 6,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 1,
+        "act3_bath_df": 1,
+        "pure_downstream_zero_bath": false,
+        "op_surface_fraction": 0.125,
+        "nom_surface_fraction": 0.0,
+        "line_initial_rate": 0.125,
+        "catalog_citation_score": 0.6937,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S116",
+          "S149",
+          "S190",
+          "S193",
+          "S195",
+          "S200",
+          "S204",
+          "S206"
+        ],
+        "top_surfaces": [
+          "fht",
+          "fhto",
+          "fhtqo",
+          "fhtt"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.2704,
+        "primary_routing_score": 0.7407,
+        "site_routing_shares": {
+          "G1": 0.105,
+          "G2": 0.2704,
+          "G3": 0.1421,
+          "G4": 0.1336,
+          "G5": 0.1302,
+          "G6": 0.2187
+        }
+      },
+      {
+        "stem": "ph",
+        "page_df": 3,
+        "total_occurrences": 3,
+        "downstream_df": 3,
+        "act5_df": 1,
+        "switchboard_85_86_df": 1,
+        "index_58_df": 1,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.3333,
+        "nom_surface_fraction": 0.3333,
+        "line_initial_rate": 0.3333,
+        "catalog_citation_score": 0.6833,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S117",
+          "S157",
+          "S192"
+        ],
+        "top_surfaces": [
+          "hpht",
+          "ephg",
+          "ophf"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.2811,
+        "primary_routing_score": 0.783,
+        "site_routing_shares": {
+          "G1": 0.1116,
+          "G2": 0.2811,
+          "G3": 0.136,
+          "G4": 0.1522,
+          "G5": 0.1317,
+          "G6": 0.1874
+        }
+      },
+      {
+        "stem": "agi",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 1,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 1,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.5,
+        "nom_surface_fraction": 0.5,
+        "line_initial_rate": 1.0,
+        "catalog_citation_score": 0.65,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S116",
+          "S195"
+        ],
+        "top_surfaces": [
+          "bagib",
+          "oagiqo"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.3192,
+        "primary_routing_score": 0.8481,
+        "site_routing_shares": {
+          "G1": 0.1093,
+          "G2": 0.3192,
+          "G3": 0.128,
+          "G4": 0.1296,
+          "G5": 0.1196,
+          "G6": 0.1944
+        }
+      },
+      {
+        "stem": "bbum",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 1,
+        "switchboard_85_86_df": 1,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.5,
+        "nom_surface_fraction": 0.5,
+        "line_initial_rate": 0.5,
+        "catalog_citation_score": 0.65,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S158",
+          "S193"
+        ],
+        "top_surfaces": [
+          "tbbum",
+          "gbbum"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.216,
+        "primary_routing_score": 0.5022,
+        "site_routing_shares": {
+          "G1": 0.1277,
+          "G2": 0.1728,
+          "G3": 0.1618,
+          "G4": 0.1669,
+          "G5": 0.1548,
+          "G6": 0.216
+        }
+      },
+      {
+        "stem": "eihu",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 0,
+        "switchboard_85_86_df": 1,
+        "index_58_df": 1,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.5,
+        "nom_surface_fraction": 0.5,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.65,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S116",
+          "S158"
+        ],
+        "top_surfaces": [
+          "pieihul",
+          "leihuf"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.3304,
+        "primary_routing_score": 0.8813,
+        "site_routing_shares": {
+          "G1": 0.1114,
+          "G2": 0.3304,
+          "G3": 0.1344,
+          "G4": 0.1479,
+          "G5": 0.1336,
+          "G6": 0.1422
+        }
+      },
+      {
+        "stem": "suf",
+        "page_df": 2,
+        "total_occurrences": 2,
+        "downstream_df": 2,
+        "act5_df": 1,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 1,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.5,
+        "nom_surface_fraction": 0.5,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.65,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S116",
+          "S197"
+        ],
+        "top_surfaces": [
+          "ehsuf",
+          "bsufef"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.3191,
+        "primary_routing_score": 0.8443,
+        "site_routing_shares": {
+          "G1": 0.1038,
+          "G2": 0.3191,
+          "G3": 0.1208,
+          "G4": 0.1292,
+          "G5": 0.1176,
+          "G6": 0.2096
+        }
+      },
+      {
+        "stem": "uccm",
+        "page_df": 4,
+        "total_occurrences": 4,
+        "downstream_df": 4,
+        "act5_df": 2,
+        "switchboard_85_86_df": 1,
+        "index_58_df": 1,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.25,
+        "nom_surface_fraction": 0.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.6375,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S116",
+          "S158",
+          "S193",
+          "S202"
+        ],
+        "top_surfaces": [
+          "uccm",
+          "tuccm"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.2975,
+        "primary_routing_score": 0.8064,
+        "site_routing_shares": {
+          "G1": 0.1076,
+          "G2": 0.2975,
+          "G3": 0.1373,
+          "G4": 0.141,
+          "G5": 0.1355,
+          "G6": 0.1811
+        }
+      },
+      {
+        "stem": "bbpiaf",
+        "page_df": 3,
+        "total_occurrences": 4,
+        "downstream_df": 3,
+        "act5_df": 3,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 0.75,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.6375,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S187",
+          "S189",
+          "S201"
+        ],
+        "top_surfaces": [
+          "bbpiaf",
+          "ebbpiaf"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2155,
+        "primary_routing_score": 0.4654,
+        "site_routing_shares": {
+          "G1": 0.134,
+          "G2": 0.1759,
+          "G3": 0.1604,
+          "G4": 0.1599,
+          "G5": 0.1543,
+          "G6": 0.2155
+        }
+      },
+      {
+        "stem": "pqug",
+        "page_df": 6,
+        "total_occurrences": 6,
+        "downstream_df": 4,
+        "act5_df": 3,
+        "switchboard_85_86_df": 1,
+        "index_58_df": 0,
+        "act3_bath_df": 2,
+        "pure_downstream_zero_bath": false,
+        "op_surface_fraction": 0.8333,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.625,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S138",
+          "S153",
+          "S158",
+          "S189",
+          "S201",
+          "S206"
+        ],
+        "top_surfaces": [
+          "pqug",
+          "bpqug"
+        ],
+        "primary_routed_site": "G3",
+        "primary_routing_share": 0.2475,
+        "primary_routing_score": 0.6125,
+        "site_routing_shares": {
+          "G1": 0.1178,
+          "G2": 0.1643,
+          "G3": 0.2475,
+          "G4": 0.1499,
+          "G5": 0.1456,
+          "G6": 0.175
+        }
+      },
+      {
+        "stem": "egel",
+        "page_df": 3,
+        "total_occurrences": 3,
+        "downstream_df": 2,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 1,
+        "pure_downstream_zero_bath": false,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 0.6667,
+        "line_initial_rate": 0.3333,
+        "catalog_citation_score": 0.6167,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S156",
+          "S194",
+          "S200"
+        ],
+        "top_surfaces": [
+          "qegel",
+          "egell",
+          "gegel"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.232,
+        "primary_routing_score": 0.4833,
+        "site_routing_shares": {
+          "G1": 0.1312,
+          "G2": 0.1657,
+          "G3": 0.1575,
+          "G4": 0.1651,
+          "G5": 0.1484,
+          "G6": 0.232
+        }
+      },
+      {
+        "stem": "lelpi",
+        "page_df": 3,
+        "total_occurrences": 3,
+        "downstream_df": 2,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 1,
+        "pure_downstream_zero_bath": false,
+        "op_surface_fraction": 0.0,
+        "nom_surface_fraction": 0.6667,
+        "line_initial_rate": 0.3333,
+        "catalog_citation_score": 0.6167,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S147",
+          "S186",
+          "S200"
+        ],
+        "top_surfaces": [
+          "lelpia",
+          "elelpio",
+          "lelpio"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.1842,
+        "primary_routing_score": 0.3834,
+        "site_routing_shares": {
+          "G1": 0.1413,
+          "G2": 0.1743,
+          "G3": 0.1692,
+          "G4": 0.1681,
+          "G5": 0.163,
+          "G6": 0.1842
+        }
+      },
+      {
+        "stem": "thrcc",
+        "page_df": 3,
+        "total_occurrences": 3,
+        "downstream_df": 2,
+        "act5_df": 1,
+        "switchboard_85_86_df": 1,
+        "index_58_df": 0,
+        "act3_bath_df": 1,
+        "pure_downstream_zero_bath": false,
+        "op_surface_fraction": 0.6667,
+        "nom_surface_fraction": 0.6667,
+        "line_initial_rate": 0.3333,
+        "catalog_citation_score": 0.6167,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S140",
+          "S157",
+          "S192"
+        ],
+        "top_surfaces": [
+          "thrcci",
+          "ithrcc",
+          "thrccc"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2221,
+        "primary_routing_score": 0.5304,
+        "site_routing_shares": {
+          "G1": 0.1337,
+          "G2": 0.1628,
+          "G3": 0.1591,
+          "G4": 0.1681,
+          "G5": 0.1541,
+          "G6": 0.2221
+        }
+      },
+      {
+        "stem": "iqug",
+        "page_df": 4,
+        "total_occurrences": 5,
+        "downstream_df": 2,
+        "act5_df": 2,
+        "switchboard_85_86_df": 0,
+        "index_58_df": 0,
+        "act3_bath_df": 2,
+        "pure_downstream_zero_bath": false,
+        "op_surface_fraction": 0.2,
+        "nom_surface_fraction": 1.0,
+        "line_initial_rate": 0.2,
+        "catalog_citation_score": 0.61,
+        "morphology_class": "Nominal/Ingredient-Slot Candidate",
+        "host_scans": [
+          "S141",
+          "S156",
+          "S184",
+          "S195"
+        ],
+        "top_surfaces": [
+          "iiiqug",
+          "iqug",
+          "ehiqug",
+          "hiqug"
+        ],
+        "primary_routed_site": "G6",
+        "primary_routing_share": 0.2314,
+        "primary_routing_score": 0.5164,
+        "site_routing_shares": {
+          "G1": 0.1269,
+          "G2": 0.1692,
+          "G3": 0.1674,
+          "G4": 0.1595,
+          "G5": 0.1455,
+          "G6": 0.2314
+        }
+      },
+      {
+        "stem": "tam",
+        "page_df": 2,
+        "total_occurrences": 3,
+        "downstream_df": 2,
+        "act5_df": 0,
+        "switchboard_85_86_df": 1,
+        "index_58_df": 1,
+        "act3_bath_df": 0,
+        "pure_downstream_zero_bath": true,
+        "op_surface_fraction": 0.3333,
+        "nom_surface_fraction": 0.0,
+        "line_initial_rate": 0.0,
+        "catalog_citation_score": 0.6,
+        "morphology_class": "Index/Switchboard-Anchored Candidate",
+        "host_scans": [
+          "S116",
+          "S158"
+        ],
+        "top_surfaces": [
+          "etam",
+          "ehtam"
+        ],
+        "primary_routed_site": "G2",
+        "primary_routing_share": 0.3304,
+        "primary_routing_score": 0.8813,
+        "site_routing_shares": {
+          "G1": 0.1114,
+          "G2": 0.3304,
+          "G3": 0.1344,
+          "G4": 0.1479,
+          "G5": 0.1336,
+          "G6": 0.1422
+        }
+      }
+    ]
+  },
+  "excision_sites": [
+    {
+      "site_id": "G1",
+      "title": "Site G1 (f.12) — Quire 2 Q1 Inner-Bifolium Herbal Excision",
+      "missing_folios": [
+        12
+      ],
+      "missing_folio_count": 1,
+      "missing_page_count": 2,
+      "left_flanking": {
+        "folio": "11v",
+        "scan_id": "S025",
+        "act": "Act I",
+        "subbook": "Ia_Botanical_Q0",
+        "quill": "Q1",
+        "regime": "G0",
+        "genre": "botanical_single",
+        "words": 63,
+        "lines": 19,
+        "labels": 1,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 1.0727,
+        "quire_signature": null
+      },
+      "right_flanking": {
+        "folio": "13r",
+        "scan_id": "S026",
+        "act": "Act I",
+        "subbook": "Ia_Botanical_Q0",
+        "quill": "Q1",
+        "regime": "G0",
+        "genre": "botanical_single",
+        "words": 84,
+        "lines": 19,
+        "labels": 0,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 1.386,
+        "quire_signature": null
+      },
+      "physical_codicology": {
+        "quire_number": 2,
+        "quire_span": "ff.9–16 (8-leaf quaternio; outer bifolia 9–16 & 10–15 in Q0, inner insert 11–13 in Q1)",
+        "bifolium_role": "Quire-Center Conjugate Half-Sheet (paired with surviving f.13 inside Q1 insert)",
+        "conjugate_partners": [
+          "12 <-> 13 (center bifolium of Quire 2)"
+        ],
+        "gutter_stub_ridges": 4,
+        "gutter_ridge_prominence": 5.4408,
+        "cross_gutter_mirror_ncc": 0.1815,
+        "left_visual_note": "Left flank of G1: green/brown cone-scaled plant with blue crest, 2-col base text (Q1).",
+        "right_visual_note": "Right flank of G1: bulbous rust-red collared root, serrated green/ochre leaves; secondary '16' top-right."
+      },
+      "step_discontinuity": {
+        "act_jump": 0,
+        "subbook_hinge_jump": 0,
+        "strict_facing_subbook_jump": 0,
+        "genre_jump": 0,
+        "regime_jump": 0,
+        "quill_jump": 0,
+        "quill_pca_distance": 1.4793,
+        "delta_words": 21,
+        "delta_labels": 1,
+        "delta_log2_op_nom": 0.3697,
+        "composite_boundary_z": -0.5141,
+        "unsupervised_step_z": -0.6042,
+        "codex_discontinuity_rank_of_101": 91
+      },
+      "tomographic_reconstruction": {
+        "epistemic_tier": "T2/T3",
+        "predicted_genre": "botanical_single",
+        "predicted_genre_detailed": "botanical_single",
+        "genre_confidence": 0.667,
+        "predicted_quill_hand": "Q1",
+        "quill_probabilities": {
+          "Q0": 0.333,
+          "Q1": 0.667
+        },
+        "predicted_regime": "G0",
+        "predicted_op_to_nom_mean": 1.081,
+        "predicted_op_to_nom_range": [
+          0.78,
+          1.49
+        ],
+        "estimated_lost_words_28page_basis_mean": 159.8,
+        "estimated_lost_words_28page_basis_ci95": [
+          20.0,
+          338.1
+        ],
+        "estimated_lost_words_per_page_mean": 79.9,
+        "estimated_lost_labels_mean": 1.3,
+        "estimated_lost_labels_ci95": [
+          0.0,
+          11.2
+        ],
+        "estimated_lost_starred_entries": null,
+        "top_routed_orphan_stems": [
+          {
+            "stem": "bhpie",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1489,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S157",
+              "S200"
+            ],
+            "top_surfaces": [
+              "bhpie"
+            ]
+          },
+          {
+            "stem": "ipn",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 2,
+            "act5_df": 0,
+            "routing_share": 0.1333,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S157",
+              "S158"
+            ],
+            "top_surfaces": [
+              "ipnf",
+              "bipng"
+            ]
+          },
+          {
+            "stem": "bsicb",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1331,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S158",
+              "S200"
+            ],
+            "top_surfaces": [
+              "bsicba",
+              "ebsicb"
+            ]
+          },
+          {
+            "stem": "befpiq",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 0,
+            "act5_df": 2,
+            "routing_share": 0.1504,
+            "catalog_citation_score": 0.7,
+            "morphology_class": "Nominal/Ingredient-Slot Candidate",
+            "host_scans": [
+              "S191",
+              "S205"
+            ],
+            "top_surfaces": [
+              "bbefpiq",
+              "befpiq"
+            ]
+          },
+          {
+            "stem": "bpqucd",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 0,
+            "act5_df": 2,
+            "routing_share": 0.1487,
+            "catalog_citation_score": 0.7,
+            "morphology_class": "Nominal/Ingredient-Slot Candidate",
+            "host_scans": [
+              "S202",
+              "S205"
+            ],
+            "top_surfaces": [
+              "bbpqucd",
+              "gbpqucd"
+            ]
+          },
+          {
+            "stem": "bskq",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 0,
+            "act5_df": 2,
+            "routing_share": 0.1476,
+            "catalog_citation_score": 0.7,
+            "morphology_class": "Nominal/Ingredient-Slot Candidate",
+            "host_scans": [
+              "S186",
+              "S191"
+            ],
+            "top_surfaces": [
+              "bskqef",
+              "bskqi"
+            ]
+          },
+          {
+            "stem": "icf",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1281,
+            "catalog_citation_score": 0.875,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S158",
+              "S201"
+            ],
+            "top_surfaces": [
+              "aaicf",
+              "icfo"
+            ]
+          },
+          {
+            "stem": "ipek",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 1,
+            "switchboard_85_86_df": 0,
+            "act5_df": 1,
+            "routing_share": 0.116,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S116",
+              "S187"
+            ],
+            "top_surfaces": [
+              "gipeki",
+              "ipek"
+            ]
+          }
+        ],
+        "structural_synthesis": "[T2/T3] Single Q1 botanical leaf (f.12, conjugate with f.13) excised from the center of Quire 2's 3-folio Q1 insert (ff.11-13) embedded inside Q0 Book Ia."
+      }
+    },
+    {
+      "site_id": "G2",
+      "title": "Site G2 (ff.59–64) — Excised 6-Folio (3-Bifolium) Center of Key/Concordance Quire 8",
+      "missing_folios": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "missing_folio_count": 6,
+      "missing_page_count": 12,
+      "left_flanking": {
+        "folio": "58v",
+        "scan_id": "S117",
+        "act": "Act II",
+        "subbook": "IIa_StarIndex_Hinge_57v_58v",
+        "quill": "Q0",
+        "regime": "G1",
+        "genre": "dense_text_starred",
+        "words": 326,
+        "lines": 80,
+        "labels": 0,
+        "verified_marginal_stars": 1,
+        "op_to_nom_ratio": 0.5737,
+        "quire_signature": null
+      },
+      "right_flanking": {
+        "folio": "65r",
+        "scan_id": "S118",
+        "act": "Act II",
+        "subbook": "IIb_Cosmic_Wheels",
+        "quill": "Q1",
+        "regime": "G3",
+        "genre": "botanical_single",
+        "words": 33,
+        "lines": 18,
+        "labels": 1,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.2727,
+        "quire_signature": null
+      },
+      "physical_codicology": {
+        "quire_number": 8,
+        "quire_span": "ff.57–66 (10-leaf quinion bounded by Quire Sig '7' on 56v [S113] and '8' on 66v [S121])",
+        "bifolium_role": "Three Complete Innermost Conjugate Bifolia Excised From Gathering Center",
+        "conjugate_partners": [
+          "59 <-> 64 (excised inner bifolium 3; outer surviving: 57<->66 glyph-key & 58<->65 star-hub)",
+          "60 <-> 63 (excised inner bifolium 4)",
+          "61 <-> 62 (excised innermost center bifolium 5)"
+        ],
+        "gutter_stub_ridges": 6,
+        "gutter_ridge_prominence": 5.525,
+        "cross_gutter_mirror_ncc": 0.1681,
+        "left_visual_note": "Left flank of G2: 1 top-left 7-pointed star + 3 unstarred paragraphs; #1 codex stem betweenness hub (bc=0.0732); ragged gutter cut stub.",
+        "right_visual_note": "Right flank of G2: prominent 5-ridge torn/cut vellum stub bundle on left spine; star-flower herb with 3-word root label."
+      },
+      "step_discontinuity": {
+        "act_jump": 0,
+        "subbook_hinge_jump": 1,
+        "strict_facing_subbook_jump": 1,
+        "genre_jump": 1,
+        "regime_jump": 1,
+        "quill_jump": 1,
+        "quill_pca_distance": 6.1461,
+        "delta_words": 293,
+        "delta_labels": 1,
+        "delta_log2_op_nom": 1.073,
+        "composite_boundary_z": 1.2608,
+        "unsupervised_step_z": 1.1773,
+        "codex_discontinuity_rank_of_101": 5
+      },
+      "tomographic_reconstruction": {
+        "epistemic_tier": "T2/T3",
+        "predicted_genre": "botanical_single",
+        "predicted_genre_detailed": "hybrid_concordance_and_astral_wheels (dense_text_starred + radial_wheel)",
+        "genre_confidence": 0.5,
+        "predicted_quill_hand": "Q1",
+        "quill_probabilities": {
+          "Q0": 0.281,
+          "Q1": 0.719
+        },
+        "predicted_regime": "G3",
+        "predicted_op_to_nom_mean": 0.539,
+        "predicted_op_to_nom_range": [
+          0.39,
+          0.74
+        ],
+        "estimated_lost_words_28page_basis_mean": 1769.9,
+        "estimated_lost_words_28page_basis_ci95": [
+          1106.2,
+          2433.5
+        ],
+        "estimated_lost_words_per_page_mean": 147.5,
+        "estimated_lost_labels_mean": 124.0,
+        "estimated_lost_labels_ci95": [
+          62.7,
+          185.3
+        ],
+        "estimated_lost_starred_entries": {
+          "mean": 18,
+          "ci95": [
+            8,
+            32
+          ],
+          "basis": "Continuation of 58r-58v starred concordance format across 1-2 inner leaves + astral wheel tables"
+        },
+        "top_routed_orphan_stems": [
+          {
+            "stem": "iikqi",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 1,
+            "switchboard_85_86_df": 0,
+            "act5_df": 1,
+            "routing_share": 0.3559,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S116",
+              "S184"
+            ],
+            "top_surfaces": [
+              "iikqi",
+              "iikqib"
+            ]
+          },
+          {
+            "stem": "ipek",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 1,
+            "switchboard_85_86_df": 0,
+            "act5_df": 1,
+            "routing_share": 0.3504,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S116",
+              "S187"
+            ],
+            "top_surfaces": [
+              "gipeki",
+              "ipek"
+            ]
+          },
+          {
+            "stem": "ihio",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 1,
+            "switchboard_85_86_df": 0,
+            "act5_df": 1,
+            "routing_share": 0.3476,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S116",
+              "S185"
+            ],
+            "top_surfaces": [
+              "ihio"
+            ]
+          },
+          {
+            "stem": "giii",
+            "page_df": 3,
+            "downstream_df": 2,
+            "index_58_df": 1,
+            "switchboard_85_86_df": 0,
+            "act5_df": 1,
+            "routing_share": 0.331,
+            "catalog_citation_score": 0.7125,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S116",
+              "S151",
+              "S206"
+            ],
+            "top_surfaces": [
+              "giiiqo",
+              "egiiiio",
+              "egiii"
+            ]
+          },
+          {
+            "stem": "glucd",
+            "page_df": 3,
+            "downstream_df": 3,
+            "index_58_df": 1,
+            "switchboard_85_86_df": 0,
+            "act5_df": 2,
+            "routing_share": 0.3001,
+            "catalog_citation_score": 0.7667,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S117",
+              "S185",
+              "S206"
+            ],
+            "top_surfaces": [
+              "glucd",
+              "tglucd"
+            ]
+          },
+          {
+            "stem": "eihu",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 1,
+            "switchboard_85_86_df": 1,
+            "act5_df": 0,
+            "routing_share": 0.3304,
+            "catalog_citation_score": 0.65,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S116",
+              "S158"
+            ],
+            "top_surfaces": [
+              "pieihul",
+              "leihuf"
+            ]
+          },
+          {
+            "stem": "agi",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 1,
+            "switchboard_85_86_df": 0,
+            "act5_df": 1,
+            "routing_share": 0.3192,
+            "catalog_citation_score": 0.65,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S116",
+              "S195"
+            ],
+            "top_surfaces": [
+              "bagib",
+              "oagiqo"
+            ]
+          },
+          {
+            "stem": "suf",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 1,
+            "switchboard_85_86_df": 0,
+            "act5_df": 1,
+            "routing_share": 0.3191,
+            "catalog_citation_score": 0.65,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S116",
+              "S197"
+            ],
+            "top_surfaces": [
+              "ehsuf",
+              "bsufef"
+            ]
+          }
+        ],
+        "structural_synthesis": "[T1/T3] Six contiguous leaves (ff.59-64 = 3 center bifolia 59-64, 60-63, 61-62) excised from the exact middle of 10-leaf Quire 8 (ff.57-66, Sig '8' on 66v), framed by 57v's single-glyph ring, 58r-58v's starred concordance (#1 codex stem hub & #1 orphan pointer), and 66r's 2-column 27-glyph + 15-word index margin (#2 orphan pointer)."
+      }
+    },
+    {
+      "site_id": "G3",
+      "title": "Site G3 (f.74) — Exact Act II Cosmic Wheel -> Act III Hydro-Thermal Boundary Hinge",
+      "missing_folios": [
+        74
+      ],
+      "missing_folio_count": 1,
+      "missing_page_count": 2,
+      "left_flanking": {
+        "folio": "73v",
+        "scan_id": "S135",
+        "act": "Act II",
+        "subbook": "IIb_Cosmic_Wheels",
+        "quill": "Q2",
+        "regime": "G3",
+        "genre": "radial_wheel",
+        "words": 66,
+        "lines": 10,
+        "labels": 20,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.3506,
+        "quire_signature": null
+      },
+      "right_flanking": {
+        "folio": "75r",
+        "scan_id": "S136",
+        "act": "Act III",
+        "subbook": "IIIa_HydroThermal_Baths",
+        "quill": "Q1",
+        "regime": "G4",
+        "genre": "conduit_figures",
+        "words": 331,
+        "lines": 73,
+        "labels": 3,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 1.8052,
+        "quire_signature": null
+      },
+      "physical_codicology": {
+        "quire_number": 12,
+        "quire_span": "Closing leaf of Act II Quire 12 immediately before Quire 13 [ff.75–84, Sig '13' on 84v]",
+        "bifolium_role": "Terminal Quire-Boundary & Inter-Act Section Divider Leaf",
+        "conjugate_partners": [
+          "74 (closing leaf of Quire 12 prior to Act III opening on 75r)"
+        ],
+        "gutter_stub_ridges": 9,
+        "gutter_ridge_prominence": 16.3194,
+        "cross_gutter_mirror_ncc": 0.2714,
+        "left_visual_note": "Left flank of G3: closing Act II wheel (central blue crossbow figure, 30 star-nymph sectors, Q2, Op/Nom=0.35).",
+        "right_visual_note": "Right flank of G3: opening Act III hydro-thermal cascade canopy & pools (Q1, G4, Op/Nom=1.80: 5.1x register jump!)."
+      },
+      "step_discontinuity": {
+        "act_jump": 1,
+        "subbook_hinge_jump": 1,
+        "strict_facing_subbook_jump": 1,
+        "genre_jump": 1,
+        "regime_jump": 1,
+        "quill_jump": 1,
+        "quill_pca_distance": 5.0132,
+        "delta_words": 265,
+        "delta_labels": 17,
+        "delta_log2_op_nom": 2.3643,
+        "composite_boundary_z": 2.4442,
+        "unsupervised_step_z": 1.7735,
+        "codex_discontinuity_rank_of_101": 2
+      },
+      "tomographic_reconstruction": {
+        "epistemic_tier": "T2/T3",
+        "predicted_genre": "dense_text_starred",
+        "predicted_genre_detailed": "transitional_wheel_to_conduit_bridge (radial_wheel / conduit_figures)",
+        "genre_confidence": 0.5,
+        "predicted_quill_hand": "Q1",
+        "quill_probabilities": {
+          "Q1": 0.833,
+          "Q2": 0.167
+        },
+        "predicted_regime": "G3",
+        "predicted_op_to_nom_mean": 0.655,
+        "predicted_op_to_nom_range": [
+          0.47,
+          0.9
+        ],
+        "estimated_lost_words_28page_basis_mean": 462.0,
+        "estimated_lost_words_28page_basis_ci95": [
+          85.3,
+          838.7
+        ],
+        "estimated_lost_words_per_page_mean": 231.0,
+        "estimated_lost_labels_mean": 24.5,
+        "estimated_lost_labels_ci95": [
+          0.0,
+          52.5
+        ],
+        "estimated_lost_starred_entries": null,
+        "top_routed_orphan_stems": [
+          {
+            "stem": "lefka",
+            "page_df": 3,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 0,
+            "act5_df": 2,
+            "routing_share": 0.2452,
+            "catalog_citation_score": 0.7,
+            "morphology_class": "Nominal/Ingredient-Slot Candidate",
+            "host_scans": [
+              "S137",
+              "S184",
+              "S195"
+            ],
+            "top_surfaces": [
+              "lefka"
+            ]
+          },
+          {
+            "stem": "pqug",
+            "page_df": 6,
+            "downstream_df": 4,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 3,
+            "routing_share": 0.2475,
+            "catalog_citation_score": 0.625,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S138",
+              "S153",
+              "S158",
+              "S189",
+              "S201",
+              "S206"
+            ],
+            "top_surfaces": [
+              "pqug",
+              "bpqug"
+            ]
+          },
+          {
+            "stem": "tiq",
+            "page_df": 5,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 0,
+            "act5_df": 2,
+            "routing_share": 0.2937,
+            "catalog_citation_score": 0.42,
+            "morphology_class": "Nominal/Ingredient-Slot Candidate",
+            "host_scans": [
+              "S136",
+              "S139",
+              "S142",
+              "S199",
+              "S203"
+            ],
+            "top_surfaces": [
+              "tiqeg",
+              "ktiqn",
+              "itiqb"
+            ]
+          },
+          {
+            "stem": "fhuccd",
+            "page_df": 6,
+            "downstream_df": 5,
+            "index_58_df": 1,
+            "switchboard_85_86_df": 0,
+            "act5_df": 4,
+            "routing_share": 0.2021,
+            "catalog_citation_score": 0.75,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S117",
+              "S138",
+              "S190",
+              "S192",
+              "S197",
+              "S201"
+            ],
+            "top_surfaces": [
+              "fhuccd"
+            ]
+          },
+          {
+            "stem": "ipn",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 2,
+            "act5_df": 0,
+            "routing_share": 0.168,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S157",
+              "S158"
+            ],
+            "top_surfaces": [
+              "ipnf",
+              "bipng"
+            ]
+          },
+          {
+            "stem": "bhpie",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1663,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S157",
+              "S200"
+            ],
+            "top_surfaces": [
+              "bhpie"
+            ]
+          },
+          {
+            "stem": "bsicb",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1643,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S158",
+              "S200"
+            ],
+            "top_surfaces": [
+              "bsicba",
+              "ebsicb"
+            ]
+          },
+          {
+            "stem": "uft",
+            "page_df": 4,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 0,
+            "act5_df": 2,
+            "routing_share": 0.2493,
+            "catalog_citation_score": 0.4625,
+            "morphology_class": "Nominal/Ingredient-Slot Candidate",
+            "host_scans": [
+              "S137",
+              "S152",
+              "S191",
+              "S206"
+            ],
+            "top_surfaces": [
+              "quftf",
+              "qufto",
+              "uftem"
+            ]
+          }
+        ],
+        "structural_synthesis": "[T1/T3] Single divider leaf (f.74) removed at the #1 sharpest non-foldout discontinuity in the codex (73v Q2 astral wheel -> 75r Q1 hydro-thermal bath; Op/Nom jumps 5.1x from 0.35 to 1.80; f.75 carries #1 Act III orphan stem density 39.5%)."
+      }
+    },
+    {
+      "site_id": "G4",
+      "title": "Site G4 (ff.91–92) — Quire 16 Opening Pharmaceutical-Herb / Jar-Transition Pair",
+      "missing_folios": [
+        91,
+        92
+      ],
+      "missing_folio_count": 2,
+      "missing_page_count": 4,
+      "left_flanking": {
+        "folio": "90v (part)",
+        "scan_id": "S167",
+        "act": "Act IV",
+        "subbook": "IVb_Pharma_Herbs",
+        "quill": "Q1",
+        "regime": "G1",
+        "genre": "botanical_single",
+        "words": 124,
+        "lines": 35,
+        "labels": 2,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.7025,
+        "quire_signature": "15 (90v bottom-right, closes Quire 15 right before excised ff.91-92)"
+      },
+      "right_flanking": {
+        "folio": "93r",
+        "scan_id": "S168",
+        "act": "Act IV",
+        "subbook": "IVb_Pharma_Herbs",
+        "quill": "Q1",
+        "regime": "G0",
+        "genre": "botanical_single",
+        "words": 183,
+        "lines": 50,
+        "labels": 5,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.9422,
+        "quire_signature": null
+      },
+      "physical_codicology": {
+        "quire_number": 16,
+        "quire_span": "Opening 2 leaves right after Quire Sig '15' on 90v [S167], inside ff.91–96 (Sig '17' on 96v)",
+        "bifolium_role": "Quire-Boundary Opening Pair Across Regime G1 -> G0 Shift",
+        "conjugate_partners": [
+          "91 <-> 96 (surviving stub facing 96v)",
+          "92 <-> 95 (surviving stub facing 95r/v)"
+        ],
+        "gutter_stub_ridges": 9,
+        "gutter_ridge_prominence": 21.5492,
+        "cross_gutter_mirror_ncc": 0.2015,
+        "left_visual_note": "Left flank of G4: blue-tri-flower serrated herb bearing inked Quire Signature '15' at bottom-right.",
+        "right_visual_note": "Right flank of G4: dotted dome-head herb with drooping green leaves & red roots; sharp 9-ridge spine stub."
+      },
+      "step_discontinuity": {
+        "act_jump": 0,
+        "subbook_hinge_jump": 1,
+        "strict_facing_subbook_jump": 0,
+        "genre_jump": 0,
+        "regime_jump": 1,
+        "quill_jump": 0,
+        "quill_pca_distance": 1.5375,
+        "delta_words": 59,
+        "delta_labels": 3,
+        "delta_log2_op_nom": 0.4235,
+        "composite_boundary_z": 0.2783,
+        "unsupervised_step_z": -0.1327,
+        "codex_discontinuity_rank_of_101": 20
+      },
+      "tomographic_reconstruction": {
+        "epistemic_tier": "T2/T3",
+        "predicted_genre": "miniature_grid_catalog",
+        "predicted_genre_detailed": "miniature_grid_catalog",
+        "genre_confidence": 0.5,
+        "predicted_quill_hand": "Q0",
+        "quill_probabilities": {
+          "Q0": 0.688,
+          "Q1": 0.312
+        },
+        "predicted_regime": "G1",
+        "predicted_op_to_nom_mean": 0.791,
+        "predicted_op_to_nom_range": [
+          0.57,
+          1.09
+        ],
+        "estimated_lost_words_28page_basis_mean": 532.0,
+        "estimated_lost_words_28page_basis_ci95": [
+          176.9,
+          887.1
+        ],
+        "estimated_lost_words_per_page_mean": 133.0,
+        "estimated_lost_labels_mean": 24.6,
+        "estimated_lost_labels_ci95": [
+          0.0,
+          50.7
+        ],
+        "estimated_lost_starred_entries": null,
+        "top_routed_orphan_stems": [
+          {
+            "stem": "ipn",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 2,
+            "act5_df": 0,
+            "routing_share": 0.1859,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S157",
+              "S158"
+            ],
+            "top_surfaces": [
+              "ipnf",
+              "bipng"
+            ]
+          },
+          {
+            "stem": "bsicb",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1773,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S158",
+              "S200"
+            ],
+            "top_surfaces": [
+              "bsicba",
+              "ebsicb"
+            ]
+          },
+          {
+            "stem": "bhpie",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1759,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S157",
+              "S200"
+            ],
+            "top_surfaces": [
+              "bhpie"
+            ]
+          },
+          {
+            "stem": "icf",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1734,
+            "catalog_citation_score": 0.875,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S158",
+              "S201"
+            ],
+            "top_surfaces": [
+              "aaicf",
+              "icfo"
+            ]
+          },
+          {
+            "stem": "ufhao",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1667,
+            "catalog_citation_score": 0.875,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S158",
+              "S197"
+            ],
+            "top_surfaces": [
+              "qufhao",
+              "ufhaof"
+            ]
+          },
+          {
+            "stem": "hula",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1773,
+            "catalog_citation_score": 0.75,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S158",
+              "S200"
+            ],
+            "top_surfaces": [
+              "hulaf",
+              "hulaa"
+            ]
+          },
+          {
+            "stem": "eriaf",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1734,
+            "catalog_citation_score": 0.75,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S158",
+              "S201"
+            ],
+            "top_surfaces": [
+              "eriaf"
+            ]
+          },
+          {
+            "stem": "iikqi",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 1,
+            "switchboard_85_86_df": 0,
+            "act5_df": 1,
+            "routing_share": 0.1338,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S116",
+              "S184"
+            ],
+            "top_surfaces": [
+              "iikqi",
+              "iikqib"
+            ]
+          }
+        ],
+        "structural_synthesis": "[T2/T3] Two opening leaves (ff.91-92) of Quire 16 cut right after Quire Sig '15' on 90v across a Regime G1->G0 transition, leaving the #1 sharpest spine stub ridge prominence in the codex (21.55 vs 8.27 intact mean)."
+      }
+    },
+    {
+      "site_id": "G5",
+      "title": "Site G5 (ff.97–98) — Act IV Herb-to-Apothecary-Jar Catalog Boundary Pair",
+      "missing_folios": [
+        97,
+        98
+      ],
+      "missing_folio_count": 2,
+      "missing_page_count": 4,
+      "left_flanking": {
+        "folio": "96v",
+        "scan_id": "S175",
+        "act": "Act IV",
+        "subbook": "IVb_Pharma_Herbs",
+        "quill": "Q0",
+        "regime": "G1",
+        "genre": "botanical_single",
+        "words": 68,
+        "lines": 24,
+        "labels": 6,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 0.5211,
+        "quire_signature": "17 (96v bottom-right, closes Quire 17 [ff.91-96] right before excised ff.97-98)"
+      },
+      "right_flanking": {
+        "folio": "99r",
+        "scan_id": "S176",
+        "act": "Act IV",
+        "subbook": "IVc_JarCatalog_2",
+        "quill": "Q0",
+        "regime": "G0",
+        "genre": "miniature_grid_catalog",
+        "words": 237,
+        "lines": 52,
+        "labels": 23,
+        "verified_marginal_stars": 0,
+        "op_to_nom_ratio": 1.078,
+        "quire_signature": null
+      },
+      "physical_codicology": {
+        "quire_number": 19,
+        "quire_span": "Opening 2 leaves of Quire 19 [ff.97–102, Sig '19' on 102v] right after Sig '17' on 96v [S175]",
+        "bifolium_role": "Quire-Boundary Opening Pair at Whole-Herb -> 4-Tier Red Jar Catalog Switch",
+        "conjugate_partners": [
+          "97 <-> 102 (conjugate with surviving 102r/v)",
+          "98 <-> 101 (conjugate with foldout 101)"
+        ],
+        "gutter_stub_ridges": 10,
+        "gutter_ridge_prominence": 10.2303,
+        "cross_gutter_mirror_ncc": 0.0151,
+        "left_visual_note": "Left flank of G5: ivy-leaf red-raceme herb bearing Quire Signature '17' at bottom-right and sharp vertical cut stub.",
+        "right_visual_note": "Right flank of G5: abrupt jump to 4 red-painted apothecary jars + 23 micro-labeled root/organ rows (#3 orphan-pointer leaf)."
+      },
+      "step_discontinuity": {
+        "act_jump": 0,
+        "subbook_hinge_jump": 1,
+        "strict_facing_subbook_jump": 1,
+        "genre_jump": 1,
+        "regime_jump": 1,
+        "quill_jump": 0,
+        "quill_pca_distance": 1.871,
+        "delta_words": 169,
+        "delta_labels": 17,
+        "delta_log2_op_nom": 1.0487,
+        "composite_boundary_z": 1.0941,
+        "unsupervised_step_z": 0.9551,
+        "codex_discontinuity_rank_of_101": 7
+      },
+      "tomographic_reconstruction": {
+        "epistemic_tier": "T2/T3",
+        "predicted_genre": "miniature_grid_catalog",
+        "predicted_genre_detailed": "apothecary_jar_catalog_opening (miniature_grid_catalog)",
+        "genre_confidence": 0.5,
+        "predicted_quill_hand": "Q0",
+        "quill_probabilities": {
+          "Q0": 0.688,
+          "Q1": 0.312
+        },
+        "predicted_regime": "G0",
+        "predicted_op_to_nom_mean": 0.98,
+        "predicted_op_to_nom_range": [
+          0.71,
+          1.35
+        ],
+        "estimated_lost_words_28page_basis_mean": 652.5,
+        "estimated_lost_words_28page_basis_ci95": [
+          239.0,
+          1066.0
+        ],
+        "estimated_lost_words_per_page_mean": 163.1,
+        "estimated_lost_labels_mean": 46.8,
+        "estimated_lost_labels_ci95": [
+          8.4,
+          85.1
+        ],
+        "estimated_lost_starred_entries": null,
+        "top_routed_orphan_stems": [
+          {
+            "stem": "bhpie",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1639,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S157",
+              "S200"
+            ],
+            "top_surfaces": [
+              "bhpie"
+            ]
+          },
+          {
+            "stem": "ipn",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 2,
+            "act5_df": 0,
+            "routing_share": 0.1637,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S157",
+              "S158"
+            ],
+            "top_surfaces": [
+              "ipnf",
+              "bipng"
+            ]
+          },
+          {
+            "stem": "bsicb",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1634,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S158",
+              "S200"
+            ],
+            "top_surfaces": [
+              "bsicba",
+              "ebsicb"
+            ]
+          },
+          {
+            "stem": "icf",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1615,
+            "catalog_citation_score": 0.875,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S158",
+              "S201"
+            ],
+            "top_surfaces": [
+              "aaicf",
+              "icfo"
+            ]
+          },
+          {
+            "stem": "ufhao",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1491,
+            "catalog_citation_score": 0.875,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S158",
+              "S197"
+            ],
+            "top_surfaces": [
+              "qufhao",
+              "ufhaof"
+            ]
+          },
+          {
+            "stem": "hula",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1634,
+            "catalog_citation_score": 0.75,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S158",
+              "S200"
+            ],
+            "top_surfaces": [
+              "hulaf",
+              "hulaa"
+            ]
+          },
+          {
+            "stem": "eriaf",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.1615,
+            "catalog_citation_score": 0.75,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S158",
+              "S201"
+            ],
+            "top_surfaces": [
+              "eriaf"
+            ]
+          },
+          {
+            "stem": "ipek",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 1,
+            "switchboard_85_86_df": 0,
+            "act5_df": 1,
+            "routing_share": 0.1286,
+            "catalog_citation_score": 1.0,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S116",
+              "S187"
+            ],
+            "top_surfaces": [
+              "gipeki",
+              "ipek"
+            ]
+          }
+        ],
+        "structural_synthesis": "[T1/T3] Two opening leaves (ff.97-98) of Quire 19 cut right after Quire Sig '17' on 96v at the exact switch from single pharmaceutical herbs (96v: 6 labels) to 4-tier red-painted apothecary jars (99r: 23 labels, #3 codex orphan pointer)."
+      }
+    },
+    {
+      "site_id": "G6",
+      "title": "Site G6 (ff.109–110) — Center Conjugate Bifolium of Act V Star-Keyed Recipe Quire 20",
+      "missing_folios": [
+        109,
+        110
+      ],
+      "missing_folio_count": 2,
+      "missing_page_count": 4,
+      "left_flanking": {
+        "folio": "108v",
+        "scan_id": "S195",
+        "act": "Act V",
+        "subbook": "V_Star_Recipe_Canon",
+        "quill": "Q0",
+        "regime": "G4",
+        "genre": "dense_text_starred",
+        "words": 536,
+        "lines": 64,
+        "labels": 1,
+        "verified_marginal_stars": 16,
+        "op_to_nom_ratio": 2.4801,
+        "quire_signature": null
+      },
+      "right_flanking": {
+        "folio": "111r",
+        "scan_id": "S196",
+        "act": "Act V",
+        "subbook": "V_Star_Recipe_Canon",
+        "quill": "Q0",
+        "regime": "G4",
+        "genre": "dense_text_starred",
+        "words": 506,
+        "lines": 59,
+        "labels": 0,
+        "verified_marginal_stars": 16,
+        "op_to_nom_ratio": 1.7961,
+        "quire_signature": null
+      },
+      "physical_codicology": {
+        "quire_number": 20,
+        "quire_span": "ff.103–116 (14-leaf septenion encompassing all of Act V; 103+116 = ... = 109+110 = 219)",
+        "bifolium_role": "Exact Innermost Center Conjugate Bifolium Lifted/Cut From Sewing Fold",
+        "conjugate_partners": [
+          "109 <-> 110 (innermost center bifolium #7 of 7 in Quire 20; 2 cut stubs visible in spine)"
+        ],
+        "gutter_stub_ridges": 6,
+        "gutter_ridge_prominence": 6.4456,
+        "cross_gutter_mirror_ncc": 0.125,
+        "left_visual_note": "Left flank of G6: 16 left-margin stars (536 words, Op/Nom=2.48) facing center-quire excision fold.",
+        "right_visual_note": "Right flank of G6: 16 left-margin stars (506 words, Op/Nom=1.80) with two stacked cut vellum stubs in left spine crease."
+      },
+      "step_discontinuity": {
+        "act_jump": 0,
+        "subbook_hinge_jump": 0,
+        "strict_facing_subbook_jump": 0,
+        "genre_jump": 0,
+        "regime_jump": 0,
+        "quill_jump": 0,
+        "quill_pca_distance": 0.422,
+        "delta_words": 30,
+        "delta_labels": 1,
+        "delta_log2_op_nom": 0.4655,
+        "composite_boundary_z": -0.5539,
+        "unsupervised_step_z": -0.6572,
+        "codex_discontinuity_rank_of_101": 95
+      },
+      "tomographic_reconstruction": {
+        "epistemic_tier": "T2/T3",
+        "predicted_genre": "dense_text_starred",
+        "predicted_genre_detailed": "dense_text_starred",
+        "genre_confidence": 1.0,
+        "predicted_quill_hand": "Q1",
+        "quill_probabilities": {
+          "Q0": 0.5,
+          "Q1": 0.5
+        },
+        "predicted_regime": "G4",
+        "predicted_op_to_nom_mean": 1.974,
+        "predicted_op_to_nom_range": [
+          1.42,
+          2.72
+        ],
+        "estimated_lost_words_28page_basis_mean": 1929.2,
+        "estimated_lost_words_28page_basis_ci95": [
+          1396.5,
+          2462.0
+        ],
+        "estimated_lost_words_per_page_mean": 482.3,
+        "estimated_lost_labels_mean": 2.2,
+        "estimated_lost_labels_ci95": [
+          0.0,
+          16.0
+        ],
+        "estimated_lost_starred_entries": {
+          "mean": 62,
+          "ci95": [
+            54,
+            70
+          ],
+          "basis": "Flanking 108r/108v/111r average 15.7 marginal stars/page x 4 missing pages"
+        },
+        "top_routed_orphan_stems": [
+          {
+            "stem": "ghab",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 0,
+            "act5_df": 2,
+            "routing_share": 0.3131,
+            "catalog_citation_score": 0.7,
+            "morphology_class": "Nominal/Ingredient-Slot Candidate",
+            "host_scans": [
+              "S196",
+              "S199"
+            ],
+            "top_surfaces": [
+              "ghaba",
+              "ghabb"
+            ]
+          },
+          {
+            "stem": "bbaiq",
+            "page_df": 3,
+            "downstream_df": 3,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 0,
+            "act5_df": 3,
+            "routing_share": 0.3036,
+            "catalog_citation_score": 0.7,
+            "morphology_class": "Nominal/Ingredient-Slot Candidate",
+            "host_scans": [
+              "S193",
+              "S195",
+              "S202"
+            ],
+            "top_surfaces": [
+              "bbaiq",
+              "bbaiqa",
+              "bbaiqef"
+            ]
+          },
+          {
+            "stem": "hqib",
+            "page_df": 4,
+            "downstream_df": 4,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 0,
+            "act5_df": 4,
+            "routing_share": 0.2915,
+            "catalog_citation_score": 0.7,
+            "morphology_class": "Nominal/Ingredient-Slot Candidate",
+            "host_scans": [
+              "S190",
+              "S198",
+              "S199",
+              "S202"
+            ],
+            "top_surfaces": [
+              "hqib"
+            ]
+          },
+          {
+            "stem": "uff",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 0,
+            "act5_df": 2,
+            "routing_share": 0.2839,
+            "catalog_citation_score": 0.7,
+            "morphology_class": "Nominal/Ingredient-Slot Candidate",
+            "host_scans": [
+              "S184",
+              "S196"
+            ],
+            "top_surfaces": [
+              "luffk",
+              "quffef"
+            ]
+          },
+          {
+            "stem": "ufhao",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 1,
+            "routing_share": 0.2428,
+            "catalog_citation_score": 0.875,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S158",
+              "S197"
+            ],
+            "top_surfaces": [
+              "qufhao",
+              "ufhaof"
+            ]
+          },
+          {
+            "stem": "ufhum",
+            "page_df": 2,
+            "downstream_df": 2,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 0,
+            "act5_df": 2,
+            "routing_share": 0.3075,
+            "catalog_citation_score": 0.575,
+            "morphology_class": "Nominal/Ingredient-Slot Candidate",
+            "host_scans": [
+              "S193",
+              "S194"
+            ],
+            "top_surfaces": [
+              "hufhum",
+              "qufhum"
+            ]
+          },
+          {
+            "stem": "ufem",
+            "page_df": 4,
+            "downstream_df": 4,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 1,
+            "act5_df": 3,
+            "routing_share": 0.2628,
+            "catalog_citation_score": 0.75,
+            "morphology_class": "Index/Switchboard-Anchored Candidate",
+            "host_scans": [
+              "S158",
+              "S194",
+              "S196",
+              "S200"
+            ],
+            "top_surfaces": [
+              "ufem"
+            ]
+          },
+          {
+            "stem": "ikg",
+            "page_df": 4,
+            "downstream_df": 4,
+            "index_58_df": 0,
+            "switchboard_85_86_df": 0,
+            "act5_df": 4,
+            "routing_share": 0.3161,
+            "catalog_citation_score": 0.525,
+            "morphology_class": "Nominal/Ingredient-Slot Candidate",
+            "host_scans": [
+              "S187",
+              "S194",
+              "S195",
+              "S199"
+            ],
+            "top_surfaces": [
+              "ikgef",
+              "tikgio"
+            ]
+          }
+        ],
+        "structural_synthesis": "[T1/T3] Exact center conjugate bifolium (109<->110, sum=219) lifted/cut from the middle sewing fold of 14-leaf Act V Quire 20 (ff.103-116), leaving two visible cut vellum stubs in the 108v/111r spine crease and removing ~62 star-keyed recipes (~2,010 words)."
+      }
+    }
+  ],
+  "fdr_families": {
+    "boundary_targeting_7": {
+      "description": "10,000 block-size-preserving [1,6,1,2,2,2] permutation tests of boundary & section targeting across 116 leaves",
+      "labels": [
+        "B1_subbook_hinge_concentration_weighted",
+        "B2_subbook_hinge_site_rate_unweighted",
+        "B3_strict_facing_subbook_boundary_weighted",
+        "B4_multimodal_boundary_score_weighted",
+        "B5_unsupervised_step_discontinuity_weighted",
+        "B6_word_density_cliff_jump_weighted",
+        "B7_post_act1_operational_half_concentration"
+      ],
+      "p_values": [
+        0.00039996000399960006,
+        0.0005999400059994001,
+        0.0011998800119988001,
+        0.027497250274972504,
+        0.027597240275972403,
+        0.026497350264973504,
+        0.025697430256974303
+      ],
+      "q_values": [
+        0.0020997900209979003,
+        0.0020997900209979003,
+        0.0027997200279972004,
+        0.027597240275972403,
+        0.027597240275972403,
+        0.027597240275972403,
+        0.027597240275972403
+      ]
+    },
+    "key_quire_and_gap_pointer_4": {
+      "description": "10,000-permutation tests of the Quire 8 (58r-58v / 66r) Key-Quire & G3/G5 Dangling Orphan-Pointer Hypotheses",
+      "labels": [
+        "K1_f58_concordance_stem_betweenness",
+        "K2_quire8_f58_f66_dangling_orphan_pointer_pair",
+        "K3_site_g3_act2_act3_chasm_discontinuity",
+        "K4_site_g5_f99_f100_jar_resumption_orphan_pair"
+      ],
+      "p_values": [
+        0.0922907709229077,
+        0.00029997000299970003,
+        0.0230976902309769,
+        0.017798220177982202
+      ],
+      "q_values": [
+        0.0922907709229077,
+        0.0011998800119988001,
+        0.0307969203079692,
+        0.0307969203079692
+      ]
+    }
+  },
+  "plates": [
+    "data/v7/plates/ghost_excision_boundary_forensics.png",
+    "data/v7/plates/ghost_flanking_gutter_and_offset_audit.png",
+    "data/v7/plates/ghost_orphan_stem_tomography_map.png"
+  ]
+}

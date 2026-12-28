@@ -1,0 +1,4867 @@
+{
+  "pdf_sha256": "b048d09835c66522cc7a6d93e3edf4693edacc403aa79f738c47a421d840f761",
+  "pages": {
+    "S184": {
+      "folio": "103r",
+      "marks": [
+        {
+          "x": 145,
+          "y": 142,
+          "red": true,
+          "excess": 36.0,
+          "outer_fraction": 0.1257396449704142,
+          "gap": 98
+        },
+        {
+          "x": 145,
+          "y": 240,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0,
+          "gap": 65,
+          "score": 0.9121074022918828,
+          "above": -3.229765320293847,
+          "below": 1.585121091135684,
+          "win": false
+        },
+        {
+          "x": 159,
+          "y": 305,
+          "red": false,
+          "excess": 2.0,
+          "outer_fraction": 0.0,
+          "gap": 43,
+          "score": 3.2459261107448585,
+          "above": 1.8124347867897954,
+          "below": -1.9124671948206358,
+          "win": true
+        },
+        {
+          "x": 171,
+          "y": 348,
+          "red": true,
+          "excess": 44.0,
+          "outer_fraction": 0.058431952662721894,
+          "gap": 94,
+          "score": -0.590307171672237,
+          "above": 1.0141879646990932,
+          "below": 1.3361384134115943,
+          "win": false
+        },
+        {
+          "x": 160,
+          "y": 442,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0,
+          "gap": 96,
+          "score": 3.816969621354685,
+          "above": 1.7652642838279955,
+          "below": -2.9643903034164385,
+          "win": true
+        },
+        {
+          "x": 169,
+          "y": 538,
+          "red": true,
+          "excess": 29.0,
+          "outer_fraction": 0.09763313609467456,
+          "gap": 66,
+          "score": -2.6596499687220123,
+          "above": 2.086695193536375,
+          "below": 5.372814847696143,
+          "win": false
+        },
+        {
+          "x": 184,
+          "y": 604,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 73,
+          "score": 1.2049836848329993,
+          "above": 4.628272574625591,
+          "below": -4.45229846185506,
+          "win": false
+        },
+        {
+          "x": 174,
+          "y": 677,
+          "red": false,
+          "excess": 1.0,
+          "outer_fraction": 0.0,
+          "gap": 93,
+          "score": 11.11455686103697,
+          "above": -6.748248345142397,
+          "below": -0.16043104406760045,
+          "win": true
+        },
+        {
+          "x": 176,
+          "y": 770,
+          "red": true,
+          "excess": 44.0,
+          "outer_fraction": 0.2529585798816568,
+          "gap": 90,
+          "score": 0.854823521821821,
+          "above": -0.25218120126400334,
+          "below": -4.433403544701461,
+          "win": true
+        },
+        {
+          "x": 186,
+          "y": 860,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 74,
+          "score": 1.0888587877419749,
+          "above": -3.5130595881466213,
+          "below": -3.941821735315309,
+          "win": true
+        },
+        {
+          "x": 186,
+          "y": 934,
+          "red": false,
+          "excess": 2.0,
+          "outer_fraction": 0.0,
+          "gap": 91,
+          "score": 8.492918157182459,
+          "above": -0.5240658401479618,
+          "below": -2.9058687673861696,
+          "win": true
+        },
+        {
+          "x": 198,
+          "y": 1025,
+          "red": true,
+          "excess": 41.0,
+          "outer_fraction": 0.13757396449704143,
+          "gap": 61,
+          "score": 5.473270012060315,
+          "above": 0.042212279230298355,
+          "below": -4.57286456968442,
+          "win": true
+        },
+        {
+          "x": 196,
+          "y": 1086,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 61,
+          "score": 0.5879235163488632,
+          "above": -2.866981304188621,
+          "below": -2.7424167676921467,
+          "win": true
+        },
+        {
+          "x": 203,
+          "y": 1147,
+          "red": true,
+          "excess": 37.0,
+          "outer_fraction": 0.11020710059171597,
+          "gap": 81,
+          "score": 2.957247936362624,
+          "above": -3.094787922961988,
+          "below": 0.7336757174413064,
+          "win": true
+        },
+        {
+          "x": 194,
+          "y": 1228,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 58,
+          "score": 5.661312365235122,
+          "above": -3.517247657849749,
+          "below": 0.7679100553759828,
+          "win": true
+        },
+        {
+          "x": 201,
+          "y": 1286,
+          "red": false,
+          "excess": 2.0,
+          "outer_fraction": 0.0,
+          "gap": 68,
+          "score": -1.985390965939994,
+          "above": 1.712355981908005,
+          "below": 6.029626093266629,
+          "win": false
+        },
+        {
+          "x": 205,
+          "y": 1354,
+          "red": true,
+          "excess": 31.0,
+          "outer_fraction": 0.2455621301775148,
+          "gap": 124,
+          "score": -5.160899921766401,
+          "above": 3.6890738304987396,
+          "below": 1.625540251604755,
+          "win": false
+        },
+        {
+          "x": 200,
+          "y": 1478,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 124,
+          "score": 3.0827275606584976,
+          "above": -3.487754302859626,
+          "below": -2.742303324813088,
+          "win": true
+        },
+        {
+          "x": 189,
+          "y": 1602,
+          "red": false,
+          "excess": 8.2,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "b4173efe13da78f3f818307dbda67ea54e8eb6553317de9b069d78d8af9ef3d9",
+      "byte_offset": 101809739,
+      "gray": {
+        "peaks": 88,
+        "matches": 19,
+        "review": [
+          [
+            53,
+            308,
+            0.31466
+          ],
+          [
+            224,
+            325,
+            0.24364
+          ],
+          [
+            50,
+            344,
+            0.30515
+          ],
+          [
+            255,
+            1021,
+            0.16396
+          ]
+        ],
+        "missed": []
+      },
+      "changes": 13,
+      "ceiling": 13,
+      "red_outer_mean": 0.14687235841081997,
+      "targets": 17,
+      "wins": 11,
+      "expected": 6.1431818181818185
+    },
+    "S185": {
+      "folio": "103v",
+      "marks": [
+        {
+          "x": 288,
+          "y": 135,
+          "red": true,
+          "excess": 38.0,
+          "outer_fraction": 0.0,
+          "gap": 114
+        },
+        {
+          "x": 290,
+          "y": 249,
+          "red": false,
+          "excess": 13.0,
+          "outer_fraction": 0.0,
+          "gap": 122,
+          "score": 2.492238452021826,
+          "above": 3.383035170131145,
+          "below": -0.1557196149006984,
+          "win": false
+        },
+        {
+          "x": 289,
+          "y": 371,
+          "red": true,
+          "excess": 40.0,
+          "outer_fraction": 0.0,
+          "gap": 85,
+          "score": 3.156285294213642,
+          "above": -2.8053282327631086,
+          "below": -5.468928412061496,
+          "win": true
+        },
+        {
+          "x": 298,
+          "y": 456,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 73,
+          "score": 5.071490218965867,
+          "above": -4.197993641582453,
+          "below": -1.058863466455789,
+          "win": true
+        },
+        {
+          "x": 301,
+          "y": 529,
+          "red": true,
+          "excess": 44.0,
+          "outer_fraction": 0.0007396449704142012,
+          "gap": 91,
+          "score": -1.804043140529147,
+          "above": -1.2373020243219188,
+          "below": -6.499532359042868,
+          "win": false
+        },
+        {
+          "x": 298,
+          "y": 620,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0,
+          "gap": 86,
+          "score": 0.6457315809521842,
+          "above": -4.300662170397471,
+          "below": -6.0721869391081285,
+          "win": true
+        },
+        {
+          "x": 311,
+          "y": 706,
+          "red": true,
+          "excess": 43.0,
+          "outer_fraction": 0.0,
+          "gap": 56,
+          "score": 4.819700088306184,
+          "above": -0.060406672326787425,
+          "below": -1.1337731997892777,
+          "win": true
+        },
+        {
+          "x": 313,
+          "y": 762,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 211,
+          "score": -2.757162228638936,
+          "above": -0.871212055661879,
+          "below": 0.989696251060759,
+          "win": false
+        },
+        {
+          "x": 324,
+          "y": 973,
+          "red": true,
+          "excess": 35.0,
+          "outer_fraction": 0.0,
+          "gap": 105,
+          "score": -3.2392718311440607,
+          "above": 4.109679796881331,
+          "below": -0.9002615312805722,
+          "win": false
+        },
+        {
+          "x": 322,
+          "y": 1078,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 90,
+          "score": -1.611605740131906,
+          "above": -1.6521247410259274,
+          "below": -1.1973254945375758,
+          "win": false
+        },
+        {
+          "x": 330,
+          "y": 1168,
+          "red": true,
+          "excess": 38.0,
+          "outer_fraction": 0.0,
+          "gap": 140,
+          "score": 4.401163725112556,
+          "above": -2.9263167983656517,
+          "below": -0.3536584085744934,
+          "win": true
+        },
+        {
+          "x": 335,
+          "y": 1308,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 96,
+          "score": 6.408957266302279,
+          "above": -3.0017465049041903,
+          "below": -1.9337914713315443,
+          "win": true
+        },
+        {
+          "x": 339,
+          "y": 1404,
+          "red": true,
+          "excess": 48.0,
+          "outer_fraction": 0.011094674556213017,
+          "gap": 127,
+          "score": 1.0926123946683668,
+          "above": -2.67737457841216,
+          "below": -2.02122208489628,
+          "win": true
+        },
+        {
+          "x": 346,
+          "y": 1531,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "9f852219c559811b9e2674a2b226690a5c27cc92935ec9bc5da1a8d016c0ec30",
+      "byte_offset": 102394297,
+      "gray": {
+        "peaks": 71,
+        "matches": 14,
+        "review": [
+          [
+            127,
+            82,
+            0.32618
+          ],
+          [
+            347,
+            116,
+            0.12636
+          ],
+          [
+            149,
+            486,
+            0.38494
+          ]
+        ],
+        "missed": []
+      },
+      "changes": 13,
+      "ceiling": 13,
+      "red_outer_mean": 0.0016906170752324597,
+      "targets": 12,
+      "wins": 7,
+      "expected": 4.536363636363636
+    },
+    "S186": {
+      "folio": "104r",
+      "marks": [
+        {
+          "x": 142,
+          "y": 172,
+          "red": true,
+          "excess": 32.0,
+          "outer_fraction": 0.16198224852071005,
+          "gap": 99
+        },
+        {
+          "x": 146,
+          "y": 271,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 154,
+          "score": -0.16112518825376415,
+          "above": -0.5628442348120517,
+          "below": -1.3120784042139846,
+          "win": true
+        },
+        {
+          "x": 142,
+          "y": 425,
+          "red": true,
+          "excess": 19.0,
+          "outer_fraction": 0.0643491124260355,
+          "gap": 87,
+          "score": -2.6835668097974126,
+          "above": 1.769522835830963,
+          "below": -3.3062845424348164,
+          "win": false
+        },
+        {
+          "x": 150,
+          "y": 512,
+          "red": true,
+          "excess": 29.0,
+          "outer_fraction": 0.03994082840236687,
+          "gap": 136,
+          "score": 2.1213687859435733,
+          "above": 8.37453099999469,
+          "below": 1.2397378845644256,
+          "win": false
+        },
+        {
+          "x": 154,
+          "y": 648,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 99,
+          "score": 6.735690104793901,
+          "above": -4.322157483409682,
+          "below": 4.2341917355907,
+          "win": true
+        },
+        {
+          "x": 171,
+          "y": 747,
+          "red": true,
+          "excess": 37.0,
+          "outer_fraction": 0.09393491124260354,
+          "gap": 121,
+          "score": 1.4286348239844526,
+          "above": -2.135468139177253,
+          "below": -1.8083483068852062,
+          "win": true
+        },
+        {
+          "x": 165,
+          "y": 868,
+          "red": false,
+          "excess": 10.0,
+          "outer_fraction": 0.0,
+          "gap": 155,
+          "score": 2.7530142742068415,
+          "above": -1.3701566920177253,
+          "below": -3.97563686404835,
+          "win": true
+        },
+        {
+          "x": 158,
+          "y": 1023,
+          "red": true,
+          "excess": 31.0,
+          "outer_fraction": 0.08653846153846154,
+          "gap": 124,
+          "score": 5.010669142681568,
+          "above": -5.150686898859303,
+          "below": -2.4374827956125413,
+          "win": true
+        },
+        {
+          "x": 161,
+          "y": 1147,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 94,
+          "score": 0.6955106359606468,
+          "above": 4.929449763442142,
+          "below": 2.4302128120014257,
+          "win": false
+        },
+        {
+          "x": 171,
+          "y": 1241,
+          "red": true,
+          "excess": 40.2,
+          "outer_fraction": 0.0,
+          "gap": 84,
+          "score": -1.4116994325531658,
+          "above": 1.6700698941379462,
+          "below": -4.774556342362999,
+          "win": false
+        },
+        {
+          "x": 173,
+          "y": 1325,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 87,
+          "score": 4.227261182917609,
+          "above": 1.0965782971403997,
+          "below": -5.322203787900274,
+          "win": true
+        },
+        {
+          "x": 185,
+          "y": 1412,
+          "red": true,
+          "excess": 26.0,
+          "outer_fraction": 0.0,
+          "gap": 117,
+          "score": 1.635375826647345,
+          "above": -2.697597959208071,
+          "below": -2.1738490633463394,
+          "win": true
+        },
+        {
+          "x": 190,
+          "y": 1529,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "0564902be189c047afd52bed7ef96b478b60c13abea5080c2c5a071845b33c44",
+      "byte_offset": 103039775,
+      "gray": {
+        "peaks": 92,
+        "matches": 13,
+        "review": [
+          [
+            196,
+            104,
+            0.14933
+          ]
+        ],
+        "missed": []
+      },
+      "changes": 11,
+      "ceiling": 11,
+      "red_outer_mean": 0.06382079459002535,
+      "targets": 11,
+      "wins": 7,
+      "expected": 3.2666666666666666
+    },
+    "S187": {
+      "folio": "104v",
+      "marks": [
+        {
+          "x": 209,
+          "y": 126,
+          "red": true,
+          "excess": 31.0,
+          "outer_fraction": 0.0,
+          "gap": 151
+        },
+        {
+          "x": 218,
+          "y": 277,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.009615384615384616,
+          "gap": 82,
+          "score": 2.972420773214474,
+          "above": 4.429355696120532,
+          "below": 2.5621232367000997,
+          "win": false
+        },
+        {
+          "x": 217,
+          "y": 359,
+          "red": true,
+          "excess": 18.0,
+          "outer_fraction": 0.0,
+          "gap": 114,
+          "score": -3.485298102892592,
+          "above": -0.36359465369784716,
+          "below": 0.1510170470687261,
+          "win": false
+        },
+        {
+          "x": 219,
+          "y": 473,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 125,
+          "score": 3.6080385558373993,
+          "above": -0.44276809341957096,
+          "below": 0.0068479140594703836,
+          "win": true
+        },
+        {
+          "x": 223,
+          "y": 598,
+          "red": true,
+          "excess": 40.0,
+          "outer_fraction": 0.0,
+          "gap": 155,
+          "score": 2.7621186438700853,
+          "above": -0.2420634926698011,
+          "below": -1.0162950043425425,
+          "win": true
+        },
+        {
+          "x": 220,
+          "y": 753,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 97,
+          "score": 2.01269616228453,
+          "above": 0.9198484139107792,
+          "below": 0.7065753506703154,
+          "win": true
+        },
+        {
+          "x": 237,
+          "y": 850,
+          "red": true,
+          "excess": 43.0,
+          "outer_fraction": 0.0014792899408284023,
+          "gap": 158,
+          "score": 4.923678112120062,
+          "above": -4.071548746446284,
+          "below": 0.3645322399711721,
+          "win": true
+        },
+        {
+          "x": 237,
+          "y": 1008,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 90,
+          "score": -0.7913839831729573,
+          "above": -1.2871360985397833,
+          "below": 0.8275272395599952,
+          "win": false
+        },
+        {
+          "x": 240,
+          "y": 1098,
+          "red": true,
+          "excess": 38.0,
+          "outer_fraction": 0.009615384615384616,
+          "gap": 83,
+          "score": 3.045565687720873,
+          "above": 0.6144891032435011,
+          "below": -3.2168072753864583,
+          "win": true
+        },
+        {
+          "x": 254,
+          "y": 1181,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 111,
+          "score": 0.9895326333866687,
+          "above": -0.7936615653382524,
+          "below": 2.487483598305131,
+          "win": false
+        },
+        {
+          "x": 265,
+          "y": 1292,
+          "red": true,
+          "excess": 41.2,
+          "outer_fraction": 0.0,
+          "gap": 86,
+          "score": 5.742091104497043,
+          "above": -2.0840511244291573,
+          "below": -6.086660349217954,
+          "win": true
+        },
+        {
+          "x": 263,
+          "y": 1378,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 117,
+          "score": 5.594811700421197,
+          "above": -1.4936224717584823,
+          "below": -2.859724644143867,
+          "win": true
+        },
+        {
+          "x": 262,
+          "y": 1495,
+          "red": true,
+          "excess": 34.0,
+          "outer_fraction": 0.0007396449704142012
+        }
+      ],
+      "sha256": "89cd9a4e8af87cb402da2d7c2e9d92530334e4ca195dc49aab1b1c79cc916754",
+      "byte_offset": 103668739,
+      "gray": {
+        "peaks": 80,
+        "matches": 13,
+        "review": [
+          [
+            272,
+            177,
+            0.15545
+          ]
+        ],
+        "missed": []
+      },
+      "changes": 12,
+      "ceiling": 12,
+      "red_outer_mean": 0.00169061707523246,
+      "targets": 11,
+      "wins": 7,
+      "expected": 3.6166666666666667
+    },
+    "S188": {
+      "folio": "105r",
+      "marks": [
+        {
+          "x": 193,
+          "y": 149,
+          "red": true,
+          "excess": 45.0,
+          "outer_fraction": 0.0,
+          "gap": 284
+        },
+        {
+          "x": 127,
+          "y": 433,
+          "red": true,
+          "excess": 39.0,
+          "outer_fraction": 0.0,
+          "gap": 145,
+          "score": 2.8721419510746555,
+          "above": -3.6427146819865057,
+          "below": -0.43473735973204086,
+          "win": true
+        },
+        {
+          "x": 134,
+          "y": 578,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 159,
+          "score": 1.454894289857546,
+          "above": -4.205998720727004,
+          "below": 5.933201060151232,
+          "win": false
+        },
+        {
+          "x": 153,
+          "y": 737,
+          "red": true,
+          "excess": 33.0,
+          "outer_fraction": 0.06656804733727811,
+          "gap": 117,
+          "score": 1.205583832996531,
+          "above": -3.146160048357271,
+          "below": -2.7311106072682962,
+          "win": true
+        },
+        {
+          "x": 155,
+          "y": 854,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 236,
+          "score": 2.748868132226598,
+          "above": 4.2659557078927275,
+          "below": 1.0809753898973715,
+          "win": false
+        },
+        {
+          "x": 141,
+          "y": 1090,
+          "red": true,
+          "excess": 21.0,
+          "outer_fraction": 0.0,
+          "gap": 81,
+          "score": 0.3780205748783265,
+          "above": 3.009215708334679,
+          "below": -3.3651060997957654,
+          "win": false
+        },
+        {
+          "x": 153,
+          "y": 1171,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 80,
+          "score": 2.4288449950771063,
+          "above": 1.0679302948605172,
+          "below": -4.486892037035338,
+          "win": true
+        },
+        {
+          "x": 159,
+          "y": 1251,
+          "red": true,
+          "excess": 41.0,
+          "outer_fraction": 0.0,
+          "gap": 113,
+          "score": 4.125502169974235,
+          "above": -0.20188801021266423,
+          "below": -3.3296830380820697,
+          "win": true
+        },
+        {
+          "x": 170,
+          "y": 1364,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 120,
+          "score": -0.5851910276535037,
+          "above": 1.9654684204117523,
+          "below": 0.40332116598314444,
+          "win": false
+        },
+        {
+          "x": 167,
+          "y": 1484,
+          "red": true,
+          "excess": 10.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "9787876a76da9fec29d027df327e603e1e4fe23a6c0f9cbcacdf96ecf83f92a1",
+      "byte_offset": 104295224,
+      "gray": {
+        "peaks": 78,
+        "matches": 9,
+        "review": [
+          [
+            172,
+            230,
+            0.20303
+          ],
+          [
+            233,
+            231,
+            0.13205
+          ],
+          [
+            178,
+            295,
+            0.14928
+          ],
+          [
+            186,
+            355,
+            0.22757
+          ],
+          [
+            182,
+            425,
+            0.27048
+          ],
+          [
+            187,
+            519,
+            0.19187
+          ],
+          [
+            191,
+            584,
+            0.20317
+          ],
+          [
+            193,
+            614,
+            0.22225
+          ]
+        ],
+        "missed": [
+          5
+        ]
+      },
+      "changes": 8,
+      "ceiling": 8,
+      "red_outer_mean": 0.011094674556213019,
+      "targets": 8,
+      "wins": 4,
+      "expected": 2.8666666666666667
+    },
+    "S189": {
+      "folio": "105v",
+      "marks": [
+        {
+          "x": 169,
+          "y": 144,
+          "red": true,
+          "excess": 30.2,
+          "outer_fraction": 0.0,
+          "gap": 97
+        },
+        {
+          "x": 186,
+          "y": 241,
+          "red": false,
+          "excess": 11.0,
+          "outer_fraction": 0.0,
+          "gap": 130,
+          "score": 1.9947090408435235,
+          "above": -5.15235842465048,
+          "below": -2.996023122302711,
+          "win": true
+        },
+        {
+          "x": 181,
+          "y": 371,
+          "red": true,
+          "excess": 30.0,
+          "outer_fraction": 0.0,
+          "gap": 202,
+          "score": 6.396394804817141,
+          "above": -0.18881979998544907,
+          "below": -0.1764255162749367,
+          "win": true
+        },
+        {
+          "x": 174,
+          "y": 573,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 147,
+          "score": -0.7745248324788878,
+          "above": 1.1746632043817995,
+          "below": 0.8366283962990215,
+          "win": false
+        },
+        {
+          "x": 174,
+          "y": 720,
+          "red": true,
+          "excess": 39.0,
+          "outer_fraction": 0.0014792899408284023,
+          "gap": 65,
+          "score": 0.7263207446002246,
+          "above": 0.811065080512318,
+          "below": 2.6778682256136133,
+          "win": false
+        },
+        {
+          "x": 185,
+          "y": 785,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 131,
+          "score": -4.117502083798386,
+          "above": 2.705783336007389,
+          "below": 2.6489939586104168,
+          "win": false
+        },
+        {
+          "x": 187,
+          "y": 916,
+          "red": true,
+          "excess": 42.0,
+          "outer_fraction": 0.0,
+          "gap": 99,
+          "score": -0.7143062512480873,
+          "above": -4.885582721199565,
+          "below": 1.932274118218437,
+          "win": false
+        },
+        {
+          "x": 197,
+          "y": 1015,
+          "red": false,
+          "excess": 3.0,
+          "outer_fraction": 0.0,
+          "gap": 117,
+          "score": 5.721123833789537,
+          "above": -5.449536666662285,
+          "below": 1.835576411476696,
+          "win": true
+        },
+        {
+          "x": 187,
+          "y": 1132,
+          "red": true,
+          "excess": 35.0,
+          "outer_fraction": 0.0,
+          "gap": 142,
+          "score": -1.9542332730057246,
+          "above": -4.553131158201432,
+          "below": 8.038143093438933,
+          "win": false
+        },
+        {
+          "x": 184,
+          "y": 1274,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "b019e84609c8f9af6014b08a1bdfd3bda241dde50979c970513e8015cb75255c",
+      "byte_offset": 104906572,
+      "gray": {
+        "peaks": 78,
+        "matches": 10,
+        "review": [
+          [
+            128,
+            482,
+            0.23352
+          ]
+        ],
+        "missed": []
+      },
+      "changes": 9,
+      "ceiling": 9,
+      "red_outer_mean": 0.0002958579881656805,
+      "targets": 8,
+      "wins": 3,
+      "expected": 2.6
+    },
+    "S190": {
+      "folio": "106r",
+      "marks": [
+        {
+          "x": 138,
+          "y": 148,
+          "red": true,
+          "excess": 36.0,
+          "outer_fraction": 0.0,
+          "gap": 94
+        },
+        {
+          "x": 132,
+          "y": 242,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0,
+          "gap": 87,
+          "score": 0.975915551528338,
+          "above": 6.685069875249438,
+          "below": 2.9916175034751724,
+          "win": false
+        },
+        {
+          "x": 132,
+          "y": 329,
+          "red": false,
+          "excess": 12.0,
+          "outer_fraction": 0.0,
+          "gap": 46,
+          "score": -0.5015708349023145,
+          "above": -2.7253978885514263,
+          "below": 2.57570674526669,
+          "win": false
+        },
+        {
+          "x": 123,
+          "y": 375,
+          "red": true,
+          "excess": 22.0,
+          "outer_fraction": 0.0,
+          "gap": 82,
+          "score": -0.5561981505442881,
+          "above": 3.1412945765796616,
+          "below": -0.8037285937612669,
+          "win": false
+        },
+        {
+          "x": 124,
+          "y": 457,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 90,
+          "score": 2.7703425531517185,
+          "above": 3.963849919885801,
+          "below": -2.588782628036869,
+          "win": false
+        },
+        {
+          "x": 144,
+          "y": 547,
+          "red": true,
+          "excess": 26.0,
+          "outer_fraction": 0.0022189349112426036,
+          "gap": 74,
+          "score": 0.06770893895287589,
+          "above": 5.3277193812078645,
+          "below": 1.3276099691215943,
+          "win": false
+        },
+        {
+          "x": 146,
+          "y": 621,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 85,
+          "score": 0.6782163409180998,
+          "above": 2.5949234009997806,
+          "below": -0.5657174395380636,
+          "win": false
+        },
+        {
+          "x": 152,
+          "y": 706,
+          "red": true,
+          "excess": 33.0,
+          "outer_fraction": 0.0,
+          "gap": 124,
+          "score": 5.677086736403611,
+          "above": -0.5683956551165477,
+          "below": -2.600515760689252,
+          "win": true
+        },
+        {
+          "x": 148,
+          "y": 830,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 81,
+          "score": 1.0498604744256026,
+          "above": -3.0479523070256933,
+          "below": -0.48979283789047545,
+          "win": true
+        },
+        {
+          "x": 158,
+          "y": 911,
+          "red": true,
+          "excess": 17.0,
+          "outer_fraction": 0.0,
+          "gap": 102,
+          "score": -1.2454648282042722,
+          "above": 0.8615357748633509,
+          "below": 0.23166920056061024,
+          "win": false
+        },
+        {
+          "x": 150,
+          "y": 1013,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 167,
+          "score": 2.252404297034942,
+          "above": -2.081982174137989,
+          "below": 0.6484850675607721,
+          "win": true
+        },
+        {
+          "x": 164,
+          "y": 1180,
+          "red": true,
+          "excess": 31.0,
+          "outer_fraction": 0.0,
+          "gap": 95,
+          "score": 1.5269830241032503,
+          "above": -3.6864905351552206,
+          "below": 1.0527149186298863,
+          "win": true
+        },
+        {
+          "x": 168,
+          "y": 1275,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0,
+          "gap": 68,
+          "score": 3.2596830998393225,
+          "above": -2.4320771262516097,
+          "below": -6.52865849519694,
+          "win": true
+        },
+        {
+          "x": 160,
+          "y": 1343,
+          "red": true,
+          "excess": 25.0,
+          "outer_fraction": 0.0,
+          "gap": 55,
+          "score": 6.667460018543007,
+          "above": -6.38632671918733,
+          "below": -6.453692835005352,
+          "win": true
+        },
+        {
+          "x": 174,
+          "y": 1398,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 153,
+          "score": 10.13082089035994,
+          "above": -4.938063583875567,
+          "below": -3.0503630115467715,
+          "win": true
+        },
+        {
+          "x": 156,
+          "y": 1551,
+          "red": true,
+          "excess": 21.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "411d1559d70cb375aebc6d9b67e90924b7eefcd34b9409e8666b017f8881c73c",
+      "byte_offset": 105483140,
+      "gray": {
+        "peaks": 86,
+        "matches": 15,
+        "review": [
+          [
+            185,
+            355,
+            0.12196
+          ]
+        ],
+        "missed": [
+          3
+        ]
+      },
+      "changes": 14,
+      "ceiling": 14,
+      "red_outer_mean": 0.00027736686390532545,
+      "targets": 14,
+      "wins": 7,
+      "expected": 5.25
+    },
+    "S191": {
+      "folio": "106v",
+      "marks": [
+        {
+          "x": 231,
+          "y": 154,
+          "red": false,
+          "excess": 3.0,
+          "outer_fraction": 0.0,
+          "gap": 138
+        },
+        {
+          "x": 224,
+          "y": 292,
+          "red": true,
+          "excess": 22.0,
+          "outer_fraction": 0.0,
+          "gap": 143,
+          "score": -0.24846526889721698,
+          "above": 5.819795913067365,
+          "below": -0.10863109965593787,
+          "win": false
+        },
+        {
+          "x": 228,
+          "y": 435,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 92,
+          "score": -1.406491955763641,
+          "above": 8.693375600820271,
+          "below": 1.048785443691345,
+          "win": false
+        },
+        {
+          "x": 236,
+          "y": 527,
+          "red": true,
+          "excess": 32.0,
+          "outer_fraction": 0.0,
+          "gap": 100,
+          "score": -2.109169214866028,
+          "above": 2.9777286912810146,
+          "below": -4.155661130624821,
+          "win": false
+        },
+        {
+          "x": 245,
+          "y": 627,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 127,
+          "score": 4.362262029592539,
+          "above": 0.13745122676196986,
+          "below": -5.1856608818425585,
+          "win": true
+        },
+        {
+          "x": 244,
+          "y": 754,
+          "red": true,
+          "excess": 36.0,
+          "outer_fraction": 0.0,
+          "gap": 75,
+          "score": 0.5986939783414225,
+          "above": 1.2901717013460934,
+          "below": -3.3185297286951876,
+          "win": false
+        },
+        {
+          "x": 245,
+          "y": 829,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 192,
+          "score": 5.375965119039382,
+          "above": -2.0424908138732953,
+          "below": 0.007287155456906724,
+          "win": true
+        },
+        {
+          "x": 254,
+          "y": 1021,
+          "red": true,
+          "excess": 27.0,
+          "outer_fraction": 0.0,
+          "gap": 77,
+          "score": 0.3382305468850136,
+          "above": -4.426592867694182,
+          "below": 0.8161797467840362,
+          "win": false
+        },
+        {
+          "x": 240,
+          "y": 1098,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 134,
+          "score": 2.4916872513666855,
+          "above": -2.502309204884308,
+          "below": -2.6204067093959647,
+          "win": true
+        },
+        {
+          "x": 256,
+          "y": 1232,
+          "red": true,
+          "excess": 33.0,
+          "outer_fraction": 0.005917159763313609,
+          "gap": 82,
+          "score": 3.891648418105862,
+          "above": -5.4647544696350785,
+          "below": -5.254960162114681,
+          "win": true
+        },
+        {
+          "x": 255,
+          "y": 1314,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 101,
+          "score": 0.9289551758450882,
+          "above": 0.7613967490833311,
+          "below": -1.454216811708613,
+          "win": true
+        },
+        {
+          "x": 250,
+          "y": 1415,
+          "red": true,
+          "excess": 30.0,
+          "outer_fraction": 0.0022189349112426036,
+          "gap": 88,
+          "score": 1.3004948091533486,
+          "above": 0.48406839632234366,
+          "below": 0.5866516496051861,
+          "win": true
+        },
+        {
+          "x": 257,
+          "y": 1503,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 84
+        },
+        {
+          "x": 267,
+          "y": 1587,
+          "red": true,
+          "excess": 25.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "1ee4ab8ba2c9e5fda93f0ed41318a64dca2cd5e193462c67152b8ba254a81f31",
+      "byte_offset": 106070460,
+      "gray": {
+        "peaks": 75,
+        "matches": 14,
+        "review": [
+          [
+            118,
+            87,
+            0.31806
+          ],
+          [
+            439,
+            1153,
+            0.31341
+          ]
+        ],
+        "missed": []
+      },
+      "changes": 13,
+      "ceiling": 13,
+      "red_outer_mean": 0.001162299239222316,
+      "targets": 11,
+      "wins": 6,
+      "expected": 3.65
+    },
+    "S192": {
+      "folio": "107r",
+      "marks": [
+        {
+          "x": 120,
+          "y": 128,
+          "red": true,
+          "excess": 35.4,
+          "outer_fraction": 0.0,
+          "gap": 83
+        },
+        {
+          "x": 121,
+          "y": 211,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 131,
+          "score": -0.46730834629713025,
+          "above": 1.5301250314670294,
+          "below": -2.857250082225179,
+          "win": false
+        },
+        {
+          "x": 121,
+          "y": 342,
+          "red": true,
+          "excess": 32.0,
+          "outer_fraction": 0.0,
+          "gap": 137,
+          "score": 1.8535549451834412,
+          "above": 4.760086703170692,
+          "below": -4.602689886749225,
+          "win": false
+        },
+        {
+          "x": 129,
+          "y": 479,
+          "red": false,
+          "excess": 10.0,
+          "outer_fraction": 0.0,
+          "gap": 100,
+          "score": 0.5885763747986756,
+          "above": 2.8889116499287577,
+          "below": -0.37746387109885454,
+          "win": false
+        },
+        {
+          "x": 141,
+          "y": 579,
+          "red": true,
+          "excess": 29.0,
+          "outer_fraction": 0.0,
+          "gap": 83,
+          "score": 2.0557616458248433,
+          "above": -0.48073036530643876,
+          "below": -5.5888414040684244,
+          "win": true
+        },
+        {
+          "x": 140,
+          "y": 662,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0014792899408284023,
+          "gap": 71,
+          "score": 0.9546037377508511,
+          "above": 5.443634933486865,
+          "below": 2.747235729957477,
+          "win": false
+        },
+        {
+          "x": 156,
+          "y": 733,
+          "red": true,
+          "excess": 32.0,
+          "outer_fraction": 0.0007396449704142012,
+          "gap": 99,
+          "score": 2.843028058540915,
+          "above": 1.7697989917020582,
+          "below": -4.305824915057433,
+          "win": true
+        },
+        {
+          "x": 157,
+          "y": 832,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0073964497041420114,
+          "gap": 121,
+          "score": 3.2646224862904996,
+          "above": 8.072006219732247,
+          "below": -2.0021713401326657,
+          "win": false
+        },
+        {
+          "x": 153,
+          "y": 953,
+          "red": true,
+          "excess": 23.0,
+          "outer_fraction": 0.008875739644970414,
+          "gap": 97,
+          "score": -2.233437299895412,
+          "above": 4.059818485448937,
+          "below": -4.456435510701103,
+          "win": false
+        },
+        {
+          "x": 152,
+          "y": 1050,
+          "red": false,
+          "excess": 11.0,
+          "outer_fraction": 0.0,
+          "gap": 129,
+          "score": -1.3954713856020766,
+          "above": 6.669196016377405,
+          "below": 0.03440610241132136,
+          "win": false
+        },
+        {
+          "x": 155,
+          "y": 1179,
+          "red": true,
+          "excess": 28.0,
+          "outer_fraction": 0.0029585798816568047,
+          "gap": 129,
+          "score": -2.047582652340987,
+          "above": 0.06402238706030383,
+          "below": -1.9815439274059718,
+          "win": false
+        },
+        {
+          "x": 161,
+          "y": 1308,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 133,
+          "score": -1.8955828148911142,
+          "above": 4.465436133030066,
+          "below": -2.832297148240152,
+          "win": false
+        },
+        {
+          "x": 172,
+          "y": 1441,
+          "red": true,
+          "excess": 21.0,
+          "outer_fraction": 0.0,
+          "gap": 97,
+          "score": -3.2131550965808824,
+          "above": 1.7714497704969034,
+          "below": 5.238209762956218,
+          "win": false
+        },
+        {
+          "x": 182,
+          "y": 1538,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 100
+        },
+        {
+          "x": 183,
+          "y": 1638,
+          "red": true,
+          "excess": 16.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "96e3a6bd4fec493fc0800eb06bfcf3ae13eb3cc974fb64b2582dee719cddeacd",
+      "byte_offset": 106637199,
+      "gray": {
+        "peaks": 98,
+        "matches": 15,
+        "review": [
+          [
+            180,
+            206,
+            0.18753
+          ]
+        ],
+        "missed": []
+      },
+      "changes": 14,
+      "ceiling": 14,
+      "red_outer_mean": 0.0015717455621301775,
+      "targets": 12,
+      "wins": 2,
+      "expected": 4.5181818181818185
+    },
+    "S193": {
+      "folio": "107v",
+      "marks": [
+        {
+          "x": 255,
+          "y": 85,
+          "red": true,
+          "excess": 36.0,
+          "outer_fraction": 0.0,
+          "gap": 129
+        },
+        {
+          "x": 259,
+          "y": 214,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 102,
+          "score": 0.7624937340843174,
+          "above": 3.058199770927536,
+          "below": -2.6600371873803255,
+          "win": false
+        },
+        {
+          "x": 250,
+          "y": 316,
+          "red": true,
+          "excess": 32.0,
+          "outer_fraction": 0.0,
+          "gap": 98,
+          "score": 0.24251272690289105,
+          "above": 4.624778064869361,
+          "below": -1.128192554055972,
+          "win": false
+        },
+        {
+          "x": 253,
+          "y": 414,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 146,
+          "score": -0.9438372332608366,
+          "above": 2.8472814747760933,
+          "below": -0.9245514686218954,
+          "win": false
+        },
+        {
+          "x": 245,
+          "y": 560,
+          "red": true,
+          "excess": 38.0,
+          "outer_fraction": 0.0029585798816568047,
+          "gap": 136,
+          "score": -2.0594994674368037,
+          "above": 1.4335048003197017,
+          "below": 2.6524538304783256,
+          "win": false
+        },
+        {
+          "x": 240,
+          "y": 696,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 105,
+          "score": -0.6920243572984344,
+          "above": 1.4731353082807002,
+          "below": 3.3738343213223048,
+          "win": false
+        },
+        {
+          "x": 248,
+          "y": 801,
+          "red": true,
+          "excess": 28.0,
+          "outer_fraction": 0.0,
+          "gap": 68,
+          "score": -0.8082796929468085,
+          "above": -1.3014663389132934,
+          "below": 4.632962894183765,
+          "win": false
+        },
+        {
+          "x": 249,
+          "y": 869,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0007396449704142012,
+          "gap": 120,
+          "score": 3.010470626678507,
+          "above": 2.0719952091923246,
+          "below": 1.3671763450909165,
+          "win": true
+        },
+        {
+          "x": 245,
+          "y": 989,
+          "red": true,
+          "excess": 25.0,
+          "outer_fraction": 0.0,
+          "gap": 105,
+          "score": -6.838501154081467,
+          "above": 1.8460054472566179,
+          "below": 5.322186487709274,
+          "win": false
+        },
+        {
+          "x": 238,
+          "y": 1094,
+          "red": false,
+          "excess": 0.0,
+          "outer_fraction": 0.0,
+          "gap": 111,
+          "score": -3.8462719735041766,
+          "above": -0.22491295523772925,
+          "below": 2.398790386669659,
+          "win": false
+        },
+        {
+          "x": 229,
+          "y": 1205,
+          "red": true,
+          "excess": 31.0,
+          "outer_fraction": 0.005917159763313609,
+          "gap": 60,
+          "score": -1.8482539452134468,
+          "above": -0.39711838407349054,
+          "below": 6.178251373483992,
+          "win": false
+        },
+        {
+          "x": 237,
+          "y": 1265,
+          "red": false,
+          "excess": 3.0,
+          "outer_fraction": 0.0,
+          "gap": 129,
+          "score": -0.5327184535903374,
+          "above": 8.195047458031677,
+          "below": -0.03808272413306124,
+          "win": false
+        },
+        {
+          "x": 223,
+          "y": 1394,
+          "red": true,
+          "excess": 42.0,
+          "outer_fraction": 0.0,
+          "gap": 69,
+          "score": -0.07233756768397115,
+          "above": -1.7868618807043832,
+          "below": -0.9388367566266055,
+          "win": true
+        },
+        {
+          "x": 233,
+          "y": 1463,
+          "red": false,
+          "excess": 2.0,
+          "outer_fraction": 0.0,
+          "gap": 108,
+          "score": 1.798407212384371,
+          "above": 0.7801347381688212,
+          "below": 3.357766543116276,
+          "win": false
+        },
+        {
+          "x": 227,
+          "y": 1571,
+          "red": true,
+          "excess": 31.0,
+          "outer_fraction": 0.0007396449704142012
+        }
+      ],
+      "sha256": "e1110b68ff75ba50ef7b762eaa9bffca10361e8351e6268909832a98967e78be",
+      "byte_offset": 107201762,
+      "gray": {
+        "peaks": 80,
+        "matches": 15,
+        "review": [
+          [
+            108,
+            91,
+            0.31357
+          ]
+        ],
+        "missed": []
+      },
+      "changes": 14,
+      "ceiling": 14,
+      "red_outer_mean": 0.001201923076923077,
+      "targets": 13,
+      "wins": 2,
+      "expected": 4.628787878787879
+    },
+    "S194": {
+      "folio": "108r",
+      "marks": [
+        {
+          "x": 146,
+          "y": 141,
+          "red": false,
+          "excess": 3.0,
+          "outer_fraction": 0.0,
+          "gap": 94
+        },
+        {
+          "x": 150,
+          "y": 235,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 88,
+          "score": 2.4750238468838788,
+          "above": -4.525222085286858,
+          "below": 0.5202122077321951,
+          "win": true
+        },
+        {
+          "x": 158,
+          "y": 323,
+          "red": true,
+          "excess": 41.0,
+          "outer_fraction": 0.14053254437869822,
+          "gap": 89,
+          "score": -2.971894971658701,
+          "above": -0.8935265765191008,
+          "below": 0.6826530804663606,
+          "win": false
+        },
+        {
+          "x": 154,
+          "y": 412,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 99,
+          "score": -0.2830092264357952,
+          "above": 1.8281739549586755,
+          "below": 3.4595525346070537,
+          "win": false
+        },
+        {
+          "x": 149,
+          "y": 511,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 98,
+          "score": -2.335271677059823,
+          "above": -2.3431655300504026,
+          "below": 6.100045795412786,
+          "win": false
+        },
+        {
+          "x": 149,
+          "y": 609,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 116,
+          "score": -1.6563291897028467,
+          "above": 0.4874118749041726,
+          "below": 2.032433860564472,
+          "win": false
+        },
+        {
+          "x": 146,
+          "y": 725,
+          "red": true,
+          "excess": 28.0,
+          "outer_fraction": 0.1257396449704142,
+          "gap": 93,
+          "score": -4.52934128648541,
+          "above": -1.9374771141663902,
+          "below": 4.5304122927797605,
+          "win": false
+        },
+        {
+          "x": 132,
+          "y": 818,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 157,
+          "score": 3.0076735757083513,
+          "above": -3.1074488336361963,
+          "below": 0.07111596018197208,
+          "win": true
+        },
+        {
+          "x": 129,
+          "y": 975,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 71,
+          "score": 4.267607038836379,
+          "above": -2.9772750993406687,
+          "below": -2.941392635843511,
+          "win": true
+        },
+        {
+          "x": 136,
+          "y": 1046,
+          "red": true,
+          "excess": 24.0,
+          "outer_fraction": 0.09097633136094675,
+          "gap": 131,
+          "score": -0.39606834679229364,
+          "above": -4.175391265417613,
+          "below": 2.8257573487841556,
+          "win": false
+        },
+        {
+          "x": 130,
+          "y": 1177,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 64,
+          "score": 4.224986273422443,
+          "above": -4.774130320232048,
+          "below": 0.13797030286461542,
+          "win": true
+        },
+        {
+          "x": 137,
+          "y": 1241,
+          "red": true,
+          "excess": 24.0,
+          "outer_fraction": 0.14275147928994084,
+          "gap": 67,
+          "score": 4.423433565628056,
+          "above": 0.13797030286461542,
+          "below": -1.3441425065715515,
+          "win": true
+        },
+        {
+          "x": 132,
+          "y": 1308,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0,
+          "gap": 88,
+          "score": 2.8875663754780203,
+          "above": -2.0816179987106778,
+          "below": -4.513534249968716,
+          "win": true
+        },
+        {
+          "x": 140,
+          "y": 1396,
+          "red": false,
+          "excess": 10.0,
+          "outer_fraction": 0.0,
+          "gap": 84,
+          "score": 2.0849181798079592,
+          "above": 2.714386669140572,
+          "below": -1.5880605473114826,
+          "win": false
+        },
+        {
+          "x": 139,
+          "y": 1480,
+          "red": false,
+          "excess": 0.0,
+          "outer_fraction": 0.0,
+          "gap": 102,
+          "score": 2.9232639516189485,
+          "above": -2.2870977878411165,
+          "below": -3.2481638406570186,
+          "win": true
+        },
+        {
+          "x": 138,
+          "y": 1582,
+          "red": true,
+          "excess": 25.0,
+          "outer_fraction": 0.1264792899408284
+        }
+      ],
+      "sha256": "8de6c3370895b7a07732b1be3fe5ee8153317ce5a58c2fd9d4eebf006b8240b4",
+      "byte_offset": 107832143,
+      "gray": {
+        "peaks": 81,
+        "matches": 16,
+        "review": [
+          [
+            393,
+            796,
+            0.32494
+          ],
+          [
+            196,
+            1233,
+            0.19753
+          ]
+        ],
+        "missed": []
+      },
+      "changes": 9,
+      "ceiling": 9,
+      "red_outer_mean": 0.1252958579881657,
+      "targets": 14,
+      "wins": 7,
+      "expected": 5.292424242424242
+    },
+    "S195": {
+      "folio": "108v",
+      "marks": [
+        {
+          "x": 261,
+          "y": 149,
+          "red": true,
+          "excess": 21.0,
+          "outer_fraction": 0.0,
+          "gap": 115
+        },
+        {
+          "x": 259,
+          "y": 264,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 78,
+          "score": -0.2570563650107137,
+          "above": 3.2633456339585254,
+          "below": -1.7684312894450889,
+          "win": false
+        },
+        {
+          "x": 265,
+          "y": 342,
+          "red": true,
+          "excess": 29.0,
+          "outer_fraction": 0.0,
+          "gap": 151,
+          "score": -0.18161643276294015,
+          "above": 0.10075193238833269,
+          "below": -0.08062224545055119,
+          "win": false
+        },
+        {
+          "x": 268,
+          "y": 493,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 98,
+          "score": 3.8337793283172084,
+          "above": 3.0107598815419885,
+          "below": -2.6136708716950494,
+          "win": true
+        },
+        {
+          "x": 272,
+          "y": 591,
+          "red": true,
+          "excess": 27.0,
+          "outer_fraction": 0.0,
+          "gap": 149,
+          "score": 11.882759470347759,
+          "above": -2.8465473920484397,
+          "below": 0.4118373625988865,
+          "win": true
+        },
+        {
+          "x": 273,
+          "y": 740,
+          "red": false,
+          "excess": 15.0,
+          "outer_fraction": 0.0,
+          "gap": 105,
+          "score": -0.29253525280471643,
+          "above": -1.9514191755355652,
+          "below": 0.7263177133665841,
+          "win": false
+        },
+        {
+          "x": 287,
+          "y": 845,
+          "red": true,
+          "excess": 36.2,
+          "outer_fraction": 0.0,
+          "gap": 83,
+          "score": 1.4915268414412628,
+          "above": 2.231322935729031,
+          "below": 0.2420290977541093,
+          "win": false
+        },
+        {
+          "x": 293,
+          "y": 928,
+          "red": false,
+          "excess": 12.0,
+          "outer_fraction": 0.0,
+          "gap": 107,
+          "score": 0.46581000697022495,
+          "above": 0.2978110593961156,
+          "below": 1.5735751423995885,
+          "win": false
+        },
+        {
+          "x": 291,
+          "y": 1035,
+          "red": false,
+          "excess": 10.0,
+          "outer_fraction": 0.0014792899408284023,
+          "gap": 128,
+          "score": 4.078405098861813,
+          "above": -0.5836694445037285,
+          "below": 3.6903296574758833,
+          "win": true
+        },
+        {
+          "x": 274,
+          "y": 1163,
+          "red": true,
+          "excess": 22.0,
+          "outer_fraction": 0.0,
+          "gap": 70,
+          "score": 0.9763037395784249,
+          "above": 1.2352079454836118,
+          "below": -1.0383444204969212,
+          "win": false
+        },
+        {
+          "x": 292,
+          "y": 1233,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 94,
+          "score": -3.230946925133131,
+          "above": -2.714125459818086,
+          "below": 1.0341680165147755,
+          "win": false
+        },
+        {
+          "x": 293,
+          "y": 1327,
+          "red": true,
+          "excess": 20.0,
+          "outer_fraction": 0.0,
+          "gap": 89,
+          "score": 3.0705242311598013,
+          "above": -4.240052537004037,
+          "below": -3.4253179256135655,
+          "win": true
+        },
+        {
+          "x": 298,
+          "y": 1416,
+          "red": false,
+          "excess": 13.0,
+          "outer_fraction": 0.0,
+          "gap": 79,
+          "score": -0.17468188251928185,
+          "above": -1.306882356049547,
+          "below": -0.39681987337444735,
+          "win": true
+        },
+        {
+          "x": 294,
+          "y": 1495,
+          "red": true,
+          "excess": 18.0,
+          "outer_fraction": 0.0,
+          "gap": 72,
+          "score": -1.3076743561814086,
+          "above": -2.113229148360682,
+          "below": -4.429027186352958,
+          "win": true
+        },
+        {
+          "x": 297,
+          "y": 1567,
+          "red": false,
+          "excess": 11.0,
+          "outer_fraction": 0.0,
+          "gap": 65
+        },
+        {
+          "x": 295,
+          "y": 1632,
+          "red": true,
+          "excess": 17.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "403e2878dfb5277844a1c72a7b56f5e61418f288889742adc5856f8ad060e3cd",
+      "byte_offset": 108465513,
+      "gray": {
+        "peaks": 84,
+        "matches": 16,
+        "review": [
+          [
+            319,
+            117,
+            0.20858
+          ],
+          [
+            365,
+            973,
+            0.31089
+          ]
+        ],
+        "missed": []
+      },
+      "changes": 14,
+      "ceiling": 14,
+      "red_outer_mean": 0.0,
+      "targets": 13,
+      "wins": 6,
+      "expected": 4.500757575757576
+    },
+    "S196": {
+      "folio": "111r",
+      "marks": [
+        {
+          "x": 106,
+          "y": 124,
+          "red": true,
+          "excess": 23.6,
+          "outer_fraction": 0.0,
+          "gap": 129
+        },
+        {
+          "x": 119,
+          "y": 253,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 58,
+          "score": -1.067511096994913,
+          "above": 3.9959107186778176,
+          "below": 1.5273143032400527,
+          "win": false
+        },
+        {
+          "x": 123,
+          "y": 311,
+          "red": true,
+          "excess": 31.0,
+          "outer_fraction": 0.0,
+          "gap": 54,
+          "score": 3.139604425796523,
+          "above": 2.123472006558275,
+          "below": 2.614191043828471,
+          "win": true
+        },
+        {
+          "x": 129,
+          "y": 365,
+          "red": false,
+          "excess": 10.0,
+          "outer_fraction": 0.0,
+          "gap": 95,
+          "score": 0.6770670452274691,
+          "above": -2.156979564811188,
+          "below": 2.3164459785116027,
+          "win": false
+        },
+        {
+          "x": 137,
+          "y": 460,
+          "red": true,
+          "excess": 23.0,
+          "outer_fraction": 0.0,
+          "gap": 94,
+          "score": 1.1119855191240098,
+          "above": 1.427712508357637,
+          "below": -0.3782052770628609,
+          "win": false
+        },
+        {
+          "x": 148,
+          "y": 554,
+          "red": false,
+          "excess": 11.0,
+          "outer_fraction": 0.0,
+          "gap": 75,
+          "score": -2.795823428241053,
+          "above": -4.687624789649889,
+          "below": 2.7495886108427436,
+          "win": false
+        },
+        {
+          "x": 135,
+          "y": 629,
+          "red": true,
+          "excess": 15.0,
+          "outer_fraction": 0.0,
+          "gap": 104,
+          "score": -2.531874094209123,
+          "above": -0.14608844807486998,
+          "below": 2.689840333229486,
+          "win": false
+        },
+        {
+          "x": 137,
+          "y": 733,
+          "red": false,
+          "excess": 13.0,
+          "outer_fraction": 0.0,
+          "gap": 84,
+          "score": -3.294155204483824,
+          "above": -2.9366928988225482,
+          "below": 2.3382039386942632,
+          "win": false
+        },
+        {
+          "x": 135,
+          "y": 817,
+          "red": true,
+          "excess": 16.0,
+          "outer_fraction": 0.0,
+          "gap": 89,
+          "score": -1.889653305318638,
+          "above": -1.7426745074753054,
+          "below": 3.3466895045561715,
+          "win": false
+        },
+        {
+          "x": 137,
+          "y": 906,
+          "red": false,
+          "excess": 10.0,
+          "outer_fraction": 0.0,
+          "gap": 75,
+          "score": -0.8944887506672877,
+          "above": -4.053689704167418,
+          "below": 0.5225932658260013,
+          "win": false
+        },
+        {
+          "x": 136,
+          "y": 981,
+          "red": true,
+          "excess": 19.0,
+          "outer_fraction": 0.0,
+          "gap": 61,
+          "score": 1.4477777712745397,
+          "above": 0.6076604865392486,
+          "below": -3.162778746266792,
+          "win": true
+        },
+        {
+          "x": 142,
+          "y": 1042,
+          "red": false,
+          "excess": 12.0,
+          "outer_fraction": 0.0,
+          "gap": 63,
+          "score": -6.83066608154335,
+          "above": -3.381808506931455,
+          "below": 5.947748276231941,
+          "win": false
+        },
+        {
+          "x": 149,
+          "y": 1105,
+          "red": true,
+          "excess": 20.0,
+          "outer_fraction": 0.0029585798816568047,
+          "gap": 83,
+          "score": 1.8596520362824893,
+          "above": 5.300179046354402,
+          "below": -1.1143254655366837,
+          "win": false
+        },
+        {
+          "x": 142,
+          "y": 1188,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0022189349112426036,
+          "gap": 147,
+          "score": -2.307342492545722,
+          "above": -4.537565188725238,
+          "below": -2.436309829980128,
+          "win": true
+        },
+        {
+          "x": 149,
+          "y": 1335,
+          "red": true,
+          "excess": 13.0,
+          "outer_fraction": 0.0,
+          "gap": 128,
+          "score": 1.1724976657003983,
+          "above": -1.8826472871026885,
+          "below": 1.0092681809822357,
+          "win": true
+        },
+        {
+          "x": 137,
+          "y": 1463,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 105,
+          "score": 4.104268923500373,
+          "above": -1.4772335407989368,
+          "below": 2.376798591328039,
+          "win": true
+        },
+        {
+          "x": 139,
+          "y": 1568,
+          "red": true,
+          "excess": 12.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "822967f164244061257cd4a3dfbb772021d9be3a4ca851b2fe672ef3a7cdde00",
+      "byte_offset": 109109650,
+      "gray": {
+        "peaks": 112,
+        "matches": 17,
+        "review": [
+          [
+            205,
+            1087,
+            0.18039
+          ],
+          [
+            207,
+            1119,
+            0.18567
+          ]
+        ],
+        "missed": []
+      },
+      "changes": 16,
+      "ceiling": 16,
+      "red_outer_mean": 0.0003287310979618672,
+      "targets": 15,
+      "wins": 5,
+      "expected": 4.375
+    },
+    "S197": {
+      "folio": "111v",
+      "marks": [
+        {
+          "x": 300,
+          "y": 128,
+          "red": true,
+          "excess": 38.0,
+          "outer_fraction": 0.0,
+          "gap": 70
+        },
+        {
+          "x": 290,
+          "y": 198,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 53,
+          "score": 5.780774446333278,
+          "above": 3.7296848375517557,
+          "below": 3.3239668901581307,
+          "win": true
+        },
+        {
+          "x": 289,
+          "y": 251,
+          "red": true,
+          "excess": 36.0,
+          "outer_fraction": 0.0,
+          "gap": 66,
+          "score": -3.583061057740754,
+          "above": -3.7772499891218088,
+          "below": -1.4679509649856075,
+          "win": false
+        },
+        {
+          "x": 286,
+          "y": 317,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 77,
+          "score": 2.211133752032804,
+          "above": 0.07881705967468777,
+          "below": -1.833758336627654,
+          "win": true
+        },
+        {
+          "x": 289,
+          "y": 394,
+          "red": true,
+          "excess": 22.0,
+          "outer_fraction": 0.0,
+          "gap": 71,
+          "score": 2.902341620100964,
+          "above": -1.6121342099767302,
+          "below": 0.22713396787248863,
+          "win": true
+        },
+        {
+          "x": 288,
+          "y": 465,
+          "red": false,
+          "excess": 7.2,
+          "outer_fraction": 0.0,
+          "gap": 71,
+          "score": 1.0159059552240852,
+          "above": -5.845205910225992,
+          "below": -4.491976595226405,
+          "win": true
+        },
+        {
+          "x": 285,
+          "y": 536,
+          "red": true,
+          "excess": 27.0,
+          "outer_fraction": 0.0,
+          "gap": 75,
+          "score": -1.0236956948964102,
+          "above": -2.131167518222153,
+          "below": -4.006846603115405,
+          "win": true
+        },
+        {
+          "x": 284,
+          "y": 611,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 78,
+          "score": 4.052394683814443,
+          "above": 1.8809019963617792,
+          "below": 0.8519686234837694,
+          "win": true
+        },
+        {
+          "x": 287,
+          "y": 689,
+          "red": true,
+          "excess": 27.0,
+          "outer_fraction": 0.0,
+          "gap": 66,
+          "score": 0.848099544450132,
+          "above": -3.28427203754608,
+          "below": 0.02478290558531271,
+          "win": true
+        },
+        {
+          "x": 296,
+          "y": 755,
+          "red": false,
+          "excess": 0.0,
+          "outer_fraction": 0.0,
+          "gap": 75,
+          "score": 2.4007441062902988,
+          "above": -0.36483168356603646,
+          "below": -0.7387844688564174,
+          "win": true
+        },
+        {
+          "x": 293,
+          "y": 830,
+          "red": true,
+          "excess": 32.0,
+          "outer_fraction": 0.0,
+          "gap": 66,
+          "score": 0.4956804618819378,
+          "above": -0.3762562344600137,
+          "below": -2.6850176070306344,
+          "win": true
+        },
+        {
+          "x": 287,
+          "y": 896,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 69,
+          "score": -0.9834204902427459,
+          "above": -2.602237327537564,
+          "below": -1.9474331322439322,
+          "win": true
+        },
+        {
+          "x": 292,
+          "y": 965,
+          "red": true,
+          "excess": 21.0,
+          "outer_fraction": 0.0,
+          "gap": 49,
+          "score": -0.06954301837509869,
+          "above": 0.7168851560146215,
+          "below": 2.326005765475441,
+          "win": false
+        },
+        {
+          "x": 296,
+          "y": 1014,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 61,
+          "score": 1.320703592874176,
+          "above": 3.0127175836707103,
+          "below": 0.02113386768135256,
+          "win": false
+        },
+        {
+          "x": 291,
+          "y": 1075,
+          "red": true,
+          "excess": 17.0,
+          "outer_fraction": 0.0,
+          "gap": 101,
+          "score": -0.7731993789765893,
+          "above": -0.14375533493160036,
+          "below": 2.1239615633799263,
+          "win": false
+        },
+        {
+          "x": 285,
+          "y": 1176,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 101,
+          "score": -3.3930416388451055,
+          "above": -0.9005591322165242,
+          "below": -1.331502386945468,
+          "win": false
+        },
+        {
+          "x": 287,
+          "y": 1277,
+          "red": true,
+          "excess": 28.0,
+          "outer_fraction": 0.0,
+          "gap": 144,
+          "score": 0.15418723413307783,
+          "above": -0.2508139499407268,
+          "below": -0.4947624471567478,
+          "win": true
+        },
+        {
+          "x": 285,
+          "y": 1421,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 120,
+          "score": -5.864997981521157,
+          "above": -1.376903572483461,
+          "below": 3.7256659004578427,
+          "win": false
+        },
+        {
+          "x": 282,
+          "y": 1541,
+          "red": true,
+          "excess": 16.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "d2dd5386797cff25130898f2e3369679b917806ac79410b1097cf84ae4662503",
+      "byte_offset": 109723920,
+      "gray": {
+        "peaks": 63,
+        "matches": 19,
+        "review": [
+          [
+            112,
+            92,
+            0.36626
+          ],
+          [
+            345,
+            395,
+            0.13943
+          ]
+        ],
+        "missed": []
+      },
+      "changes": 18,
+      "ceiling": 18,
+      "red_outer_mean": 0.0,
+      "targets": 17,
+      "wins": 11,
+      "expected": 5.924242424242424
+    },
+    "S198": {
+      "folio": "112r",
+      "marks": [
+        {
+          "x": 101,
+          "y": 112,
+          "red": true,
+          "excess": 33.0,
+          "outer_fraction": 0.0,
+          "gap": 159
+        },
+        {
+          "x": 103,
+          "y": 271,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0,
+          "gap": 187,
+          "score": 0.3319673239645099,
+          "above": -2.157617207618131,
+          "below": -1.8756385436508112,
+          "win": true
+        },
+        {
+          "x": 111,
+          "y": 458,
+          "red": true,
+          "excess": 27.0,
+          "outer_fraction": 0.0,
+          "gap": 148,
+          "score": -0.036924867173886766,
+          "above": 5.778474010643728,
+          "below": 3.6719337406731145,
+          "win": false
+        },
+        {
+          "x": 108,
+          "y": 606,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 127,
+          "score": -0.7373675533420451,
+          "above": 0.35841696621296415,
+          "below": -2.251674480975936,
+          "win": false
+        },
+        {
+          "x": 108,
+          "y": 733,
+          "red": true,
+          "excess": 16.0,
+          "outer_fraction": 0.0,
+          "gap": 124,
+          "score": -1.540962565164065,
+          "above": 3.6779621696364604,
+          "below": 0.9418390675425788,
+          "win": false
+        },
+        {
+          "x": 112,
+          "y": 857,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 132,
+          "score": -0.5689809800311503,
+          "above": -2.6609608090672294,
+          "below": -3.3471663601061206,
+          "win": true
+        },
+        {
+          "x": 105,
+          "y": 989,
+          "red": true,
+          "excess": 15.4,
+          "outer_fraction": 0.0,
+          "gap": 127,
+          "score": -0.06656509668458743,
+          "above": -2.704212087267934,
+          "below": -0.6403633725731607,
+          "win": true
+        },
+        {
+          "x": 117,
+          "y": 1116,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 67,
+          "score": -2.2738601639468308,
+          "above": 0.5835264612527347,
+          "below": 1.404566197438704,
+          "win": false
+        },
+        {
+          "x": 116,
+          "y": 1183,
+          "red": true,
+          "excess": 28.0,
+          "outer_fraction": 0.0,
+          "gap": 124,
+          "score": 1.7814411533273118,
+          "above": 2.644538783031594,
+          "below": -2.028488114730165,
+          "win": false
+        },
+        {
+          "x": 121,
+          "y": 1307,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 88,
+          "score": -1.6513202775628275,
+          "above": 4.4852576985071515,
+          "below": -3.2282449862391,
+          "win": false
+        },
+        {
+          "x": 126,
+          "y": 1395,
+          "red": true,
+          "excess": 13.0,
+          "outer_fraction": 0.0,
+          "gap": 116,
+          "score": 2.820949904019761,
+          "above": -1.119934149658342,
+          "below": -1.388132606974164,
+          "win": true
+        },
+        {
+          "x": 140,
+          "y": 1511,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "48e09b4d15dbf9f3f7478e494830c57892efd3e6069f11374d26a82cef1f4d1f",
+      "byte_offset": 110377884,
+      "gray": {
+        "peaks": 93,
+        "matches": 12,
+        "review": [],
+        "missed": []
+      },
+      "changes": 11,
+      "ceiling": 11,
+      "red_outer_mean": 0.0,
+      "targets": 10,
+      "wins": 4,
+      "expected": 3.6666666666666665
+    },
+    "S199": {
+      "folio": "112v",
+      "marks": [
+        {
+          "x": 438,
+          "y": 160,
+          "red": true,
+          "excess": 36.0,
+          "outer_fraction": 0.0,
+          "gap": 129
+        },
+        {
+          "x": 419,
+          "y": 289,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 163,
+          "score": -1.9297646156195332,
+          "above": 1.9828917455126722,
+          "below": 1.4637991143849336,
+          "win": false
+        },
+        {
+          "x": 389,
+          "y": 452,
+          "red": true,
+          "excess": 16.0,
+          "outer_fraction": 0.0,
+          "gap": 127,
+          "score": -1.8251751835442303,
+          "above": -1.593067568132541,
+          "below": 3.37737459613527,
+          "win": false
+        },
+        {
+          "x": 373,
+          "y": 579,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 162,
+          "score": 0.833031809285282,
+          "above": 1.6654113652749205,
+          "below": 1.1270318738410081,
+          "win": false
+        },
+        {
+          "x": 341,
+          "y": 741,
+          "red": true,
+          "excess": 24.0,
+          "outer_fraction": 0.0,
+          "gap": 113,
+          "score": -2.829249023306012,
+          "above": 4.870367634890958,
+          "below": 1.9329797014078896,
+          "win": false
+        },
+        {
+          "x": 349,
+          "y": 854,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 125,
+          "score": -3.3518593648325017,
+          "above": 1.3977572564309964,
+          "below": -0.15439109836162052,
+          "win": false
+        },
+        {
+          "x": 313,
+          "y": 979,
+          "red": true,
+          "excess": 40.0,
+          "outer_fraction": 0.0,
+          "gap": 111,
+          "score": -0.48046642092492065,
+          "above": 2.0533476955963716,
+          "below": 1.2929180145924732,
+          "win": false
+        },
+        {
+          "x": 312,
+          "y": 1090,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 57,
+          "score": -4.301806970941562,
+          "above": 0.39745170103657157,
+          "below": 3.4740631765925674,
+          "win": false
+        },
+        {
+          "x": 315,
+          "y": 1147,
+          "red": true,
+          "excess": 37.0,
+          "outer_fraction": 0.0,
+          "gap": 154,
+          "score": -4.603913941342534,
+          "above": 5.219825157334842,
+          "below": 5.569753119140977,
+          "win": false
+        },
+        {
+          "x": 287,
+          "y": 1301,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 94,
+          "score": -6.576703576036008,
+          "above": -4.093287755576267,
+          "below": 7.37672919095486,
+          "win": false
+        },
+        {
+          "x": 286,
+          "y": 1395,
+          "red": true,
+          "excess": 32.0,
+          "outer_fraction": 0.0029585798816568047,
+          "gap": 116,
+          "score": 0.18857914268671117,
+          "above": -2.2992013181670936,
+          "below": 1.8516846823125073,
+          "win": false
+        },
+        {
+          "x": 275,
+          "y": 1511,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0007396449704142012,
+          "gap": 77
+        },
+        {
+          "x": 274,
+          "y": 1588,
+          "red": true,
+          "excess": 17.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "2de12771e7022f9a632beb663a3e10f96fc185cac19682e3e3ed5efd65e83470",
+      "byte_offset": 110940932,
+      "gray": {
+        "peaks": 44,
+        "matches": 11,
+        "review": [
+          [
+            104,
+            97,
+            0.30014
+          ]
+        ],
+        "missed": [
+          2,
+          6
+        ]
+      },
+      "changes": 12,
+      "ceiling": 12,
+      "red_outer_mean": 0.00042265426880811494,
+      "targets": 10,
+      "wins": 0,
+      "expected": 3.121212121212121
+    },
+    "S200": {
+      "folio": "113r",
+      "marks": [
+        {
+          "x": 85,
+          "y": 136,
+          "red": false,
+          "excess": 2.0,
+          "outer_fraction": 0.0,
+          "gap": 80
+        },
+        {
+          "x": 80,
+          "y": 216,
+          "red": true,
+          "excess": 15.0,
+          "outer_fraction": 0.0,
+          "gap": 113,
+          "score": 0.9649488712583596,
+          "above": 4.092992600214801,
+          "below": -0.19309993795561087,
+          "win": false
+        },
+        {
+          "x": 78,
+          "y": 329,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 76,
+          "score": 1.5505469684331892,
+          "above": -1.1586576402974602,
+          "below": -1.848834052140556,
+          "win": true
+        },
+        {
+          "x": 74,
+          "y": 405,
+          "red": true,
+          "excess": 14.0,
+          "outer_fraction": 0.0,
+          "gap": 73,
+          "score": 3.1372705228020186,
+          "above": 4.150073984052558,
+          "below": -2.3567954641916407,
+          "win": false
+        },
+        {
+          "x": 84,
+          "y": 478,
+          "red": false,
+          "excess": 2.0,
+          "outer_fraction": 0.0,
+          "gap": 103,
+          "score": 5.0947555875299475,
+          "above": -2.1151364555395205,
+          "below": -1.3005307517947486,
+          "win": true
+        },
+        {
+          "x": 84,
+          "y": 581,
+          "red": true,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 109,
+          "score": 2.6145236823680595,
+          "above": 0.27265407192407587,
+          "below": 0.2447046475153588,
+          "win": true
+        },
+        {
+          "x": 87,
+          "y": 690,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 79,
+          "score": 4.471652232974028,
+          "above": -5.499113216442394,
+          "below": -2.390633490867736,
+          "win": true
+        },
+        {
+          "x": 97,
+          "y": 769,
+          "red": true,
+          "excess": 14.0,
+          "outer_fraction": 0.0,
+          "gap": 141,
+          "score": 2.494042741941681,
+          "above": -0.5804407742539026,
+          "below": 0.7449996947295735,
+          "win": true
+        },
+        {
+          "x": 92,
+          "y": 910,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0,
+          "gap": 101,
+          "score": 1.4674062766112363,
+          "above": 3.205583732523395,
+          "below": 1.5324487518459518,
+          "win": false
+        },
+        {
+          "x": 93,
+          "y": 1011,
+          "red": true,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 126,
+          "score": 2.205708918991491,
+          "above": 0.6793851338465966,
+          "below": 0.9388004139011492,
+          "win": true
+        },
+        {
+          "x": 97,
+          "y": 1137,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 94,
+          "score": 6.292000748424545,
+          "above": -5.8768580452679124,
+          "below": 2.9751111650629087,
+          "win": true
+        },
+        {
+          "x": 96,
+          "y": 1231,
+          "red": true,
+          "excess": 18.0,
+          "outer_fraction": 0.0,
+          "gap": 64,
+          "score": 5.162208227324632,
+          "above": -5.308284459615569,
+          "below": -3.247338766013791,
+          "win": true
+        },
+        {
+          "x": 97,
+          "y": 1295,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 116,
+          "score": 4.84986920308144,
+          "above": -3.247338766013791,
+          "below": -0.21092317386021098,
+          "win": true
+        },
+        {
+          "x": 83,
+          "y": 1411,
+          "red": true,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 95,
+          "score": 0.8210658699887995,
+          "above": -1.7907442389149666,
+          "below": -5.535536264746627,
+          "win": true
+        },
+        {
+          "x": 103,
+          "y": 1506,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 108
+        },
+        {
+          "x": 103,
+          "y": 1614,
+          "red": true,
+          "excess": 13.2,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "babfa680c6a4e77ecab8a7dbe35ff7da5d775ddad135fad3e4f4047b61c83aef",
+      "byte_offset": 111476957,
+      "gray": {
+        "peaks": 111,
+        "matches": 13,
+        "review": [
+          [
+            66,
+            131,
+            0.12515
+          ],
+          [
+            137,
+            214,
+            0.3138
+          ],
+          [
+            137,
+            271,
+            0.16686
+          ],
+          [
+            152,
+            465,
+            0.32761
+          ],
+          [
+            45,
+            635,
+            0.14013
+          ],
+          [
+            153,
+            740,
+            0.18836
+          ],
+          [
+            49,
+            1318,
+            0.12203
+          ],
+          [
+            55,
+            1672,
+            0.12286
+          ],
+          [
+            76,
+            1736,
+            0.12045
+          ]
+        ],
+        "missed": [
+          1,
+          7,
+          13
+        ]
+      },
+      "changes": 15,
+      "ceiling": 15,
+      "red_outer_mean": 0.0,
+      "targets": 13,
+      "wins": 10,
+      "expected": 4.973484848484849
+    },
+    "S201": {
+      "folio": "113v",
+      "marks": [
+        {
+          "x": 171,
+          "y": 158,
+          "red": true,
+          "excess": 31.0,
+          "outer_fraction": 0.0,
+          "gap": 87
+        },
+        {
+          "x": 180,
+          "y": 245,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 77,
+          "score": -0.47927608197752064,
+          "above": 1.772946495035553,
+          "below": 1.1374105730009072,
+          "win": false
+        },
+        {
+          "x": 182,
+          "y": 322,
+          "red": true,
+          "excess": 38.0,
+          "outer_fraction": 0.0,
+          "gap": 110,
+          "score": -0.9368574746328071,
+          "above": 2.194961696625221,
+          "below": 0.23843512169556225,
+          "win": false
+        },
+        {
+          "x": 187,
+          "y": 432,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 88,
+          "score": -6.221572558644137,
+          "above": -2.323924606389324,
+          "below": 5.45892391721658,
+          "win": false
+        },
+        {
+          "x": 189,
+          "y": 520,
+          "red": true,
+          "excess": 33.0,
+          "outer_fraction": 0.0,
+          "gap": 143,
+          "score": 0.9034038038078066,
+          "above": 1.6048165063728097,
+          "below": 3.2585271536135587,
+          "win": false
+        },
+        {
+          "x": 192,
+          "y": 663,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 110,
+          "score": 3.2721868711815087,
+          "above": 0.2017945923730995,
+          "below": -1.5394695024560625,
+          "win": true
+        },
+        {
+          "x": 200,
+          "y": 773,
+          "red": true,
+          "excess": 36.0,
+          "outer_fraction": 0.0,
+          "gap": 122,
+          "score": -2.9668016125517926,
+          "above": 1.3332571723767952,
+          "below": -2.094459969526738,
+          "win": false
+        },
+        {
+          "x": 206,
+          "y": 895,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 85,
+          "score": -0.30667469502060074,
+          "above": 8.922512653778453,
+          "below": -3.744555554859431,
+          "win": false
+        },
+        {
+          "x": 217,
+          "y": 980,
+          "red": true,
+          "excess": 35.0,
+          "outer_fraction": 0.0,
+          "gap": 171,
+          "score": 0.12089796253451857,
+          "above": -3.898726846125241,
+          "below": -2.6163647871068307,
+          "win": true
+        },
+        {
+          "x": 214,
+          "y": 1151,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 98,
+          "score": 3.6906347477679446,
+          "above": 0.06656587434819727,
+          "below": -3.2720150739161418,
+          "win": true
+        },
+        {
+          "x": 214,
+          "y": 1249,
+          "red": true,
+          "excess": 28.0,
+          "outer_fraction": 0.0,
+          "gap": 64,
+          "score": 4.109831949971436,
+          "above": -4.210769859986415,
+          "below": -1.7023695700943005,
+          "win": true
+        },
+        {
+          "x": 213,
+          "y": 1313,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 125,
+          "score": 0.4474152451082353,
+          "above": -1.7023695700943005,
+          "below": -1.4846722775148076,
+          "win": true
+        },
+        {
+          "x": 219,
+          "y": 1438,
+          "red": true,
+          "excess": 33.0,
+          "outer_fraction": 0.0,
+          "gap": 120,
+          "score": 6.697476815201206,
+          "above": -7.396810849040149,
+          "below": 0.6536995969193407,
+          "win": true
+        },
+        {
+          "x": 224,
+          "y": 1558,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 72
+        },
+        {
+          "x": 227,
+          "y": 1630,
+          "red": true,
+          "excess": 30.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "0345fc38b644e23fa66880e9d7539008511e95ffd7f204cf72eab5139f6c01c0",
+      "byte_offset": 112020805,
+      "gray": {
+        "peaks": 77,
+        "matches": 15,
+        "review": [
+          [
+            396,
+            587,
+            0.30982
+          ],
+          [
+            488,
+            587,
+            0.31545
+          ]
+        ],
+        "missed": []
+      },
+      "changes": 14,
+      "ceiling": 14,
+      "red_outer_mean": 0.0,
+      "targets": 12,
+      "wins": 6,
+      "expected": 4.336363636363636
+    },
+    "S202": {
+      "folio": "114r",
+      "marks": [
+        {
+          "x": 90,
+          "y": 130,
+          "red": true,
+          "excess": 18.0,
+          "outer_fraction": 0.0,
+          "gap": 121
+        },
+        {
+          "x": 69,
+          "y": 251,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 109,
+          "score": -0.47988991153531413,
+          "above": 3.9107025351976468,
+          "below": -1.8130510611531823,
+          "win": false
+        },
+        {
+          "x": 81,
+          "y": 360,
+          "red": true,
+          "excess": 23.0,
+          "outer_fraction": 0.0,
+          "gap": 108,
+          "score": 0.8713692650700282,
+          "above": 5.266934253033383,
+          "below": -0.16963436267366055,
+          "win": false
+        },
+        {
+          "x": 85,
+          "y": 468,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 119,
+          "score": -6.360110962601548,
+          "above": 0.34016697473182206,
+          "below": 0.4950013762381509,
+          "win": false
+        },
+        {
+          "x": 87,
+          "y": 587,
+          "red": true,
+          "excess": 24.0,
+          "outer_fraction": 0.0,
+          "gap": 136,
+          "score": -1.660745702452278,
+          "above": 1.259387131983277,
+          "below": -4.32735531985025,
+          "win": false
+        },
+        {
+          "x": 87,
+          "y": 723,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 103,
+          "score": -0.38050023676338796,
+          "above": 3.066492980207329,
+          "below": -8.029911988440258,
+          "win": false
+        },
+        {
+          "x": 90,
+          "y": 826,
+          "red": true,
+          "excess": 13.0,
+          "outer_fraction": 0.0,
+          "gap": 104,
+          "score": -6.047024270709517,
+          "above": 1.340853938999256,
+          "below": 6.538318140219163,
+          "win": false
+        },
+        {
+          "x": 85,
+          "y": 930,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0,
+          "gap": 116,
+          "score": -1.3933835837016884,
+          "above": -0.5309724632634027,
+          "below": -5.9736402886757745,
+          "win": false
+        },
+        {
+          "x": 83,
+          "y": 1046,
+          "red": true,
+          "excess": 13.0,
+          "outer_fraction": 0.0,
+          "gap": 107,
+          "score": -0.48924144302018013,
+          "above": 2.874508324896378,
+          "below": -2.169746895229691,
+          "win": false
+        },
+        {
+          "x": 84,
+          "y": 1153,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 79,
+          "score": 0.5131196405811498,
+          "above": 5.651947813918888,
+          "below": 4.887180700384798,
+          "win": false
+        },
+        {
+          "x": 83,
+          "y": 1232,
+          "red": true,
+          "excess": 17.0,
+          "outer_fraction": 0.0,
+          "gap": 121,
+          "score": -0.7078610347659346,
+          "above": -3.259287243472326,
+          "below": -2.732921141200477,
+          "win": true
+        },
+        {
+          "x": 78,
+          "y": 1353,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 107,
+          "score": 0.9511420138087429,
+          "above": -2.150201990020123,
+          "below": 3.6347865825084957,
+          "win": false
+        },
+        {
+          "x": 79,
+          "y": 1460,
+          "red": true,
+          "excess": 22.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "9072e1db1456b16721cf81541b08087b51baaf341b35979d4d2f84360259d38a",
+      "byte_offset": 112632221,
+      "gray": {
+        "peaks": 116,
+        "matches": 12,
+        "review": [
+          [
+            143,
+            104,
+            0.13089
+          ],
+          [
+            134,
+            201,
+            0.22467
+          ],
+          [
+            68,
+            269,
+            0.19146
+          ],
+          [
+            140,
+            403,
+            0.27725
+          ],
+          [
+            77,
+            440,
+            0.24971
+          ],
+          [
+            69,
+            653,
+            0.12772
+          ],
+          [
+            138,
+            1014,
+            0.12154
+          ],
+          [
+            140,
+            1129,
+            0.1372
+          ],
+          [
+            143,
+            1211,
+            0.17531
+          ],
+          [
+            133,
+            1353,
+            0.13305
+          ],
+          [
+            139,
+            1474,
+            0.12767
+          ],
+          [
+            64,
+            1680,
+            0.13754
+          ],
+          [
+            64,
+            1739,
+            0.15265
+          ]
+        ],
+        "missed": [
+          2
+        ]
+      },
+      "changes": 12,
+      "ceiling": 12,
+      "red_outer_mean": 0.0,
+      "targets": 11,
+      "wins": 1,
+      "expected": 3.8583333333333334
+    },
+    "S203": {
+      "folio": "114v",
+      "marks": [
+        {
+          "x": 235,
+          "y": 177,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 141
+        },
+        {
+          "x": 241,
+          "y": 318,
+          "red": true,
+          "excess": 41.2,
+          "outer_fraction": 0.0,
+          "gap": 86,
+          "score": -1.3690129368121864,
+          "above": 5.238341805890154,
+          "below": -0.43715378321584014,
+          "win": false
+        },
+        {
+          "x": 243,
+          "y": 404,
+          "red": false,
+          "excess": 10.0,
+          "outer_fraction": 0.0,
+          "gap": 99,
+          "score": 0.3796359624681205,
+          "above": 5.167384462076738,
+          "below": -0.1621657787345333,
+          "win": false
+        },
+        {
+          "x": 252,
+          "y": 503,
+          "red": true,
+          "excess": 24.0,
+          "outer_fraction": 0.0,
+          "gap": 102,
+          "score": -2.2552056907708824,
+          "above": 0.545406253973064,
+          "below": -3.2135083129118156,
+          "win": false
+        },
+        {
+          "x": 248,
+          "y": 605,
+          "red": false,
+          "excess": 8.0,
+          "outer_fraction": 0.0,
+          "gap": 141,
+          "score": -1.9621561262713163,
+          "above": 3.165455560536875,
+          "below": -5.657528892691175,
+          "win": false
+        },
+        {
+          "x": 247,
+          "y": 746,
+          "red": true,
+          "excess": 35.0,
+          "outer_fraction": 0.0,
+          "gap": 78,
+          "score": -8.019141669779094,
+          "above": 2.2094897339107726,
+          "below": 1.1616149836156415,
+          "win": false
+        },
+        {
+          "x": 264,
+          "y": 824,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 90,
+          "score": 3.38077037572267,
+          "above": 8.623279796609374,
+          "below": 4.9053607154475785,
+          "win": false
+        },
+        {
+          "x": 262,
+          "y": 914,
+          "red": true,
+          "excess": 34.0,
+          "outer_fraction": 0.0,
+          "gap": 117,
+          "score": 5.306464576493,
+          "above": -3.4842613785025742,
+          "below": -1.104850353400469,
+          "win": true
+        },
+        {
+          "x": 250,
+          "y": 1031,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0,
+          "gap": 129,
+          "score": 8.309086389895057,
+          "above": -4.2823209690740764,
+          "below": 3.3341899018557037,
+          "win": true
+        },
+        {
+          "x": 273,
+          "y": 1160,
+          "red": true,
+          "excess": 35.0,
+          "outer_fraction": 0.0,
+          "gap": 135,
+          "score": 0.769314486670236,
+          "above": -1.116542742764246,
+          "below": 0.8190361370687319,
+          "win": false
+        },
+        {
+          "x": 266,
+          "y": 1295,
+          "red": false,
+          "excess": 7.0,
+          "outer_fraction": 0.0,
+          "gap": 130,
+          "score": 2.0821997387160724,
+          "above": 2.4407605776552748,
+          "below": -0.027523675972434214,
+          "win": false
+        },
+        {
+          "x": 271,
+          "y": 1425,
+          "red": true,
+          "excess": 33.0,
+          "outer_fraction": 0.004437869822485207
+        }
+      ],
+      "sha256": "92b9e445902ea6eec7d5fcd85500055d64186be55d828c59896ac4bea3bda951",
+      "byte_offset": 113188536,
+      "gray": {
+        "peaks": 57,
+        "matches": 11,
+        "review": [
+          [
+            476,
+            624,
+            0.31764
+          ]
+        ],
+        "missed": [
+          9
+        ]
+      },
+      "changes": 11,
+      "ceiling": 11,
+      "red_outer_mean": 0.0007396449704142012,
+      "targets": 10,
+      "wins": 2,
+      "expected": 3.106060606060606
+    },
+    "S204": {
+      "folio": "115r",
+      "marks": [
+        {
+          "x": 98,
+          "y": 144,
+          "red": true,
+          "excess": 31.0,
+          "outer_fraction": 0.0,
+          "gap": 70
+        },
+        {
+          "x": 99,
+          "y": 214,
+          "red": false,
+          "excess": 6.0,
+          "outer_fraction": 0.0,
+          "gap": 127,
+          "score": -2.7419270890254936,
+          "above": -0.7726409816060714,
+          "below": 2.316440749746294,
+          "win": false
+        },
+        {
+          "x": 89,
+          "y": 341,
+          "red": true,
+          "excess": 37.0,
+          "outer_fraction": 0.0,
+          "gap": 77,
+          "score": -2.489856514029578,
+          "above": -4.954623131595248,
+          "below": 4.644359889499507,
+          "win": false
+        },
+        {
+          "x": 100,
+          "y": 418,
+          "red": false,
+          "excess": 9.0,
+          "outer_fraction": 0.0,
+          "gap": 99,
+          "score": -0.24362811681335345,
+          "above": -2.093622643159073,
+          "below": 2.6451281413018073,
+          "win": false
+        },
+        {
+          "x": 110,
+          "y": 517,
+          "red": true,
+          "excess": 38.0,
+          "outer_fraction": 0.0022189349112426036,
+          "gap": 161,
+          "score": 1.9268091775722815,
+          "above": -5.533388379183215,
+          "below": -1.0114599175100762,
+          "win": true
+        },
+        {
+          "x": 114,
+          "y": 678,
+          "red": true,
+          "excess": 31.0,
+          "outer_fraction": 0.0,
+          "gap": 133,
+          "score": -5.680407549696911,
+          "above": -1.6456993680395313,
+          "below": 5.326928971150796,
+          "win": false
+        },
+        {
+          "x": 95,
+          "y": 811,
+          "red": false,
+          "excess": 3.0,
+          "outer_fraction": 0.0,
+          "gap": 152,
+          "score": 4.36533051556065,
+          "above": -3.3198232391351348,
+          "below": 1.8742712900628686,
+          "win": true
+        },
+        {
+          "x": 96,
+          "y": 963,
+          "red": true,
+          "excess": 28.0,
+          "outer_fraction": 0.0,
+          "gap": 108,
+          "score": 4.242057611773999,
+          "above": -1.3438338298243173,
+          "below": 2.5026808255747284,
+          "win": true
+        },
+        {
+          "x": 97,
+          "y": 1071,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0,
+          "gap": 196,
+          "score": 5.4490835243364195,
+          "above": -2.8007359119785438,
+          "below": -2.452383379205522,
+          "win": true
+        },
+        {
+          "x": 82,
+          "y": 1267,
+          "red": true,
+          "excess": 24.0,
+          "outer_fraction": 0.0,
+          "gap": 74,
+          "score": 1.173474826211062,
+          "above": -6.895539668745622,
+          "below": -0.15962511871955476,
+          "win": true
+        },
+        {
+          "x": 84,
+          "y": 1341,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0,
+          "gap": 114,
+          "score": -0.7415132306934883,
+          "above": 1.0145354150023267,
+          "below": 1.116798759080211,
+          "win": false
+        },
+        {
+          "x": 74,
+          "y": 1455,
+          "red": true,
+          "excess": 20.4,
+          "outer_fraction": 0.0,
+          "gap": 77,
+          "score": 2.9011019281613177,
+          "above": -4.009789150597243,
+          "below": -0.4024766046569179,
+          "win": true
+        },
+        {
+          "x": 80,
+          "y": 1532,
+          "red": false,
+          "excess": 5.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "ba864e8a890b2a284da25eb2120920f52d8963f8cdf5ef20639a81811623d55a",
+      "byte_offset": 113798672,
+      "gray": {
+        "peaks": 120,
+        "matches": 12,
+        "review": [
+          [
+            152,
+            119,
+            0.15564
+          ],
+          [
+            162,
+            407,
+            0.45176
+          ],
+          [
+            72,
+            440,
+            0.22426
+          ],
+          [
+            99,
+            440,
+            0.41303
+          ],
+          [
+            165,
+            475,
+            0.36918
+          ],
+          [
+            164,
+            508,
+            0.15781
+          ],
+          [
+            168,
+            594,
+            0.19316
+          ],
+          [
+            165,
+            624,
+            0.14972
+          ],
+          [
+            170,
+            682,
+            0.12059
+          ],
+          [
+            72,
+            1575,
+            0.1391
+          ],
+          [
+            75,
+            1728,
+            0.12698
+          ]
+        ],
+        "missed": [
+          4
+        ]
+      },
+      "changes": 11,
+      "ceiling": 11,
+      "red_outer_mean": 0.00031699070160608623,
+      "targets": 11,
+      "wins": 6,
+      "expected": 3.625
+    },
+    "S205": {
+      "folio": "115v",
+      "marks": [
+        {
+          "x": 191,
+          "y": 157,
+          "red": true,
+          "excess": 25.0,
+          "outer_fraction": 0.0,
+          "gap": 131
+        },
+        {
+          "x": 197,
+          "y": 288,
+          "red": false,
+          "excess": 0.0,
+          "outer_fraction": 0.0,
+          "gap": 78,
+          "score": 2.3758978170490623,
+          "above": -0.09402054912487567,
+          "below": 0.6518412061261036,
+          "win": true
+        },
+        {
+          "x": 213,
+          "y": 366,
+          "red": true,
+          "excess": 29.0,
+          "outer_fraction": 0.0,
+          "gap": 106,
+          "score": -1.8366278065412867,
+          "above": -2.169044812651138,
+          "below": -1.2904879078693727,
+          "win": false
+        },
+        {
+          "x": 210,
+          "y": 472,
+          "red": false,
+          "excess": 0.0,
+          "outer_fraction": 0.0,
+          "gap": 89,
+          "score": -0.7885026365548622,
+          "above": -2.5014365536645835,
+          "below": 6.563193709652114,
+          "win": false
+        },
+        {
+          "x": 207,
+          "y": 561,
+          "red": true,
+          "excess": 22.0,
+          "outer_fraction": 0.0,
+          "gap": 138,
+          "score": 1.3171279747270974,
+          "above": -1.9147684259125493,
+          "below": -0.9521720281277282,
+          "win": true
+        },
+        {
+          "x": 216,
+          "y": 699,
+          "red": false,
+          "excess": 1.0,
+          "outer_fraction": 0.0,
+          "gap": 105,
+          "score": 1.32199934686082,
+          "above": 5.372808531846564,
+          "below": 0.4123465834173905,
+          "win": false
+        },
+        {
+          "x": 219,
+          "y": 804,
+          "red": true,
+          "excess": 43.2,
+          "outer_fraction": 0.009615384615384616,
+          "gap": 100,
+          "score": -4.123972950125587,
+          "above": -1.5760174865739156,
+          "below": -4.170544121536966,
+          "win": false
+        },
+        {
+          "x": 237,
+          "y": 904,
+          "red": false,
+          "excess": 2.0,
+          "outer_fraction": 0.0,
+          "gap": 134,
+          "score": -2.529943783739734,
+          "above": 4.677044408253465,
+          "below": -1.660916233005285,
+          "win": false
+        },
+        {
+          "x": 238,
+          "y": 1038,
+          "red": true,
+          "excess": 33.0,
+          "outer_fraction": 0.0,
+          "gap": 100,
+          "score": 4.0158117158317115,
+          "above": -4.478182220393414,
+          "below": -1.00603278426709,
+          "win": true
+        },
+        {
+          "x": 240,
+          "y": 1138,
+          "red": false,
+          "excess": 1.0,
+          "outer_fraction": 0.0,
+          "gap": 110,
+          "score": 1.6289743389430151,
+          "above": -3.9922717136567747,
+          "below": -3.4856341274759757,
+          "win": true
+        },
+        {
+          "x": 252,
+          "y": 1248,
+          "red": true,
+          "excess": 28.0,
+          "outer_fraction": 0.0,
+          "gap": 111,
+          "score": 4.319159283036715,
+          "above": 1.1355602081737668,
+          "below": -5.045481081757604,
+          "win": true
+        },
+        {
+          "x": 250,
+          "y": 1359,
+          "red": false,
+          "excess": 0.0,
+          "outer_fraction": 0.0,
+          "gap": 144,
+          "score": 2.2950169005444208,
+          "above": 3.193356684673155,
+          "below": -5.016421243578719,
+          "win": false
+        },
+        {
+          "x": 256,
+          "y": 1503,
+          "red": true,
+          "excess": 32.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "d0483bf06a1a0a79681342b4f81d6c5de8e44d5ac15c2ba19a14c51f973558c5",
+      "byte_offset": 114337627,
+      "gray": {
+        "peaks": 57,
+        "matches": 12,
+        "review": [
+          [
+            108,
+            96,
+            0.31665
+          ],
+          [
+            271,
+            361,
+            0.13321
+          ]
+        ],
+        "missed": [
+          12
+        ]
+      },
+      "changes": 12,
+      "ceiling": 12,
+      "red_outer_mean": 0.0013736263736263737,
+      "targets": 11,
+      "wins": 5,
+      "expected": 4.033333333333333
+    },
+    "S206": {
+      "folio": "116r",
+      "marks": [
+        {
+          "x": 86,
+          "y": 152,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0,
+          "gap": 63
+        },
+        {
+          "x": 82,
+          "y": 215,
+          "red": true,
+          "excess": 26.0,
+          "outer_fraction": 0.0,
+          "gap": 86,
+          "score": 2.053238727678461,
+          "above": 4.5512818460918325,
+          "below": -1.1202649905132906,
+          "win": false
+        },
+        {
+          "x": 74,
+          "y": 301,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0,
+          "gap": 111,
+          "score": 1.0209944972880656,
+          "above": 1.150030703422331,
+          "below": -6.228578306129112,
+          "win": false
+        },
+        {
+          "x": 84,
+          "y": 412,
+          "red": true,
+          "excess": 29.0,
+          "outer_fraction": 0.0,
+          "gap": 73,
+          "score": -0.9094784596531424,
+          "above": 6.688405000094841,
+          "below": 4.479154130927438,
+          "win": false
+        },
+        {
+          "x": 80,
+          "y": 485,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0,
+          "gap": 69,
+          "score": -4.153382591758846,
+          "above": -0.5778802994956878,
+          "below": 2.240163123154068,
+          "win": false
+        },
+        {
+          "x": 92,
+          "y": 554,
+          "red": true,
+          "excess": 32.0,
+          "outer_fraction": 0.0,
+          "gap": 97,
+          "score": -1.0113704824269218,
+          "above": 1.7061232284605987,
+          "below": -3.463030273409681,
+          "win": false
+        },
+        {
+          "x": 84,
+          "y": 651,
+          "red": false,
+          "excess": 4.0,
+          "outer_fraction": 0.0,
+          "gap": 87,
+          "score": 0.5910216103041788,
+          "above": 1.4210583784322028,
+          "below": 1.584606335296618,
+          "win": false
+        },
+        {
+          "x": 90,
+          "y": 738,
+          "red": true,
+          "excess": 33.0,
+          "outer_fraction": 0.0,
+          "gap": 80,
+          "score": -7.218932908682035,
+          "above": -3.7493867232892493,
+          "below": -3.8714520481350982,
+          "win": false
+        },
+        {
+          "x": 97,
+          "y": 818,
+          "red": false,
+          "excess": 1.0,
+          "outer_fraction": 0.0,
+          "gap": 72,
+          "score": -0.6790228342265204,
+          "above": 6.947300182786932,
+          "below": -1.2633904719912052,
+          "win": false
+        },
+        {
+          "x": 103,
+          "y": 890,
+          "red": true,
+          "excess": 32.0,
+          "outer_fraction": 0.0
+        }
+      ],
+      "sha256": "4ee97ddcfd2a17f20d3ac13155d8547107b9b8534c2f2f374f833fd35a91a4be",
+      "byte_offset": 114916984,
+      "gray": {
+        "peaks": 108,
+        "matches": 9,
+        "review": [
+          [
+            56,
+            328,
+            0.21482
+          ],
+          [
+            166,
+            421,
+            0.37772
+          ],
+          [
+            163,
+            891,
+            0.14471
+          ],
+          [
+            74,
+            958,
+            0.12463
+          ],
+          [
+            90,
+            1642,
+            0.12259
+          ]
+        ],
+        "missed": [
+          3
+        ]
+      },
+      "changes": 9,
+      "ceiling": 9,
+      "red_outer_mean": 0.0,
+      "targets": 8,
+      "wins": 0,
+      "expected": 2.8424242424242423
+    },
+    "S207": {
+      "folio": "116v",
+      "marks": [],
+      "sha256": "beba24f18fc549744f93ce4b7d9dbc6fa0d41bb565146d268fdf71523e520cc3",
+      "byte_offset": 115460407,
+      "gray": {
+        "peaks": 18,
+        "matches": 0,
+        "review": [
+          [
+            327,
+            233,
+            0.31211
+          ]
+        ],
+        "missed": []
+      }
+    }
+  },
+  "gray": {
+    "peaks": 1967,
+    "matches": 312,
+    "to_review": 76,
+    "missed_red": 0
+  },
+  "order": {
+    "pairs": 301,
+    "perfect": 16,
+    "at_ceiling": 23,
+    "ceiling": 285,
+    "red": 163,
+    "marks": 324,
+    "masked": {
+      "correct": 251,
+      "attempted": 253,
+      "abstained": 25
+    },
+    "totals": {
+      "observed": 285,
+      "expected": 159.6306084782091,
+      "upper_p": 2.2468059607528754e-62
+    },
+    "endpoints": {
+      "observed": 285,
+      "expected": 160.24803040097157,
+      "upper_p": 1.5612813633601344e-59
+    }
+  },
+  "without_tiny": {
+    "pairs": 300,
+    "perfect": 17,
+    "at_ceiling": 23,
+    "ceiling": 285,
+    "red": 163,
+    "marks": 323,
+    "masked": {
+      "correct": 252,
+      "attempted": 254,
+      "abstained": 23
+    },
+    "totals": {
+      "observed": 285,
+      "expected": 159.09727514487577,
+      "upper_p": 7.741143386794051e-64
+    },
+    "endpoints": {
+      "observed": 285,
+      "expected": 159.78649193943312,
+      "upper_p": 3.903203408400336e-60
+    }
+  },
+  "optical": {
+    "10": {
+      "pairs": 301,
+      "perfect": 10,
+      "at_ceiling": 23,
+      "ceiling": 251,
+      "red": 178,
+      "marks": 324,
+      "masked": {
+        "correct": 210,
+        "attempted": 236,
+        "abstained": 42
+      },
+      "totals": {
+        "observed": 251,
+        "expected": 150.7339805962871,
+        "upper_p": 4.7529990994106674e-45
+      },
+      "endpoints": {
+        "observed": 251,
+        "expected": 151.89043799337918,
+        "upper_p": 2.6749730920066397e-44
+      },
+      "agreements": 303
+    },
+    "12": {
+      "pairs": 301,
+      "perfect": 13,
+      "at_ceiling": 22,
+      "ceiling": 270,
+      "red": 166,
+      "marks": 324,
+      "masked": {
+        "correct": 228,
+        "attempted": 239,
+        "abstained": 39
+      },
+      "totals": {
+        "observed": 268,
+        "expected": 156.6068689824108,
+        "upper_p": 1.8512972961583475e-51
+      },
+      "endpoints": {
+        "observed": 268,
+        "expected": 157.40517325811444,
+        "upper_p": 4.234226233098948e-49
+      },
+      "agreements": 313
+    },
+    "15": {
+      "pairs": 301,
+      "perfect": 12,
+      "at_ceiling": 21,
+      "ceiling": 266,
+      "red": 152,
+      "marks": 324,
+      "masked": {
+        "correct": 225,
+        "attempted": 243,
+        "abstained": 35
+      },
+      "totals": {
+        "observed": 262,
+        "expected": 154.49595538620306,
+        "upper_p": 1.47691426234838e-46
+      },
+      "endpoints": {
+        "observed": 262,
+        "expected": 154.70171005465124,
+        "upper_p": 2.31977120603815e-46
+      },
+      "agreements": 311
+    }
+  },
+  "joins": [
+    {
+      "left": "S184",
+      "right": "S185",
+      "change": true,
+      "gap": false
+    },
+    {
+      "left": "S185",
+      "right": "S186",
+      "change": true,
+      "gap": false
+    },
+    {
+      "left": "S186",
+      "right": "S187",
+      "change": true,
+      "gap": false
+    },
+    {
+      "left": "S187",
+      "right": "S188",
+      "change": false,
+      "gap": false
+    },
+    {
+      "left": "S188",
+      "right": "S189",
+      "change": false,
+      "gap": false
+    },
+    {
+      "left": "S189",
+      "right": "S190",
+      "change": true,
+      "gap": false
+    },
+    {
+      "left": "S190",
+      "right": "S191",
+      "change": true,
+      "gap": false
+    },
+    {
+      "left": "S191",
+      "right": "S192",
+      "change": false,
+      "gap": false
+    },
+    {
+      "left": "S192",
+      "right": "S193",
+      "change": false,
+      "gap": false
+    },
+    {
+      "left": "S193",
+      "right": "S194",
+      "change": true,
+      "gap": false
+    },
+    {
+      "left": "S194",
+      "right": "S195",
+      "change": false,
+      "gap": false
+    },
+    {
+      "left": "S195",
+      "right": "S196",
+      "change": false,
+      "gap": true
+    },
+    {
+      "left": "S196",
+      "right": "S197",
+      "change": false,
+      "gap": false
+    },
+    {
+      "left": "S197",
+      "right": "S198",
+      "change": false,
+      "gap": false
+    },
+    {
+      "left": "S198",
+      "right": "S199",
+      "change": true,
+      "gap": false
+    },
+    {
+      "left": "S199",
+      "right": "S200",
+      "change": true,
+      "gap": false
+    },
+    {
+      "left": "S200",
+      "right": "S201",
+      "change": false,
+      "gap": false
+    },
+    {
+      "left": "S201",
+      "right": "S202",
+      "change": false,
+      "gap": false
+    },
+    {
+      "left": "S202",
+      "right": "S203",
+      "change": true,
+      "gap": false
+    },
+    {
+      "left": "S203",
+      "right": "S204",
+      "change": false,
+      "gap": false
+    },
+    {
+      "left": "S204",
+      "right": "S205",
+      "change": true,
+      "gap": false
+    },
+    {
+      "left": "S205",
+      "right": "S206",
+      "change": true,
+      "gap": false
+    }
+  ],
+  "first_red": 18,
+  "last_red": 17,
+  "text": {
+    "exploration": {
+      "combined": {
+        "observed": 85,
+        "expected": 61.1689393939394
+      },
+      "vertical": {
+        "observed": 82,
+        "expected": 63.93333333333333
+      },
+      "right": {
+        "observed": 68,
+        "expected": 55.720454545454544
+      },
+      "central": {
+        "observed": 82,
+        "expected": 58.834848484848486
+      },
+      "targets": 176
+    },
+    "check": {
+      "combined": {
+        "observed": 34,
+        "expected": 33.56287878787879,
+        "upper_p": 0.5004113634409808,
+        "paired_p": 0.5006916877447614
+      },
+      "vertical": {
+        "observed": 38,
+        "expected": 35.74318181818182,
+        "upper_p": 0.36026664119008844
+      },
+      "right": {
+        "observed": 29,
+        "expected": 30.624242424242425,
+        "upper_p": 0.672064038348788
+      },
+      "central": {
+        "observed": 44,
+        "expected": 33.092424242424244,
+        "upper_p": 0.017876666913900656
+      },
+      "targets": 96
+    }
+  },
+  "color_contrasts": {
+    "gap": {
+      "pages": 23,
+      "mean_red_minus_other": -1.4452098626011678,
+      "two_sided_p": 0.6585855484008789,
+      "adjusted_p": 1.0
+    },
+    "score": {
+      "pages": 23,
+      "mean_red_minus_other": -0.4830450289990838,
+      "two_sided_p": 0.15454959869384766,
+      "adjusted_p": 0.3090991973876953
+    }
+  },
+  "previous": {
+    "entries": 365,
+    "star_flags": 344,
+    "red_flags": 23,
+    "cycle_matches": 365,
+    "all_white": {
+      "canon_act5_star_segmentation_overview.png": true,
+      "canon_protocol_families_and_provenance.png": true,
+      "canon_recipe_slot_grammar_alignment.png": true
+    }
+  }
+}

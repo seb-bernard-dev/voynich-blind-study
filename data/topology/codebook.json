@@ -1,0 +1,495 @@
+{
+  "granularity_selected": "loop_bridge_2d_cuts",
+  "mdl_scores": {
+    "whole_components": {
+      "total_bits": 1089269.41,
+      "bits_per_token": 259.3499,
+      "bits_per_primitive": 121.003,
+      "model_bits": 17497.19,
+      "index_bits": 46877.38,
+      "residual_bits": 1024894.84,
+      "entropy_bits": 5.2074,
+      "num_primitives": 9002,
+      "num_clusters": 41,
+      "mean_primitives_per_token": 2.1433
+    },
+    "vertical_valley_cuts": {
+      "total_bits": 1262514.86,
+      "bits_per_token": 300.5988,
+      "bits_per_primitive": 122.0057,
+      "model_bits": 19618.79,
+      "index_bits": 55341.52,
+      "residual_bits": 1187554.56,
+      "entropy_bits": 5.348,
+      "num_primitives": 10348,
+      "num_clusters": 45,
+      "mean_primitives_per_token": 2.4638
+    },
+    "loop_bridge_2d_cuts": {
+      "total_bits": 1423464.25,
+      "bits_per_token": 338.9201,
+      "bits_per_primitive": 119.2081,
+      "model_bits": 20080.8,
+      "index_bits": 63989.22,
+      "residual_bits": 1339394.24,
+      "entropy_bits": 5.3588,
+      "num_primitives": 11941,
+      "num_clusters": 45,
+      "mean_primitives_per_token": 2.8431
+    }
+  },
+  "num_radicals": 45,
+  "sprite_sheet_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radical_codebook.png",
+  "radicals": [
+    {
+      "radical_id": "R00",
+      "count": 9668,
+      "loops_mean": 0.893,
+      "junctions_mean": 0.48,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R00.png"
+    },
+    {
+      "radical_id": "R01",
+      "count": 9091,
+      "loops_mean": 0.629,
+      "junctions_mean": 1.276,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": true,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R01.png"
+    },
+    {
+      "radical_id": "R02",
+      "count": 8326,
+      "loops_mean": 0.108,
+      "junctions_mean": 0.998,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R02.png"
+    },
+    {
+      "radical_id": "R03",
+      "count": 7246,
+      "loops_mean": 0.019,
+      "junctions_mean": 0.394,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R03.png"
+    },
+    {
+      "radical_id": "R04",
+      "count": 6731,
+      "loops_mean": 0.256,
+      "junctions_mean": 1.531,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": true,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R04.png"
+    },
+    {
+      "radical_id": "R05",
+      "count": 6440,
+      "loops_mean": 0.666,
+      "junctions_mean": 1.267,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R05.png"
+    },
+    {
+      "radical_id": "R06",
+      "count": 7240,
+      "loops_mean": 0.007,
+      "junctions_mean": 0.439,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R06.png"
+    },
+    {
+      "radical_id": "R07",
+      "count": 6605,
+      "loops_mean": 0.129,
+      "junctions_mean": 1.282,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R07.png"
+    },
+    {
+      "radical_id": "R08",
+      "count": 6062,
+      "loops_mean": 0.037,
+      "junctions_mean": 0.713,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R08.png"
+    },
+    {
+      "radical_id": "R09",
+      "count": 5629,
+      "loops_mean": 0.724,
+      "junctions_mean": 1.189,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R09.png"
+    },
+    {
+      "radical_id": "R10",
+      "count": 5448,
+      "loops_mean": 0.919,
+      "junctions_mean": 0.786,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R10.png"
+    },
+    {
+      "radical_id": "R11",
+      "count": 4925,
+      "loops_mean": 0.204,
+      "junctions_mean": 0.976,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": true,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R11.png"
+    },
+    {
+      "radical_id": "R12",
+      "count": 5656,
+      "loops_mean": 0.888,
+      "junctions_mean": 1.698,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R12.png"
+    },
+    {
+      "radical_id": "R13",
+      "count": 5009,
+      "loops_mean": 0.018,
+      "junctions_mean": 0.383,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R13.png"
+    },
+    {
+      "radical_id": "R14",
+      "count": 5291,
+      "loops_mean": 0.067,
+      "junctions_mean": 0.824,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": true,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R14.png"
+    },
+    {
+      "radical_id": "R15",
+      "count": 4823,
+      "loops_mean": 1.641,
+      "junctions_mean": 1.667,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R15.png"
+    },
+    {
+      "radical_id": "R16",
+      "count": 4188,
+      "loops_mean": 0.101,
+      "junctions_mean": 1.149,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": true,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R16.png"
+    },
+    {
+      "radical_id": "R17",
+      "count": 4928,
+      "loops_mean": 0.029,
+      "junctions_mean": 0.32,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R17.png"
+    },
+    {
+      "radical_id": "R18",
+      "count": 4550,
+      "loops_mean": 0.029,
+      "junctions_mean": 0.435,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R18.png"
+    },
+    {
+      "radical_id": "R19",
+      "count": 4665,
+      "loops_mean": 0.025,
+      "junctions_mean": 0.452,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R19.png"
+    },
+    {
+      "radical_id": "R20",
+      "count": 3960,
+      "loops_mean": 0.115,
+      "junctions_mean": 1.152,
+      "has_tall_mast": true,
+      "has_crossbar": true,
+      "has_descender": true,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R20.png"
+    },
+    {
+      "radical_id": "R21",
+      "count": 4709,
+      "loops_mean": 0.03,
+      "junctions_mean": 0.538,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R21.png"
+    },
+    {
+      "radical_id": "R22",
+      "count": 3884,
+      "loops_mean": 0.258,
+      "junctions_mean": 0.855,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": true,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R22.png"
+    },
+    {
+      "radical_id": "R23",
+      "count": 4287,
+      "loops_mean": 0.032,
+      "junctions_mean": 0.592,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R23.png"
+    },
+    {
+      "radical_id": "R24",
+      "count": 4108,
+      "loops_mean": 1.886,
+      "junctions_mean": 2.177,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R24.png"
+    },
+    {
+      "radical_id": "R25",
+      "count": 3941,
+      "loops_mean": 0.049,
+      "junctions_mean": 0.686,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": true,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R25.png"
+    },
+    {
+      "radical_id": "R26",
+      "count": 4323,
+      "loops_mean": 0.036,
+      "junctions_mean": 0.753,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R26.png"
+    },
+    {
+      "radical_id": "R27",
+      "count": 3755,
+      "loops_mean": 1.027,
+      "junctions_mean": 2.058,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R27.png"
+    },
+    {
+      "radical_id": "R28",
+      "count": 3692,
+      "loops_mean": 0.073,
+      "junctions_mean": 0.477,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R28.png"
+    },
+    {
+      "radical_id": "R29",
+      "count": 3523,
+      "loops_mean": 1.655,
+      "junctions_mean": 5.73,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R29.png"
+    },
+    {
+      "radical_id": "R30",
+      "count": 3622,
+      "loops_mean": 0.005,
+      "junctions_mean": 0.145,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R30.png"
+    },
+    {
+      "radical_id": "R31",
+      "count": 2900,
+      "loops_mean": 0.103,
+      "junctions_mean": 0.535,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R31.png"
+    },
+    {
+      "radical_id": "R32",
+      "count": 3072,
+      "loops_mean": 0.457,
+      "junctions_mean": 2.304,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R32.png"
+    },
+    {
+      "radical_id": "R33",
+      "count": 3324,
+      "loops_mean": 0.023,
+      "junctions_mean": 0.489,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R33.png"
+    },
+    {
+      "radical_id": "R34",
+      "count": 3198,
+      "loops_mean": 0.062,
+      "junctions_mean": 0.508,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R34.png"
+    },
+    {
+      "radical_id": "R35",
+      "count": 3208,
+      "loops_mean": 0.054,
+      "junctions_mean": 0.663,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R35.png"
+    },
+    {
+      "radical_id": "R36",
+      "count": 3280,
+      "loops_mean": 1.202,
+      "junctions_mean": 3.993,
+      "has_tall_mast": true,
+      "has_crossbar": true,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R36.png"
+    },
+    {
+      "radical_id": "R37",
+      "count": 2984,
+      "loops_mean": 0.071,
+      "junctions_mean": 0.686,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R37.png"
+    },
+    {
+      "radical_id": "R38",
+      "count": 2617,
+      "loops_mean": 0.14,
+      "junctions_mean": 0.865,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R38.png"
+    },
+    {
+      "radical_id": "R39",
+      "count": 2510,
+      "loops_mean": 0.068,
+      "junctions_mean": 0.653,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R39.png"
+    },
+    {
+      "radical_id": "R40",
+      "count": 3126,
+      "loops_mean": 0.043,
+      "junctions_mean": 0.701,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R40.png"
+    },
+    {
+      "radical_id": "R41",
+      "count": 2322,
+      "loops_mean": 0.067,
+      "junctions_mean": 0.533,
+      "has_tall_mast": false,
+      "has_crossbar": false,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R41.png"
+    },
+    {
+      "radical_id": "R42",
+      "count": 1887,
+      "loops_mean": 0.051,
+      "junctions_mean": 0.553,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R42.png"
+    },
+    {
+      "radical_id": "R43",
+      "count": 984,
+      "loops_mean": 5.616,
+      "junctions_mean": 8.275,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R43.png"
+    },
+    {
+      "radical_id": "R44",
+      "count": 840,
+      "loops_mean": 0.035,
+      "junctions_mean": 0.619,
+      "has_tall_mast": false,
+      "has_crossbar": true,
+      "has_descender": false,
+      "exemplar_crop_path": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radicals/R44.png"
+    }
+  ]
+}

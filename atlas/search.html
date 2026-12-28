@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search the 17 ring positions · 57v</title>
+<style>
+:root{--paper:#f8f5ee;--ink:#202e2b;--teal:#105c55;--line:#d3cbbd;--muted:#59635e;--rust:#903725}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+main{max-width:1260px;margin:auto;padding:22px clamp(14px,4vw,48px)}
+header,footer,.row,form,nav{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+header,.stat,.tag{font:600 11px/1.5 ui-monospace,Menlo,monospace;letter-spacing:1px;text-transform:uppercase}
+header{padding-bottom:12px;border-bottom:1px solid var(--ink);margin-bottom:20px}
+h1,h2,h3,p,figure{margin:0}h1,h2{font:normal clamp(32px,4vw,49px)/1.1 Georgia,serif;letter-spacing:-1px}
+h2{font-size:27px;letter-spacing:-.4px}h3{font:normal 20px Georgia,serif}
+p{max-width:88ch;margin-top:8px;color:var(--muted)}.small,figcaption,footer{font-size:13px;color:var(--muted)}
+a{color:var(--teal);text-underline-offset:3px}
+button,select,input{border:1px solid var(--line);border-radius:5px;padding:7px 11px;font:inherit;color:inherit;background:transparent;min-width:0}
+button,select{cursor:pointer}button:hover,button:focus-visible{outline:2px solid var(--rust);outline-offset:1px}
+button:disabled{opacity:.45;cursor:default;outline:none}button[aria-pressed=true],button.primary{background:var(--teal);border-color:var(--teal);color:white}
+canvas{width:100%;height:auto;display:block}
+.scroll{overflow-x:auto}
+#palette{display:grid;grid-template-columns:repeat(17,1fr);gap:4px;min-width:730px;padding:4px 2px;margin:12px 0 6px}
+#palette button{border:0;padding:0 0 3px;border-radius:2px;font:13px ui-monospace,monospace}
+#palette canvas{margin-bottom:4px}
+#palette button[aria-pressed=true] canvas{outline:2px solid var(--teal);outline-offset:-2px}
+form{justify-content:flex-start;margin:8px 0 12px;gap:8px}label{font-size:13px;color:var(--muted)}
+#query{background:#fffefa;font:16px ui-monospace,monospace;width:222px}
+#shortcuts{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+#shortcuts button{font-size:13px;padding:4px 9px}
+#status{margin:8px 0 12px;font-size:13px;color:var(--rust)}
+#results{border-top:1px solid var(--line);padding:14px 0}
+#resultHead{align-items:center;gap:10px}#pager button{padding:4px 10px}
+#count{font:13px ui-monospace,monospace}
+#plate{background:var(--paper);padding:12px 0;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:start;gap:clamp(16px,3vw,40px)}
+#refs{display:grid;align-items:center;gap:3px;margin:10px auto 0}
+#refs .cell{min-width:0}
+#refs .num{font:12px ui-monospace,monospace;text-align:center;color:var(--muted)}
+#target{margin:12px auto 0}
+#targetTitle,#refsTitle{font:normal 22px Georgia,serif}
+.tag{color:var(--rust);margin-bottom:5px}
+figcaption{margin:8px 0 4px}
+#scores{font:12px/1.4 ui-monospace,monospace;color:var(--teal);margin-top:10px;overflow-wrap:anywhere}
+#note{padding:13px 0 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+#note b{color:var(--ink)}
+footer{margin-top:24px;border-top:1px solid var(--ink);padding:14px 0}
+@media(max-width:760px){#plate{grid-template-columns:minmax(0,1fr)}#compare,#reference{min-width:0}#targetTitle{overflow-wrap:anywhere}#reference{order:2}#compare{order:1}#query{width:180px}form label{width:100%}header{letter-spacing:.3px}#refs{margin-left:0}input,select{max-width:100%}}
+</style>
+</head>
+<body><main>
+<header><span>Study 10 &nbsp; / &nbsp; Folio 57v</span><nav><a href="rings.html">Original ring</a><a href="../PHASE_10.md">Research notes</a></nav></header>
+<h1>Search the 17 ring positions</h1>
+<p>Choose a shape or enter a sequence. Compare the four examples from 57v with neighboring marks on 204 other manuscript scans. Numbers refer to positions on the ring. The search measures visual resemblance.</p>
+<div class="scroll"><div id="palette" aria-label="Search a single position"></div></div>
+<form id="form">
+<label for="query">Positions in order</label><input id="query" value="17 1 2 3" maxlength="100" autocomplete="off" aria-describedby="status">
+<button class="primary" type="submit">Search</button><button type="button" id="reverse">Reverse</button>
+<select id="filter" aria-label="Filter results by scan"><option value="0">All 204 scans</option></select>
+</form>
+<div id="shortcuts"><span class="small">Try a sequence</span></div>
+<div id="status" role="status"></div>
+<section id="results">
+<div class="row" id="resultHead">
+<h2 id="summary"></h2>
+<div class="row"><select id="mode" aria-label="Match criteria"><option value="strict">Pass every cutoff</option><option value="near">Closest by average</option><option value="both">Both methods · S184–206</option></select>
+<div class="row" id="pager"><button id="prev" aria-label="Previous candidate">←</button><span id="count"></span><button id="next" aria-label="Next candidate">→</button></div></div>
+</div>
+<div id="plate">
+<figure id="reference">
+<div class="tag">Reference &nbsp; / &nbsp; S115</div>
+<div id="refsTitle">Four passes around 57v</div>
+<div class="scroll"><div id="refs"></div></div>
+<figcaption id="refCaption"></figcaption>
+</figure>
+<figure id="compare">
+<div class="tag" id="matchTag"></div>
+<div class="row"><div id="targetTitle"></div><a href="#" target="_blank" id="full" class="small">Full scan ↗</a></div>
+<canvas id="target" aria-label="Candidate shown in the original handwriting"></canvas>
+<div class="row"><figcaption id="coords"></figcaption><label><input type="checkbox" id="boxes" checked> Show boxes</label></div>
+<div id="scores"></div>
+</figure>
+</div>
+<div id="note"></div>
+</section>
+<p class="small">A retained mark scores at least 0.79551 (approx.) and leads the next position by at least 0.04. A mark can be a fragment or a drawing. The algorithm can miss intervening ink. “Closest by average” shows up to six different pages for each preset ring order, even when individual marks fail. Scores are cosine similarities.</p>
+<footer><a href="../data/v10/trails/coverage.csv">Counts by scan</a><a href="../data/v10/trails/regions.csv">Retained coordinates</a><a href="../data/v10/trails/results.json">Measurements</a><a href="../V10_CIRCLES.md">Curved inscriptions</a><a href="../V10_ISOLATED.md">Isolated shapes</a></footer>
+</main>
+<script src="../data/v9/rings/viewer.js"></script>
+<script src="../data/v10/trails/viewer.js"></script>
+<script src="../data/v10/trails/agreed.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), fmt=n=>n.toLocaleString('en-US'), sid=n=>'S'+String(n).padStart(3,'0');
+const {points,offset,radius,center,angular_samples}=ringStudy;
+const {retained,top:nearest,pages}=searchData;
+const source=new Image(), scan=new Image();
+let query=[], candidates=[], active=0, selected=null;
+function tile(col,row){
+ const index=(offset+row*17+col-1+68)%68;
+ const angle=points[index]*2*Math.PI/angular_samples;
+ const x=center[0]+(radius+4)*Math.sin(angle),y=center[1]-(radius+4)*Math.cos(angle);
+ const w=col===14?68:50,h=54,cv=document.createElement('canvas');
+ cv.width=3*w;cv.height=3*h;
+ const ctx=cv.getContext('2d');
+ ctx.scale(3,3);ctx.translate(w/2,h/2);ctx.rotate(-angle);ctx.drawImage(source,-x,-y);
+ return cv;
+}
+function addButton(container,title,action){
+ const b=document.createElement('button');b.textContent=title;b.onclick=action;$(container).append(b);return b;
+}
+function renderRefs(){
+ const grid=$('refs');grid.replaceChildren();
+ const n=query.length;
+ const width=query.map(c=>c===14?1.36:1);
+ grid.style.gridTemplateColumns='17px '+width.map(w=>w+'fr').join(' ');
+ grid.style.maxWidth=(20+n*110)+'px';grid.style.minWidth=(20+n*43)+'px';
+ const label=t=>{const a=document.createElement('div');a.className='num';a.textContent=t;grid.append(a)};
+ label('');query.forEach(label);
+ const dir=n>1&&(query[1]-query[0]+17)%17===16?-1:1;
+ const follows=query.every((c,i)=>c===(query[0]-1+dir*i+17)%17+1);
+ const anchor=query.includes(1)?query.indexOf(1):0;
+ for(let row=0;row<4;row++){
+  label('ABCD'[row]);
+  query.forEach((c,i)=>{
+   const delta=follows?Math.floor((query[anchor]-1+(i-anchor)*dir)/17):0;
+   grid.append(tile(c,(row+delta+4)%4));
+  });
+ }
+ $('refCaption').textContent=follows?(query.some((c,i)=>i>0&&Math.abs(c-query[i-1])===16)?'At the 17 to 1 boundary, each row follows adjacent marks across two passes. The letter names the pass containing position 1.':'Each row shows individually centered crops from the ring. The crops omit the original spacing.'):'The query rearranges the ring positions. Each column shows the four examples of that shape.';
+ Array.from($('palette').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(query.includes(i+1))));
+}
+function accepted(cols,filter){
+ const out=[];
+ outer:for(let i=0;i<=retained.length-cols.length;i++){
+  const a=retained[i];
+  if((filter&&a[1]!==filter)||a[7]!==cols[0])continue;
+  for(let j=1;j<cols.length;j++){
+   const r=retained[i+j];
+   if(r[7]!==cols[j]||r[0]!==a[0]+j||r[2]!==a[2])continue outer;
+  }
+  const items=retained.slice(i,i+cols.length),scores=items.map(r=>r[8]/100000);
+  out.push({both:items.every(row=>agreed.has(row[0])),page:a[1],boxes:items.map(r=>r.slice(3,7)),labels:cols,scores,mean:scores.reduce((a,b)=>a+b,0)/cols.length});
+ }
+ return out.sort((a,b)=>b.mean-a.mean);
+}
+function search(reset=true){
+ const parts=$('query').value.trim().split(/[\s,→]+/);
+ if(parts.length>17||!parts.every(v=>/^\d+$/.test(v)&&Number(v)>0&&Number(v)<=17)){
+  $('status').textContent='Enter 1 to 17 position numbers between 1 and 17, separated by spaces.';
+  return;
+ }
+ query=parts.map(Number);
+ const key=query.join(' '),filter=Number($('filter').value);
+ const qualified=accepted(query,filter),tops=(nearest[key]||[]).filter(t=>!filter||t.page===filter);
+ const supported=query.every(c=>c<=3)&&(!filter||(filter>=184&&filter<=206));
+ if(reset||($('mode').value==='both'&&!supported)||($('mode').value==='near'&&!tops.length))$('mode').value=qualified.length||!tops.length?'strict':'near';
+ $('mode').options[2].disabled=!supported;
+ $('mode').options[1].disabled=!tops.length;
+ const near=$('mode').value==='near';
+ const both=$('mode').value==='both';
+ const retainedHere=both?qualified.filter(x=>x.both):qualified;
+ const nPages=new Set(retainedHere.map(x=>x.page)).size;
+ candidates=near?tops:retainedHere;
+ active=0;
+ $('summary').textContent=fmt(retainedHere.length)+' retained '+(retainedHere.length===1?'match':'matches');
+ $('status').textContent=both?'Filtered to the 23 check scans where both shape and stroke direction favor the same positions.':near?'Showing the nearest examples by mean similarity. A box in red failed the requested position or cutoff.':qualified.length?(nPages===1?'One scan contains a match.':'Ranked by mean similarity across '+nPages+' scans.')+' You can also type any order, including repeated positions.':'No retained match for that order here. Try a shorter sequence or change the scan filter.';
+ renderRefs();show();
+}
+function choose(cols){
+ $('query').value=cols.join(' ');$('filter').value='0';search();
+}
+function show(){
+ selected=candidates[active];
+ $('prev').disabled=active<=0;$('next').disabled=active>=candidates.length-1;
+ $('count').textContent=candidates.length?fmt(active+1)+' / '+fmt(candidates.length):'0 / 0';
+ $('compare').style.display=selected?'':'none';
+ $('note').textContent='';
+ if(!selected)return;
+ const m=selected,n=m.page;
+ $('matchTag').textContent='Candidate  /  '+sid(n)+'  ·  Folio '+pages[n];
+ $('targetTitle').textContent=query.join(' → ');
+ $('full').href='../data/scans/'+sid(n)+'.jpg';
+ $('coords').textContent='First box at x '+m.boxes[0][0]+', y '+m.boxes[0][1]+' px';
+ $('scores').textContent='Mean '+m.mean.toFixed(3)+'   ·   '+m.scores.map(v=>v.toFixed(3)).join('   /   ');
+ const first=m.boxes[0];
+ if(n===47&&first[0]===616&&first[1]===592&&query.join(' ')==='17 1 2 3'){
+  $('note').innerHTML='<b>Look at the space after 17.</b> The gaps between these boxes measure 10, 1 and 3 pixels. Two methods place all four shapes in this order. A separate arc sits above 17. The box could be part of a larger sign, and the gap may separate groups.';
+ }else if($('mode').value==='both'&&query.join(' ')==='1 2'){
+  $('note').innerHTML='<b>One pair repeats.</b> Across S184–206, 140 pairs passed both checks. Reordering marks within each local row predicts about 74. Both methods use the same scan regions.';
+ }else if(query.length===17){
+  $('note').textContent='No full run passed the criteria. The strongest average score for the full cycle was typical of shuffled orders.';
+ }else{
+  $('note').textContent='Compare the surrounding ink with the four reference examples. A gap or a join can change which marks the search treats as neighbors.';
+ }
+ $('target').style.visibility='hidden';
+ if(scan.src===$('full').href&&scan.complete)paint();else scan.src=$('full').href;
+}
+function paint(){
+ if(!selected||!scan.naturalWidth||scan.src!==$('full').href)return;
+ const a=selected.boxes;
+ const x0=Math.min(...a.map(b=>b[0])),x1=Math.max(...a.map(b=>b[0]+b[2]));
+ const y0=Math.min(...a.map(b=>b[1])),y1=Math.max(...a.map(b=>b[1]+b[3]));
+ const w=Math.ceil(Math.max(160,x1-x0+82)),h=Math.ceil(Math.max(82,y1-y0+54,w*.43));
+ const x=Math.round((x0+x1-w)/2),y=Math.round((y0+y1-h)/2);
+ const cv=$('target');cv.width=4*w;cv.height=4*h;
+ const ctx=cv.getContext('2d');ctx.scale(4,4);ctx.drawImage(scan,-x,-y);
+ if($('boxes').checked){
+  const size=w/310;
+  a.forEach(([u,v,b,c],i)=>{
+   const color=selected.labels[i]===query[i]?'#00574f':'#952b1e';
+   ctx.lineWidth=size;ctx.strokeStyle=color;ctx.strokeRect(u-x-.25,v-y-.25,b+.5,c+.5);
+   if(query.length>8)return;
+   const mid=u-x+b/2,hi=v-y-2*size;
+   ctx.fillStyle=color;ctx.fillRect(mid-size*6.6,hi-size*10.5,size*13.2,size*10.5);
+   ctx.font='bold '+(size*8.2)+'px monospace';ctx.textAlign='center';ctx.fillStyle='#fff';ctx.fillText(query[i],mid,hi-size*2.2);
+  });
+ }
+ cv.style.visibility='visible';
+}
+source.onload=()=>{
+ for(let i=1;i<=17;i++){
+  const b=addButton('palette',String(i),()=>choose([i]));
+  b.prepend(tile(i,1));b.setAttribute('aria-label','Find position '+i);
+ }
+ for(const p of [[17,1,2,3],[1,2],[1,2,3],[1,2,3,4],[15,16,17,1],Array.from({length:17},(_,i)=>i+1)])
+  addButton('shortcuts',p.length===17?'All 17':p.join(' → '),()=>choose(p));
+ addButton('shortcuts','1 → 2 · Both methods',()=>{choose([1,2]);$('mode').value='both';search(false)});
+ for(let n=4;n<=208;n++)if(n!==115)$('filter').add(new Option(sid(n)+' · '+pages[n],n));
+ search();
+};
+scan.onload=paint;scan.onerror=()=>{$('status').textContent='The scan could not be opened. Check that the data directory is beside the atlas.'};
+$('form').onsubmit=e=>{e.preventDefault();search()};
+$('mode').onchange=()=>search(false);$('filter').onchange=()=>search();
+$('boxes').onchange=paint;
+$('prev').onclick=()=>{if(active>0){active--;show()}};
+$('next').onclick=()=>{if(active+1<candidates.length){active++;show()}};
+$('reverse').onclick=()=>{$('query').value=$('query').value.trim().split(/[\s,→]+/).reverse().join(' ');search()};
+source.onerror=()=>{$('status').textContent='Could not open S115. Check that the atlas and data directories are together.'};
+source.src='../data/scans/S115.jpg';
+</script>
+</body></html>

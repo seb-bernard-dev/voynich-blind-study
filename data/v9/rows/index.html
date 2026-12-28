@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Line spacing beside the margin stars</title>
+<style>
+:root{background:#f7f4ed;color:#222e2e;font:16px/1.5 system-ui,sans-serif}
+body{max-width:950px;margin:auto;padding:24px 4vw 48px}
+header,nav,.summary{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid;padding-bottom:10px;font:12px monospace;text-transform:uppercase;letter-spacing:1px}
+h1{font:normal clamp(32px,5vw,51px)/1.1 Georgia,serif;margin:28px 0 12px;letter-spacing:-1px}
+p{max-width:78ch;margin:12px 0} a{color:#135f5b}select,button{font:inherit;background:#fffdf8;border:1px solid #b4ad9b;border-radius:5px;padding:7px 11px;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:#1d5753;color:white}button:hover,select:hover{border-color:#135f5b}
+nav{margin:28px 0 13px}#marks{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:14px}
+#marks button{font:14px monospace;padding:6px 10px}
+#crop{position:relative;aspect-ratio:640/200;overflow:hidden;background:#e2d7c0;border-radius:5px}
+#scan{position:absolute;height:1000%;width:auto;max-width:none}
+svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.summary{font:normal clamp(15px,2.1vw,20px) Georgia,serif;justify-content:space-between;border-bottom:1px solid #beb7a6;padding:14px 0}
+#metric{color:#853220;font-weight:bold}
+.small{font-size:14px;color:#515957}.legend{border-left:3px solid #155957;padding-left:14px}
+@media(max-width:620px){nav{gap:8px}#pageInfo{width:100%}}
+</style></head>
+<body>
+<header><span>Artifact 2002046 · Study 09</span><a href="../../../V9_ROWS.md">Methods ↗</a></header>
+<h1>Line spacing beside the stars</h1>
+<p>On nine check pages, detected rows near a mark averaged 34.84 pixels to the row above and 32.21 to the one below. The effect is small. Explore the exceptions using the original scans.</p>
+<nav aria-label="Scan controls">
+<label>Scan <select id="page"></select></label>
+<button id="previous">← Previous</button><button id="next">Next →</button>
+<span class="small" id="pageInfo"></span>
+</nav>
+<p class="small">Choose a star by its vertical position in pixels.</p>
+<div id="marks"></div>
+<div id="crop">
+<img id="scan" alt="">
+<svg id="guide" viewBox="0 0 640 200" aria-hidden="true"></svg>
+</div>
+<div class="summary" aria-live="polite"><span id="gap"></span><span id="metric"></span><a id="original" target="_blank">Full scan ↗</a></div>
+<p class="small"><label><input id="show" type="checkbox" checked> Show measured positions</label></p>
+<p class="legend">The dashed red line marks the selected row’s peak ink density. The green lines show the neighboring peaks. Their lengths indicate the 300-pixel strip used to estimate row positions. The white circle identifies the margin mark.</p>
+<p class="small">First and last marks and heights outside 180–1499 px were excluded. A row had to fall within 17 pixels of a point 8 pixels below the mark’s center. The contrast caps each gap at 60 pixels. Row detection can merge or split lines. A gap alone cannot identify the start of a passage.</p>
+<p class="small"><a href="../../../atlas/margins.html">Color study</a> · <a href="results.json">Numerical record</a></p>
+<script src="rows.js"></script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const pages=Object.keys(rowScans);
+const positions=pages.flatMap(s=>rowScans[s].points.map((_,i)=>[s,i]));
+let current;
+pages.forEach(s=>el('page').append(new Option(s,s)));
+function selectScan(s,i){
+  current=positions.findIndex(([page,k])=>s===page&&k===i);
+  const d=rowScans[s], m=d.points[i], src='../../scans/'+s+'.jpg';
+  el('page').value=s;
+  el('pageInfo').textContent=(d.period==='check'?'Check page':'Exploratory page')+' · '+d.points.length+' targets';
+  el('marks').replaceChildren();
+  d.points.forEach((r,k)=>{
+    const btn=document.createElement('button');
+    btn.textContent=r.y;btn.setAttribute('aria-pressed',k===i);
+    btn.onclick=()=>selectScan(s,k);el('marks').append(btn);
+  });
+  const x0=m.x-43, y0=m.y-100, left=d.left-x0, peak=m.peak-y0;
+  el('scan').src=el('original').href=src;
+  el('scan').alt=s+' detail at y '+m.y;
+  el('scan').style.left=(-100*x0/640)+'%';el('scan').style.top=(-100*y0/200)+'%';
+  const line=(y,color)=>'<path d="M'+left+' '+y+'h300" stroke="'+color+'" stroke-width="1.5" stroke-dasharray="6 4"/>';
+  let guides='<circle cx="43" cy="100" r="35" fill="none" stroke="white" stroke-width="1.4"/>';
+  if(m.valid){
+    guides+=line(peak,'#a72f12')+line(peak-m.above,'#03514c')+line(peak+m.below,'#03514c');
+    el('gap').textContent=m.above+' px above · '+m.below+' px below';
+    el('metric').textContent='Contrast '+(m.score>0?'+':'')+m.score+' px';
+  }else{
+    el('gap').textContent='No row met the matching rule';el('metric').textContent='Score 0';
+  }
+  el('guide').innerHTML=guides;
+}
+el('page').onchange=e=>selectScan(e.target.value,0);
+el('show').onchange=e=>el('guide').style.visibility=e.target.checked?'visible':'hidden';
+el('previous').onclick=()=>selectScan(...positions[(current-1+positions.length)%positions.length]);
+el('next').onclick=()=>selectScan(...positions[(current+1)%positions.length]);
+selectScan('S203',2);
+</script>
+</body></html>

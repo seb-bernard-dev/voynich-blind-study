@@ -1,0 +1,3031 @@
+{
+  "metadata": {
+    "phase": "Phase 18 Track #1",
+    "agent": "sound-cryptanalyst",
+    "generated_utc": "2026-12-28T05:13:05Z",
+    "seed": 20261801,
+    "n_restarts": 24,
+    "n_perm_null": 10000,
+    "tau_inverse_h2": 0.55,
+    "beta_bi_inverse_h2": 0.45,
+    "runtime_seconds": 139.24,
+    "strict_zero_reference": true
+  },
+  "corpus_audit": {
+    "clean_body_words": 35816,
+    "n_scans": 205,
+    "excluded_star_words": 186,
+    "clean_labels": 770,
+    "raw_types": 9955,
+    "l1_types": 6677,
+    "inverse_h2_action_counts": {
+      "keep_raw": 16228,
+      "l1_4d_canon": 7367,
+      "l2a_line_env": 7521,
+      "l2a_env_4d": 2281,
+      "l2b_echo_term": 566,
+      "l2b_echo_term_2g": 215,
+      "l2a_open_onset": 462,
+      "l2a_open_tall": 98,
+      "l2a_close_term": 379,
+      "l2b_echo_onset": 259,
+      "l2b_echo_onset_2g": 30,
+      "l2a_open_2g": 203,
+      "l2a_close_2g": 153,
+      "l2b_echo_both": 54
+    },
+    "n_train_scans": 122,
+    "n_test_scans": 83,
+    "n_train_tokens": 21615,
+    "n_test_tokens": 14201
+  },
+  "reference_models": {
+    "ROM": {
+      "label": "Learned Article-less Romance / Early-Modern Compendium Register",
+      "n_tokens": 4153,
+      "n_types": 1844,
+      "h3_native": 2.7743,
+      "h1_native": 4.038,
+      "top21": [
+        "e",
+        "i",
+        "a",
+        "t",
+        "u",
+        "r",
+        "s",
+        "n",
+        "m",
+        "o",
+        "c",
+        "l",
+        "d",
+        "p",
+        "b",
+        "v",
+        "g",
+        "f",
+        "h",
+        "q",
+        "x"
+      ],
+      "onset_inventory": [
+        "co",
+        "de",
+        "in",
+        "re",
+        "ca",
+        "ma",
+        "sa",
+        "vi",
+        "a",
+        "e",
+        "i",
+        "o",
+        "m",
+        "v",
+        "r"
+      ],
+      "tall_inventory": [
+        "c",
+        "s",
+        "t",
+        "p",
+        "d",
+        "f"
+      ],
+      "medial_inventory": [
+        "e",
+        "i",
+        "a",
+        "u",
+        "r",
+        "n",
+        "m",
+        "o",
+        "l",
+        "b",
+        "v",
+        "g",
+        "h",
+        "q",
+        "x"
+      ],
+      "terminal_inventory": [
+        "um",
+        "is",
+        "us",
+        "em",
+        "ae",
+        "at",
+        "am",
+        "es",
+        "ur",
+        "as",
+        "it",
+        "os",
+        "er",
+        "a",
+        "e",
+        "i",
+        "o",
+        "s",
+        "m",
+        "t",
+        "r"
+      ]
+    },
+    "VOL": {
+      "label": "Cisalpine / Po-Valley Vernacular Register / Volgare",
+      "n_tokens": 3770,
+      "n_types": 1137,
+      "h3_native": 2.5968,
+      "h1_native": 3.9507,
+      "top21": [
+        "a",
+        "e",
+        "o",
+        "i",
+        "l",
+        "n",
+        "r",
+        "c",
+        "t",
+        "d",
+        "s",
+        "u",
+        "m",
+        "p",
+        "g",
+        "v",
+        "f",
+        "b",
+        "z",
+        "q",
+        "h"
+      ],
+      "onset_inventory": [
+        "de",
+        "co",
+        "ca",
+        "se",
+        "ma",
+        "ac",
+        "do",
+        "te",
+        "a",
+        "e",
+        "i",
+        "o",
+        "l",
+        "m",
+        "v"
+      ],
+      "tall_inventory": [
+        "c",
+        "s",
+        "t",
+        "p",
+        "d",
+        "f"
+      ],
+      "medial_inventory": [
+        "a",
+        "e",
+        "o",
+        "i",
+        "l",
+        "n",
+        "r",
+        "u",
+        "m",
+        "g",
+        "v",
+        "b",
+        "z",
+        "q",
+        "h"
+      ],
+      "terminal_inventory": [
+        "re",
+        "no",
+        "to",
+        "la",
+        "ta",
+        "ra",
+        "le",
+        "ia",
+        "na",
+        "ne",
+        "ro",
+        "do",
+        "te",
+        "a",
+        "o",
+        "e",
+        "i",
+        "n",
+        "l",
+        "r",
+        "s"
+      ]
+    },
+    "DEU": {
+      "label": "Upper-Germanic Guild Vernacular",
+      "n_tokens": 3347,
+      "n_types": 1256,
+      "h3_native": 2.572,
+      "h1_native": 4.0052,
+      "top21": [
+        "e",
+        "n",
+        "s",
+        "i",
+        "r",
+        "a",
+        "t",
+        "d",
+        "u",
+        "l",
+        "h",
+        "m",
+        "g",
+        "c",
+        "o",
+        "b",
+        "w",
+        "f",
+        "z",
+        "k",
+        "v"
+      ],
+      "onset_inventory": [
+        "ge",
+        "sc",
+        "wa",
+        "we",
+        "st",
+        "ha",
+        "be",
+        "le",
+        "a",
+        "e",
+        "i",
+        "u",
+        "m",
+        "w",
+        "v"
+      ],
+      "tall_inventory": [
+        "t",
+        "s",
+        "d",
+        "g",
+        "b",
+        "f"
+      ],
+      "medial_inventory": [
+        "e",
+        "n",
+        "i",
+        "r",
+        "a",
+        "u",
+        "l",
+        "h",
+        "m",
+        "c",
+        "o",
+        "w",
+        "z",
+        "k",
+        "v"
+      ],
+      "terminal_inventory": [
+        "en",
+        "er",
+        "et",
+        "ch",
+        "te",
+        "em",
+        "es",
+        "de",
+        "ne",
+        "he",
+        "in",
+        "ge",
+        "el",
+        "n",
+        "e",
+        "t",
+        "r",
+        "d",
+        "s",
+        "m",
+        "h"
+      ]
+    }
+  },
+  "planted_controls": {
+    "planted_s2_4slot_rom": {
+      "attack_id": "PLANTED_S2_ROM",
+      "label": "Planted 4-Slot Syllabic Control (ROM + L2 Noise -> Inverse-H2)",
+      "n_train_folios": 18,
+      "n_test_folios": 12,
+      "n_train_tokens": 2496,
+      "n_test_tokens": 1657,
+      "layer2_events_injected": 523,
+      "inverse_h2_peels": 275,
+      "types_wrapped": 2133,
+      "types_peeled": 1902,
+      "exact_slot_recovery": 0.8947,
+      "n_slots_correct": 51,
+      "n_slots_total": 57,
+      "token_weighted_recovery": 0.9447,
+      "h3_train_best": 2.8998,
+      "h3_test_true_key": 3.0906,
+      "per_slot": {
+        "Onset": {
+          "n_slots": 15,
+          "n_correct": 13,
+          "exact_recovery": 0.8667,
+          "token_weighted_recovery": 0.8285,
+          "mean_agreement": 1.0,
+          "mean_entropy_bits": 0.0
+        },
+        "Tall_Core": {
+          "n_slots": 6,
+          "n_correct": 6,
+          "exact_recovery": 1.0,
+          "token_weighted_recovery": 1.0,
+          "mean_agreement": 1.0,
+          "mean_entropy_bits": 0.0
+        },
+        "Medial": {
+          "n_slots": 15,
+          "n_correct": 15,
+          "exact_recovery": 1.0,
+          "token_weighted_recovery": 1.0,
+          "mean_agreement": 1.0,
+          "mean_entropy_bits": 0.0
+        },
+        "Terminal": {
+          "n_slots": 21,
+          "n_correct": 17,
+          "exact_recovery": 0.8095,
+          "token_weighted_recovery": 0.7733,
+          "mean_agreement": 0.8234,
+          "mean_entropy_bits": 0.5342
+        }
+      },
+      "convergence": {
+        "n_restarts": 24,
+        "mean_agreement": 0.9349,
+        "mean_entropy_bits": 0.1968
+      },
+      "heldout": {
+        "h3_test": 3.0504,
+        "h1_test": 4.057,
+        "cond_lift_bits": 1.0066,
+        "null_fm_mean": 4.1372,
+        "null_fm_std": 0.1386,
+        "delta_h3_vs_fm_bits": 1.0867,
+        "z_freq_matched": 7.842,
+        "p_freq_matched": 9.999000099990002e-05,
+        "null_unif_mean": 4.6063,
+        "null_unif_std": 0.1029,
+        "delta_h3_vs_unif_bits": 1.5559,
+        "z_uniform": 15.126,
+        "p_uniform": 9.999000099990002e-05,
+        "n_perm": 10000
+      },
+      "lexicon": {
+        "lex_hit_rate": 0.303,
+        "lex_hit_ge3_rate": 0.2462,
+        "stem4_hit_rate": 0.5148,
+        "full_rom_lex_hit_rate": 0.5003
+      },
+      "calibration_pass": true
+    },
+    "planted_s1_phonemic_rom": {
+      "attack_id": "PLANTED_S1_ROM",
+      "label": "Planted 1-to-1 Phonemic Control (ROM)",
+      "n_train_tokens": 2496,
+      "n_test_tokens": 1657,
+      "exact_slot_recovery": 1.0,
+      "n_slots_correct": 21,
+      "n_slots_total": 21,
+      "token_weighted_recovery": 1.0,
+      "h3_train_best": 2.7383,
+      "convergence": {
+        "n_restarts": 24,
+        "mean_agreement": 1.0,
+        "mean_entropy_bits": 0.0
+      },
+      "heldout": {
+        "h3_test": 2.9025,
+        "h1_test": 4.039,
+        "cond_lift_bits": 1.1365,
+        "null_fm_mean": 4.7293,
+        "null_fm_std": 0.1961,
+        "delta_h3_vs_fm_bits": 1.8268,
+        "z_freq_matched": 9.313,
+        "p_freq_matched": 9.999000099990002e-05,
+        "null_unif_mean": 5.4495,
+        "null_unif_std": 0.133,
+        "delta_h3_vs_unif_bits": 2.547,
+        "z_uniform": 19.157,
+        "p_uniform": 9.999000099990002e-05,
+        "n_perm": 10000
+      },
+      "lexicon": {
+        "lex_hit_rate": 0.5703,
+        "lex_hit_ge3_rate": 0.4412,
+        "stem4_hit_rate": 0.6349
+      },
+      "calibration_pass": true
+    }
+  },
+  "manuscript_attacks": {
+    "raw_s1": {
+      "ROM": {
+        "attack_id": "RAW_S1_ROM",
+        "regime": "S1_Raw_Surface",
+        "register": "ROM",
+        "h3_train_best": 4.2548,
+        "heldout": {
+          "h3_test": 4.2398,
+          "h1_test": 4.0879,
+          "cond_lift_bits": -0.1519,
+          "null_fm_mean": 4.9532,
+          "null_fm_std": 0.1284,
+          "delta_h3_vs_fm_bits": 0.7134,
+          "z_freq_matched": 5.557,
+          "p_freq_matched": 9.999000099990002e-05,
+          "null_unif_mean": 5.4729,
+          "null_unif_std": 0.1546,
+          "delta_h3_vs_unif_bits": 1.2332,
+          "z_uniform": 7.976,
+          "p_uniform": 9.999000099990002e-05,
+          "n_perm": 10000
+        },
+        "lexicon": {
+          "lex_hit_rate": 0.0241,
+          "lex_hit_ge3_rate": 0.0124,
+          "stem4_hit_rate": 0.0415
+        },
+        "convergence": {
+          "n_restarts": 24,
+          "mean_agreement": 0.5615,
+          "mean_entropy_bits": 1.705
+        },
+        "best_mapping": {
+          "a": "e",
+          "b": "s",
+          "c": "c",
+          "d": "h",
+          "e": "a",
+          "f": "m",
+          "g": "t",
+          "h": "l",
+          "i": "i",
+          "k": "r",
+          "l": "b",
+          "m": "d",
+          "n": "x",
+          "o": "o",
+          "p": "v",
+          "q": "n",
+          "r": "g",
+          "s": "f",
+          "t": "p",
+          "u": "u",
+          "w": "q"
+        }
+      },
+      "VOL": {
+        "attack_id": "RAW_S1_VOL",
+        "regime": "S1_Raw_Surface",
+        "register": "VOL",
+        "h3_train_best": 4.3466,
+        "heldout": {
+          "h3_test": 4.3202,
+          "h1_test": 4.0321,
+          "cond_lift_bits": -0.288,
+          "null_fm_mean": 5.052,
+          "null_fm_std": 0.1492,
+          "delta_h3_vs_fm_bits": 0.7318,
+          "z_freq_matched": 4.905,
+          "p_freq_matched": 9.999000099990002e-05,
+          "null_unif_mean": 5.507,
+          "null_unif_std": 0.1494,
+          "delta_h3_vs_unif_bits": 1.1868,
+          "z_uniform": 7.943,
+          "p_uniform": 9.999000099990002e-05,
+          "n_perm": 10000
+        },
+        "lexicon": {
+          "lex_hit_rate": 0.0334,
+          "lex_hit_ge3_rate": 0.0207,
+          "stem4_hit_rate": 0.0219
+        },
+        "convergence": {
+          "n_restarts": 24,
+          "mean_agreement": 0.6052,
+          "mean_entropy_bits": 1.5402
+        },
+        "best_mapping": {
+          "a": "e",
+          "b": "l",
+          "c": "c",
+          "d": "h",
+          "e": "o",
+          "f": "n",
+          "g": "p",
+          "h": "r",
+          "i": "i",
+          "k": "s",
+          "l": "g",
+          "m": "v",
+          "n": "b",
+          "o": "a",
+          "p": "d",
+          "q": "t",
+          "r": "m",
+          "s": "z",
+          "t": "f",
+          "u": "u",
+          "w": "q"
+        }
+      },
+      "DEU": {
+        "attack_id": "RAW_S1_DEU",
+        "regime": "S1_Raw_Surface",
+        "register": "DEU",
+        "h3_train_best": 4.3248,
+        "heldout": {
+          "h3_test": 4.3149,
+          "h1_test": 4.0935,
+          "cond_lift_bits": -0.2214,
+          "null_fm_mean": 4.9378,
+          "null_fm_std": 0.1248,
+          "delta_h3_vs_fm_bits": 0.623,
+          "z_freq_matched": 4.991,
+          "p_freq_matched": 9.999000099990002e-05,
+          "null_unif_mean": 5.3917,
+          "null_unif_std": 0.1322,
+          "delta_h3_vs_unif_bits": 1.0768,
+          "z_uniform": 8.145,
+          "p_uniform": 9.999000099990002e-05,
+          "n_perm": 10000
+        },
+        "lexicon": {
+          "lex_hit_rate": 0.0252,
+          "lex_hit_ge3_rate": 0.0049,
+          "stem4_hit_rate": 0.0342
+        },
+        "convergence": {
+          "n_restarts": 24,
+          "mean_agreement": 0.3889,
+          "mean_entropy_bits": 2.2319
+        },
+        "best_mapping": {
+          "a": "e",
+          "b": "m",
+          "c": "l",
+          "d": "z",
+          "e": "a",
+          "f": "n",
+          "g": "d",
+          "h": "u",
+          "i": "i",
+          "k": "r",
+          "l": "w",
+          "m": "k",
+          "n": "c",
+          "o": "t",
+          "p": "b",
+          "q": "s",
+          "r": "g",
+          "s": "f",
+          "t": "h",
+          "u": "o",
+          "w": "v"
+        }
+      }
+    },
+    "l1_s1": {
+      "ROM": {
+        "attack_id": "L1_S1_ROM",
+        "regime": "S1_1to1_Phonemic",
+        "register": "ROM",
+        "h3_train_best": 4.1609,
+        "heldout": {
+          "h3_test": 4.171,
+          "h1_test": 3.9921,
+          "cond_lift_bits": -0.1789,
+          "null_fm_mean": 4.812,
+          "null_fm_std": 0.1256,
+          "delta_h3_vs_fm_bits": 0.641,
+          "z_freq_matched": 5.102,
+          "p_freq_matched": 9.999000099990002e-05,
+          "null_unif_mean": 5.4172,
+          "null_unif_std": 0.1737,
+          "delta_h3_vs_unif_bits": 1.2462,
+          "z_uniform": 7.177,
+          "p_uniform": 9.999000099990002e-05,
+          "n_perm": 10000
+        },
+        "lexicon": {
+          "lex_hit_rate": 0.0442,
+          "lex_hit_ge3_rate": 0.0047,
+          "stem4_hit_rate": 0.0049
+        },
+        "convergence": {
+          "n_restarts": 24,
+          "mean_agreement": 0.5317,
+          "mean_entropy_bits": 1.7085
+        },
+        "peeling_lift_vs_raw": {
+          "delta_h3_bits": 0.0688,
+          "delta_lex_hit_pct": 2.01,
+          "delta_agree_pct": -2.98,
+          "delta_entropy_bits": -0.0035
+        },
+        "best_mapping": {
+          "a": "a",
+          "b": "l",
+          "c": "u",
+          "d": "m",
+          "e": "e",
+          "f": "t",
+          "g": "s",
+          "h": "r",
+          "i": "i",
+          "k": "n",
+          "l": "f",
+          "m": "x",
+          "n": "b",
+          "o": "o",
+          "p": "d",
+          "q": "c",
+          "r": "g",
+          "s": "v",
+          "t": "p",
+          "u": "h",
+          "w": "q"
+        }
+      },
+      "VOL": {
+        "attack_id": "L1_S1_VOL",
+        "regime": "S1_1to1_Phonemic",
+        "register": "VOL",
+        "h3_train_best": 4.3376,
+        "heldout": {
+          "h3_test": 4.3407,
+          "h1_test": 3.9505,
+          "cond_lift_bits": -0.3902,
+          "null_fm_mean": 4.8964,
+          "null_fm_std": 0.1324,
+          "delta_h3_vs_fm_bits": 0.5557,
+          "z_freq_matched": 4.197,
+          "p_freq_matched": 9.999000099990002e-05,
+          "null_unif_mean": 5.4796,
+          "null_unif_std": 0.1703,
+          "delta_h3_vs_unif_bits": 1.1389,
+          "z_uniform": 6.686,
+          "p_uniform": 9.999000099990002e-05,
+          "n_perm": 10000
+        },
+        "lexicon": {
+          "lex_hit_rate": 0.0713,
+          "lex_hit_ge3_rate": 0.0169,
+          "stem4_hit_rate": 0.0081
+        },
+        "convergence": {
+          "n_restarts": 24,
+          "mean_agreement": 0.4821,
+          "mean_entropy_bits": 1.8191
+        },
+        "peeling_lift_vs_raw": {
+          "delta_h3_bits": -0.0205,
+          "delta_lex_hit_pct": 3.79,
+          "delta_agree_pct": -12.31,
+          "delta_entropy_bits": -0.2789
+        },
+        "best_mapping": {
+          "a": "e",
+          "b": "c",
+          "c": "n",
+          "d": "g",
+          "e": "a",
+          "f": "l",
+          "g": "t",
+          "h": "r",
+          "i": "i",
+          "k": "s",
+          "l": "b",
+          "m": "v",
+          "n": "z",
+          "o": "o",
+          "p": "d",
+          "q": "p",
+          "r": "m",
+          "s": "h",
+          "t": "f",
+          "u": "u",
+          "w": "q"
+        }
+      },
+      "DEU": {
+        "attack_id": "L1_S1_DEU",
+        "regime": "S1_1to1_Phonemic",
+        "register": "DEU",
+        "h3_train_best": 4.2441,
+        "heldout": {
+          "h3_test": 4.2423,
+          "h1_test": 3.9819,
+          "cond_lift_bits": -0.2605,
+          "null_fm_mean": 4.8268,
+          "null_fm_std": 0.1182,
+          "delta_h3_vs_fm_bits": 0.5845,
+          "z_freq_matched": 4.945,
+          "p_freq_matched": 9.999000099990002e-05,
+          "null_unif_mean": 5.3101,
+          "null_unif_std": 0.1398,
+          "delta_h3_vs_unif_bits": 1.0678,
+          "z_uniform": 7.641,
+          "p_uniform": 9.999000099990002e-05,
+          "n_perm": 10000
+        },
+        "lexicon": {
+          "lex_hit_rate": 0.0531,
+          "lex_hit_ge3_rate": 0.0175,
+          "stem4_hit_rate": 0.0068
+        },
+        "convergence": {
+          "n_restarts": 24,
+          "mean_agreement": 0.4286,
+          "mean_entropy_bits": 2.1407
+        },
+        "peeling_lift_vs_raw": {
+          "delta_h3_bits": 0.0726,
+          "delta_lex_hit_pct": 2.79,
+          "delta_agree_pct": 3.97,
+          "delta_entropy_bits": 0.0912
+        },
+        "best_mapping": {
+          "a": "n",
+          "b": "s",
+          "c": "l",
+          "d": "z",
+          "e": "e",
+          "f": "r",
+          "g": "m",
+          "h": "i",
+          "i": "a",
+          "k": "u",
+          "l": "w",
+          "m": "g",
+          "n": "k",
+          "o": "t",
+          "p": "h",
+          "q": "f",
+          "r": "b",
+          "s": "c",
+          "t": "d",
+          "u": "o",
+          "w": "v"
+        }
+      }
+    },
+    "l1_s2": {
+      "ROM": {
+        "attack_id": "L1_S2_ROM",
+        "regime": "S2_4Slot_Syllabic",
+        "register": "ROM",
+        "h3_train_best": 3.1459,
+        "heldout": {
+          "h3_test": 3.1482,
+          "h1_test": 3.8998,
+          "cond_lift_bits": 0.7515,
+          "null_fm_mean": 3.4721,
+          "null_fm_std": 0.0615,
+          "delta_h3_vs_fm_bits": 0.3239,
+          "z_freq_matched": 5.267,
+          "p_freq_matched": 9.999000099990002e-05,
+          "null_unif_mean": 4.0399,
+          "null_unif_std": 0.1278,
+          "delta_h3_vs_unif_bits": 0.8917,
+          "z_uniform": 6.979,
+          "p_uniform": 9.999000099990002e-05,
+          "n_perm": 10000
+        },
+        "lexicon": {
+          "lex_hit_rate": 0.0532,
+          "lex_hit_ge3_rate": 0.0118,
+          "stem4_hit_rate": 0.0589
+        },
+        "convergence": {
+          "n_restarts": 24,
+          "mean_agreement": 0.5183,
+          "mean_entropy_bits": 1.7851
+        },
+        "per_slot": {
+          "Onset": {
+            "n_slots": 15,
+            "mean_agreement": 0.5167,
+            "mean_entropy_bits": 1.7358
+          },
+          "Tall_Core": {
+            "n_slots": 6,
+            "mean_agreement": 0.6667,
+            "mean_entropy_bits": 0.8915
+          },
+          "Medial": {
+            "n_slots": 15,
+            "mean_agreement": 0.575,
+            "mean_entropy_bits": 1.634
+          },
+          "Terminal": {
+            "n_slots": 21,
+            "mean_agreement": 0.4365,
+            "mean_entropy_bits": 2.1835
+          }
+        },
+        "ending_audit": {
+          "-cd": {
+            "l1_token_count": 2365,
+            "l1_token_pct": 6.6,
+            "best_fit_ending": "-nem",
+            "modal_ending": "-nem",
+            "restart_agreement": 0.5,
+            "posterior_entropy_bits": 2.2925,
+            "top3_candidates": [
+              {
+                "ending": "-nem",
+                "count": 12,
+                "share": 0.5
+              },
+              {
+                "ending": "-um",
+                "count": 4,
+                "share": 0.167
+              },
+              {
+                "ending": "-is",
+                "count": 2,
+                "share": 0.083
+              }
+            ]
+          },
+          "-qo": {
+            "l1_token_count": 1793,
+            "l1_token_pct": 5.01,
+            "best_fit_ending": "-mat",
+            "modal_ending": "-lis",
+            "restart_agreement": 0.25,
+            "posterior_entropy_bits": 3.1258,
+            "top3_candidates": [
+              {
+                "ending": "-lis",
+                "count": 6,
+                "share": 0.25
+              },
+              {
+                "ending": "-mat",
+                "count": 4,
+                "share": 0.167
+              },
+              {
+                "ending": "-nis",
+                "count": 3,
+                "share": 0.125
+              }
+            ]
+          },
+          "-n": {
+            "l1_token_count": 722,
+            "l1_token_pct": 2.02,
+            "best_fit_ending": "-a",
+            "modal_ending": "-ae",
+            "restart_agreement": 0.25,
+            "posterior_entropy_bits": 2.9591,
+            "top3_candidates": [
+              {
+                "ending": "-ae",
+                "count": 6,
+                "share": 0.25
+              },
+              {
+                "ending": "-s",
+                "count": 4,
+                "share": 0.167
+              },
+              {
+                "ending": "-am",
+                "count": 3,
+                "share": 0.125
+              }
+            ]
+          },
+          "-m": {
+            "l1_token_count": 1196,
+            "l1_token_pct": 3.34,
+            "best_fit_ending": "-s",
+            "modal_ending": "-s",
+            "restart_agreement": 0.4167,
+            "posterior_entropy_bits": 2.336,
+            "top3_candidates": [
+              {
+                "ending": "-s",
+                "count": 10,
+                "share": 0.417
+              },
+              {
+                "ending": "-t",
+                "count": 4,
+                "share": 0.167
+              },
+              {
+                "ending": "-m",
+                "count": 4,
+                "share": 0.167
+              }
+            ]
+          },
+          "-a": {
+            "l1_token_count": 7129,
+            "l1_token_pct": 19.9,
+            "best_fit_ending": "-um",
+            "modal_ending": "-um",
+            "restart_agreement": 0.875,
+            "posterior_entropy_bits": 0.5436,
+            "top3_candidates": [
+              {
+                "ending": "-um",
+                "count": 21,
+                "share": 0.875
+              },
+              {
+                "ending": "-is",
+                "count": 3,
+                "share": 0.125
+              }
+            ]
+          },
+          "-o": {
+            "l1_token_count": 3891,
+            "l1_token_pct": 10.86,
+            "best_fit_ending": "-at",
+            "modal_ending": "-is",
+            "restart_agreement": 0.4167,
+            "posterior_entropy_bits": 2.1583,
+            "top3_candidates": [
+              {
+                "ending": "-is",
+                "count": 10,
+                "share": 0.417
+              },
+              {
+                "ending": "-at",
+                "count": 6,
+                "share": 0.25
+              },
+              {
+                "ending": "-um",
+                "count": 3,
+                "share": 0.125
+              }
+            ]
+          }
+        }
+      },
+      "VOL": {
+        "attack_id": "L1_S2_VOL",
+        "regime": "S2_4Slot_Syllabic",
+        "register": "VOL",
+        "h3_train_best": 3.2727,
+        "heldout": {
+          "h3_test": 3.2783,
+          "h1_test": 3.818,
+          "cond_lift_bits": 0.5397,
+          "null_fm_mean": 3.6352,
+          "null_fm_std": 0.0606,
+          "delta_h3_vs_fm_bits": 0.3568,
+          "z_freq_matched": 5.893,
+          "p_freq_matched": 9.999000099990002e-05,
+          "null_unif_mean": 4.1704,
+          "null_unif_std": 0.1339,
+          "delta_h3_vs_unif_bits": 0.8921,
+          "z_uniform": 6.664,
+          "p_uniform": 9.999000099990002e-05,
+          "n_perm": 10000
+        },
+        "lexicon": {
+          "lex_hit_rate": 0.0534,
+          "lex_hit_ge3_rate": 0.0392,
+          "stem4_hit_rate": 0.0711
+        },
+        "convergence": {
+          "n_restarts": 24,
+          "mean_agreement": 0.4488,
+          "mean_entropy_bits": 2.0004
+        },
+        "per_slot": {
+          "Onset": {
+            "n_slots": 15,
+            "mean_agreement": 0.4805,
+            "mean_entropy_bits": 1.8014
+          },
+          "Tall_Core": {
+            "n_slots": 6,
+            "mean_agreement": 0.5208,
+            "mean_entropy_bits": 1.6195
+          },
+          "Medial": {
+            "n_slots": 15,
+            "mean_agreement": 0.4167,
+            "mean_entropy_bits": 2.0273
+          },
+          "Terminal": {
+            "n_slots": 21,
+            "mean_agreement": 0.4286,
+            "mean_entropy_bits": 2.2321
+          }
+        },
+        "ending_audit": {
+          "-cd": {
+            "l1_token_count": 2365,
+            "l1_token_pct": 6.6,
+            "best_fit_ending": "-ndo",
+            "modal_ending": "-lla",
+            "restart_agreement": 0.4583,
+            "posterior_entropy_bits": 2.2342,
+            "top3_candidates": [
+              {
+                "ending": "-lla",
+                "count": 11,
+                "share": 0.458
+              },
+              {
+                "ending": "-nto",
+                "count": 5,
+                "share": 0.208
+              },
+              {
+                "ending": "-gno",
+                "count": 3,
+                "share": 0.125
+              }
+            ]
+          },
+          "-qo": {
+            "l1_token_count": 1793,
+            "l1_token_pct": 5.01,
+            "best_fit_ending": "-lla",
+            "modal_ending": "-lla",
+            "restart_agreement": 0.25,
+            "posterior_entropy_bits": 3.2925,
+            "top3_candidates": [
+              {
+                "ending": "-lla",
+                "count": 6,
+                "share": 0.25
+              },
+              {
+                "ending": "-nto",
+                "count": 3,
+                "share": 0.125
+              },
+              {
+                "ending": "-gno",
+                "count": 3,
+                "share": 0.125
+              }
+            ]
+          },
+          "-n": {
+            "l1_token_count": 722,
+            "l1_token_pct": 2.02,
+            "best_fit_ending": "-ne",
+            "modal_ending": "-te",
+            "restart_agreement": 0.375,
+            "posterior_entropy_bits": 2.6352,
+            "top3_candidates": [
+              {
+                "ending": "-te",
+                "count": 9,
+                "share": 0.375
+              },
+              {
+                "ending": "-ne",
+                "count": 3,
+                "share": 0.125
+              },
+              {
+                "ending": "-ta",
+                "count": 3,
+                "share": 0.125
+              }
+            ]
+          },
+          "-m": {
+            "l1_token_count": 1196,
+            "l1_token_pct": 3.34,
+            "best_fit_ending": "-na",
+            "modal_ending": "-ne",
+            "restart_agreement": 0.4583,
+            "posterior_entropy_bits": 2.3531,
+            "top3_candidates": [
+              {
+                "ending": "-ne",
+                "count": 11,
+                "share": 0.458
+              },
+              {
+                "ending": "-la",
+                "count": 3,
+                "share": 0.125
+              },
+              {
+                "ending": "-ta",
+                "count": 3,
+                "share": 0.125
+              }
+            ]
+          },
+          "-a": {
+            "l1_token_count": 7129,
+            "l1_token_pct": 19.9,
+            "best_fit_ending": "-re",
+            "modal_ending": "-re",
+            "restart_agreement": 0.6667,
+            "posterior_entropy_bits": 1.7516,
+            "top3_candidates": [
+              {
+                "ending": "-re",
+                "count": 16,
+                "share": 0.667
+              },
+              {
+                "ending": "-la",
+                "count": 2,
+                "share": 0.083
+              },
+              {
+                "ending": "-ia",
+                "count": 2,
+                "share": 0.083
+              }
+            ]
+          },
+          "-o": {
+            "l1_token_count": 3891,
+            "l1_token_pct": 10.86,
+            "best_fit_ending": "-la",
+            "modal_ending": "-la",
+            "restart_agreement": 0.25,
+            "posterior_entropy_bits": 2.7091,
+            "top3_candidates": [
+              {
+                "ending": "-la",
+                "count": 6,
+                "share": 0.25
+              },
+              {
+                "ending": "-no",
+                "count": 6,
+                "share": 0.25
+              },
+              {
+                "ending": "-to",
+                "count": 4,
+                "share": 0.167
+              }
+            ]
+          }
+        }
+      },
+      "DEU": {
+        "attack_id": "L1_S2_DEU",
+        "regime": "S2_4Slot_Syllabic",
+        "register": "DEU",
+        "h3_train_best": 3.1892,
+        "heldout": {
+          "h3_test": 3.1935,
+          "h1_test": 3.8039,
+          "cond_lift_bits": 0.6104,
+          "null_fm_mean": 3.5974,
+          "null_fm_std": 0.0741,
+          "delta_h3_vs_fm_bits": 0.4039,
+          "z_freq_matched": 5.452,
+          "p_freq_matched": 9.999000099990002e-05,
+          "null_unif_mean": 4.1626,
+          "null_unif_std": 0.134,
+          "delta_h3_vs_unif_bits": 0.9691,
+          "z_uniform": 7.232,
+          "p_uniform": 9.999000099990002e-05,
+          "n_perm": 10000
+        },
+        "lexicon": {
+          "lex_hit_rate": 0.0687,
+          "lex_hit_ge3_rate": 0.0686,
+          "stem4_hit_rate": 0.1262
+        },
+        "convergence": {
+          "n_restarts": 24,
+          "mean_agreement": 0.4949,
+          "mean_entropy_bits": 1.8446
+        },
+        "per_slot": {
+          "Onset": {
+            "n_slots": 15,
+            "mean_agreement": 0.5111,
+            "mean_entropy_bits": 1.8335
+          },
+          "Tall_Core": {
+            "n_slots": 6,
+            "mean_agreement": 0.6736,
+            "mean_entropy_bits": 1.1779
+          },
+          "Medial": {
+            "n_slots": 15,
+            "mean_agreement": 0.5222,
+            "mean_entropy_bits": 1.7602
+          },
+          "Terminal": {
+            "n_slots": 21,
+            "mean_agreement": 0.4127,
+            "mean_entropy_bits": 2.1033
+          }
+        },
+        "ending_audit": {
+          "-cd": {
+            "l1_token_count": 2365,
+            "l1_token_pct": 6.6,
+            "best_fit_ending": "-nd",
+            "modal_ending": "-nd",
+            "restart_agreement": 0.3333,
+            "posterior_entropy_bits": 2.4847,
+            "top3_candidates": [
+              {
+                "ending": "-nd",
+                "count": 8,
+                "share": 0.333
+              },
+              {
+                "ending": "-ich",
+                "count": 7,
+                "share": 0.292
+              },
+              {
+                "ending": "-ein",
+                "count": 3,
+                "share": 0.125
+              }
+            ]
+          },
+          "-qo": {
+            "l1_token_count": 1793,
+            "l1_token_pct": 5.01,
+            "best_fit_ending": "-let",
+            "modal_ending": "-let",
+            "restart_agreement": 0.25,
+            "posterior_entropy_bits": 3.3758,
+            "top3_candidates": [
+              {
+                "ending": "-let",
+                "count": 6,
+                "share": 0.25
+              },
+              {
+                "ending": "-men",
+                "count": 3,
+                "share": 0.125
+              },
+              {
+                "ending": "-nen",
+                "count": 3,
+                "share": 0.125
+              }
+            ]
+          },
+          "-n": {
+            "l1_token_count": 722,
+            "l1_token_pct": 2.02,
+            "best_fit_ending": "-ge",
+            "modal_ending": "-te",
+            "restart_agreement": 0.2083,
+            "posterior_entropy_bits": 2.9194,
+            "top3_candidates": [
+              {
+                "ending": "-te",
+                "count": 5,
+                "share": 0.208
+              },
+              {
+                "ending": "-ge",
+                "count": 5,
+                "share": 0.208
+              },
+              {
+                "ending": "-de",
+                "count": 4,
+                "share": 0.167
+              }
+            ]
+          },
+          "-m": {
+            "l1_token_count": 1196,
+            "l1_token_pct": 3.34,
+            "best_fit_ending": "-n",
+            "modal_ending": "-n",
+            "restart_agreement": 0.3333,
+            "posterior_entropy_bits": 2.5221,
+            "top3_candidates": [
+              {
+                "ending": "-n",
+                "count": 8,
+                "share": 0.333
+              },
+              {
+                "ending": "-de",
+                "count": 4,
+                "share": 0.167
+              },
+              {
+                "ending": "-s",
+                "count": 4,
+                "share": 0.167
+              }
+            ]
+          },
+          "-a": {
+            "l1_token_count": 7129,
+            "l1_token_pct": 19.9,
+            "best_fit_ending": "-en",
+            "modal_ending": "-er",
+            "restart_agreement": 0.5,
+            "posterior_entropy_bits": 1.0,
+            "top3_candidates": [
+              {
+                "ending": "-er",
+                "count": 12,
+                "share": 0.5
+              },
+              {
+                "ending": "-en",
+                "count": 12,
+                "share": 0.5
+              }
+            ]
+          },
+          "-o": {
+            "l1_token_count": 3891,
+            "l1_token_pct": 10.86,
+            "best_fit_ending": "-et",
+            "modal_ending": "-et",
+            "restart_agreement": 0.4167,
+            "posterior_entropy_bits": 1.8983,
+            "top3_candidates": [
+              {
+                "ending": "-et",
+                "count": 10,
+                "share": 0.417
+              },
+              {
+                "ending": "-en",
+                "count": 7,
+                "share": 0.292
+              },
+              {
+                "ending": "-er",
+                "count": 5,
+                "share": 0.208
+              }
+            ]
+          }
+        }
+      }
+    },
+    "l1_s2_compound": {
+      "ROM": {
+        "attack_id": "L1_S2C_ROM",
+        "regime": "S2C_4Slot_Atomic_Compound",
+        "register": "ROM",
+        "h3_train_best": 3.1625,
+        "heldout": {
+          "h3_test": 3.1666,
+          "h1_test": 3.892,
+          "cond_lift_bits": 0.7254,
+          "null_fm_mean": 3.4509,
+          "null_fm_std": 0.0594,
+          "delta_h3_vs_fm_bits": 0.2843,
+          "z_freq_matched": 4.784,
+          "p_freq_matched": 9.999000099990002e-05,
+          "null_unif_mean": 4.0141,
+          "null_unif_std": 0.1265,
+          "delta_h3_vs_unif_bits": 0.8475,
+          "z_uniform": 6.702,
+          "p_uniform": 9.999000099990002e-05,
+          "n_perm": 10000
+        },
+        "lexicon": {
+          "lex_hit_rate": 0.0599,
+          "lex_hit_ge3_rate": 0.0188,
+          "stem4_hit_rate": 0.0684
+        },
+        "convergence": {
+          "n_restarts": 24,
+          "mean_agreement": 0.4718,
+          "mean_entropy_bits": 1.9123
+        },
+        "atomic_cd": {
+          "best_ending": "-em",
+          "modal_ending": "-ae",
+          "restart_agreement": 0.3333,
+          "posterior_entropy_bits": 2.4864
+        },
+        "atomic_qo": {
+          "best_ending": "-am",
+          "modal_ending": "-ae",
+          "restart_agreement": 0.2917,
+          "posterior_entropy_bits": 2.6881
+        }
+      },
+      "VOL": {
+        "attack_id": "L1_S2C_VOL",
+        "regime": "S2C_4Slot_Atomic_Compound",
+        "register": "VOL",
+        "h3_train_best": 3.2926,
+        "heldout": {
+          "h3_test": 3.2917,
+          "h1_test": 3.7979,
+          "cond_lift_bits": 0.5062,
+          "null_fm_mean": 3.5681,
+          "null_fm_std": 0.0443,
+          "delta_h3_vs_fm_bits": 0.2764,
+          "z_freq_matched": 6.233,
+          "p_freq_matched": 9.999000099990002e-05,
+          "null_unif_mean": 4.1293,
+          "null_unif_std": 0.1332,
+          "delta_h3_vs_unif_bits": 0.8376,
+          "z_uniform": 6.288,
+          "p_uniform": 9.999000099990002e-05,
+          "n_perm": 10000
+        },
+        "lexicon": {
+          "lex_hit_rate": 0.0689,
+          "lex_hit_ge3_rate": 0.0528,
+          "stem4_hit_rate": 0.0732
+        },
+        "convergence": {
+          "n_restarts": 24,
+          "mean_agreement": 0.4237,
+          "mean_entropy_bits": 2.0443
+        },
+        "atomic_cd": {
+          "best_ending": "-no",
+          "modal_ending": "-no",
+          "restart_agreement": 0.2917,
+          "posterior_entropy_bits": 2.6881
+        },
+        "atomic_qo": {
+          "best_ending": "-la",
+          "modal_ending": "-le",
+          "restart_agreement": 0.2917,
+          "posterior_entropy_bits": 3.068
+        }
+      }
+    },
+    "l1_s3_featural": {
+      "ROM": {
+        "attack_id": "L1_S3_ROM",
+        "regime": "S3_Featural_NMF8",
+        "register": "ROM",
+        "h3_train_best": 4.9801,
+        "heldout": {
+          "h3_test": 4.9616,
+          "h1_test": 4.3721,
+          "cond_lift_bits": -0.5895,
+          "null_fm_mean": 5.2572,
+          "null_fm_std": 0.1113,
+          "delta_h3_vs_fm_bits": 0.2956,
+          "z_freq_matched": 2.655,
+          "p_freq_matched": 0.0029997000299970002,
+          "null_unif_mean": 5.4171,
+          "null_unif_std": 0.1701,
+          "delta_h3_vs_unif_bits": 0.4554,
+          "z_uniform": 2.678,
+          "p_uniform": 0.0046995300469953,
+          "n_perm": 10000
+        },
+        "lexicon": {
+          "lex_hit_rate": 0.0111,
+          "lex_hit_ge3_rate": 0.0023,
+          "stem4_hit_rate": 0.0065
+        },
+        "convergence": {
+          "n_restarts": 24,
+          "mean_agreement": 0.8155,
+          "mean_entropy_bits": 0.6453
+        },
+        "penalty_vs_unconstrained_s1_bits": 0.7906,
+        "cluster_to_articulatory_class": {
+          "SP3_overhead_plume": "OBS_1",
+          "SP4_hook_descender": "GLOT_1",
+          "SP7_open_left_curve": "VOW_B2",
+          "SP8_tall_vertical_minim": "LAB_N2",
+          "SP2_slanted_wedge_minim_open": "VEL_3",
+          "SP5_wide_crossbar": "VOW_F3",
+          "SP6_closed_oval": "LAB_S3",
+          "SP1_open_right_arch": "COR_6"
+        },
+        "best_mapping": {
+          "a": "e",
+          "b": "m",
+          "c": "c",
+          "d": "t",
+          "e": "p",
+          "f": "f",
+          "g": "s",
+          "h": "l",
+          "i": "r",
+          "k": "x",
+          "l": "d",
+          "m": "n",
+          "n": "u",
+          "o": "o",
+          "p": "a",
+          "q": "b",
+          "r": "g",
+          "s": "v",
+          "t": "h",
+          "u": "i",
+          "w": "q"
+        }
+      },
+      "VOL": {
+        "attack_id": "L1_S3_VOL",
+        "regime": "S3_Featural_NMF8",
+        "register": "VOL",
+        "h3_train_best": 5.0943,
+        "heldout": {
+          "h3_test": 5.0777,
+          "h1_test": 4.3709,
+          "cond_lift_bits": -0.7068,
+          "null_fm_mean": 5.3193,
+          "null_fm_std": 0.1163,
+          "delta_h3_vs_fm_bits": 0.2416,
+          "z_freq_matched": 2.077,
+          "p_freq_matched": 0.025797420257974202,
+          "null_unif_mean": 5.48,
+          "null_unif_std": 0.1697,
+          "delta_h3_vs_unif_bits": 0.4023,
+          "z_uniform": 2.371,
+          "p_uniform": 0.012398760123987601,
+          "n_perm": 10000
+        },
+        "lexicon": {
+          "lex_hit_rate": 0.0237,
+          "lex_hit_ge3_rate": 0.0008,
+          "stem4_hit_rate": 0.0029
+        },
+        "convergence": {
+          "n_restarts": 24,
+          "mean_agreement": 0.8909,
+          "mean_entropy_bits": 0.3758
+        },
+        "penalty_vs_unconstrained_s1_bits": 0.737,
+        "cluster_to_articulatory_class": {
+          "SP3_overhead_plume": "OBS_1",
+          "SP4_hook_descender": "GLOT_1",
+          "SP7_open_left_curve": "VOW_B2",
+          "SP8_tall_vertical_minim": "LAB_N2",
+          "SP2_slanted_wedge_minim_open": "VEL_3",
+          "SP5_wide_crossbar": "VOW_F3",
+          "SP6_closed_oval": "LAB_S3",
+          "SP1_open_right_arch": "COR_6"
+        },
+        "best_mapping": {
+          "a": "e",
+          "b": "m",
+          "c": "g",
+          "d": "n",
+          "e": "f",
+          "f": "b",
+          "g": "d",
+          "h": "r",
+          "i": "l",
+          "k": "z",
+          "l": "s",
+          "m": "t",
+          "n": "u",
+          "o": "o",
+          "p": "a",
+          "q": "p",
+          "r": "c",
+          "s": "v",
+          "t": "h",
+          "u": "i",
+          "w": "q"
+        }
+      },
+      "DEU": {
+        "attack_id": "L1_S3_DEU",
+        "regime": "S3_Featural_NMF8",
+        "register": "DEU",
+        "h3_train_best": 4.7755,
+        "heldout": {
+          "h3_test": 4.7677,
+          "h1_test": 4.2,
+          "cond_lift_bits": -0.5677,
+          "null_fm_mean": 5.1064,
+          "null_fm_std": 0.0965,
+          "delta_h3_vs_fm_bits": 0.3387,
+          "z_freq_matched": 3.509,
+          "p_freq_matched": 0.0005999400059994001,
+          "null_unif_mean": 5.3106,
+          "null_unif_std": 0.1399,
+          "delta_h3_vs_unif_bits": 0.543,
+          "z_uniform": 3.882,
+          "p_uniform": 0.00019998000199980003,
+          "n_perm": 10000
+        },
+        "lexicon": {
+          "lex_hit_rate": 0.0193,
+          "lex_hit_ge3_rate": 0.0025,
+          "stem4_hit_rate": 0.0022
+        },
+        "convergence": {
+          "n_restarts": 24,
+          "mean_agreement": 0.8452,
+          "mean_entropy_bits": 0.6694
+        },
+        "penalty_vs_unconstrained_s1_bits": 0.5254,
+        "cluster_to_articulatory_class": {
+          "SP3_overhead_plume": "OBS_1",
+          "SP4_hook_descender": "GLOT_1",
+          "SP7_open_left_curve": "LAB_N2",
+          "SP8_tall_vertical_minim": "VOW_B2",
+          "SP2_slanted_wedge_minim_open": "LAB_S3",
+          "SP5_wide_crossbar": "VOW_F3",
+          "SP6_closed_oval": "VEL_3",
+          "SP1_open_right_arch": "COR_6"
+        },
+        "best_mapping": {
+          "a": "e",
+          "b": "u",
+          "c": "f",
+          "d": "t",
+          "e": "g",
+          "f": "c",
+          "g": "s",
+          "h": "l",
+          "i": "n",
+          "k": "z",
+          "l": "d",
+          "m": "r",
+          "n": "v",
+          "o": "m",
+          "p": "i",
+          "q": "k",
+          "r": "b",
+          "s": "o",
+          "t": "h",
+          "u": "a",
+          "w": "w"
+        }
+      }
+    }
+  },
+  "best_t3_slot_grid_rom": {
+    "register": "ROM",
+    "epistemic_tier": "[T3 HYPOTHESIS]",
+    "grid_by_slot": {
+      "Onset": [
+        {
+          "slot": "Onset",
+          "symbol": "e",
+          "gid": "G01",
+          "l1_slot_count": 6408,
+          "best_t3_sound": "ca",
+          "modal_t3_sound": "ca",
+          "restart_agreement": 0.5417,
+          "posterior_entropy_bits": 1.3824,
+          "n_distinct_restarts": 3,
+          "dominant_nmf8": "SP6_closed_oval",
+          "phase13_role": "Operational Clause Prefix"
+        },
+        {
+          "slot": "Onset",
+          "symbol": "a",
+          "gid": "G03",
+          "l1_slot_count": 4223,
+          "best_t3_sound": "in",
+          "modal_t3_sound": "de",
+          "restart_agreement": 0.5417,
+          "posterior_entropy_bits": 1.1964,
+          "n_distinct_restarts": 3,
+          "dominant_nmf8": "SP5_wide_crossbar",
+          "phase13_role": "Citation-Nominal Line-Start Tag"
+        },
+        {
+          "slot": "Onset",
+          "symbol": "i",
+          "gid": "G02",
+          "l1_slot_count": 3125,
+          "best_t3_sound": "de",
+          "modal_t3_sound": "re",
+          "restart_agreement": 0.3333,
+          "posterior_entropy_bits": 2.0843,
+          "n_distinct_restarts": 5,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Citation-Nominal Catalog Prefix"
+        },
+        {
+          "slot": "Onset",
+          "symbol": "q",
+          "gid": "G06",
+          "l1_slot_count": 2605,
+          "best_t3_sound": "vi",
+          "modal_t3_sound": "vi",
+          "restart_agreement": 0.4167,
+          "posterior_entropy_bits": 2.132,
+          "n_distinct_restarts": 6,
+          "dominant_nmf8": "SP6_closed_oval",
+          "phase13_role": "Line-End Boundary Onset"
+        },
+        {
+          "slot": "Onset",
+          "symbol": "h",
+          "gid": "G05",
+          "l1_slot_count": 1653,
+          "best_t3_sound": "re",
+          "modal_t3_sound": "re",
+          "restart_agreement": 0.2083,
+          "posterior_entropy_bits": 2.9194,
+          "n_distinct_restarts": 9,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Modal Register Switcher Prefix"
+        },
+        {
+          "slot": "Onset",
+          "symbol": "u",
+          "gid": "G14",
+          "l1_slot_count": 1132,
+          "best_t3_sound": "co",
+          "modal_t3_sound": "co",
+          "restart_agreement": 0.4583,
+          "posterior_entropy_bits": 2.2342,
+          "n_distinct_restarts": 7,
+          "dominant_nmf8": "SP5_wide_crossbar",
+          "phase13_role": "Operational Clause Prefix"
+        },
+        {
+          "slot": "Onset",
+          "symbol": "g",
+          "gid": "G11",
+          "l1_slot_count": 1071,
+          "best_t3_sound": "a",
+          "modal_t3_sound": "re",
+          "restart_agreement": 0.4167,
+          "posterior_entropy_bits": 1.9858,
+          "n_distinct_restarts": 5,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Recipe & Line-Start Initiator Prefix"
+        },
+        {
+          "slot": "Onset",
+          "symbol": "l",
+          "gid": "G16",
+          "l1_slot_count": 550,
+          "best_t3_sound": "e",
+          "modal_t3_sound": "e",
+          "restart_agreement": 0.375,
+          "posterior_entropy_bits": 2.2977,
+          "n_distinct_restarts": 6,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Operational Line-Start Prefix"
+        },
+        {
+          "slot": "Onset",
+          "symbol": "o",
+          "gid": "G04",
+          "l1_slot_count": 544,
+          "best_t3_sound": "ma",
+          "modal_t3_sound": "a",
+          "restart_agreement": 0.375,
+          "posterior_entropy_bits": 1.8479,
+          "n_distinct_restarts": 4,
+          "dominant_nmf8": "SP7_open_left_curve",
+          "phase13_role": "Operational Line-Start Prefix"
+        },
+        {
+          "slot": "Onset",
+          "symbol": "c",
+          "gid": "G08",
+          "l1_slot_count": 539,
+          "best_t3_sound": "i",
+          "modal_t3_sound": "i",
+          "restart_agreement": 0.5833,
+          "posterior_entropy_bits": 1.7492,
+          "n_distinct_restarts": 5,
+          "dominant_nmf8": "SP2_slanted_wedge_minim_open",
+          "phase13_role": "Citation-Nominal Line-Start Tag"
+        },
+        {
+          "slot": "Onset",
+          "symbol": "r",
+          "gid": "G15",
+          "l1_slot_count": 495,
+          "best_t3_sound": "sa",
+          "modal_t3_sound": "sa",
+          "restart_agreement": 0.4583,
+          "posterior_entropy_bits": 2.1509,
+          "n_distinct_restarts": 6,
+          "dominant_nmf8": "SP2_slanted_wedge_minim_open",
+          "phase13_role": "Citation-Nominal Line-Start Tag"
+        },
+        {
+          "slot": "Onset",
+          "symbol": "n",
+          "gid": "G17",
+          "l1_slot_count": 157,
+          "best_t3_sound": "m",
+          "modal_t3_sound": "m",
+          "restart_agreement": 0.625,
+          "posterior_entropy_bits": 1.6432,
+          "n_distinct_restarts": 5,
+          "dominant_nmf8": "SP7_open_left_curve",
+          "phase13_role": "Citation-Nominal Line-Start Tag"
+        },
+        {
+          "slot": "Onset",
+          "symbol": "w",
+          "gid": "G20",
+          "l1_slot_count": 99,
+          "best_t3_sound": "o",
+          "modal_t3_sound": "o",
+          "restart_agreement": 0.75,
+          "posterior_entropy_bits": 1.0409,
+          "n_distinct_restarts": 3,
+          "dominant_nmf8": "SP2_slanted_wedge_minim_open",
+          "phase13_role": "Citation-Nominal Line-Start Tag"
+        },
+        {
+          "slot": "Onset",
+          "symbol": "d",
+          "gid": "G19",
+          "l1_slot_count": 38,
+          "best_t3_sound": "r",
+          "modal_t3_sound": "r",
+          "restart_agreement": 0.7083,
+          "posterior_entropy_bits": 1.1226,
+          "n_distinct_restarts": 3,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Citation-Nominal Line-Start Tag"
+        },
+        {
+          "slot": "Onset",
+          "symbol": "m",
+          "gid": "G21",
+          "l1_slot_count": 21,
+          "best_t3_sound": "v",
+          "modal_t3_sound": "v",
+          "restart_agreement": 0.9583,
+          "posterior_entropy_bits": 0.2499,
+          "n_distinct_restarts": 2,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Citation-Nominal Catalog Prefix"
+        }
+      ],
+      "Tall_Core": [
+        {
+          "slot": "Tall_Core",
+          "symbol": "t",
+          "gid": "G10",
+          "l1_slot_count": 5318,
+          "best_t3_sound": "p",
+          "modal_t3_sound": "p",
+          "restart_agreement": 0.5833,
+          "posterior_entropy_bits": 0.9799,
+          "n_distinct_restarts": 2,
+          "dominant_nmf8": "SP4_hook_descender",
+          "phase13_role": "Operational Thermal Core Driver"
+        },
+        {
+          "slot": "Tall_Core",
+          "symbol": "k",
+          "gid": "G09",
+          "l1_slot_count": 5202,
+          "best_t3_sound": "s",
+          "modal_t3_sound": "c",
+          "restart_agreement": 0.5,
+          "posterior_entropy_bits": 1.2069,
+          "n_distinct_restarts": 3,
+          "dominant_nmf8": "SP3_overhead_plume",
+          "phase13_role": "Paragraph-Opener Tall Switcher"
+        },
+        {
+          "slot": "Tall_Core",
+          "symbol": "p",
+          "gid": "G12",
+          "l1_slot_count": 5201,
+          "best_t3_sound": "d",
+          "modal_t3_sound": "d",
+          "restart_agreement": 0.375,
+          "posterior_entropy_bits": 1.5613,
+          "n_distinct_restarts": 3,
+          "dominant_nmf8": "SP5_wide_crossbar",
+          "phase13_role": "Cross-Act Modal Tall Switcher"
+        },
+        {
+          "slot": "Tall_Core",
+          "symbol": "b",
+          "gid": "G07",
+          "l1_slot_count": 4933,
+          "best_t3_sound": "c",
+          "modal_t3_sound": "s",
+          "restart_agreement": 0.5417,
+          "posterior_entropy_bits": 1.601,
+          "n_distinct_restarts": 4,
+          "dominant_nmf8": "SP8_tall_vertical_minim",
+          "phase13_role": "Recipe-Start & Catalog Tall Initiator"
+        },
+        {
+          "slot": "Tall_Core",
+          "symbol": "f",
+          "gid": "G13",
+          "l1_slot_count": 3773,
+          "best_t3_sound": "t",
+          "modal_t3_sound": "t",
+          "restart_agreement": 1.0,
+          "posterior_entropy_bits": 0.0,
+          "n_distinct_restarts": 1,
+          "dominant_nmf8": "SP6_closed_oval",
+          "phase13_role": "Operational Thermal Core Driver"
+        },
+        {
+          "slot": "Tall_Core",
+          "symbol": "s",
+          "gid": "G18",
+          "l1_slot_count": 785,
+          "best_t3_sound": "f",
+          "modal_t3_sound": "f",
+          "restart_agreement": 1.0,
+          "posterior_entropy_bits": 0.0,
+          "n_distinct_restarts": 1,
+          "dominant_nmf8": "SP8_tall_vertical_minim",
+          "phase13_role": "Paragraph-Opener Tall Switcher"
+        }
+      ],
+      "Medial": [
+        {
+          "slot": "Medial",
+          "symbol": "h",
+          "gid": "G05",
+          "l1_slot_count": 5066,
+          "best_t3_sound": "r",
+          "modal_t3_sound": "r",
+          "restart_agreement": 0.5,
+          "posterior_entropy_bits": 1.325,
+          "n_distinct_restarts": 3,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Medial Root Nucleus"
+        },
+        {
+          "slot": "Medial",
+          "symbol": "i",
+          "gid": "G02",
+          "l1_slot_count": 4350,
+          "best_t3_sound": "i",
+          "modal_t3_sound": "i",
+          "restart_agreement": 0.6667,
+          "posterior_entropy_bits": 1.3512,
+          "n_distinct_restarts": 4,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Medial Root Nucleus"
+        },
+        {
+          "slot": "Medial",
+          "symbol": "c",
+          "gid": "G08",
+          "l1_slot_count": 4107,
+          "best_t3_sound": "n",
+          "modal_t3_sound": "n",
+          "restart_agreement": 0.625,
+          "posterior_entropy_bits": 1.6432,
+          "n_distinct_restarts": 5,
+          "dominant_nmf8": "SP2_slanted_wedge_minim_open",
+          "phase13_role": "Medial Root Nucleus"
+        },
+        {
+          "slot": "Medial",
+          "symbol": "a",
+          "gid": "G03",
+          "l1_slot_count": 3110,
+          "best_t3_sound": "e",
+          "modal_t3_sound": "e",
+          "restart_agreement": 0.4583,
+          "posterior_entropy_bits": 2.2342,
+          "n_distinct_restarts": 7,
+          "dominant_nmf8": "SP5_wide_crossbar",
+          "phase13_role": "Medial Root Nucleus"
+        },
+        {
+          "slot": "Medial",
+          "symbol": "e",
+          "gid": "G01",
+          "l1_slot_count": 3044,
+          "best_t3_sound": "u",
+          "modal_t3_sound": "u",
+          "restart_agreement": 0.6667,
+          "posterior_entropy_bits": 1.1887,
+          "n_distinct_restarts": 3,
+          "dominant_nmf8": "SP6_closed_oval",
+          "phase13_role": "Medial Root Nucleus"
+        },
+        {
+          "slot": "Medial",
+          "symbol": "q",
+          "gid": "G06",
+          "l1_slot_count": 2442,
+          "best_t3_sound": "m",
+          "modal_t3_sound": "l",
+          "restart_agreement": 0.2917,
+          "posterior_entropy_bits": 2.818,
+          "n_distinct_restarts": 9,
+          "dominant_nmf8": "SP6_closed_oval",
+          "phase13_role": "Medial Root Nucleus"
+        },
+        {
+          "slot": "Medial",
+          "symbol": "u",
+          "gid": "G14",
+          "l1_slot_count": 2072,
+          "best_t3_sound": "a",
+          "modal_t3_sound": "a",
+          "restart_agreement": 0.3333,
+          "posterior_entropy_bits": 2.4847,
+          "n_distinct_restarts": 8,
+          "dominant_nmf8": "SP5_wide_crossbar",
+          "phase13_role": "Medial Root Nucleus"
+        },
+        {
+          "slot": "Medial",
+          "symbol": "r",
+          "gid": "G15",
+          "l1_slot_count": 670,
+          "best_t3_sound": "b",
+          "modal_t3_sound": "b",
+          "restart_agreement": 0.4167,
+          "posterior_entropy_bits": 2.1379,
+          "n_distinct_restarts": 6,
+          "dominant_nmf8": "SP2_slanted_wedge_minim_open",
+          "phase13_role": "Medial Root Nucleus"
+        },
+        {
+          "slot": "Medial",
+          "symbol": "g",
+          "gid": "G11",
+          "l1_slot_count": 625,
+          "best_t3_sound": "l",
+          "modal_t3_sound": "m",
+          "restart_agreement": 0.4167,
+          "posterior_entropy_bits": 2.1898,
+          "n_distinct_restarts": 6,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Medial Root Nucleus"
+        },
+        {
+          "slot": "Medial",
+          "symbol": "l",
+          "gid": "G16",
+          "l1_slot_count": 420,
+          "best_t3_sound": "h",
+          "modal_t3_sound": "h",
+          "restart_agreement": 0.625,
+          "posterior_entropy_bits": 1.6432,
+          "n_distinct_restarts": 5,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Medial Root Nucleus"
+        },
+        {
+          "slot": "Medial",
+          "symbol": "n",
+          "gid": "G17",
+          "l1_slot_count": 292,
+          "best_t3_sound": "o",
+          "modal_t3_sound": "o",
+          "restart_agreement": 0.7083,
+          "posterior_entropy_bits": 1.1226,
+          "n_distinct_restarts": 3,
+          "dominant_nmf8": "SP7_open_left_curve",
+          "phase13_role": "Medial Root Nucleus"
+        },
+        {
+          "slot": "Medial",
+          "symbol": "o",
+          "gid": "G04",
+          "l1_slot_count": 238,
+          "best_t3_sound": "g",
+          "modal_t3_sound": "g",
+          "restart_agreement": 0.375,
+          "posterior_entropy_bits": 2.3852,
+          "n_distinct_restarts": 6,
+          "dominant_nmf8": "SP7_open_left_curve",
+          "phase13_role": "Medial Root Nucleus"
+        },
+        {
+          "slot": "Medial",
+          "symbol": "w",
+          "gid": "G20",
+          "l1_slot_count": 151,
+          "best_t3_sound": "v",
+          "modal_t3_sound": "v",
+          "restart_agreement": 0.7083,
+          "posterior_entropy_bits": 1.1582,
+          "n_distinct_restarts": 3,
+          "dominant_nmf8": "SP2_slanted_wedge_minim_open",
+          "phase13_role": "Medial Root Nucleus"
+        },
+        {
+          "slot": "Medial",
+          "symbol": "d",
+          "gid": "G19",
+          "l1_slot_count": 44,
+          "best_t3_sound": "x",
+          "modal_t3_sound": "x",
+          "restart_agreement": 0.9167,
+          "posterior_entropy_bits": 0.4138,
+          "n_distinct_restarts": 2,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Medial Root Nucleus"
+        },
+        {
+          "slot": "Medial",
+          "symbol": "m",
+          "gid": "G21",
+          "l1_slot_count": 35,
+          "best_t3_sound": "q",
+          "modal_t3_sound": "q",
+          "restart_agreement": 0.9167,
+          "posterior_entropy_bits": 0.4138,
+          "n_distinct_restarts": 2,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Medial Root Nucleus"
+        }
+      ],
+      "Terminal": [
+        {
+          "slot": "Terminal",
+          "symbol": "a",
+          "gid": "G03",
+          "l1_slot_count": 5994,
+          "best_t3_sound": "um",
+          "modal_t3_sound": "um",
+          "restart_agreement": 0.875,
+          "posterior_entropy_bits": 0.5436,
+          "n_distinct_restarts": 2,
+          "dominant_nmf8": "SP5_wide_crossbar",
+          "phase13_role": "Modal Inflection Terminal"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "o",
+          "gid": "G04",
+          "l1_slot_count": 3810,
+          "best_t3_sound": "at",
+          "modal_t3_sound": "is",
+          "restart_agreement": 0.4167,
+          "posterior_entropy_bits": 2.1583,
+          "n_distinct_restarts": 6,
+          "dominant_nmf8": "SP7_open_left_curve",
+          "phase13_role": "Operational Action Terminal"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "i",
+          "gid": "G02",
+          "l1_slot_count": 2948,
+          "best_t3_sound": "is",
+          "modal_t3_sound": "at",
+          "restart_agreement": 0.4167,
+          "posterior_entropy_bits": 1.7842,
+          "n_distinct_restarts": 4,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Citation-Nominal Catalog Terminal"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "d",
+          "gid": "G19",
+          "l1_slot_count": 2872,
+          "best_t3_sound": "em",
+          "modal_t3_sound": "em",
+          "restart_agreement": 0.5,
+          "posterior_entropy_bits": 2.2925,
+          "n_distinct_restarts": 8,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Operational Action Terminal"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "e",
+          "gid": "G01",
+          "l1_slot_count": 2540,
+          "best_t3_sound": "us",
+          "modal_t3_sound": "us",
+          "restart_agreement": 0.5417,
+          "posterior_entropy_bits": 1.8824,
+          "n_distinct_restarts": 5,
+          "dominant_nmf8": "SP6_closed_oval",
+          "phase13_role": "Citation-Nominal Catalog Terminal"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "g",
+          "gid": "G11",
+          "l1_slot_count": 2027,
+          "best_t3_sound": "t",
+          "modal_t3_sound": "am",
+          "restart_agreement": 0.3333,
+          "posterior_entropy_bits": 2.6846,
+          "n_distinct_restarts": 8,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Modal Inflection Terminal"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "c",
+          "gid": "G08",
+          "l1_slot_count": 1317,
+          "best_t3_sound": "ae",
+          "modal_t3_sound": "es",
+          "restart_agreement": 0.3333,
+          "posterior_entropy_bits": 2.5425,
+          "n_distinct_restarts": 8,
+          "dominant_nmf8": "SP2_slanted_wedge_minim_open",
+          "phase13_role": "Citation-Nominal Catalog Terminal"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "f",
+          "gid": "G13",
+          "l1_slot_count": 1208,
+          "best_t3_sound": "m",
+          "modal_t3_sound": "m",
+          "restart_agreement": 0.5417,
+          "posterior_entropy_bits": 2.2158,
+          "n_distinct_restarts": 8,
+          "dominant_nmf8": "SP6_closed_oval",
+          "phase13_role": "Operational Action Terminal"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "m",
+          "gid": "G21",
+          "l1_slot_count": 1181,
+          "best_t3_sound": "s",
+          "modal_t3_sound": "s",
+          "restart_agreement": 0.4167,
+          "posterior_entropy_bits": 2.336,
+          "n_distinct_restarts": 7,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Modal Inflection Terminal"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "b",
+          "gid": "G07",
+          "l1_slot_count": 858,
+          "best_t3_sound": "am",
+          "modal_t3_sound": "it",
+          "restart_agreement": 0.4167,
+          "posterior_entropy_bits": 2.4671,
+          "n_distinct_restarts": 8,
+          "dominant_nmf8": "SP8_tall_vertical_minim",
+          "phase13_role": "Citation-Nominal Cadence Closer"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "k",
+          "gid": "G09",
+          "l1_slot_count": 806,
+          "best_t3_sound": "er",
+          "modal_t3_sound": "er",
+          "restart_agreement": 0.4583,
+          "posterior_entropy_bits": 2.2342,
+          "n_distinct_restarts": 7,
+          "dominant_nmf8": "SP3_overhead_plume",
+          "phase13_role": "Line-End Cadence Closer"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "h",
+          "gid": "G05",
+          "l1_slot_count": 774,
+          "best_t3_sound": "ur",
+          "modal_t3_sound": "ur",
+          "restart_agreement": 0.3333,
+          "posterior_entropy_bits": 1.9473,
+          "n_distinct_restarts": 5,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Citation-Nominal Cadence Closer"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "r",
+          "gid": "G15",
+          "l1_slot_count": 723,
+          "best_t3_sound": "as",
+          "modal_t3_sound": "ae",
+          "restart_agreement": 0.2917,
+          "posterior_entropy_bits": 3.0162,
+          "n_distinct_restarts": 10,
+          "dominant_nmf8": "SP2_slanted_wedge_minim_open",
+          "phase13_role": "Citation-Nominal Catalog Terminal"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "n",
+          "gid": "G17",
+          "l1_slot_count": 680,
+          "best_t3_sound": "a",
+          "modal_t3_sound": "ae",
+          "restart_agreement": 0.25,
+          "posterior_entropy_bits": 2.9591,
+          "n_distinct_restarts": 9,
+          "dominant_nmf8": "SP7_open_left_curve",
+          "phase13_role": "Citation-Nominal Cadence Closer"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "l",
+          "gid": "G16",
+          "l1_slot_count": 562,
+          "best_t3_sound": "e",
+          "modal_t3_sound": "e",
+          "restart_agreement": 0.25,
+          "posterior_entropy_bits": 3.2091,
+          "n_distinct_restarts": 12,
+          "dominant_nmf8": "SP1_open_right_arch",
+          "phase13_role": "Citation-Nominal Cadence Closer"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "u",
+          "gid": "G14",
+          "l1_slot_count": 497,
+          "best_t3_sound": "es",
+          "modal_t3_sound": "a",
+          "restart_agreement": 0.2917,
+          "posterior_entropy_bits": 2.4473,
+          "n_distinct_restarts": 7,
+          "dominant_nmf8": "SP5_wide_crossbar",
+          "phase13_role": "Citation-Nominal Cadence Closer"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "q",
+          "gid": "G06",
+          "l1_slot_count": 424,
+          "best_t3_sound": "o",
+          "modal_t3_sound": "o",
+          "restart_agreement": 0.4167,
+          "posterior_entropy_bits": 2.2731,
+          "n_distinct_restarts": 7,
+          "dominant_nmf8": "SP6_closed_oval",
+          "phase13_role": "Line-End Cadence Closer"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "t",
+          "gid": "G10",
+          "l1_slot_count": 394,
+          "best_t3_sound": "os",
+          "modal_t3_sound": "os",
+          "restart_agreement": 0.3333,
+          "posterior_entropy_bits": 2.6887,
+          "n_distinct_restarts": 8,
+          "dominant_nmf8": "SP4_hook_descender",
+          "phase13_role": "Operational Action Terminal"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "p",
+          "gid": "G12",
+          "l1_slot_count": 393,
+          "best_t3_sound": "it",
+          "modal_t3_sound": "it",
+          "restart_agreement": 0.3333,
+          "posterior_entropy_bits": 1.9218,
+          "n_distinct_restarts": 4,
+          "dominant_nmf8": "SP5_wide_crossbar",
+          "phase13_role": "Citation-Nominal Catalog Terminal"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "w",
+          "gid": "G20",
+          "l1_slot_count": 113,
+          "best_t3_sound": "r",
+          "modal_t3_sound": "r",
+          "restart_agreement": 0.7083,
+          "posterior_entropy_bits": 1.0434,
+          "n_distinct_restarts": 3,
+          "dominant_nmf8": "SP2_slanted_wedge_minim_open",
+          "phase13_role": "Citation-Nominal Cadence Closer"
+        },
+        {
+          "slot": "Terminal",
+          "symbol": "s",
+          "gid": "G18",
+          "l1_slot_count": 46,
+          "best_t3_sound": "i",
+          "modal_t3_sound": "i",
+          "restart_agreement": 0.7083,
+          "posterior_entropy_bits": 1.2059,
+          "n_distinct_restarts": 4,
+          "dominant_nmf8": "SP8_tall_vertical_minim",
+          "phase13_role": "Citation-Nominal Cadence Closer"
+        }
+      ]
+    },
+    "ending_audit": {
+      "-cd": {
+        "l1_token_count": 2365,
+        "l1_token_pct": 6.6,
+        "best_fit_ending": "-nem",
+        "modal_ending": "-nem",
+        "restart_agreement": 0.5,
+        "posterior_entropy_bits": 2.2925,
+        "top3_candidates": [
+          {
+            "ending": "-nem",
+            "count": 12,
+            "share": 0.5
+          },
+          {
+            "ending": "-um",
+            "count": 4,
+            "share": 0.167
+          },
+          {
+            "ending": "-is",
+            "count": 2,
+            "share": 0.083
+          }
+        ]
+      },
+      "-qo": {
+        "l1_token_count": 1793,
+        "l1_token_pct": 5.01,
+        "best_fit_ending": "-mat",
+        "modal_ending": "-lis",
+        "restart_agreement": 0.25,
+        "posterior_entropy_bits": 3.1258,
+        "top3_candidates": [
+          {
+            "ending": "-lis",
+            "count": 6,
+            "share": 0.25
+          },
+          {
+            "ending": "-mat",
+            "count": 4,
+            "share": 0.167
+          },
+          {
+            "ending": "-nis",
+            "count": 3,
+            "share": 0.125
+          }
+        ]
+      },
+      "-n": {
+        "l1_token_count": 722,
+        "l1_token_pct": 2.02,
+        "best_fit_ending": "-a",
+        "modal_ending": "-ae",
+        "restart_agreement": 0.25,
+        "posterior_entropy_bits": 2.9591,
+        "top3_candidates": [
+          {
+            "ending": "-ae",
+            "count": 6,
+            "share": 0.25
+          },
+          {
+            "ending": "-s",
+            "count": 4,
+            "share": 0.167
+          },
+          {
+            "ending": "-am",
+            "count": 3,
+            "share": 0.125
+          }
+        ]
+      },
+      "-m": {
+        "l1_token_count": 1196,
+        "l1_token_pct": 3.34,
+        "best_fit_ending": "-s",
+        "modal_ending": "-s",
+        "restart_agreement": 0.4167,
+        "posterior_entropy_bits": 2.336,
+        "top3_candidates": [
+          {
+            "ending": "-s",
+            "count": 10,
+            "share": 0.417
+          },
+          {
+            "ending": "-t",
+            "count": 4,
+            "share": 0.167
+          },
+          {
+            "ending": "-m",
+            "count": 4,
+            "share": 0.167
+          }
+        ]
+      },
+      "-a": {
+        "l1_token_count": 7129,
+        "l1_token_pct": 19.9,
+        "best_fit_ending": "-um",
+        "modal_ending": "-um",
+        "restart_agreement": 0.875,
+        "posterior_entropy_bits": 0.5436,
+        "top3_candidates": [
+          {
+            "ending": "-um",
+            "count": 21,
+            "share": 0.875
+          },
+          {
+            "ending": "-is",
+            "count": 3,
+            "share": 0.125
+          }
+        ]
+      },
+      "-o": {
+        "l1_token_count": 3891,
+        "l1_token_pct": 10.86,
+        "best_fit_ending": "-at",
+        "modal_ending": "-is",
+        "restart_agreement": 0.4167,
+        "posterior_entropy_bits": 2.1583,
+        "top3_candidates": [
+          {
+            "ending": "-is",
+            "count": 10,
+            "share": 0.417
+          },
+          {
+            "ending": "-at",
+            "count": 6,
+            "share": 0.25
+          },
+          {
+            "ending": "-um",
+            "count": 3,
+            "share": 0.125
+          }
+        ]
+      }
+    }
+  },
+  "fdr_scorecard": [
+    {
+      "attack_id": "PLANTED_S2_ROM",
+      "group": "CONTROL_S2",
+      "is_control": true,
+      "h3_test": 3.0504,
+      "cond_lift_bits": 1.0066,
+      "delta_h3_vs_fm_bits": 1.0867,
+      "z_freq_matched": 7.842,
+      "p_freq_matched": 9.999000099990002e-05,
+      "z_uniform": 15.126,
+      "p_uniform": 9.999000099990002e-05,
+      "lex_hit_rate": 0.303,
+      "lex_hit_ge3_rate": 0.2462,
+      "restart_agreement": 0.9349,
+      "posterior_entropy_bits": 0.1968,
+      "exact_recovery": 0.8947,
+      "token_weighted_recovery": 0.9447,
+      "q_bh_freq_matched": 0.00012306,
+      "q_bh_uniform": 0.00012306,
+      "passes_fdr_001": true,
+      "passes_stability_70": true,
+      "passes_lexicon_18": true,
+      "dual_gate_sound_lock": true,
+      "verdict": "[T1] CALIBRATION_LOCK"
+    },
+    {
+      "attack_id": "PLANTED_S1_ROM",
+      "group": "CONTROL_S1",
+      "is_control": true,
+      "h3_test": 2.9025,
+      "cond_lift_bits": 1.1365,
+      "delta_h3_vs_fm_bits": 1.8268,
+      "z_freq_matched": 9.313,
+      "p_freq_matched": 9.999000099990002e-05,
+      "z_uniform": 19.157,
+      "p_uniform": 9.999000099990002e-05,
+      "lex_hit_rate": 0.5703,
+      "lex_hit_ge3_rate": 0.4412,
+      "restart_agreement": 1.0,
+      "posterior_entropy_bits": 0.0,
+      "exact_recovery": 1.0,
+      "token_weighted_recovery": 1.0,
+      "q_bh_freq_matched": 0.00012306,
+      "q_bh_uniform": 0.00012306,
+      "passes_fdr_001": true,
+      "passes_stability_70": true,
+      "passes_lexicon_18": true,
+      "dual_gate_sound_lock": true,
+      "verdict": "[T1] CALIBRATION_LOCK"
+    },
+    {
+      "attack_id": "RAW_S1_ROM",
+      "group": "RAW_S1",
+      "is_control": false,
+      "h3_test": 4.2398,
+      "cond_lift_bits": -0.1519,
+      "delta_h3_vs_fm_bits": 0.7134,
+      "z_freq_matched": 5.557,
+      "p_freq_matched": 9.999000099990002e-05,
+      "z_uniform": 7.976,
+      "p_uniform": 9.999000099990002e-05,
+      "lex_hit_rate": 0.0241,
+      "lex_hit_ge3_rate": 0.0124,
+      "restart_agreement": 0.5615,
+      "posterior_entropy_bits": 1.705,
+      "exact_recovery": null,
+      "token_weighted_recovery": null,
+      "q_bh_freq_matched": 0.00012306,
+      "q_bh_uniform": 0.00012306,
+      "passes_fdr_001": true,
+      "passes_stability_70": false,
+      "passes_lexicon_18": false,
+      "dual_gate_sound_lock": false,
+      "verdict": "[T1/T3] DEGENERATE_PHONOTACTIC"
+    },
+    {
+      "attack_id": "RAW_S1_VOL",
+      "group": "RAW_S1",
+      "is_control": false,
+      "h3_test": 4.3202,
+      "cond_lift_bits": -0.288,
+      "delta_h3_vs_fm_bits": 0.7318,
+      "z_freq_matched": 4.905,
+      "p_freq_matched": 9.999000099990002e-05,
+      "z_uniform": 7.943,
+      "p_uniform": 9.999000099990002e-05,
+      "lex_hit_rate": 0.0334,
+      "lex_hit_ge3_rate": 0.0207,
+      "restart_agreement": 0.6052,
+      "posterior_entropy_bits": 1.5402,
+      "exact_recovery": null,
+      "token_weighted_recovery": null,
+      "q_bh_freq_matched": 0.00012306,
+      "q_bh_uniform": 0.00012306,
+      "passes_fdr_001": true,
+      "passes_stability_70": false,
+      "passes_lexicon_18": false,
+      "dual_gate_sound_lock": false,
+      "verdict": "[T1/T3] DEGENERATE_PHONOTACTIC"
+    },
+    {
+      "attack_id": "RAW_S1_DEU",
+      "group": "RAW_S1",
+      "is_control": false,
+      "h3_test": 4.3149,
+      "cond_lift_bits": -0.2214,
+      "delta_h3_vs_fm_bits": 0.623,
+      "z_freq_matched": 4.991,
+      "p_freq_matched": 9.999000099990002e-05,
+      "z_uniform": 8.145,
+      "p_uniform": 9.999000099990002e-05,
+      "lex_hit_rate": 0.0252,
+      "lex_hit_ge3_rate": 0.0049,
+      "restart_agreement": 0.3889,
+      "posterior_entropy_bits": 2.2319,
+      "exact_recovery": null,
+      "token_weighted_recovery": null,
+      "q_bh_freq_matched": 0.00012306,
+      "q_bh_uniform": 0.00012306,
+      "passes_fdr_001": true,
+      "passes_stability_70": false,
+      "passes_lexicon_18": false,
+      "dual_gate_sound_lock": false,
+      "verdict": "[T1/T3] DEGENERATE_PHONOTACTIC"
+    },
+    {
+      "attack_id": "L1_S1_ROM",
+      "group": "L1_S1",
+      "is_control": false,
+      "h3_test": 4.171,
+      "cond_lift_bits": -0.1789,
+      "delta_h3_vs_fm_bits": 0.641,
+      "z_freq_matched": 5.102,
+      "p_freq_matched": 9.999000099990002e-05,
+      "z_uniform": 7.177,
+      "p_uniform": 9.999000099990002e-05,
+      "lex_hit_rate": 0.0442,
+      "lex_hit_ge3_rate": 0.0047,
+      "restart_agreement": 0.5317,
+      "posterior_entropy_bits": 1.7085,
+      "exact_recovery": null,
+      "token_weighted_recovery": null,
+      "q_bh_freq_matched": 0.00012306,
+      "q_bh_uniform": 0.00012306,
+      "passes_fdr_001": true,
+      "passes_stability_70": false,
+      "passes_lexicon_18": false,
+      "dual_gate_sound_lock": false,
+      "verdict": "[T1/T3] DEGENERATE_PHONOTACTIC"
+    },
+    {
+      "attack_id": "L1_S1_VOL",
+      "group": "L1_S1",
+      "is_control": false,
+      "h3_test": 4.3407,
+      "cond_lift_bits": -0.3902,
+      "delta_h3_vs_fm_bits": 0.5557,
+      "z_freq_matched": 4.197,
+      "p_freq_matched": 9.999000099990002e-05,
+      "z_uniform": 6.686,
+      "p_uniform": 9.999000099990002e-05,
+      "lex_hit_rate": 0.0713,
+      "lex_hit_ge3_rate": 0.0169,
+      "restart_agreement": 0.4821,
+      "posterior_entropy_bits": 1.8191,
+      "exact_recovery": null,
+      "token_weighted_recovery": null,
+      "q_bh_freq_matched": 0.00012306,
+      "q_bh_uniform": 0.00012306,
+      "passes_fdr_001": true,
+      "passes_stability_70": false,
+      "passes_lexicon_18": false,
+      "dual_gate_sound_lock": false,
+      "verdict": "[T1/T3] DEGENERATE_PHONOTACTIC"
+    },
+    {
+      "attack_id": "L1_S1_DEU",
+      "group": "L1_S1",
+      "is_control": false,
+      "h3_test": 4.2423,
+      "cond_lift_bits": -0.2605,
+      "delta_h3_vs_fm_bits": 0.5845,
+      "z_freq_matched": 4.945,
+      "p_freq_matched": 9.999000099990002e-05,
+      "z_uniform": 7.641,
+      "p_uniform": 9.999000099990002e-05,
+      "lex_hit_rate": 0.0531,
+      "lex_hit_ge3_rate": 0.0175,
+      "restart_agreement": 0.4286,
+      "posterior_entropy_bits": 2.1407,
+      "exact_recovery": null,
+      "token_weighted_recovery": null,
+      "q_bh_freq_matched": 0.00012306,
+      "q_bh_uniform": 0.00012306,
+      "passes_fdr_001": true,
+      "passes_stability_70": false,
+      "passes_lexicon_18": false,
+      "dual_gate_sound_lock": false,
+      "verdict": "[T1/T3] DEGENERATE_PHONOTACTIC"
+    },
+    {
+      "attack_id": "L1_S2_ROM",
+      "group": "L1_S2",
+      "is_control": false,
+      "h3_test": 3.1482,
+      "cond_lift_bits": 0.7515,
+      "delta_h3_vs_fm_bits": 0.3239,
+      "z_freq_matched": 5.267,
+      "p_freq_matched": 9.999000099990002e-05,
+      "z_uniform": 6.979,
+      "p_uniform": 9.999000099990002e-05,
+      "lex_hit_rate": 0.0532,
+      "lex_hit_ge3_rate": 0.0118,
+      "restart_agreement": 0.5183,
+      "posterior_entropy_bits": 1.7851,
+      "exact_recovery": null,
+      "token_weighted_recovery": null,
+      "q_bh_freq_matched": 0.00012306,
+      "q_bh_uniform": 0.00012306,
+      "passes_fdr_001": true,
+      "passes_stability_70": false,
+      "passes_lexicon_18": false,
+      "dual_gate_sound_lock": false,
+      "verdict": "[T1/T3] DEGENERATE_PHONOTACTIC"
+    },
+    {
+      "attack_id": "L1_S2_VOL",
+      "group": "L1_S2",
+      "is_control": false,
+      "h3_test": 3.2783,
+      "cond_lift_bits": 0.5397,
+      "delta_h3_vs_fm_bits": 0.3568,
+      "z_freq_matched": 5.893,
+      "p_freq_matched": 9.999000099990002e-05,
+      "z_uniform": 6.664,
+      "p_uniform": 9.999000099990002e-05,
+      "lex_hit_rate": 0.0534,
+      "lex_hit_ge3_rate": 0.0392,
+      "restart_agreement": 0.4488,
+      "posterior_entropy_bits": 2.0004,
+      "exact_recovery": null,
+      "token_weighted_recovery": null,
+      "q_bh_freq_matched": 0.00012306,
+      "q_bh_uniform": 0.00012306,
+      "passes_fdr_001": true,
+      "passes_stability_70": false,
+      "passes_lexicon_18": false,
+      "dual_gate_sound_lock": false,
+      "verdict": "[T1/T3] DEGENERATE_PHONOTACTIC"
+    },
+    {
+      "attack_id": "L1_S2_DEU",
+      "group": "L1_S2",
+      "is_control": false,
+      "h3_test": 3.1935,
+      "cond_lift_bits": 0.6104,
+      "delta_h3_vs_fm_bits": 0.4039,
+      "z_freq_matched": 5.452,
+      "p_freq_matched": 9.999000099990002e-05,
+      "z_uniform": 7.232,
+      "p_uniform": 9.999000099990002e-05,
+      "lex_hit_rate": 0.0687,
+      "lex_hit_ge3_rate": 0.0686,
+      "restart_agreement": 0.4949,
+      "posterior_entropy_bits": 1.8446,
+      "exact_recovery": null,
+      "token_weighted_recovery": null,
+      "q_bh_freq_matched": 0.00012306,
+      "q_bh_uniform": 0.00012306,
+      "passes_fdr_001": true,
+      "passes_stability_70": false,
+      "passes_lexicon_18": false,
+      "dual_gate_sound_lock": false,
+      "verdict": "[T1/T3] DEGENERATE_PHONOTACTIC"
+    },
+    {
+      "attack_id": "L1_S2C_ROM",
+      "group": "L1_S2C",
+      "is_control": false,
+      "h3_test": 3.1666,
+      "cond_lift_bits": 0.7254,
+      "delta_h3_vs_fm_bits": 0.2843,
+      "z_freq_matched": 4.784,
+      "p_freq_matched": 9.999000099990002e-05,
+      "z_uniform": 6.702,
+      "p_uniform": 9.999000099990002e-05,
+      "lex_hit_rate": 0.0599,
+      "lex_hit_ge3_rate": 0.0188,
+      "restart_agreement": 0.4718,
+      "posterior_entropy_bits": 1.9123,
+      "exact_recovery": null,
+      "token_weighted_recovery": null,
+      "q_bh_freq_matched": 0.00012306,
+      "q_bh_uniform": 0.00012306,
+      "passes_fdr_001": true,
+      "passes_stability_70": false,
+      "passes_lexicon_18": false,
+      "dual_gate_sound_lock": false,
+      "verdict": "[T1/T3] DEGENERATE_PHONOTACTIC"
+    },
+    {
+      "attack_id": "L1_S2C_VOL",
+      "group": "L1_S2C",
+      "is_control": false,
+      "h3_test": 3.2917,
+      "cond_lift_bits": 0.5062,
+      "delta_h3_vs_fm_bits": 0.2764,
+      "z_freq_matched": 6.233,
+      "p_freq_matched": 9.999000099990002e-05,
+      "z_uniform": 6.288,
+      "p_uniform": 9.999000099990002e-05,
+      "lex_hit_rate": 0.0689,
+      "lex_hit_ge3_rate": 0.0528,
+      "restart_agreement": 0.4237,
+      "posterior_entropy_bits": 2.0443,
+      "exact_recovery": null,
+      "token_weighted_recovery": null,
+      "q_bh_freq_matched": 0.00012306,
+      "q_bh_uniform": 0.00012306,
+      "passes_fdr_001": true,
+      "passes_stability_70": false,
+      "passes_lexicon_18": false,
+      "dual_gate_sound_lock": false,
+      "verdict": "[T1/T3] DEGENERATE_PHONOTACTIC"
+    },
+    {
+      "attack_id": "L1_S3_ROM",
+      "group": "L1_S3",
+      "is_control": false,
+      "h3_test": 4.9616,
+      "cond_lift_bits": -0.5895,
+      "delta_h3_vs_fm_bits": 0.2956,
+      "z_freq_matched": 2.655,
+      "p_freq_matched": 0.0029997000299970002,
+      "z_uniform": 2.678,
+      "p_uniform": 0.0046995300469953,
+      "lex_hit_rate": 0.0111,
+      "lex_hit_ge3_rate": 0.0023,
+      "restart_agreement": 0.8155,
+      "posterior_entropy_bits": 0.6453,
+      "exact_recovery": null,
+      "token_weighted_recovery": null,
+      "q_bh_freq_matched": 0.00319968,
+      "q_bh_uniform": 0.00501283,
+      "passes_fdr_001": true,
+      "passes_stability_70": true,
+      "passes_lexicon_18": false,
+      "dual_gate_sound_lock": false,
+      "verdict": "[T1/T3] DEGENERATE_PHONOTACTIC"
+    },
+    {
+      "attack_id": "L1_S3_VOL",
+      "group": "L1_S3",
+      "is_control": false,
+      "h3_test": 5.0777,
+      "cond_lift_bits": -0.7068,
+      "delta_h3_vs_fm_bits": 0.2416,
+      "z_freq_matched": 2.077,
+      "p_freq_matched": 0.025797420257974202,
+      "z_uniform": 2.371,
+      "p_uniform": 0.012398760123987601,
+      "lex_hit_rate": 0.0237,
+      "lex_hit_ge3_rate": 0.0008,
+      "restart_agreement": 0.8909,
+      "posterior_entropy_bits": 0.3758,
+      "exact_recovery": null,
+      "token_weighted_recovery": null,
+      "q_bh_freq_matched": 0.02579742,
+      "q_bh_uniform": 0.01239876,
+      "passes_fdr_001": false,
+      "passes_stability_70": true,
+      "passes_lexicon_18": false,
+      "dual_gate_sound_lock": false,
+      "verdict": "[T1] NULL_REJECTED"
+    },
+    {
+      "attack_id": "L1_S3_DEU",
+      "group": "L1_S3",
+      "is_control": false,
+      "h3_test": 4.7677,
+      "cond_lift_bits": -0.5677,
+      "delta_h3_vs_fm_bits": 0.3387,
+      "z_freq_matched": 3.509,
+      "p_freq_matched": 0.0005999400059994001,
+      "z_uniform": 3.882,
+      "p_uniform": 0.00019998000199980003,
+      "lex_hit_rate": 0.0193,
+      "lex_hit_ge3_rate": 0.0025,
+      "restart_agreement": 0.8452,
+      "posterior_entropy_bits": 0.6694,
+      "exact_recovery": null,
+      "token_weighted_recovery": null,
+      "q_bh_freq_matched": 0.00068565,
+      "q_bh_uniform": 0.00022855,
+      "passes_fdr_001": true,
+      "passes_stability_70": true,
+      "passes_lexicon_18": false,
+      "dual_gate_sound_lock": false,
+      "verdict": "[T1/T3] DEGENERATE_PHONOTACTIC"
+    }
+  ],
+  "headline_verdict": {
+    "verdict_code": "T1_T3_COMPOSITIONAL_OPERATORS_NOT_TRANSPARENT_SYLLABARY",
+    "verdict_summary": "DECISIVE CRYPTOGRAPHIC DISTINCTION [T1/T3]: The exact same 24-restart solver recovers 89.5% exact (94.5% token-weighted) slot sound values on the Layer-2-wrapped Planted 4-Slot ROM Control (z_unif=+15.13, 24-restart agree=93.5%, H_slot=0.197 bits, lex=30.3%), yet achieves 0/14 Dual-Gate Sound Locks on the Real Peeled Layer-1 Manuscript. Although Layer-1 peeling improves cross-entropy over Unpeeled Raw Surface by +0.0403 bits/sym and aligns 4-slot CV transitions above shuffled nulls (z_fm=+5.27), independent restarts scatter across degenerate optima (best S2 H_slot=1.785 bits/slot, agree=51.8%, lex=5.32%), and NMF-8 featural constraints degrade fit by +0.6843 bits/sym — proving the 4 slots act as compositional/taxonomic operators rather than a transparent phonetic syllabary.",
+    "n_real_attacks_tested": 14,
+    "n_real_dual_gate_locks": 0,
+    "planted_s2_exact_recovery": 0.8947,
+    "planted_s2_token_weighted_recovery": 0.9447,
+    "planted_s2_z_uniform": 15.126,
+    "planted_s2_z_freq_matched": 7.842,
+    "planted_s2_agreement": 0.9349,
+    "planted_s2_entropy_bits": 0.1968,
+    "best_real_s2_id": "L1_S2_ROM",
+    "best_real_s2_h3_test": 3.1482,
+    "best_real_s2_agreement": 0.5183,
+    "best_real_s2_entropy_bits": 1.7851,
+    "best_real_s2_lex_hit_rate": 0.0532,
+    "mean_l1_peeling_lift_h3_bits": 0.0403,
+    "mean_s3_featural_penalty_bits": 0.6843,
+    "real_s1_s2_s3_mean_entropy_bits": 1.4432
+  },
+  "plates": [
+    "data/v18/plates/p18_syllabic_sound_mcmc_and_control.png",
+    "data/v18/plates/p18_best_slot_phonetic_grid_and_equivocation.png"
+  ]
+}

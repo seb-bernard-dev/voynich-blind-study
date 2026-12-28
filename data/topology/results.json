@@ -1,0 +1,2328 @@
+{
+  "num_scans_processed": 205,
+  "total_tokens": 72642,
+  "total_radical_instances": 202577,
+  "mean_radicals_per_token": 2.7887,
+  "unique_token_types": 28321,
+  "granularity_selected": "loop_bridge_2d_cuts",
+  "mdl_scores": {
+    "whole_components": {
+      "total_bits": 1089269.41,
+      "bits_per_token": 259.3499,
+      "bits_per_primitive": 121.003,
+      "model_bits": 17497.19,
+      "index_bits": 46877.38,
+      "residual_bits": 1024894.84,
+      "entropy_bits": 5.2074,
+      "num_primitives": 9002,
+      "num_clusters": 41,
+      "mean_primitives_per_token": 2.1433
+    },
+    "vertical_valley_cuts": {
+      "total_bits": 1262514.86,
+      "bits_per_token": 300.5988,
+      "bits_per_primitive": 122.0057,
+      "model_bits": 19618.79,
+      "index_bits": 55341.52,
+      "residual_bits": 1187554.56,
+      "entropy_bits": 5.348,
+      "num_primitives": 10348,
+      "num_clusters": 45,
+      "mean_primitives_per_token": 2.4638
+    },
+    "loop_bridge_2d_cuts": {
+      "total_bits": 1423464.25,
+      "bits_per_token": 338.9201,
+      "bits_per_primitive": 119.2081,
+      "model_bits": 20080.8,
+      "index_bits": 63989.22,
+      "residual_bits": 1339394.24,
+      "entropy_bits": 5.3588,
+      "num_primitives": 11941,
+      "num_clusters": 45,
+      "mean_primitives_per_token": 2.8431
+    }
+  },
+  "num_radicals": 45,
+  "context_counts": {
+    "para_initial": 1518,
+    "line_body": 49782,
+    "line_final": 9905,
+    "ring_polar": 285,
+    "micro_label": 11152
+  },
+  "wheel_scans_detected": [
+    "S115",
+    "S129"
+  ],
+  "plates": {
+    "radical_codebook": "/Users/sebastienbernard/manuscrpipt/data/topology/plates/radical_codebook.png",
+    "polar_previews": [
+      "/Users/sebastienbernard/manuscrpipt/data/topology/plates/polar_unwrap_S115.png",
+      "/Users/sebastienbernard/manuscrpipt/data/topology/plates/polar_unwrap_S129.png"
+    ],
+    "layout_overlays": [
+      "/Users/sebastienbernard/manuscrpipt/data/topology/plates/layout_overlay_S004.png",
+      "/Users/sebastienbernard/manuscrpipt/data/topology/plates/layout_overlay_S020.png",
+      "/Users/sebastienbernard/manuscrpipt/data/topology/plates/layout_overlay_S115.png",
+      "/Users/sebastienbernard/manuscrpipt/data/topology/plates/layout_overlay_S145.png",
+      "/Users/sebastienbernard/manuscrpipt/data/topology/plates/layout_overlay_S185.png"
+    ]
+  },
+  "runtime_seconds": 122.02,
+  "per_scan": {
+    "S004": {
+      "num_tokens": 444,
+      "contexts": {
+        "micro_label": 91,
+        "para_initial": 13,
+        "line_body": 278,
+        "line_final": 62
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S005": {
+      "num_tokens": 418,
+      "contexts": {
+        "micro_label": 97,
+        "para_initial": 11,
+        "line_final": 64,
+        "line_body": 246
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S006": {
+      "num_tokens": 235,
+      "contexts": {
+        "para_initial": 4,
+        "micro_label": 50,
+        "line_body": 149,
+        "line_final": 32
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S007": {
+      "num_tokens": 189,
+      "contexts": {
+        "micro_label": 56,
+        "para_initial": 3,
+        "line_body": 106,
+        "line_final": 24
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S008": {
+      "num_tokens": 246,
+      "contexts": {
+        "micro_label": 56,
+        "para_initial": 5,
+        "line_final": 36,
+        "line_body": 149
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S009": {
+      "num_tokens": 221,
+      "contexts": {
+        "micro_label": 71,
+        "para_initial": 4,
+        "line_final": 19,
+        "line_body": 127
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S010": {
+      "num_tokens": 262,
+      "contexts": {
+        "para_initial": 9,
+        "line_body": 126,
+        "line_final": 36,
+        "micro_label": 91
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S011": {
+      "num_tokens": 226,
+      "contexts": {
+        "micro_label": 44,
+        "para_initial": 6,
+        "line_body": 149,
+        "line_final": 27
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S012": {
+      "num_tokens": 183,
+      "contexts": {
+        "para_initial": 7,
+        "line_body": 79,
+        "line_final": 13,
+        "micro_label": 84
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S013": {
+      "num_tokens": 260,
+      "contexts": {
+        "micro_label": 62,
+        "para_initial": 7,
+        "line_body": 146,
+        "line_final": 45
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S014": {
+      "num_tokens": 252,
+      "contexts": {
+        "micro_label": 88,
+        "para_initial": 11,
+        "line_final": 28,
+        "line_body": 125
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S015": {
+      "num_tokens": 251,
+      "contexts": {
+        "micro_label": 49,
+        "para_initial": 8,
+        "line_body": 157,
+        "line_final": 37
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S016": {
+      "num_tokens": 144,
+      "contexts": {
+        "micro_label": 16,
+        "para_initial": 7,
+        "line_final": 23,
+        "line_body": 98
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S017": {
+      "num_tokens": 132,
+      "contexts": {
+        "para_initial": 2,
+        "line_final": 20,
+        "line_body": 86,
+        "micro_label": 24
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S018": {
+      "num_tokens": 313,
+      "contexts": {
+        "micro_label": 18,
+        "para_initial": 7,
+        "line_body": 233,
+        "line_final": 55
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S019": {
+      "num_tokens": 297,
+      "contexts": {
+        "micro_label": 49,
+        "para_initial": 11,
+        "line_final": 48,
+        "line_body": 189
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S020": {
+      "num_tokens": 190,
+      "contexts": {
+        "micro_label": 25,
+        "para_initial": 5,
+        "line_body": 135,
+        "line_final": 25
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S021": {
+      "num_tokens": 223,
+      "contexts": {
+        "micro_label": 54,
+        "para_initial": 7,
+        "line_body": 133,
+        "line_final": 29
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S022": {
+      "num_tokens": 213,
+      "contexts": {
+        "micro_label": 78,
+        "para_initial": 4,
+        "line_body": 115,
+        "line_final": 16
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S023": {
+      "num_tokens": 118,
+      "contexts": {
+        "micro_label": 37,
+        "para_initial": 6,
+        "line_body": 63,
+        "line_final": 12
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S024": {
+      "num_tokens": 196,
+      "contexts": {
+        "micro_label": 75,
+        "para_initial": 8,
+        "line_final": 29,
+        "line_body": 84
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S025": {
+      "num_tokens": 163,
+      "contexts": {
+        "micro_label": 33,
+        "para_initial": 5,
+        "line_final": 32,
+        "line_body": 93
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S026": {
+      "num_tokens": 146,
+      "contexts": {
+        "micro_label": 44,
+        "para_initial": 4,
+        "line_body": 82,
+        "line_final": 16
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S027": {
+      "num_tokens": 174,
+      "contexts": {
+        "micro_label": 42,
+        "para_initial": 6,
+        "line_body": 98,
+        "line_final": 28
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S028": {
+      "num_tokens": 204,
+      "contexts": {
+        "micro_label": 75,
+        "para_initial": 8,
+        "line_final": 23,
+        "line_body": 98
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S029": {
+      "num_tokens": 170,
+      "contexts": {
+        "micro_label": 53,
+        "para_initial": 5,
+        "line_body": 92,
+        "line_final": 20
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S030": {
+      "num_tokens": 228,
+      "contexts": {
+        "micro_label": 24,
+        "para_initial": 12,
+        "line_body": 146,
+        "line_final": 46
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S031": {
+      "num_tokens": 150,
+      "contexts": {
+        "micro_label": 46,
+        "para_initial": 5,
+        "line_body": 79,
+        "line_final": 20
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S032": {
+      "num_tokens": 170,
+      "contexts": {
+        "micro_label": 47,
+        "para_initial": 6,
+        "line_body": 94,
+        "line_final": 23
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S033": {
+      "num_tokens": 148,
+      "contexts": {
+        "micro_label": 33,
+        "para_initial": 4,
+        "line_body": 90,
+        "line_final": 21
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S034": {
+      "num_tokens": 194,
+      "contexts": {
+        "para_initial": 4,
+        "line_body": 118,
+        "line_final": 22,
+        "micro_label": 50
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S035": {
+      "num_tokens": 281,
+      "contexts": {
+        "micro_label": 66,
+        "para_initial": 7,
+        "line_final": 35,
+        "line_body": 173
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S036": {
+      "num_tokens": 206,
+      "contexts": {
+        "micro_label": 44,
+        "para_initial": 8,
+        "line_body": 119,
+        "line_final": 35
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S037": {
+      "num_tokens": 170,
+      "contexts": {
+        "micro_label": 59,
+        "para_initial": 2,
+        "line_body": 92,
+        "line_final": 17
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S038": {
+      "num_tokens": 174,
+      "contexts": {
+        "micro_label": 59,
+        "para_initial": 6,
+        "line_body": 90,
+        "line_final": 19
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S039": {
+      "num_tokens": 166,
+      "contexts": {
+        "micro_label": 27,
+        "para_initial": 8,
+        "line_body": 109,
+        "line_final": 22
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S040": {
+      "num_tokens": 235,
+      "contexts": {
+        "micro_label": 60,
+        "para_initial": 5,
+        "line_body": 142,
+        "line_final": 28
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S041": {
+      "num_tokens": 209,
+      "contexts": {
+        "micro_label": 61,
+        "para_initial": 8,
+        "line_body": 116,
+        "line_final": 24
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S042": {
+      "num_tokens": 251,
+      "contexts": {
+        "micro_label": 41,
+        "para_initial": 4,
+        "line_body": 167,
+        "line_final": 39
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S043": {
+      "num_tokens": 157,
+      "contexts": {
+        "micro_label": 61,
+        "para_initial": 4,
+        "line_body": 79,
+        "line_final": 13
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S044": {
+      "num_tokens": 205,
+      "contexts": {
+        "micro_label": 37,
+        "para_initial": 8,
+        "line_body": 135,
+        "line_final": 25
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S045": {
+      "num_tokens": 215,
+      "contexts": {
+        "micro_label": 71,
+        "para_initial": 7,
+        "line_body": 102,
+        "line_final": 35
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S046": {
+      "num_tokens": 286,
+      "contexts": {
+        "micro_label": 82,
+        "line_body": 152,
+        "line_final": 42,
+        "para_initial": 10
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S047": {
+      "num_tokens": 209,
+      "contexts": {
+        "micro_label": 59,
+        "para_initial": 7,
+        "line_body": 117,
+        "line_final": 26
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S048": {
+      "num_tokens": 306,
+      "contexts": {
+        "micro_label": 60,
+        "line_body": 181,
+        "line_final": 55,
+        "para_initial": 10
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S049": {
+      "num_tokens": 167,
+      "contexts": {
+        "micro_label": 32,
+        "para_initial": 5,
+        "line_body": 109,
+        "line_final": 21
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S050": {
+      "num_tokens": 92,
+      "contexts": {
+        "micro_label": 7,
+        "para_initial": 3,
+        "line_body": 72,
+        "line_final": 10
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S051": {
+      "num_tokens": 136,
+      "contexts": {
+        "micro_label": 24,
+        "para_initial": 3,
+        "line_final": 15,
+        "line_body": 94
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S052": {
+      "num_tokens": 175,
+      "contexts": {
+        "micro_label": 38,
+        "para_initial": 6,
+        "line_final": 26,
+        "line_body": 105
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S053": {
+      "num_tokens": 272,
+      "contexts": {
+        "micro_label": 54,
+        "para_initial": 8,
+        "line_body": 166,
+        "line_final": 44
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S054": {
+      "num_tokens": 165,
+      "contexts": {
+        "micro_label": 23,
+        "para_initial": 6,
+        "line_final": 26,
+        "line_body": 110
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S055": {
+      "num_tokens": 209,
+      "contexts": {
+        "micro_label": 83,
+        "para_initial": 2,
+        "line_final": 20,
+        "line_body": 104
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S056": {
+      "num_tokens": 124,
+      "contexts": {
+        "micro_label": 22,
+        "para_initial": 1,
+        "line_body": 89,
+        "line_final": 12
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S057": {
+      "num_tokens": 163,
+      "contexts": {
+        "micro_label": 66,
+        "para_initial": 3,
+        "line_body": 80,
+        "line_final": 14
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S058": {
+      "num_tokens": 208,
+      "contexts": {
+        "micro_label": 83,
+        "para_initial": 3,
+        "line_final": 24,
+        "line_body": 98
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S059": {
+      "num_tokens": 212,
+      "contexts": {
+        "micro_label": 66,
+        "para_initial": 8,
+        "line_body": 114,
+        "line_final": 24
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S060": {
+      "num_tokens": 243,
+      "contexts": {
+        "micro_label": 48,
+        "para_initial": 6,
+        "line_body": 161,
+        "line_final": 28
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S061": {
+      "num_tokens": 159,
+      "contexts": {
+        "para_initial": 9,
+        "line_body": 74,
+        "line_final": 27,
+        "micro_label": 49
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S062": {
+      "num_tokens": 208,
+      "contexts": {
+        "micro_label": 29,
+        "para_initial": 5,
+        "line_body": 144,
+        "line_final": 30
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S063": {
+      "num_tokens": 289,
+      "contexts": {
+        "micro_label": 61,
+        "para_initial": 10,
+        "line_body": 182,
+        "line_final": 36
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S064": {
+      "num_tokens": 150,
+      "contexts": {
+        "micro_label": 41,
+        "para_initial": 6,
+        "line_body": 78,
+        "line_final": 25
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S065": {
+      "num_tokens": 184,
+      "contexts": {
+        "micro_label": 55,
+        "para_initial": 7,
+        "line_body": 104,
+        "line_final": 18
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S066": {
+      "num_tokens": 205,
+      "contexts": {
+        "micro_label": 54,
+        "para_initial": 6,
+        "line_final": 27,
+        "line_body": 118
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S067": {
+      "num_tokens": 283,
+      "contexts": {
+        "para_initial": 7,
+        "line_final": 52,
+        "micro_label": 70,
+        "line_body": 154
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S068": {
+      "num_tokens": 305,
+      "contexts": {
+        "micro_label": 61,
+        "para_initial": 13,
+        "line_final": 46,
+        "line_body": 185
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S069": {
+      "num_tokens": 275,
+      "contexts": {
+        "micro_label": 70,
+        "para_initial": 6,
+        "line_body": 173,
+        "line_final": 26
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S070": {
+      "num_tokens": 200,
+      "contexts": {
+        "micro_label": 36,
+        "para_initial": 8,
+        "line_body": 131,
+        "line_final": 25
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S071": {
+      "num_tokens": 246,
+      "contexts": {
+        "micro_label": 57,
+        "para_initial": 4,
+        "line_final": 32,
+        "line_body": 153
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S072": {
+      "num_tokens": 156,
+      "contexts": {
+        "micro_label": 55,
+        "para_initial": 5,
+        "line_body": 77,
+        "line_final": 19
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S073": {
+      "num_tokens": 173,
+      "contexts": {
+        "micro_label": 49,
+        "para_initial": 3,
+        "line_final": 25,
+        "line_body": 96
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S074": {
+      "num_tokens": 218,
+      "contexts": {
+        "micro_label": 52,
+        "para_initial": 9,
+        "line_body": 130,
+        "line_final": 27
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S075": {
+      "num_tokens": 167,
+      "contexts": {
+        "micro_label": 42,
+        "para_initial": 6,
+        "line_body": 85,
+        "line_final": 34
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S076": {
+      "num_tokens": 153,
+      "contexts": {
+        "micro_label": 60,
+        "para_initial": 4,
+        "line_body": 78,
+        "line_final": 11
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S077": {
+      "num_tokens": 174,
+      "contexts": {
+        "micro_label": 55,
+        "para_initial": 5,
+        "line_body": 94,
+        "line_final": 20
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S078": {
+      "num_tokens": 270,
+      "contexts": {
+        "micro_label": 47,
+        "para_initial": 8,
+        "line_final": 27,
+        "line_body": 188
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S079": {
+      "num_tokens": 236,
+      "contexts": {
+        "line_body": 168,
+        "para_initial": 4,
+        "line_final": 28,
+        "micro_label": 36
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S080": {
+      "num_tokens": 231,
+      "contexts": {
+        "micro_label": 84,
+        "para_initial": 6,
+        "line_body": 118,
+        "line_final": 23
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S081": {
+      "num_tokens": 329,
+      "contexts": {
+        "para_initial": 9,
+        "line_final": 53,
+        "line_body": 192,
+        "micro_label": 75
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S082": {
+      "num_tokens": 268,
+      "contexts": {
+        "micro_label": 64,
+        "para_initial": 10,
+        "line_final": 36,
+        "line_body": 158
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S083": {
+      "num_tokens": 204,
+      "contexts": {
+        "micro_label": 59,
+        "para_initial": 3,
+        "line_body": 124,
+        "line_final": 18
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S084": {
+      "num_tokens": 292,
+      "contexts": {
+        "micro_label": 40,
+        "para_initial": 6,
+        "line_final": 34,
+        "line_body": 212
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S085": {
+      "num_tokens": 258,
+      "contexts": {
+        "micro_label": 50,
+        "para_initial": 4,
+        "line_body": 171,
+        "line_final": 33
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S086": {
+      "num_tokens": 406,
+      "contexts": {
+        "micro_label": 85,
+        "para_initial": 10,
+        "line_body": 264,
+        "line_final": 47
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S087": {
+      "num_tokens": 381,
+      "contexts": {
+        "micro_label": 88,
+        "para_initial": 13,
+        "line_body": 239,
+        "line_final": 41
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S088": {
+      "num_tokens": 208,
+      "contexts": {
+        "micro_label": 47,
+        "para_initial": 5,
+        "line_body": 131,
+        "line_final": 25
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S089": {
+      "num_tokens": 251,
+      "contexts": {
+        "micro_label": 55,
+        "para_initial": 8,
+        "line_body": 159,
+        "line_final": 29
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S090": {
+      "num_tokens": 299,
+      "contexts": {
+        "micro_label": 80,
+        "para_initial": 9,
+        "line_body": 169,
+        "line_final": 41
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S091": {
+      "num_tokens": 248,
+      "contexts": {
+        "micro_label": 68,
+        "para_initial": 12,
+        "line_body": 129,
+        "line_final": 39
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S092": {
+      "num_tokens": 414,
+      "contexts": {
+        "micro_label": 98,
+        "para_initial": 6,
+        "line_body": 261,
+        "line_final": 49
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S093": {
+      "num_tokens": 292,
+      "contexts": {
+        "micro_label": 52,
+        "para_initial": 8,
+        "line_body": 196,
+        "line_final": 36
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S094": {
+      "num_tokens": 169,
+      "contexts": {
+        "micro_label": 31,
+        "para_initial": 7,
+        "line_body": 109,
+        "line_final": 22
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S095": {
+      "num_tokens": 163,
+      "contexts": {
+        "micro_label": 17,
+        "para_initial": 6,
+        "line_final": 22,
+        "line_body": 118
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S096": {
+      "num_tokens": 240,
+      "contexts": {
+        "micro_label": 84,
+        "line_body": 131,
+        "line_final": 20,
+        "para_initial": 5
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S097": {
+      "num_tokens": 252,
+      "contexts": {
+        "micro_label": 56,
+        "para_initial": 7,
+        "line_body": 160,
+        "line_final": 29
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S098": {
+      "num_tokens": 243,
+      "contexts": {
+        "micro_label": 46,
+        "para_initial": 6,
+        "line_body": 162,
+        "line_final": 29
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S099": {
+      "num_tokens": 394,
+      "contexts": {
+        "micro_label": 33,
+        "para_initial": 12,
+        "line_body": 290,
+        "line_final": 59
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S100": {
+      "num_tokens": 261,
+      "contexts": {
+        "micro_label": 90,
+        "para_initial": 5,
+        "line_body": 135,
+        "line_final": 31
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S101": {
+      "num_tokens": 196,
+      "contexts": {
+        "micro_label": 43,
+        "para_initial": 4,
+        "line_body": 127,
+        "line_final": 22
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S102": {
+      "num_tokens": 145,
+      "contexts": {
+        "micro_label": 21,
+        "para_initial": 2,
+        "line_body": 101,
+        "line_final": 21
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S103": {
+      "num_tokens": 163,
+      "contexts": {
+        "micro_label": 42,
+        "line_body": 90,
+        "para_initial": 5,
+        "line_final": 26
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S104": {
+      "num_tokens": 243,
+      "contexts": {
+        "micro_label": 79,
+        "line_body": 134,
+        "line_final": 22,
+        "para_initial": 8
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S105": {
+      "num_tokens": 214,
+      "contexts": {
+        "micro_label": 67,
+        "para_initial": 9,
+        "line_final": 31,
+        "line_body": 107
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S106": {
+      "num_tokens": 262,
+      "contexts": {
+        "micro_label": 63,
+        "para_initial": 10,
+        "line_body": 146,
+        "line_final": 43
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S107": {
+      "num_tokens": 170,
+      "contexts": {
+        "micro_label": 30,
+        "line_body": 107,
+        "line_final": 27,
+        "para_initial": 6
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S108": {
+      "num_tokens": 361,
+      "contexts": {
+        "micro_label": 86,
+        "para_initial": 13,
+        "line_body": 201,
+        "line_final": 61
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S109": {
+      "num_tokens": 183,
+      "contexts": {
+        "micro_label": 45,
+        "para_initial": 3,
+        "line_body": 106,
+        "line_final": 29
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S110": {
+      "num_tokens": 231,
+      "contexts": {
+        "micro_label": 45,
+        "para_initial": 4,
+        "line_body": 155,
+        "line_final": 27
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S111": {
+      "num_tokens": 182,
+      "contexts": {
+        "micro_label": 18,
+        "para_initial": 7,
+        "line_final": 27,
+        "line_body": 130
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S112": {
+      "num_tokens": 292,
+      "contexts": {
+        "micro_label": 53,
+        "para_initial": 16,
+        "line_body": 188,
+        "line_final": 35
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S113": {
+      "num_tokens": 206,
+      "contexts": {
+        "micro_label": 38,
+        "para_initial": 3,
+        "line_body": 137,
+        "line_final": 28
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S114": {
+      "num_tokens": 384,
+      "contexts": {
+        "micro_label": 105,
+        "para_initial": 13,
+        "line_body": 204,
+        "line_final": 62
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S115": {
+      "num_tokens": 234,
+      "contexts": {
+        "ring_polar": 187,
+        "micro_label": 24,
+        "para_initial": 1,
+        "line_body": 16,
+        "line_final": 6
+      },
+      "has_wheel": true,
+      "num_rings": 5
+    },
+    "S116": {
+      "num_tokens": 590,
+      "contexts": {
+        "micro_label": 14,
+        "para_initial": 3,
+        "line_body": 510,
+        "line_final": 63
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S117": {
+      "num_tokens": 533,
+      "contexts": {
+        "micro_label": 9,
+        "para_initial": 8,
+        "line_body": 446,
+        "line_final": 70
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S118": {
+      "num_tokens": 217,
+      "contexts": {
+        "micro_label": 114,
+        "para_initial": 8,
+        "line_body": 62,
+        "line_final": 33
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S119": {
+      "num_tokens": 272,
+      "contexts": {
+        "micro_label": 93,
+        "para_initial": 9,
+        "line_body": 128,
+        "line_final": 42
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S120": {
+      "num_tokens": 564,
+      "contexts": {
+        "micro_label": 14,
+        "para_initial": 5,
+        "line_final": 74,
+        "line_body": 471
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S121": {
+      "num_tokens": 373,
+      "contexts": {
+        "micro_label": 57,
+        "para_initial": 7,
+        "line_body": 258,
+        "line_final": 51
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S122": {
+      "num_tokens": 541,
+      "contexts": {
+        "line_body": 289,
+        "line_final": 86,
+        "micro_label": 153,
+        "para_initial": 13
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S123": {
+      "num_tokens": 310,
+      "contexts": {
+        "micro_label": 165,
+        "line_body": 89,
+        "line_final": 44,
+        "para_initial": 12
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S124": {
+      "num_tokens": 411,
+      "contexts": {
+        "micro_label": 91,
+        "para_initial": 10,
+        "line_final": 81,
+        "line_body": 229
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S125": {
+      "num_tokens": 598,
+      "contexts": {
+        "micro_label": 93,
+        "para_initial": 6,
+        "line_body": 394,
+        "line_final": 105
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S126": {
+      "num_tokens": 289,
+      "contexts": {
+        "micro_label": 103,
+        "para_initial": 15,
+        "line_body": 130,
+        "line_final": 41
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S127": {
+      "num_tokens": 407,
+      "contexts": {
+        "micro_label": 64,
+        "para_initial": 4,
+        "line_body": 260,
+        "line_final": 79
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S128": {
+      "num_tokens": 626,
+      "contexts": {
+        "micro_label": 84,
+        "para_initial": 9,
+        "line_body": 402,
+        "line_final": 131
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S129": {
+      "num_tokens": 271,
+      "contexts": {
+        "ring_polar": 98,
+        "para_initial": 8,
+        "line_body": 63,
+        "line_final": 28,
+        "micro_label": 74
+      },
+      "has_wheel": true,
+      "num_rings": 3
+    },
+    "S130": {
+      "num_tokens": 362,
+      "contexts": {
+        "micro_label": 103,
+        "para_initial": 14,
+        "line_body": 167,
+        "line_final": 78
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S131": {
+      "num_tokens": 36,
+      "contexts": {
+        "micro_label": 32,
+        "para_initial": 1,
+        "line_body": 1,
+        "line_final": 2
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S132": {
+      "num_tokens": 188,
+      "contexts": {
+        "micro_label": 153,
+        "para_initial": 7,
+        "line_final": 10,
+        "line_body": 18
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S133": {
+      "num_tokens": 428,
+      "contexts": {
+        "micro_label": 99,
+        "para_initial": 13,
+        "line_body": 227,
+        "line_final": 89
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S134": {
+      "num_tokens": 222,
+      "contexts": {
+        "micro_label": 104,
+        "para_initial": 14,
+        "line_body": 70,
+        "line_final": 34
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S135": {
+      "num_tokens": 272,
+      "contexts": {
+        "micro_label": 119,
+        "para_initial": 14,
+        "line_final": 43,
+        "line_body": 96
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S136": {
+      "num_tokens": 706,
+      "contexts": {
+        "micro_label": 28,
+        "para_initial": 12,
+        "line_final": 107,
+        "line_body": 559
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S137": {
+      "num_tokens": 642,
+      "contexts": {
+        "micro_label": 25,
+        "para_initial": 6,
+        "line_body": 526,
+        "line_final": 85
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S138": {
+      "num_tokens": 710,
+      "contexts": {
+        "para_initial": 4,
+        "line_final": 85,
+        "micro_label": 4,
+        "line_body": 617
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S139": {
+      "num_tokens": 633,
+      "contexts": {
+        "micro_label": 20,
+        "para_initial": 8,
+        "line_body": 512,
+        "line_final": 93
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S140": {
+      "num_tokens": 639,
+      "contexts": {
+        "micro_label": 30,
+        "para_initial": 6,
+        "line_body": 510,
+        "line_final": 93
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S141": {
+      "num_tokens": 590,
+      "contexts": {
+        "micro_label": 38,
+        "para_initial": 11,
+        "line_body": 462,
+        "line_final": 79
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S142": {
+      "num_tokens": 446,
+      "contexts": {
+        "para_initial": 4,
+        "line_body": 338,
+        "line_final": 67,
+        "micro_label": 37
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S143": {
+      "num_tokens": 449,
+      "contexts": {
+        "micro_label": 45,
+        "para_initial": 11,
+        "line_body": 328,
+        "line_final": 65
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S144": {
+      "num_tokens": 619,
+      "contexts": {
+        "micro_label": 24,
+        "para_initial": 5,
+        "line_final": 73,
+        "line_body": 517
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S145": {
+      "num_tokens": 595,
+      "contexts": {
+        "para_initial": 6,
+        "line_body": 480,
+        "line_final": 73,
+        "micro_label": 36
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S146": {
+      "num_tokens": 750,
+      "contexts": {
+        "micro_label": 13,
+        "para_initial": 7,
+        "line_body": 630,
+        "line_final": 100
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S147": {
+      "num_tokens": 764,
+      "contexts": {
+        "micro_label": 47,
+        "para_initial": 7,
+        "line_body": 609,
+        "line_final": 101
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S148": {
+      "num_tokens": 339,
+      "contexts": {
+        "micro_label": 34,
+        "para_initial": 8,
+        "line_final": 53,
+        "line_body": 244
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S149": {
+      "num_tokens": 397,
+      "contexts": {
+        "micro_label": 42,
+        "para_initial": 10,
+        "line_body": 294,
+        "line_final": 51
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S150": {
+      "num_tokens": 560,
+      "contexts": {
+        "micro_label": 45,
+        "para_initial": 6,
+        "line_final": 79,
+        "line_body": 430
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S151": {
+      "num_tokens": 616,
+      "contexts": {
+        "micro_label": 38,
+        "para_initial": 5,
+        "line_body": 478,
+        "line_final": 95
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S152": {
+      "num_tokens": 528,
+      "contexts": {
+        "para_initial": 6,
+        "line_body": 416,
+        "line_final": 91,
+        "micro_label": 15
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S153": {
+      "num_tokens": 456,
+      "contexts": {
+        "para_initial": 9,
+        "line_body": 353,
+        "line_final": 62,
+        "micro_label": 32
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S154": {
+      "num_tokens": 721,
+      "contexts": {
+        "micro_label": 31,
+        "para_initial": 7,
+        "line_body": 590,
+        "line_final": 93
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S155": {
+      "num_tokens": 714,
+      "contexts": {
+        "micro_label": 17,
+        "para_initial": 6,
+        "line_body": 581,
+        "line_final": 110
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S156": {
+      "num_tokens": 582,
+      "contexts": {
+        "micro_label": 4,
+        "para_initial": 5,
+        "line_body": 502,
+        "line_final": 71
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S157": {
+      "num_tokens": 834,
+      "contexts": {
+        "para_initial": 2,
+        "line_body": 647,
+        "line_final": 110,
+        "micro_label": 75
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S158": {
+      "num_tokens": 1102,
+      "contexts": {
+        "micro_label": 86,
+        "para_initial": 22,
+        "line_body": 836,
+        "line_final": 158
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S159": {
+      "num_tokens": 683,
+      "contexts": {
+        "micro_label": 147,
+        "para_initial": 15,
+        "line_body": 376,
+        "line_final": 145
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S160": {
+      "num_tokens": 246,
+      "contexts": {
+        "micro_label": 36,
+        "para_initial": 10,
+        "line_final": 40,
+        "line_body": 160
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S161": {
+      "num_tokens": 297,
+      "contexts": {
+        "micro_label": 109,
+        "para_initial": 11,
+        "line_final": 47,
+        "line_body": 130
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S162": {
+      "num_tokens": 363,
+      "contexts": {
+        "micro_label": 80,
+        "para_initial": 11,
+        "line_body": 214,
+        "line_final": 58
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S163": {
+      "num_tokens": 385,
+      "contexts": {
+        "micro_label": 141,
+        "para_initial": 11,
+        "line_body": 184,
+        "line_final": 49
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S164": {
+      "num_tokens": 268,
+      "contexts": {
+        "micro_label": 121,
+        "para_initial": 8,
+        "line_final": 37,
+        "line_body": 102
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S165": {
+      "num_tokens": 332,
+      "contexts": {
+        "micro_label": 115,
+        "para_initial": 5,
+        "line_final": 39,
+        "line_body": 173
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S166": {
+      "num_tokens": 266,
+      "contexts": {
+        "micro_label": 73,
+        "para_initial": 8,
+        "line_body": 145,
+        "line_final": 40
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S167": {
+      "num_tokens": 299,
+      "contexts": {
+        "micro_label": 97,
+        "para_initial": 8,
+        "line_body": 160,
+        "line_final": 34
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S168": {
+      "num_tokens": 330,
+      "contexts": {
+        "micro_label": 83,
+        "para_initial": 11,
+        "line_body": 185,
+        "line_final": 51
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S169": {
+      "num_tokens": 258,
+      "contexts": {
+        "para_initial": 9,
+        "line_body": 147,
+        "line_final": 38,
+        "micro_label": 64
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S170": {
+      "num_tokens": 162,
+      "contexts": {
+        "micro_label": 37,
+        "para_initial": 3,
+        "line_final": 15,
+        "line_body": 107
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S171": {
+      "num_tokens": 407,
+      "contexts": {
+        "line_body": 284,
+        "line_final": 46,
+        "para_initial": 7,
+        "micro_label": 70
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S172": {
+      "num_tokens": 289,
+      "contexts": {
+        "micro_label": 78,
+        "para_initial": 5,
+        "line_body": 165,
+        "line_final": 41
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S173": {
+      "num_tokens": 356,
+      "contexts": {
+        "micro_label": 96,
+        "para_initial": 9,
+        "line_body": 206,
+        "line_final": 45
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S174": {
+      "num_tokens": 240,
+      "contexts": {
+        "micro_label": 73,
+        "para_initial": 10,
+        "line_body": 122,
+        "line_final": 35
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S175": {
+      "num_tokens": 242,
+      "contexts": {
+        "micro_label": 107,
+        "para_initial": 8,
+        "line_final": 31,
+        "line_body": 96
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S176": {
+      "num_tokens": 444,
+      "contexts": {
+        "para_initial": 11,
+        "line_body": 280,
+        "line_final": 69,
+        "micro_label": 84
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S177": {
+      "num_tokens": 508,
+      "contexts": {
+        "para_initial": 21,
+        "line_body": 306,
+        "line_final": 86,
+        "micro_label": 95
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S178": {
+      "num_tokens": 382,
+      "contexts": {
+        "para_initial": 11,
+        "line_body": 250,
+        "line_final": 69,
+        "micro_label": 52
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S179": {
+      "num_tokens": 568,
+      "contexts": {
+        "micro_label": 157,
+        "para_initial": 9,
+        "line_final": 67,
+        "line_body": 335
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S180": {
+      "num_tokens": 438,
+      "contexts": {
+        "para_initial": 12,
+        "line_body": 251,
+        "line_final": 74,
+        "micro_label": 101
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S181": {
+      "num_tokens": 556,
+      "contexts": {
+        "micro_label": 110,
+        "line_body": 366,
+        "line_final": 77,
+        "para_initial": 3
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S182": {
+      "num_tokens": 444,
+      "contexts": {
+        "para_initial": 12,
+        "line_body": 289,
+        "line_final": 73,
+        "micro_label": 70
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S183": {
+      "num_tokens": 379,
+      "contexts": {
+        "micro_label": 92,
+        "para_initial": 12,
+        "line_body": 219,
+        "line_final": 56
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S184": {
+      "num_tokens": 818,
+      "contexts": {
+        "micro_label": 13,
+        "para_initial": 8,
+        "line_final": 82,
+        "line_body": 715
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S185": {
+      "num_tokens": 667,
+      "contexts": {
+        "para_initial": 6,
+        "line_body": 553,
+        "line_final": 88,
+        "micro_label": 20
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S186": {
+      "num_tokens": 657,
+      "contexts": {
+        "para_initial": 3,
+        "line_body": 569,
+        "line_final": 83,
+        "micro_label": 2
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S187": {
+      "num_tokens": 680,
+      "contexts": {
+        "para_initial": 10,
+        "line_body": 572,
+        "line_final": 93,
+        "micro_label": 5
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S188": {
+      "num_tokens": 588,
+      "contexts": {
+        "micro_label": 10,
+        "para_initial": 10,
+        "line_body": 481,
+        "line_final": 87
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S189": {
+      "num_tokens": 578,
+      "contexts": {
+        "micro_label": 4,
+        "para_initial": 9,
+        "line_body": 481,
+        "line_final": 84
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S190": {
+      "num_tokens": 606,
+      "contexts": {
+        "para_initial": 9,
+        "line_body": 517,
+        "line_final": 75,
+        "micro_label": 5
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S191": {
+      "num_tokens": 656,
+      "contexts": {
+        "para_initial": 9,
+        "line_body": 544,
+        "line_final": 97,
+        "micro_label": 6
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S192": {
+      "num_tokens": 670,
+      "contexts": {
+        "para_initial": 10,
+        "line_body": 562,
+        "line_final": 97,
+        "micro_label": 1
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S193": {
+      "num_tokens": 682,
+      "contexts": {
+        "para_initial": 7,
+        "line_body": 564,
+        "line_final": 106,
+        "micro_label": 5
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S194": {
+      "num_tokens": 738,
+      "contexts": {
+        "para_initial": 4,
+        "line_body": 643,
+        "line_final": 88,
+        "micro_label": 3
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S195": {
+      "num_tokens": 778,
+      "contexts": {
+        "para_initial": 7,
+        "line_body": 671,
+        "line_final": 99,
+        "micro_label": 1
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S196": {
+      "num_tokens": 831,
+      "contexts": {
+        "para_initial": 7,
+        "line_body": 747,
+        "line_final": 77
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S197": {
+      "num_tokens": 848,
+      "contexts": {
+        "line_body": 726,
+        "line_final": 112,
+        "para_initial": 8,
+        "micro_label": 2
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S198": {
+      "num_tokens": 676,
+      "contexts": {
+        "para_initial": 10,
+        "line_final": 86,
+        "line_body": 578,
+        "micro_label": 2
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S199": {
+      "num_tokens": 697,
+      "contexts": {
+        "micro_label": 10,
+        "para_initial": 8,
+        "line_body": 586,
+        "line_final": 93
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S200": {
+      "num_tokens": 813,
+      "contexts": {
+        "para_initial": 8,
+        "line_final": 83,
+        "line_body": 720,
+        "micro_label": 2
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S201": {
+      "num_tokens": 676,
+      "contexts": {
+        "para_initial": 6,
+        "line_body": 577,
+        "line_final": 89,
+        "micro_label": 4
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S202": {
+      "num_tokens": 668,
+      "contexts": {
+        "para_initial": 10,
+        "line_body": 575,
+        "line_final": 67,
+        "micro_label": 16
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S203": {
+      "num_tokens": 644,
+      "contexts": {
+        "para_initial": 17,
+        "line_body": 538,
+        "line_final": 69,
+        "micro_label": 20
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S204": {
+      "num_tokens": 648,
+      "contexts": {
+        "para_initial": 8,
+        "line_body": 542,
+        "line_final": 95,
+        "micro_label": 3
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S205": {
+      "num_tokens": 665,
+      "contexts": {
+        "line_body": 566,
+        "para_initial": 6,
+        "line_final": 85,
+        "micro_label": 8
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S206": {
+      "num_tokens": 768,
+      "contexts": {
+        "para_initial": 4,
+        "line_body": 656,
+        "line_final": 92,
+        "micro_label": 16
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S207": {
+      "num_tokens": 191,
+      "contexts": {
+        "micro_label": 128,
+        "para_initial": 3,
+        "line_final": 10,
+        "line_body": 50
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    },
+    "S208": {
+      "num_tokens": 39,
+      "contexts": {
+        "micro_label": 39
+      },
+      "has_wheel": false,
+      "num_rings": 0
+    }
+  }
+}

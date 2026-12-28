@@ -1,0 +1,5 @@
+# Visual study design
+
+After viewing the scans and before scoring, I selected six upright pages with successive illustration bands and horizontal text. I marked isolated written forms and the body block beneath each band, avoiding score-based region selection. These choices are visual hypotheses and some old label patches had already been seen. Coordinates are original pixel rectangles.
+
+Search each caption image and a left-right reflection at native scale in every text block of the same page, taking each block's best normalized correlation. Equalize the available search area within each page. First compare originals to reflections averaged over blocks, then test whether the block below the caption's band wins against other blocks on the same page. Give each page equal weight and each band equal weight on its page. Use all page sign flips for the reflection contrast and every within-page reassignment of whole bands to blocks for the localization test. Report one-sided tail areas, with a factor of two for the two questions. A shape preference can arise from ordinary differences in stroke direction alone.

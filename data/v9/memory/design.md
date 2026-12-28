@@ -1,0 +1,11 @@
+# Neighbor experiment design
+
+Written after exploratory scoring on S004 through S183 and before scoring S184 through S206. Some individual examples and aggregate line lengths from the later pages were already seen. All transcription models predate this split. These are held-out scoring checks within this project, not an external replication.
+
+Use ordinary portrait pages in the manifest and paragraph fragments from the recorded v3 transcription. Limit to at least six tokens, internal x gaps from −10 through 155 pixels and token-center y spread no greater than 32 px. Sort fragments vertically by median y and tokens by x. Transcription fragments need not be entire physical lines.
+
+**Primary.** For two fragments 22–180 px apart on the same page with left and right boundaries both within 210 px, pair their first three and next three tokens. Sum the cosine similarities of the two genuine pairs and compare to the sum with the second groups swapped. Represent each group by counts of individual symbols ignoring token spaces and order. Ties count half. Check whether accuracy exceeds one half on S184–S206. Use a one-sided sign flip on the net wins of each physical folio, conditioning on magnitudes, assuming symmetric signs under no association and independence across leaves. Compare with revised v4 labels and with the alternate extraction in data/lang using its own rows. Assess dependence on physical token widths, heights, length and page region.
+
+**Secondary.** In four consecutive eligible fragments A, B, C, D whose adjacent y gaps are 22–90 px and whose left and right endpoints span no more than 180 and 200 px respectively, compare adjacent pairs AB + CD against AC + BD. Score cosine on within-token three-symbol counts pooled across each fragment. This tests whether the two inner fragments can be ordered using their outside neighbors. Same held-out pages and sign convention. Report Bonferroni adjustment for both selected tests.
+
+**Selection.** Discovery explored five horizontal splits and several vertical splits with different symbol sizes, first/last characters, whole tokens and lengths, and examined several token distances. The primary and secondary scoring choices are fixed going forward. No inferential p-values on discovery pages. Nearby candidates can overlap, so pair counts are descriptive and uncertainty is grouped by folio.

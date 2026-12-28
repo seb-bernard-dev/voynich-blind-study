@@ -1,0 +1,2221 @@
+{
+  "metadata": {
+    "phase": 5,
+    "module": "src/visual_narrator.py",
+    "strict_quarantine": true,
+    "zero_fabricated_translations": true,
+    "n_content_scans": 205,
+    "n_acts": 5,
+    "n_storyboard_cards": 12,
+    "n_pivotal_scans_inspected": 18,
+    "missing_folios": [
+      12,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      74,
+      91,
+      92,
+      97,
+      98,
+      109,
+      110
+    ],
+    "story_network_status": "integrated"
+  },
+  "overview": {
+    "title": "A Five-Act Illustrated Curriculum of Materia, Celestial Time, Vital Waters, Compounding, and Star-Keyed Procedure",
+    "headline_t12": "Across 205 content scans (36,002 tokens, 1,079 diagram labels, 3 contiguous scribe hands Q0/Q1/Q2, and 14 missing folios), the codex exhibits a statistically sharp alternating 5-Act heartbeat: catalog-commentary (Op/Nom = 1.24) -> cosmic naming (0.63, 16.38 labels/page) -> hydraulic action (2.21, 34.9% wrapper strip) -> apothecary cataloging (1.11, 11.67 labels/page) -> pure star-keyed operational prose (2.76, 36.9% wrapper strip, 1.44 labels/page).",
+    "worldview_t3": "Seen strictly through what the creators drew and structured, the manuscript behaves as a unified five-part studio manual or curriculum moving from (I) living botanical specimens with exaggerated roots, through (II) concentric celestial/star-bearer timing wheels, into (III) pipe-fed bathing vessels and the monumental S159 nine-sphere system map, then (IV) disassembled roots and herbs indexed beside stacked apothecary vessels, and finally (V) an unillustrated, color-star-keyed canon of procedural entries—closed by an unstarred epilogue block on 116r and a distinct later-ink coda on the back flyleaf (116v).",
+    "epistemic_quarantine_statement": "Zero web sources, zero external historical theories, zero hardcoded transliteration alphabets, and zero fabricated English sentence translations. Every empirical claim is marked [T1/T2 Proven Structure] and every holistic iconographic reading is marked [T3 Holistic Visual-Story Synthesis]."
+  },
+  "t1_markers": {
+    "operational_prefixes": [
+      "ef",
+      "eh",
+      "k",
+      "o",
+      "p",
+      "pe",
+      "t",
+      "th",
+      "tk"
+    ],
+    "operational_suffixes": [
+      "qo"
+    ],
+    "nominal_prefixes": [
+      "b",
+      "g",
+      "i",
+      "l",
+      "q"
+    ],
+    "nominal_suffixes": [
+      "b",
+      "g",
+      "i",
+      "n",
+      "r"
+    ]
+  },
+  "act_i_two_books": {
+    "Q0": {
+      "scan_count": 63,
+      "first_folio": "1r",
+      "last_folio": "56v",
+      "metrics": {
+        "page_count": 63,
+        "foldout_count": 0,
+        "dominant_scribe": "Q0",
+        "scribe_hands": {
+          "Q0": 63,
+          "Q1": 0,
+          "Q2": 0
+        },
+        "layout_classes": {
+          "botanical_single": 52,
+          "dense_text_starred": 5,
+          "miniature_grid_catalog": 3,
+          "radial_wheel": 2,
+          "conduit_figures": 1
+        },
+        "pigment_palette_mean_shares": {
+          "vellum": 0.80139,
+          "dark_ink": 0.1038,
+          "green": 0.06941,
+          "rust_red": 0.01122,
+          "blue": 0.003,
+          "ochre_wash": 0.01118
+        },
+        "total_tokens": 6626,
+        "total_lines": 1552,
+        "t1_operational_hits": 595,
+        "t1_operational_rate": 0.0898,
+        "t1_operational_prefix_hits": 479,
+        "t1_qo_suffix_hits": 130,
+        "t1_nominal_hits": 627,
+        "t1_nominal_rate": 0.09463,
+        "t1_nominal_prefix_hits": 411,
+        "t1_nominal_suffix_hits": 256,
+        "op_to_nom_ratio": 0.949,
+        "dedrifted_wrapper_strip_rate": 0.20299,
+        "dedrifted_pfx_strip_rate": 0.09372,
+        "dedrifted_sfx_strip_rate": 0.11636,
+        "multiplicity": {
+          "total_clause_lines": 1531,
+          "mean_m": 1.0314,
+          "max_m": 4,
+          "m_ge2_count": 43,
+          "m_ge2_rate": 0.02809,
+          "counts": {
+            "x1": 1488,
+            "x2": 39,
+            "x3": 3,
+            "x4_plus": 1
+          }
+        },
+        "diagram_label_count": 206,
+        "diagram_label_density_per_page": 3.2698
+      }
+    },
+    "Q1": {
+      "scan_count": 46,
+      "first_folio": "2v",
+      "last_folio": "57r",
+      "metrics": {
+        "page_count": 46,
+        "foldout_count": 0,
+        "dominant_scribe": "Q1",
+        "scribe_hands": {
+          "Q0": 0,
+          "Q1": 46,
+          "Q2": 0
+        },
+        "layout_classes": {
+          "botanical_single": 32,
+          "miniature_grid_catalog": 8,
+          "conduit_figures": 3,
+          "dense_text_starred": 2,
+          "radial_wheel": 1
+        },
+        "pigment_palette_mean_shares": {
+          "vellum": 0.77398,
+          "dark_ink": 0.12479,
+          "green": 0.07008,
+          "rust_red": 0.0134,
+          "blue": 0.00559,
+          "ochre_wash": 0.01216
+        },
+        "total_tokens": 4932,
+        "total_lines": 1180,
+        "t1_operational_hits": 851,
+        "t1_operational_rate": 0.17255,
+        "t1_operational_prefix_hits": 543,
+        "t1_qo_suffix_hits": 348,
+        "t1_nominal_hits": 541,
+        "t1_nominal_rate": 0.10969,
+        "t1_nominal_prefix_hits": 336,
+        "t1_nominal_suffix_hits": 244,
+        "op_to_nom_ratio": 1.573,
+        "dedrifted_wrapper_strip_rate": 0.27575,
+        "dedrifted_pfx_strip_rate": 0.12814,
+        "dedrifted_sfx_strip_rate": 0.16079,
+        "multiplicity": {
+          "total_clause_lines": 1151,
+          "mean_m": 1.033,
+          "max_m": 3,
+          "m_ge2_count": 34,
+          "m_ge2_rate": 0.02954,
+          "counts": {
+            "x1": 1117,
+            "x2": 30,
+            "x3": 4,
+            "x4_plus": 0
+          }
+        },
+        "diagram_label_count": 104,
+        "diagram_label_density_per_page": 2.2609
+      }
+    },
+    "Q2": {
+      "scan_count": 2,
+      "first_folio": "9v",
+      "last_folio": "17r",
+      "metrics": {
+        "page_count": 2,
+        "foldout_count": 0,
+        "dominant_scribe": "Q2",
+        "scribe_hands": {
+          "Q0": 0,
+          "Q1": 0,
+          "Q2": 2
+        },
+        "layout_classes": {
+          "botanical_single": 2
+        },
+        "pigment_palette_mean_shares": {
+          "vellum": 0.85058,
+          "dark_ink": 0.09144,
+          "green": 0.04083,
+          "rust_red": 0.00269,
+          "blue": 0.00793,
+          "ochre_wash": 0.00652
+        },
+        "total_tokens": 190,
+        "total_lines": 56,
+        "t1_operational_hits": 15,
+        "t1_operational_rate": 0.07895,
+        "t1_operational_prefix_hits": 13,
+        "t1_qo_suffix_hits": 3,
+        "t1_nominal_hits": 9,
+        "t1_nominal_rate": 0.04737,
+        "t1_nominal_prefix_hits": 7,
+        "t1_nominal_suffix_hits": 3,
+        "op_to_nom_ratio": 1.6667,
+        "dedrifted_wrapper_strip_rate": 0.2,
+        "dedrifted_pfx_strip_rate": 0.09474,
+        "dedrifted_sfx_strip_rate": 0.12105,
+        "multiplicity": {
+          "total_clause_lines": 56,
+          "mean_m": 1.0357,
+          "max_m": 2,
+          "m_ge2_count": 2,
+          "m_ge2_rate": 0.03571,
+          "counts": {
+            "x1": 54,
+            "x2": 2,
+            "x3": 0,
+            "x4_plus": 0
+          }
+        },
+        "diagram_label_count": 4,
+        "diagram_label_density_per_page": 2.0
+      }
+    }
+  },
+  "s159_hub": {
+    "scan_id": "S159",
+    "folio": "85v and 86r (foldout)",
+    "is_foldout": true,
+    "quill_cluster": "Q2",
+    "paragraph_lines": 35,
+    "paragraph_words": 63,
+    "labels_v4_count": 46,
+    "pigment_palette": {
+      "vellum": 0.82305,
+      "dark_ink": 0.14324,
+      "green": 0.00062,
+      "rust_red": 0.00069,
+      "blue": 0.02125,
+      "ochre_wash": 0.01116
+    },
+    "spheres": [
+      {
+        "id": "R1",
+        "pos": "Top-Left",
+        "xy_norm": [
+          0.24,
+          0.19
+        ],
+        "motif": "Rippled oval basin + 4 protruding cylindrical pipes"
+      },
+      {
+        "id": "R2",
+        "pos": "Top-Center",
+        "xy_norm": [
+          0.55,
+          0.17
+        ],
+        "motif": "12-spoke blue starburst + 12 starry ochre sectors; hourglass funnel"
+      },
+      {
+        "id": "R3",
+        "pos": "Top-Right",
+        "xy_norm": [
+          0.84,
+          0.19
+        ],
+        "motif": "Dense ~100-star field ringed by crenellated turrets & roof"
+      },
+      {
+        "id": "R4",
+        "pos": "Mid-Left",
+        "xy_norm": [
+          0.24,
+          0.49
+        ],
+        "motif": "Scalloped pale radial cloud disc; blue-green causeways"
+      },
+      {
+        "id": "R5",
+        "pos": "Center Hub",
+        "xy_norm": [
+          0.55,
+          0.5
+        ],
+        "motif": "Nozzle-rimmed court; 4 bulbous urns holding starry canopy"
+      },
+      {
+        "id": "R6",
+        "pos": "Mid-Right",
+        "xy_norm": [
+          0.84,
+          0.49
+        ],
+        "motif": "Blue-green pebble collar around swirling pale-blue basin"
+      },
+      {
+        "id": "R7",
+        "pos": "Bottom-Left",
+        "xy_norm": [
+          0.24,
+          0.8
+        ],
+        "motif": "Starry oval seed + wavy radiating arms + tiny outer seal"
+      },
+      {
+        "id": "R8",
+        "pos": "Bottom-Center",
+        "xy_norm": [
+          0.55,
+          0.82
+        ],
+        "motif": "8-spoke blue starburst + 8 starry sectors; chevron funnel"
+      },
+      {
+        "id": "R9",
+        "pos": "Bottom-Right",
+        "xy_norm": [
+          0.84,
+          0.81
+        ],
+        "motif": "Walled arcade fortress plan + blue-white X-cross square"
+      }
+    ]
+  },
+  "s207_coda_forensics": {
+    "n_lines": 4,
+    "n_plus_segments": 23,
+    "optical_vs_primary": {
+      "delta_od": {
+        "mean_s207": 0.1672,
+        "mean_primary": 0.1698,
+        "cohens_d": -0.055,
+        "p": 0.94146
+      },
+      "warmth": {
+        "mean_s207": 0.2505,
+        "mean_primary": 0.1662,
+        "cohens_d": 1.581,
+        "p": 0.0
+      },
+      "stroke_width_px": {
+        "mean_s207": 2.3602,
+        "mean_primary": 2.7081,
+        "cohens_d": -0.472,
+        "p": 0.010432
+      }
+    }
+  },
+  "codicological_anchors": {
+    "stratigraphy": {
+      "n_pages": 80,
+      "pooled_tint_projection_median": 1.0071,
+      "pooled_tint_projection_mean": 0.9891,
+      "mean_hole_stroke_frac": 0.1887,
+      "wilcoxon_p_gt_zero": 3.924e-15,
+      "by_hue": {
+        "green": {
+          "n_pages": 78,
+          "tint_projection_median": 1.0272,
+          "tint_projection_mean": 1.0242,
+          "dL_shift_median": -9.02,
+          "wilcoxon_p_gt_zero": 8.41e-15
+        },
+        "rust_red": {
+          "n_pages": 53,
+          "tint_projection_median": 0.9114,
+          "tint_projection_mean": 0.8912,
+          "dL_shift_median": -9.5,
+          "wilcoxon_p_gt_zero": 1.193e-10
+        },
+        "blue": {
+          "n_pages": 50,
+          "tint_projection_median": 1.0113,
+          "tint_projection_mean": 1.0258,
+          "dL_shift_median": -17.28,
+          "wilcoxon_p_gt_zero": 8.882e-16
+        },
+        "ochre_wash": {
+          "n_pages": 73,
+          "tint_projection_median": 1.014,
+          "tint_projection_mean": 1.0079,
+          "dL_shift_median": -1.12,
+          "wilcoxon_p_gt_zero": 5.663e-14
+        }
+      },
+      "inferred_order": "paint_over_ink (pigment wash overlaps dark outline strokes)"
+    },
+    "scribe_contiguity": {
+      "runs_z": -5.9096,
+      "runs_p": 0.000999
+    },
+    "object_roles_global": {
+      "botanical_tag": 378,
+      "conduit_figure": 47,
+      "jar_vessel": 61,
+      "mini_leaf_flower": 39,
+      "mini_root_bulb": 152,
+      "wheel_center_emblem": 31,
+      "wheel_free_figure": 223,
+      "wheel_star": 123,
+      "wheel_tub_figure": 25
+    },
+    "s163_labels": 40,
+    "s179_labels": 24
+  },
+  "story_network_integration": {
+    "status": "integrated",
+    "source_file": "data/v5/story_network.json",
+    "top_keys": [
+      "metadata",
+      "headline_summary",
+      "layer_comparison_cross_act_bl",
+      "layer_comparison_cross_act_body",
+      "layer_comparison_phase3_families",
+      "act_enrichment_core",
+      "act_enrichment_stem",
+      "masked_cross_act_3grams",
+      "masked_cross_act_2grams",
+      "masked_cross_act_stem_3grams",
+      "hub_analysis_core_p005",
+      "hub_analysis_core_cross_p01",
+      "hub_analysis_stem_p005",
+      "two_books_of_nature",
+      "act5_star_canon",
+      "story_pathways",
+      "plates"
+    ],
+    "n_edges_extracted": 12,
+    "verified_edges": [
+      {
+        "pathway_id": "P01",
+        "title": "Cosmic Wheel to 85–86 Foldout Spine (Strongest v4 Core Link)",
+        "epistemic_tag": "T1/T2",
+        "evidence_type": "rare_core_fdr_link",
+        "layer": "core",
+        "acts_bridged": [
+          "Act II",
+          "Act III"
+        ],
+        "src_scan": "S125",
+        "dst_scan": "S157",
+        "scans": [
+          "S125",
+          "S157"
+        ],
+        "folios": [
+          "68v",
+          "85r/86v*"
+        ],
+        "src_act": "Act II",
+        "dst_act": "Act III",
+        "feature": "ahi, aik, ata",
+        "n_shared_rare": 15,
+        "enrichment": 4.513,
+        "p_value": 3.2059491897058847e-07,
+        "q_value": 0.004405935971412797
+      },
+      {
+        "pathway_id": "P02",
+        "title": "Opening Preface Folio (1r) to Act II Threshold (58v)",
+        "epistemic_tag": "T2-bridge",
+        "evidence_type": "rare_core_fdr_link",
+        "layer": "core",
+        "acts_bridged": [
+          "Act I",
+          "Act II"
+        ],
+        "src_scan": "S004",
+        "dst_scan": "S117",
+        "scans": [
+          "S004",
+          "S117"
+        ],
+        "folios": [
+          "1r",
+          "58v"
+        ],
+        "src_act": "Act I",
+        "dst_act": "Act II",
+        "feature": "aig, are, baa",
+        "n_shared_rare": 13,
+        "enrichment": 3.785,
+        "p_value": 1.8666637331550508e-05,
+        "q_value": 0.06333937457084879
+      },
+      {
+        "pathway_id": "P03",
+        "title": "Star Wheel (68r) to 9-Sphere Grand Map (85v–86r Foldout)",
+        "epistemic_tag": "T2-bridge",
+        "evidence_type": "rare_core_bridge_q15",
+        "layer": "core",
+        "acts_bridged": [
+          "Act II",
+          "Act III"
+        ],
+        "src_scan": "S124",
+        "dst_scan": "S159",
+        "scans": [
+          "S124",
+          "S159"
+        ],
+        "folios": [
+          "68r",
+          "85v–86r*"
+        ],
+        "src_act": "Act II",
+        "dst_act": "Act III",
+        "feature": "baa, baic, cac",
+        "n_shared_rare": 6,
+        "enrichment": 8.31,
+        "p_value": 5.210473389695831e-05,
+        "q_value": 0.06333937457084879
+      },
+      {
+        "pathway_id": "P04",
+        "title": "Hydro-Conduit Basin (81v) to Star-Canon Opening Folio (103r)",
+        "epistemic_tag": "T1/T2",
+        "evidence_type": "rare_core_fdr_link",
+        "layer": "core",
+        "acts_bridged": [
+          "Act III",
+          "Act V"
+        ],
+        "src_scan": "S149",
+        "dst_scan": "S184",
+        "scans": [
+          "S149",
+          "S184"
+        ],
+        "folios": [
+          "81v",
+          "103r"
+        ],
+        "src_act": "Act III",
+        "dst_act": "Act V",
+        "feature": "aaf, beh, bka",
+        "n_shared_rare": 12,
+        "enrichment": 4.719,
+        "p_value": 3.5543692355110778e-06,
+        "q_value": 0.024423848201814372
+      },
+      {
+        "pathway_id": "P05",
+        "title": "Grand Synthesis Foldout Panel (86v, #1 Hub) to Jar Spread (94v–95r)",
+        "epistemic_tag": "T1/T2",
+        "evidence_type": "rare_stem_fdr_link",
+        "layer": "stem",
+        "acts_bridged": [
+          "Act III",
+          "Act IV"
+        ],
+        "src_scan": "S158",
+        "dst_scan": "S171",
+        "scans": [
+          "S158",
+          "S171"
+        ],
+        "folios": [
+          "86v*",
+          "94v–95r"
+        ],
+        "src_act": "Act III",
+        "dst_act": "Act IV",
+        "feature": "acn, ahuf, aiqi",
+        "n_shared_rare": 19,
+        "enrichment": 2.719,
+        "p_value": 2.385051530874699e-05,
+        "q_value": 0.03641973687645666
+      },
+      {
+        "pathway_id": "P06",
+        "title": "Mid-Conduit Procedure (80v) to Late Star-Canon (113v)",
+        "epistemic_tag": "T1/T2",
+        "evidence_type": "rare_stem_fdr_link",
+        "layer": "stem",
+        "acts_bridged": [
+          "Act III",
+          "Act V"
+        ],
+        "src_scan": "S147",
+        "dst_scan": "S201",
+        "scans": [
+          "S147",
+          "S201"
+        ],
+        "folios": [
+          "80v",
+          "113v"
+        ],
+        "src_act": "Act III",
+        "dst_act": "Act V",
+        "feature": "bbiie, bbucd, bef",
+        "n_shared_rare": 17,
+        "enrichment": 3.363,
+        "p_value": 3.6550811122463308e-06,
+        "q_value": 0.016743926575200442
+      },
+      {
+        "pathway_id": "P07",
+        "title": "Conduit Opening (75v) to Final Star-Canon Folio (116r)",
+        "epistemic_tag": "T1/T2",
+        "evidence_type": "rare_stem_fdr_link",
+        "layer": "stem",
+        "acts_bridged": [
+          "Act III",
+          "Act V"
+        ],
+        "src_scan": "S137",
+        "dst_scan": "S206",
+        "scans": [
+          "S137",
+          "S206"
+        ],
+        "folios": [
+          "75v",
+          "116r"
+        ],
+        "src_act": "Act III",
+        "dst_act": "Act V",
+        "feature": "aiki, aki, efp",
+        "n_shared_rare": 12,
+        "enrichment": 4.489,
+        "p_value": 5.774897313646051e-06,
+        "q_value": 0.01984110344535942
+      },
+      {
+        "pathway_id": "P08",
+        "title": "Conduit Folio (76v) to Mid Star-Canon (108r)",
+        "epistemic_tag": "T1/T2",
+        "evidence_type": "rare_stem_fdr_link",
+        "layer": "stem",
+        "acts_bridged": [
+          "Act III",
+          "Act V"
+        ],
+        "src_scan": "S139",
+        "dst_scan": "S194",
+        "scans": [
+          "S139",
+          "S194"
+        ],
+        "folios": [
+          "76v",
+          "108r"
+        ],
+        "src_act": "Act III",
+        "dst_act": "Act V",
+        "feature": "aig, aiqi, ebhi",
+        "n_shared_rare": 17,
+        "enrichment": 3.22,
+        "p_value": 7.326782382532419e-06,
+        "q_value": 0.02013839405662861
+      },
+      {
+        "pathway_id": "P09",
+        "title": "Late Botanical Monograph (49r) to Final Cosmic Wheel (73v)",
+        "epistemic_tag": "T2-bridge",
+        "evidence_type": "rare_core_bridge_q15",
+        "layer": "core",
+        "acts_bridged": [
+          "Act I",
+          "Act II"
+        ],
+        "src_scan": "S098",
+        "dst_scan": "S135",
+        "scans": [
+          "S098",
+          "S135"
+        ],
+        "folios": [
+          "49r",
+          "73v"
+        ],
+        "src_act": "Act I",
+        "dst_act": "Act II",
+        "feature": "ggg, lb, pebb",
+        "n_shared_rare": 6,
+        "enrichment": 10.387,
+        "p_value": 1.3591678541407323e-05,
+        "q_value": 0.062263479398186945
+      },
+      {
+        "pathway_id": "P10",
+        "title": "Botanical Folio (38v) to Star-Cycle Foldout (69v–70r)",
+        "epistemic_tag": "T2-bridge",
+        "evidence_type": "rare_core_bridge_q15",
+        "layer": "core",
+        "acts_bridged": [
+          "Act I",
+          "Act II"
+        ],
+        "src_scan": "S077",
+        "dst_scan": "S127",
+        "scans": [
+          "S077",
+          "S127"
+        ],
+        "folios": [
+          "38v",
+          "69v–70r"
+        ],
+        "src_act": "Act I",
+        "dst_act": "Act II",
+        "feature": "gac, in, ipi",
+        "n_shared_rare": 6,
+        "enrichment": 8.754,
+        "p_value": 3.5793913689853216e-05,
+        "q_value": 0.06333937457084879
+      },
+      {
+        "pathway_id": "P11",
+        "title": "Masked 3-Gram Highway: [pi · tha · tha] (Act III -> V)",
+        "epistemic_tag": "T1/T2",
+        "evidence_type": "masked_core_3gram_kasiski",
+        "layer": "core",
+        "acts_bridged": [
+          "Act III",
+          "Act V"
+        ],
+        "src_scan": "S136",
+        "dst_scan": "S205",
+        "scans": [
+          "S136",
+          "S138",
+          "S140",
+          "S188",
+          "S195",
+          "S205"
+        ],
+        "folios": [
+          "75r",
+          "76r",
+          "77r",
+          "105r",
+          "108v",
+          "115v"
+        ],
+        "src_act": "Act III",
+        "dst_act": "Act V",
+        "feature": "pi, tha, tha",
+        "n_shared_rare": 7,
+        "enrichment": 7.0,
+        "p_value": 0.0008,
+        "q_value": 0.0474
+      },
+      {
+        "pathway_id": "P12",
+        "title": "Legacy Phase 3 Audit: Botanical (56r) <-> Jar Spread (100v–101r)",
+        "epistemic_tag": "T2-exploratory",
+        "evidence_type": "v3_to_v4_audit_trail",
+        "layer": "stem",
+        "acts_bridged": [
+          "Act I",
+          "Act IV"
+        ],
+        "src_scan": "S112",
+        "dst_scan": "S179",
+        "scans": [
+          "S112",
+          "S179"
+        ],
+        "folios": [
+          "56r",
+          "100v–101r"
+        ],
+        "src_act": "Act I",
+        "dst_act": "Act IV",
+        "feature": "cr, egccn, iieg",
+        "n_shared_rare": 6,
+        "enrichment": 4.88,
+        "p_value": 0.0009946671276948446,
+        "q_value": 0.14265600899319078
+      }
+    ],
+    "s159_centrality": {
+      "scan_id": "S159",
+      "folio_short": "85v–86r*",
+      "betweenness_rank": 21,
+      "betweenness": 0.02926,
+      "betweenness_z": 4.454,
+      "p_deg_pres": 0.0033993201359728054,
+      "q_deg_pres": 0.23228687595814168,
+      "degree": 4,
+      "acts_bridged": 3,
+      "neighbor_acts": {
+        "Act I": 2,
+        "Act II": 1,
+        "Act V": 1
+      },
+      "cross_act_degree_share": 1.0,
+      "top_neighbors": [
+        "S124(68r,Act II)",
+        "S207(116v,Act V)",
+        "S009(3v,Act I)",
+        "S098(49r,Act I)"
+      ]
+    },
+    "hub_rank_1": {
+      "scan_id": "S158",
+      "folio": "86v (part) (part of 85-86 foldout)",
+      "bc": 0.18598,
+      "acts_bridged": 5,
+      "q_deg_pres": 0.04099180163967207
+    },
+    "headline_summary": {
+      "v3_legacy_phase3_fdr_links": 3,
+      "cross_act_fdr_05_v3_surface_bl": 16,
+      "cross_act_fdr_05_v4_surface_bl": 15,
+      "cross_act_fdr_05_v4_core_bl": 2,
+      "cross_act_bridge_15_v4_core_bl": 48,
+      "cross_act_fdr_05_v4_stem_bl": 12,
+      "masked_cross_act_core_3grams": 12,
+      "hub_rank_1": {
+        "scan_id": "S158",
+        "folio": "86v (part) (part of 85-86 foldout)",
+        "bc": 0.18598,
+        "acts_bridged": 5,
+        "q_deg_pres": 0.04099180163967207
+      },
+      "s159_foldout_rank": 21,
+      "s159_acts_bridged": 3,
+      "s158_foldout_rank": 1,
+      "s157_foldout_rank": 68,
+      "two_books_qo_ratio": 2.553,
+      "two_books_qo_q": 0.0013997200559888023,
+      "two_books_q1_to_act3_ratio": 1.409,
+      "two_books_q1_to_act3_q": 0.0006855771702802296,
+      "two_books_q1_to_act5_ratio": 1.278,
+      "two_books_q1_to_act5_q": 0.0006855771702802296,
+      "two_books_q1_to_act5_Q0_ctrl_q": 0.0006855771702802296,
+      "act5_adj_core_ratio": 1.51,
+      "act5_adj_core_q": 0.0005998800239952009,
+      "act5_star_runs_p": 0.7566486702659468,
+      "n_story_pathways": 12
+    },
+    "two_books_of_nature_headline": {
+      "qo_ratio": 2.553,
+      "qo_q": 0.0013997200559888023,
+      "q1_to_act3_ratio": 1.409,
+      "q1_to_act3_q": 0.0006855771702802296,
+      "q1_to_act5_ratio": 1.278,
+      "q1_to_act5_q": 0.0006855771702802296
+    },
+    "summary": "Integrated 12 verified story pathways from data/v5/story_network.json (85–86 foldout panel S158 = #1 codex hub bridging 5 Acts; S159 = rank #21, 100% cross-act links)."
+  },
+  "acts": [
+    {
+      "act_id": "ACT_I",
+      "numeral": "I",
+      "title": "Living Materia",
+      "subtitle": "Two Illustrated Books of Whole Plants & Root Morphology",
+      "folio_range": "1r–57r",
+      "missing_inside": [
+        12
+      ],
+      "missing_boundary_after": [],
+      "t12_summary": "111 folios across 2 dominant hands (Q0: 63, Q1: 46, Q2: 2); balanced operational-to-nominal grammar (Op/Nom = 1.24) and moderate wrapper stripping (23.3%), with 2.83 diagram labels/page.",
+      "t3_interpretation": "Opens the codex with a structured materia-medica gallery pairing one whole plant per page—exaggerated roots, distinct leaf forms, and blue/green/ochre blooms—with two-to-three-block commentary.",
+      "hero_scan": "S045",
+      "hero_caption": "22v · Ringed thorny red root & scalloped leaves (Q0)",
+      "scan_ids": [
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S008",
+        "S009",
+        "S010",
+        "S011",
+        "S012",
+        "S013",
+        "S014",
+        "S015",
+        "S016",
+        "S017",
+        "S018",
+        "S019",
+        "S020",
+        "S021",
+        "S022",
+        "S023",
+        "S024",
+        "S025",
+        "S026",
+        "S027",
+        "S028",
+        "S029",
+        "S030",
+        "S031",
+        "S032",
+        "S033",
+        "S034",
+        "S035",
+        "S036",
+        "S037",
+        "S038",
+        "S039",
+        "S040",
+        "S041",
+        "S042",
+        "S043",
+        "S044",
+        "S045",
+        "S046",
+        "S047",
+        "S048",
+        "S049",
+        "S050",
+        "S051",
+        "S052",
+        "S053",
+        "S054",
+        "S055",
+        "S056",
+        "S057",
+        "S058",
+        "S059",
+        "S060",
+        "S061",
+        "S062",
+        "S063",
+        "S064",
+        "S065",
+        "S066",
+        "S067",
+        "S068",
+        "S069",
+        "S070",
+        "S071",
+        "S072",
+        "S073",
+        "S074",
+        "S075",
+        "S076",
+        "S077",
+        "S078",
+        "S079",
+        "S080",
+        "S081",
+        "S082",
+        "S083",
+        "S084",
+        "S085",
+        "S086",
+        "S087",
+        "S088",
+        "S089",
+        "S090",
+        "S091",
+        "S092",
+        "S093",
+        "S094",
+        "S095",
+        "S096",
+        "S097",
+        "S098",
+        "S099",
+        "S100",
+        "S101",
+        "S102",
+        "S103",
+        "S104",
+        "S105",
+        "S106",
+        "S107",
+        "S108",
+        "S109",
+        "S110",
+        "S111",
+        "S112",
+        "S113",
+        "S114"
+      ],
+      "first_scan": "S004",
+      "last_scan": "S114",
+      "metrics": {
+        "page_count": 111,
+        "foldout_count": 0,
+        "dominant_scribe": "Q0",
+        "scribe_hands": {
+          "Q0": 63,
+          "Q1": 46,
+          "Q2": 2
+        },
+        "layout_classes": {
+          "botanical_single": 86,
+          "miniature_grid_catalog": 11,
+          "dense_text_starred": 7,
+          "conduit_figures": 4,
+          "radial_wheel": 3
+        },
+        "pigment_palette_mean_shares": {
+          "vellum": 0.79092,
+          "dark_ink": 0.11227,
+          "green": 0.06917,
+          "rust_red": 0.01197,
+          "blue": 0.00416,
+          "ochre_wash": 0.0115
+        },
+        "total_tokens": 11748,
+        "total_lines": 2788,
+        "t1_operational_hits": 1461,
+        "t1_operational_rate": 0.12436,
+        "t1_operational_prefix_hits": 1035,
+        "t1_qo_suffix_hits": 481,
+        "t1_nominal_hits": 1177,
+        "t1_nominal_rate": 0.10019,
+        "t1_nominal_prefix_hits": 754,
+        "t1_nominal_suffix_hits": 503,
+        "op_to_nom_ratio": 1.2413,
+        "dedrifted_wrapper_strip_rate": 0.23349,
+        "dedrifted_pfx_strip_rate": 0.10819,
+        "dedrifted_sfx_strip_rate": 0.13509,
+        "multiplicity": {
+          "total_clause_lines": 2738,
+          "mean_m": 1.0321,
+          "max_m": 4,
+          "m_ge2_count": 79,
+          "m_ge2_rate": 0.02885,
+          "counts": {
+            "x1": 2659,
+            "x2": 71,
+            "x3": 7,
+            "x4_plus": 1
+          }
+        },
+        "diagram_label_count": 314,
+        "diagram_label_density_per_page": 2.8288
+      },
+      "visual_observations": [
+        {
+          "scan_id": "S015",
+          "folio": "6v",
+          "act_id": "ACT_I",
+          "observed_layout_note": "Single whole botanical plant (matches auto layout).",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Tall right-side botanical drawing framed by two stacked left prose paragraphs",
+            "Branching pale/ochre fibrous root tangle left uncolored",
+            "Five large green 7-pointed palmate/star-shaped leaves",
+            "Six spherical bristled green-and-dark-blue seed/flower heads (1 mid, 5 upper)",
+            "Faint green recto bleed-through showing two fern-like fronds"
+          ],
+          "story_role": "Exemplar of Book A (Q0) living-materia entry emphasizing leaf geometry and bristled seed heads."
+        },
+        {
+          "scan_id": "S045",
+          "folio": "22v",
+          "act_id": "ACT_I",
+          "observed_layout_note": "Direct visual check corrects auto layout (`miniature_grid_catalog`): clearly a single botanical plant.",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Bright rust-red thorny horizontal rootstock with linked cylindrical collar/ring segments",
+            "Pale ribbed bulbous crown rising into pleated yellow-ochre and green stalks",
+            "Three opposite pairs of scalloped/crenated green leaves with pale ruffled edges",
+            "Single cupped white/cream apical bud tipped with dark-blue and golden-ochre scales",
+            "Two left prose blocks plus a compact 4-line block at upper right"
+          ],
+          "story_role": "Showcases the workshop's stylized root anatomy—foregrounding distinctive root shapes alongside blooms."
+        },
+        {
+          "scan_id": "S064",
+          "folio": "32r",
+          "act_id": "ACT_I",
+          "observed_layout_note": "Single botanical plant in smaller neater Q1 script (matches auto layout).",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Folio numeral '32' inked in upper-right corner",
+            "Slender yellow-green branched stem bearing ~16-18 smooth ovate dark-green leaves",
+            "Four upright conical flower spikes speckled with dark-blue, white, and ochre florets",
+            "Shallow horizontal ladder/comb-like pale-green striated root block",
+            "Compact Q1 prose arranged left of stem plus 4 short upper-right lines"
+          ],
+          "story_role": "Marks the visual/scribal contrast of Botanical Book B (Q1): neater hand, finer stems, denser prose lines."
+        },
+        {
+          "scan_id": "S112",
+          "folio": "56r",
+          "act_id": "ACT_I",
+          "observed_layout_note": "Single composite botanical plant near end of Act I (matches auto layout).",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Folio numeral '56' inked in upper-right corner",
+            "Pale uncolored overlapping scale/bract sheath at base rather than trailing roots",
+            "Mid-stem pair of dark-blue rounded discs framed by spiky pale-green sunburst rays",
+            "Upper-right sweeping spiral coil studded with ~14-16 pointed dark-blue radiating petals",
+            "Top-left circular dark-blue flower with a pale 5-lobed central pinwheel"
+          ],
+          "story_role": "Bridges Act I's organic plant world toward Act II's spiral and radial cosmic geometries."
+        }
+      ]
+    },
+    {
+      "act_id": "ACT_II",
+      "numeral": "II",
+      "title": "Cosmic Time & Star-Bearers",
+      "subtitle": "Concentric Wheels, Celestial Faces & Ringed Star-Holders",
+      "folio_range": "57v–73v",
+      "missing_inside": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "missing_boundary_after": [
+        74
+      ],
+      "t12_summary": "21 surviving scans (missing f.59–64 inside and f.74 at the exit boundary); lowest Op/Nom ratio (0.63 — naming dominates action), lowest wrapper stripping (20.0%), highest label density (16.38/page), and elevated Q2 share (33.3%).",
+      "t3_interpretation": "Shifts focus from terrestrial plants to circular celestial timing diagrams: concentric glyph rings, a human-faced sun projecting labeled star-rays, and tub-bound star-holding figures encircling emblems such as paired fish, a horned goat, and a lion.",
+      "hero_scan": "S123",
+      "hero_caption": "67v · Vortex rose & human-faced sun-star wheel (Q1)",
+      "scan_ids": [
+        "S115",
+        "S116",
+        "S117",
+        "S118",
+        "S119",
+        "S120",
+        "S121",
+        "S122",
+        "S123",
+        "S124",
+        "S125",
+        "S126",
+        "S127",
+        "S128",
+        "S129",
+        "S130",
+        "S131",
+        "S132",
+        "S133",
+        "S134",
+        "S135"
+      ],
+      "first_scan": "S115",
+      "last_scan": "S135",
+      "metrics": {
+        "page_count": 21,
+        "foldout_count": 8,
+        "dominant_scribe": "Q1",
+        "scribe_hands": {
+          "Q0": 4,
+          "Q1": 10,
+          "Q2": 7
+        },
+        "layout_classes": {
+          "radial_wheel": 9,
+          "dense_text_starred": 9,
+          "botanical_single": 2,
+          "conduit_figures": 1
+        },
+        "pigment_palette_mean_shares": {
+          "vellum": 0.86522,
+          "dark_ink": 0.10895,
+          "green": 0.0118,
+          "rust_red": 0.00435,
+          "blue": 0.00393,
+          "ochre_wash": 0.00575
+        },
+        "total_tokens": 2719,
+        "total_lines": 768,
+        "t1_operational_hits": 214,
+        "t1_operational_rate": 0.07871,
+        "t1_operational_prefix_hits": 151,
+        "t1_qo_suffix_hits": 69,
+        "t1_nominal_hits": 340,
+        "t1_nominal_rate": 0.12505,
+        "t1_nominal_prefix_hits": 202,
+        "t1_nominal_suffix_hits": 163,
+        "op_to_nom_ratio": 0.6294,
+        "dedrifted_wrapper_strip_rate": 0.20044,
+        "dedrifted_pfx_strip_rate": 0.09857,
+        "dedrifted_sfx_strip_rate": 0.10739,
+        "multiplicity": {
+          "total_clause_lines": 560,
+          "mean_m": 1.0321,
+          "max_m": 3,
+          "m_ge2_count": 17,
+          "m_ge2_rate": 0.03036,
+          "counts": {
+            "x1": 543,
+            "x2": 16,
+            "x3": 1,
+            "x4_plus": 0
+          }
+        },
+        "diagram_label_count": 344,
+        "diagram_label_density_per_page": 16.381
+      },
+      "visual_observations": [
+        {
+          "scan_id": "S115",
+          "folio": "57v",
+          "act_id": "ACT_II",
+          "observed_layout_note": "Concentric radial wheel (matches auto layout).",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Four concentric text/glyph rings: two dense continuous bands alternating with two sparse standalone glyph rings",
+            "Central pale-blue circle enclosing 4 human busts with reaching arms arranged clockwise",
+            "Tiny central 6-petalled white flower framed by short radial word labels near each arm/head",
+            "Curled gather/quire mark inked in lower-right margin",
+            "Faint bleed-through of starburst motifs from the recto side"
+          ],
+          "story_role": "Opening threshold of Act II: shifts page geometry from vertical plants to concentric cyclical diagrams."
+        },
+        {
+          "scan_id": "S123",
+          "folio": "67v",
+          "act_id": "ACT_II",
+          "observed_layout_note": "Two-panel radial-diagram foldout (matches auto layout).",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Left panel: central square with green corner triangles and pale-blue/ochre swirling vortex emitting 8 compass-like stems",
+            "Four cardinal double-lined scroll-tipped stems and four diagonal stems capped with clouds, drops, crescent-sunburst, and rayed arc",
+            "Outer corners carry 3- and 4-node linked human-face constellations (lower-left in red/blue/green quadrant circle)",
+            "Right panel: central human-faced sun with blue brow band emitting wavy labeled rays to 1-, 2-, and 3-star golden/green clusters",
+            "Segmented rectangular-panel text border enclosing the entire right solar wheel"
+          ],
+          "story_role": "Explicitly links directional vortices, lunar/solar icons, human faces, and multi-star clusters with labeled rays."
+        },
+        {
+          "scan_id": "S128",
+          "folio": "70v (part)",
+          "act_id": "ACT_II",
+          "observed_layout_note": "Direct visual check corrects auto layout (`dense_text_starred`): clearly a large radial wheel foldout.",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Central pair of pale-blue/ochre fish oriented opposite ways along a blue arc with two nearby stars",
+            "Inner ring of 10 female figures standing inside cylindrical patterned tubs/battlemented alcoves holding stars",
+            "Outer ring of 20 female figures in ribbed, dotted, or striped tubs/robes, each paired with a star and short radial label",
+            "Continuous outer circular text ring framing the wheel"
+          ],
+          "story_role": "Establishes the recurring 'star-bearer in tub/vat' motif that directly anticipates Act III's bathing pools."
+        },
+        {
+          "scan_id": "S129",
+          "folio": "70v (part)",
+          "act_id": "ACT_II",
+          "observed_layout_note": "Concentric radial wheel (matches auto layout).",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Central olive-green and ochre horned quadruped (goat/ram-like) nibbling a green leafy sprig on a blue ground arc",
+            "Inner ring of 5 star-holding female figures inside cylindrical striped/patterned tubs",
+            "Outer ring of 10 star-holding female figures inside patterned tubs/tunics, each paired with a star and radial label",
+            "Outer circular text band enclosing the full cycle"
+          ],
+          "story_role": "Compact 5+10 (15-figure) celestial wheel linking quadruped imagery, plant sprig, tub-figures, and individual stars."
+        },
+        {
+          "scan_id": "S132",
+          "folio": "72v (part)",
+          "act_id": "ACT_II",
+          "observed_layout_note": "Double radial-wheel foldout in fainter pale-ochre Q2 ink (matches auto layout).",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Left wheel: central crouching pale lion/cat quadruped with a tiny dark-red spot near its haunch",
+            "Left wheel surrounded by inner ring of 10 and outer ring of 20 star-holding figures (30 total)",
+            "Right wheel: central half-length blue-robed figure holding a star/flower inside a blue-dotted sunburst halo",
+            "Right wheel ringed by two concentric bands of nude figures holding green/ochre stars with radial labels"
+          ],
+          "story_role": "Demonstrates consistent modular wheel architecture across scribe hand Q2 (lighter ink, uniform star-bearer rings)."
+        }
+      ]
+    },
+    {
+      "act_id": "ACT_III",
+      "numeral": "III",
+      "title": "Vital Fluid Conduits & Nine-Sphere Map",
+      "subtitle": "Hydraulic Pools, Cascading Vessels & the S159 Rosette Foldout",
+      "folio_range": "75r–86v",
+      "missing_inside": [],
+      "missing_boundary_after": [],
+      "t12_summary": "24 scans (incl. the giant S159 85v–86r foldout); dominated by hand Q1 (21/24 = 87.5%). Sharp grammatical pivot: Op/Nom leaps 3.5× to 2.21, wrapper stripping jumps to 34.9%, while labels concentrate heavily inside S159 (46 of 105).",
+      "t3_interpretation": "Connects sky-borne motifs directly to flowing green-water baths, arched viaducts, pouring spouts, and the monumental S159 nine-sphere diagram linking crenellated star-courts, geometric starburst domes, pipes, and walled plans via curved blue-green causeways.",
+      "hero_scan": "S145",
+      "hero_caption": "79v · Multi-tier cascade & reclining pool figure (Q1)",
+      "scan_ids": [
+        "S136",
+        "S137",
+        "S138",
+        "S139",
+        "S140",
+        "S141",
+        "S142",
+        "S143",
+        "S144",
+        "S145",
+        "S146",
+        "S147",
+        "S148",
+        "S149",
+        "S150",
+        "S151",
+        "S152",
+        "S153",
+        "S154",
+        "S155",
+        "S156",
+        "S157",
+        "S158",
+        "S159"
+      ],
+      "first_scan": "S136",
+      "last_scan": "S159",
+      "metrics": {
+        "page_count": 24,
+        "foldout_count": 3,
+        "dominant_scribe": "Q1",
+        "scribe_hands": {
+          "Q0": 0,
+          "Q1": 21,
+          "Q2": 3
+        },
+        "layout_classes": {
+          "dense_text_starred": 15,
+          "conduit_figures": 5,
+          "botanical_single": 3,
+          "radial_wheel": 1
+        },
+        "pigment_palette_mean_shares": {
+          "vellum": 0.79977,
+          "dark_ink": 0.16996,
+          "green": 0.01967,
+          "rust_red": 0.00077,
+          "blue": 0.00485,
+          "ochre_wash": 0.00497
+        },
+        "total_tokens": 7623,
+        "total_lines": 1307,
+        "t1_operational_hits": 1743,
+        "t1_operational_rate": 0.22865,
+        "t1_operational_prefix_hits": 919,
+        "t1_qo_suffix_hits": 892,
+        "t1_nominal_hits": 787,
+        "t1_nominal_rate": 0.10324,
+        "t1_nominal_prefix_hits": 525,
+        "t1_nominal_suffix_hits": 313,
+        "op_to_nom_ratio": 2.2147,
+        "dedrifted_wrapper_strip_rate": 0.34921,
+        "dedrifted_pfx_strip_rate": 0.14351,
+        "dedrifted_sfx_strip_rate": 0.21737,
+        "multiplicity": {
+          "total_clause_lines": 940,
+          "mean_m": 1.017,
+          "max_m": 2,
+          "m_ge2_count": 16,
+          "m_ge2_rate": 0.01702,
+          "counts": {
+            "x1": 924,
+            "x2": 16,
+            "x3": 0,
+            "x4_plus": 0
+          }
+        },
+        "diagram_label_count": 105,
+        "diagram_label_density_per_page": 4.375
+      },
+      "visual_observations": [
+        {
+          "scan_id": "S143",
+          "folio": "78v",
+          "act_id": "ACT_III",
+          "observed_layout_note": "Conduit-figures page (matches auto layout).",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Horizontal cutaway L-shaped emerald-green pool resting on an arched blue-windowed stone viaduct",
+            "Nine nude women seated shoulder-to-shoulder waist-deep in green water (3 upper-left bay, 6 lower-right bay)",
+            "Curved blue-white conduit pipe descending directly from the opening of the upper prose block into the pool",
+            "Two Q1 prose paragraphs framing the pool above and below"
+          ],
+          "story_role": "Shows Act III's signature physical grammar: text literally feeds into an engineered hydraulic vessel/bath."
+        },
+        {
+          "scan_id": "S145",
+          "folio": "79v",
+          "act_id": "ACT_III",
+          "observed_layout_note": "Conduit-figures page (matches auto layout).",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Left-margin vertical hydraulic cascade spanning the full page height beside 6 Q1 prose paragraphs",
+            "Top blue umbrella-like canopy showerhead over a standing woman in a flared spout",
+            "Bent pipe pouring onto a second bathing woman in a curved cistern, dropping to a third funnel-vase figure",
+            "Narrow vertical drop into a double-spouted lower basin emptying onto a reclining tailed figure in green meadow/pool",
+            "Three small running quadrupeds (dog/fox/lamb-like) flanking the bottom green basin"
+          ],
+          "story_role": "Most elaborate single-page hydraulic process diagram—visually mapping stepped downward flow across tiers."
+        },
+        {
+          "scan_id": "S159",
+          "folio": "85v–86r",
+          "act_id": "ACT_III",
+          "observed_layout_note": "Giant multi-panel foldout (9 linked spheres/rosettes, Q2 hand).",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "R1 (top-left): Concentric rippled oval basin with blue/ochre petal rings and a bundle of 4 cylindrical pipes jutting SE",
+            "R2 (top-center): 12-spoke dark-blue starburst alternating with 12 star-dotted ochre sectors; 10 labeled scalloped bays; dotted hourglass funnel south",
+            "R3 (top-right): Dense circular field of ~100 tiny stars ringed by crenellated turret walls, cloud arcs, and sloped roof discharging south",
+            "R4 (mid-left): Pale radial cloud/scallop disc split by fold crease, joined north and south via blue-green causeways (lozenge junction basin below)",
+            "R5 (center hub): Scalloped masonry rim studded with paired/tripled tubular chimneys/nozzles enclosing 4 bulbous urn-vessels supporting a starry canopy",
+            "R6 (mid-right): Circular basin bordered by thick blue-green droplet/pebble collar around swirling pale-blue water lines and stepped wall notches",
+            "R7 (bottom-left): Star-speckled central oval seed with blue-green wavy radiating arms plus small detached circular seal emblem lower-left",
+            "R8 (bottom-center): 8-spoke dark-blue starburst alternating with 8 star-dotted ochre/pale sectors; 7 labeled bays; chevron funnel north",
+            "R9 (bottom-right): Fortified architectural plan inside a star-field featuring striped crenellated walls/arcades and a blue-white X-cross square"
+          ],
+          "story_role": "The codex's monumental system map: synthesizes pipes, urns, starbursts, star-courts, swirling waters, and walled enclosures into one networked 3×3 diagram."
+        }
+      ]
+    },
+    {
+      "act_id": "ACT_IV",
+      "numeral": "IV",
+      "title": "Organ-to-Vessel Compounding",
+      "subtitle": "Detached Roots, Herbs & Ornate Apothecary Jars",
+      "folio_range": "87r–102v",
+      "missing_inside": [
+        91,
+        92,
+        97,
+        98
+      ],
+      "missing_boundary_after": [],
+      "t12_summary": "24 scans (missing f.91–92, 97–98) spanning all three hands (Q0: 12, Q1: 8, Q2: 4). Returns cleanly to catalog grammar: Op/Nom drops back to 1.11, wrapper stripping dips to 22.3%, and label density rebounds to 11.67/page (280 labels).",
+      "t3_interpretation": "Disassembles Act I's whole plants into modular roots, bulbs, sprigs, and leaves arranged in shelved rows beside stacked turned/glazed vessels and cylindrical jars—visually indexing ingredients to storage containers and compact preparation notes.",
+      "hero_scan": "S163",
+      "hero_caption": "88v–89r · 9 stacked vessels paired with roots (Q2)",
+      "scan_ids": [
+        "S160",
+        "S161",
+        "S162",
+        "S163",
+        "S164",
+        "S165",
+        "S166",
+        "S167",
+        "S168",
+        "S169",
+        "S170",
+        "S171",
+        "S172",
+        "S173",
+        "S174",
+        "S175",
+        "S176",
+        "S177",
+        "S178",
+        "S179",
+        "S180",
+        "S181",
+        "S182",
+        "S183"
+      ],
+      "first_scan": "S160",
+      "last_scan": "S183",
+      "metrics": {
+        "page_count": 24,
+        "foldout_count": 6,
+        "dominant_scribe": "Q0",
+        "scribe_hands": {
+          "Q0": 12,
+          "Q1": 8,
+          "Q2": 4
+        },
+        "layout_classes": {
+          "miniature_grid_catalog": 14,
+          "botanical_single": 10
+        },
+        "pigment_palette_mean_shares": {
+          "vellum": 0.76349,
+          "dark_ink": 0.12189,
+          "green": 0.07123,
+          "rust_red": 0.0258,
+          "blue": 0.00471,
+          "ochre_wash": 0.01288
+        },
+        "total_tokens": 3815,
+        "total_lines": 1041,
+        "t1_operational_hits": 452,
+        "t1_operational_rate": 0.11848,
+        "t1_operational_prefix_hits": 334,
+        "t1_qo_suffix_hits": 127,
+        "t1_nominal_hits": 407,
+        "t1_nominal_rate": 0.10668,
+        "t1_nominal_prefix_hits": 225,
+        "t1_nominal_suffix_hits": 217,
+        "op_to_nom_ratio": 1.1106,
+        "dedrifted_wrapper_strip_rate": 0.2228,
+        "dedrifted_pfx_strip_rate": 0.10747,
+        "dedrifted_sfx_strip_rate": 0.12425,
+        "multiplicity": {
+          "total_clause_lines": 852,
+          "mean_m": 1.0246,
+          "max_m": 3,
+          "m_ge2_count": 20,
+          "m_ge2_rate": 0.02347,
+          "counts": {
+            "x1": 832,
+            "x2": 19,
+            "x3": 1,
+            "x4_plus": 0
+          }
+        },
+        "diagram_label_count": 280,
+        "diagram_label_density_per_page": 11.6667
+      },
+      "visual_observations": [
+        {
+          "scan_id": "S163",
+          "folio": "88v–89r",
+          "act_id": "ACT_IV",
+          "observed_layout_note": "3-panel foldout catalog matrix (matches auto layout).",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Three vertical columns of stacked ornate turned/glazed apothecary vessels (9 jars total across 3 panels)",
+            "Panel 1 jars: tall tiered red/green/ochre lidded albarelli; Panel 2: slender red/blue/ochre flasks; Panel 3: ribbed green/rust chalices",
+            "27+ detached roots, bulbs, tubers, and leafy sprigs arranged across 3 horizontal tiers with crisp single-word labels beneath",
+            "Compact prose compounding blocks interleaved between root-and-vessel shelves"
+          ],
+          "story_role": "Clearest visual proof of Act IV's modular indexing: whole plants broken into root/leaf parts paired with distinct containers."
+        },
+        {
+          "scan_id": "S179",
+          "folio": "100v–101r",
+          "act_id": "ACT_IV",
+          "observed_layout_note": "3-panel foldout herbal-to-vessel catalog (matches auto layout).",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Four cylindrical apothecary jars: banded blue/red/ochre tall jar (panel 1 top-left), 2 blue-rimmed jars (panel 2 left), 1 pale lidded jar (panel 2 bottom)",
+            "~35+ detached herbs, twigs, bulbous roots, and blue/green blooms arranged in horizontal catalog shelves",
+            "Single-word labels placed neatly beneath specimen rows",
+            "Three compact compounding prose blocks inserted across the lower/middle spread"
+          ],
+          "story_role": "Closing foldout of Act IV showing maximum specimen-to-container density right before the jump to star-keyed prose."
+        }
+      ]
+    },
+    {
+      "act_id": "ACT_V",
+      "numeral": "V",
+      "title": "Star-Keyed Operational Canon & Coda",
+      "subtitle": "Margin-Starred Recipe Procedures & the 116v Back-Flyleaf Coda",
+      "folio_range": "103r–116v (+S208)",
+      "missing_inside": [
+        109,
+        110
+      ],
+      "missing_boundary_after": [],
+      "t12_summary": "24 numbered scans + S208 back flyleaf recto (missing f.109–110); split Q0 (13) and Q1 (11) with 1 Q2 page. Peak operational register of the entire codex: Op/Nom = 2.76 (4.4× Act II), wrapper stripping 36.9%, and lowest label density (1.44/page).",
+      "t3_interpretation": "Strips away all plant, pool, and jar drawings to leave dense, margin-to-margin prose paragraphs keyed by alternating rust-red, ochre, and tinted 7–8-pointed stars—ending on 116r's unstarred closing block and 116v's distinct later-ink marginal coda.",
+      "hero_scan": "S190",
+      "hero_caption": "106r · Alternating star-keyed prose canon (Q0)",
+      "scan_ids": [
+        "S184",
+        "S185",
+        "S186",
+        "S187",
+        "S188",
+        "S189",
+        "S190",
+        "S191",
+        "S192",
+        "S193",
+        "S194",
+        "S195",
+        "S196",
+        "S197",
+        "S198",
+        "S199",
+        "S200",
+        "S201",
+        "S202",
+        "S203",
+        "S204",
+        "S205",
+        "S206",
+        "S207",
+        "S208"
+      ],
+      "first_scan": "S184",
+      "last_scan": "S208",
+      "metrics": {
+        "page_count": 25,
+        "foldout_count": 0,
+        "dominant_scribe": "Q0",
+        "scribe_hands": {
+          "Q0": 13,
+          "Q1": 11,
+          "Q2": 1
+        },
+        "layout_classes": {
+          "dense_text_starred": 25
+        },
+        "pigment_palette_mean_shares": {
+          "vellum": 0.80989,
+          "dark_ink": 0.18244,
+          "green": 6e-05,
+          "rust_red": 0.00129,
+          "blue": 7e-05,
+          "ochre_wash": 0.00624
+        },
+        "total_tokens": 10097,
+        "total_lines": 1362,
+        "t1_operational_hits": 2436,
+        "t1_operational_rate": 0.24126,
+        "t1_operational_prefix_hits": 1433,
+        "t1_qo_suffix_hits": 1084,
+        "t1_nominal_hits": 882,
+        "t1_nominal_rate": 0.08735,
+        "t1_nominal_prefix_hits": 572,
+        "t1_nominal_suffix_hits": 352,
+        "op_to_nom_ratio": 2.7619,
+        "dedrifted_wrapper_strip_rate": 0.36922,
+        "dedrifted_pfx_strip_rate": 0.16431,
+        "dedrifted_sfx_strip_rate": 0.2164,
+        "multiplicity": {
+          "total_clause_lines": 940,
+          "mean_m": 1.0213,
+          "max_m": 2,
+          "m_ge2_count": 20,
+          "m_ge2_rate": 0.02128,
+          "counts": {
+            "x1": 920,
+            "x2": 20,
+            "x3": 0,
+            "x4_plus": 0
+          }
+        },
+        "diagram_label_count": 36,
+        "diagram_label_density_per_page": 1.44
+      },
+      "visual_observations": [
+        {
+          "scan_id": "S190",
+          "folio": "106r",
+          "act_id": "ACT_V",
+          "observed_layout_note": "Dense text with marginal stars (matches auto layout).",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Folio numeral '106' inked top-right",
+            "15 stacked prose paragraphs filling margin to margin with zero illustrations",
+            "Each paragraph indexed in the left margin by a hand-drawn 7-to-8-pointed star",
+            "Stars alternate rust-red, pale ochre, blue-tinted, and uncolored ink"
+          ],
+          "story_role": "Archetypal Act V operational canon page: replaces pictorial headers with color-coded marginal star markers."
+        },
+        {
+          "scan_id": "S205",
+          "folio": "115v",
+          "act_id": "ACT_V",
+          "observed_layout_note": "Dense text with marginal stars (matches auto layout).",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "13 stacked dark-ink Q0 prose paragraphs with crisp gallows-style paragraph openers",
+            "Left-margin column of alternating ochre, rust-red, and uncolored 7-to-8-pointed stars",
+            "Minor faint bleed-through on bottom-left margin; clean worn edge strip"
+          ],
+          "story_role": "Sustains the uniform star-keyed recipe format right up to the codex's penultimate numbered recto/verso."
+        },
+        {
+          "scan_id": "S206",
+          "folio": "116r",
+          "act_id": "ACT_V",
+          "observed_layout_note": "Dense text with marginal stars plus unstarred coda block (matches auto layout).",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Folio numeral '116' inked top-right",
+            "Upper half: 9 starred prose paragraphs in crisp alternating rust-red, ochre, and dark stars",
+            "Lower half: 1 large unstarred closing prose block (18+ lines) filling the remainder of the page",
+            "No illustrations anywhere on the leaf"
+          ],
+          "story_role": "Visual endpoint of the primary canon: the shift from starred entries to a long unstarred block signals a closing epilogue/summary."
+        },
+        {
+          "scan_id": "S207",
+          "folio": "116v",
+          "act_id": "ACT_V",
+          "observed_layout_note": "Mostly blank aged back leaf with 4-line top inscription and marginal sketches.",
+          "epistemic_tier": "T3",
+          "visual_elements": [
+            "Mostly blank aged/stained vellum bearing diagonal fold creases and scattered wormholes",
+            "Top-left: 4 short horizontal inscription lines; lines 2–3 broken by '+' cross delimiters (23 segments total)",
+            "Far top-left margin: two tiny delicate sketches—a horned quadruped/goat above a small standing human figure",
+            "Optically distinct later ink: dramatically warmer and thinner than the primary manuscript hand"
+          ],
+          "story_role": "Physical coda confirming later reader/owner interaction on the blank back leaf rather than primary scribe prose."
+        }
+      ],
+      "includes_back_flyleaf": true,
+      "numbered_folio_scans": 24
+    }
+  ],
+  "storyboard_cards": [
+    {
+      "card_index": 1,
+      "card_id": "CARD_01",
+      "act_id": "ACT_I",
+      "act_numeral": "I",
+      "scan_id": "S015",
+      "folio": "6v",
+      "title": "Living Materia Opens: Prickly Heads & Star Leaves",
+      "visual_story_t3": "Whole-plant entry by Hand Q0 pairing fibrous uncolored roots with five palmate green leaves and six bristled dark-blue heads.",
+      "empirical_anchor_t12": "Op/Nom 1.24 across Act I (Q0/Q1 balance); paint wash applied over dark outlines (p = 3.9e-15).",
+      "act_op_to_nom_ratio": 1.2413,
+      "act_label_density": 2.8288,
+      "act_wrapper_strip_rate": 0.23349,
+      "linked_cross_act_threads": [],
+      "epistemic_badges": [
+        "T1/T2 Proven Structure",
+        "T3 Holistic Visual-Story Synthesis"
+      ]
+    },
+    {
+      "card_index": 2,
+      "card_id": "CARD_02",
+      "act_id": "ACT_I",
+      "act_numeral": "I",
+      "scan_id": "S045",
+      "folio": "22v",
+      "title": "Underground Anatomy: The Ringed Red Root",
+      "visual_story_t3": "One of the codex's most stylized roots—a rust-red thorny horizontal stock with cylindrical collars—supporting scalloped leaves and a blue-gold bud.",
+      "empirical_anchor_t12": "Hand Q0 leads Act I (63/111 scans); root morphology varies starkly across folios.",
+      "act_op_to_nom_ratio": 1.2413,
+      "act_label_density": 2.8288,
+      "act_wrapper_strip_rate": 0.23349,
+      "linked_cross_act_threads": [],
+      "epistemic_badges": [
+        "T1/T2 Proven Structure",
+        "T3 Holistic Visual-Story Synthesis"
+      ]
+    },
+    {
+      "card_index": 3,
+      "card_id": "CARD_03",
+      "act_id": "ACT_I",
+      "act_numeral": "I",
+      "scan_id": "S064",
+      "folio": "32r",
+      "title": "The Second Botanical Hand: Book B (Q1)",
+      "visual_story_t3": "Smaller, neater Q1 script and finer branching stems mark a deliberate workshop shift from Book A's bold foliage to dense, slender-stemmed entries.",
+      "empirical_anchor_t12": "Scribe contiguity Z = -5.91 (p < 0.001): Q0/Q1 hands cluster in contiguous quires.",
+      "act_op_to_nom_ratio": 1.2413,
+      "act_label_density": 2.8288,
+      "act_wrapper_strip_rate": 0.23349,
+      "linked_cross_act_threads": [],
+      "epistemic_badges": [
+        "T1/T2 Proven Structure",
+        "T3 Holistic Visual-Story Synthesis"
+      ]
+    },
+    {
+      "card_index": 4,
+      "card_id": "CARD_04",
+      "act_id": "ACT_I",
+      "act_numeral": "I",
+      "scan_id": "S112",
+      "folio": "56r",
+      "title": "Spiral Bloom at the Botanical Horizon",
+      "visual_story_t3": "At folio 56r, roots yield to a scaly bract sheath and the top bloom coils into a radial spiral of dark-blue petals—foreshadowing Act II's wheels.",
+      "empirical_anchor_t12": "Final threshold of Act I (1r–57r); 57v flips instantly into concentric radial rings.",
+      "act_op_to_nom_ratio": 1.2413,
+      "act_label_density": 2.8288,
+      "act_wrapper_strip_rate": 0.23349,
+      "linked_cross_act_threads": [
+        {
+          "src": "S112",
+          "dst": "S179",
+          "q": null
+        }
+      ],
+      "epistemic_badges": [
+        "T1/T2 Proven Structure",
+        "T3 Holistic Visual-Story Synthesis"
+      ]
+    },
+    {
+      "card_index": 5,
+      "card_id": "CARD_05",
+      "act_id": "ACT_II",
+      "act_numeral": "II",
+      "scan_id": "S115",
+      "folio": "57v",
+      "title": "Threshold of the Cycles: Four-Ring Wheel",
+      "visual_story_t3": "Continuous circular script bands alternate with sparse standalone glyph wheels around four reaching human busts framing a central white flower.",
+      "empirical_anchor_t12": "Act II flips grammar to nominal naming: Op/Nom plunges to 0.63; labels surge to 16.38/page.",
+      "act_op_to_nom_ratio": 0.6294,
+      "act_label_density": 16.381,
+      "act_wrapper_strip_rate": 0.20044,
+      "linked_cross_act_threads": [],
+      "epistemic_badges": [
+        "T1/T2 Proven Structure",
+        "T3 Holistic Visual-Story Synthesis"
+      ]
+    },
+    {
+      "card_index": 6,
+      "card_id": "CARD_06",
+      "act_id": "ACT_II",
+      "act_numeral": "II",
+      "scan_id": "S123",
+      "folio": "67v",
+      "title": "Vortex Rose & Human-Faced Sun",
+      "visual_story_t3": "A two-panel celestial spread uniting an 8-stem directional wind/water rose (with lunar/cloud tips) and a human-faced sun radiating labeled star-rays.",
+      "empirical_anchor_t12": "Missing folios 59–64 precede this surviving astronomical core inside Act II.",
+      "act_op_to_nom_ratio": 0.6294,
+      "act_label_density": 16.381,
+      "act_wrapper_strip_rate": 0.20044,
+      "linked_cross_act_threads": [],
+      "epistemic_badges": [
+        "T1/T2 Proven Structure",
+        "T3 Holistic Visual-Story Synthesis"
+      ]
+    },
+    {
+      "card_index": 7,
+      "card_id": "CARD_07",
+      "act_id": "ACT_II",
+      "act_numeral": "II",
+      "scan_id": "S128",
+      "folio": "70v (part)",
+      "title": "Paired-Fish Star-Bearers: Thirty Figures in Tubs",
+      "visual_story_t3": "Two central fish float inside concentric rings of 10 + 20 female figures standing in striped/ribbed tubs and holding 7–8-pointed stars with radial tags.",
+      "empirical_anchor_t12": "Introduces the tub-figure motif that transforms into flowing baths right after missing f.74.",
+      "act_op_to_nom_ratio": 0.6294,
+      "act_label_density": 16.381,
+      "act_wrapper_strip_rate": 0.20044,
+      "linked_cross_act_threads": [],
+      "epistemic_badges": [
+        "T1/T2 Proven Structure",
+        "T3 Holistic Visual-Story Synthesis"
+      ]
+    },
+    {
+      "card_index": 8,
+      "card_id": "CARD_08",
+      "act_id": "ACT_III",
+      "act_numeral": "III",
+      "scan_id": "S143",
+      "folio": "78v",
+      "title": "Crossing Missing f.74 into Engineered Baths",
+      "visual_story_t3": "Nine figures sit in an L-shaped emerald pool atop an arched blue-windowed viaduct; a curved pipe descends straight from the prose margin into the water.",
+      "empirical_anchor_t12": "Sharpest pivot in the codex: Op/Nom leaps 3.5× (0.63 → 2.21); Q1 controls 21/24 (87.5%) of Act III.",
+      "act_op_to_nom_ratio": 2.2147,
+      "act_label_density": 4.375,
+      "act_wrapper_strip_rate": 0.34921,
+      "linked_cross_act_threads": [],
+      "epistemic_badges": [
+        "T1/T2 Proven Structure",
+        "T3 Holistic Visual-Story Synthesis"
+      ]
+    },
+    {
+      "card_index": 9,
+      "card_id": "CARD_09",
+      "act_id": "ACT_III",
+      "act_numeral": "III",
+      "scan_id": "S145",
+      "folio": "79v",
+      "title": "Vertical Cascade: Sky Canopy to Meadow Pool",
+      "visual_story_t3": "A full-height plumbing cascade drops from a blue canopy showerhead through three bathing tiers to a reclining tailed figure flanked by three quadrupeds.",
+      "empirical_anchor_t12": "Act III wrapper stripping jumps from 20.0% to 34.9%—reflecting formulaic procedural lines.",
+      "act_op_to_nom_ratio": 2.2147,
+      "act_label_density": 4.375,
+      "act_wrapper_strip_rate": 0.34921,
+      "linked_cross_act_threads": [],
+      "epistemic_badges": [
+        "T1/T2 Proven Structure",
+        "T3 Holistic Visual-Story Synthesis"
+      ]
+    },
+    {
+      "card_index": 10,
+      "card_id": "CARD_10",
+      "act_id": "ACT_III",
+      "act_numeral": "III",
+      "scan_id": "S159",
+      "folio": "85v and 86r (foldout)",
+      "title": "The Nine-Sphere System Map (85v–86r)",
+      "visual_story_t3": "Monumental 3×3 foldout linking pipes (R1), 12- and 8-spoke starbursts (R2/R8), star-courts (R3), nozzle-rimmed urns (R5), swirling basins (R6), and walled plans (R9).",
+      "empirical_anchor_t12": "46 labels_v4 tags + 63 prose words; painted in Q2's distinctive pale-ochre/lapis wash.",
+      "act_op_to_nom_ratio": 2.2147,
+      "act_label_density": 4.375,
+      "act_wrapper_strip_rate": 0.34921,
+      "linked_cross_act_threads": [
+        {
+          "src": "S124",
+          "dst": "S159",
+          "q": null
+        }
+      ],
+      "epistemic_badges": [
+        "T1/T2 Proven Structure",
+        "T3 Holistic Visual-Story Synthesis"
+      ]
+    },
+    {
+      "card_index": 11,
+      "card_id": "CARD_11",
+      "act_id": "ACT_IV",
+      "act_numeral": "IV",
+      "scan_id": "S163",
+      "folio": "88v and 89r",
+      "title": "Apothecary Matrix: Roots to Stacked Jars",
+      "visual_story_t3": "Nine turned/glazed vessels across 3 panels align with shelved, detached roots and sprigs—continuing onto S179's 4 cylindrical jars and 35+ labeled herbs.",
+      "empirical_anchor_t12": "Act IV rebounds to catalog mode: Op/Nom drops to 1.11, labels jump to 11.67/page (S163: 40, S179: 24).",
+      "act_op_to_nom_ratio": 1.1106,
+      "act_label_density": 11.6667,
+      "act_wrapper_strip_rate": 0.2228,
+      "linked_cross_act_threads": [],
+      "epistemic_badges": [
+        "T1/T2 Proven Structure",
+        "T3 Holistic Visual-Story Synthesis"
+      ]
+    },
+    {
+      "card_index": 12,
+      "card_id": "CARD_12",
+      "act_id": "ACT_V",
+      "act_numeral": "V",
+      "scan_id": "S190",
+      "folio": "106r",
+      "title": "Star-Keyed Operational Canon & 116v Coda",
+      "visual_story_t3": "Zero illustrations remain: 15 paragraphs on 106r open beside alternating rust-red/ochre stars, continuing to 116r's unstarred epilogue and 116v's later marginalia.",
+      "empirical_anchor_t12": "Peak Op/Nom = 2.76 (4.4× Act II), 36.9% wrapper strip, 1.44 labels/page; S207 warmth d = +1.58.",
+      "act_op_to_nom_ratio": 2.7619,
+      "act_label_density": 1.44,
+      "act_wrapper_strip_rate": 0.36922,
+      "linked_cross_act_threads": [],
+      "epistemic_badges": [
+        "T1/T2 Proven Structure",
+        "T3 Holistic Visual-Story Synthesis"
+      ]
+    }
+  ],
+  "pivotal_visual_observations": [
+    {
+      "scan_id": "S015",
+      "folio": "6v",
+      "act_id": "ACT_I",
+      "observed_layout_note": "Single whole botanical plant (matches auto layout).",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Tall right-side botanical drawing framed by two stacked left prose paragraphs",
+        "Branching pale/ochre fibrous root tangle left uncolored",
+        "Five large green 7-pointed palmate/star-shaped leaves",
+        "Six spherical bristled green-and-dark-blue seed/flower heads (1 mid, 5 upper)",
+        "Faint green recto bleed-through showing two fern-like fronds"
+      ],
+      "story_role": "Exemplar of Book A (Q0) living-materia entry emphasizing leaf geometry and bristled seed heads."
+    },
+    {
+      "scan_id": "S045",
+      "folio": "22v",
+      "act_id": "ACT_I",
+      "observed_layout_note": "Direct visual check corrects auto layout (`miniature_grid_catalog`): clearly a single botanical plant.",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Bright rust-red thorny horizontal rootstock with linked cylindrical collar/ring segments",
+        "Pale ribbed bulbous crown rising into pleated yellow-ochre and green stalks",
+        "Three opposite pairs of scalloped/crenated green leaves with pale ruffled edges",
+        "Single cupped white/cream apical bud tipped with dark-blue and golden-ochre scales",
+        "Two left prose blocks plus a compact 4-line block at upper right"
+      ],
+      "story_role": "Showcases the workshop's stylized root anatomy—foregrounding distinctive root shapes alongside blooms."
+    },
+    {
+      "scan_id": "S064",
+      "folio": "32r",
+      "act_id": "ACT_I",
+      "observed_layout_note": "Single botanical plant in smaller neater Q1 script (matches auto layout).",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Folio numeral '32' inked in upper-right corner",
+        "Slender yellow-green branched stem bearing ~16-18 smooth ovate dark-green leaves",
+        "Four upright conical flower spikes speckled with dark-blue, white, and ochre florets",
+        "Shallow horizontal ladder/comb-like pale-green striated root block",
+        "Compact Q1 prose arranged left of stem plus 4 short upper-right lines"
+      ],
+      "story_role": "Marks the visual/scribal contrast of Botanical Book B (Q1): neater hand, finer stems, denser prose lines."
+    },
+    {
+      "scan_id": "S112",
+      "folio": "56r",
+      "act_id": "ACT_I",
+      "observed_layout_note": "Single composite botanical plant near end of Act I (matches auto layout).",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Folio numeral '56' inked in upper-right corner",
+        "Pale uncolored overlapping scale/bract sheath at base rather than trailing roots",
+        "Mid-stem pair of dark-blue rounded discs framed by spiky pale-green sunburst rays",
+        "Upper-right sweeping spiral coil studded with ~14-16 pointed dark-blue radiating petals",
+        "Top-left circular dark-blue flower with a pale 5-lobed central pinwheel"
+      ],
+      "story_role": "Bridges Act I's organic plant world toward Act II's spiral and radial cosmic geometries."
+    },
+    {
+      "scan_id": "S115",
+      "folio": "57v",
+      "act_id": "ACT_II",
+      "observed_layout_note": "Concentric radial wheel (matches auto layout).",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Four concentric text/glyph rings: two dense continuous bands alternating with two sparse standalone glyph rings",
+        "Central pale-blue circle enclosing 4 human busts with reaching arms arranged clockwise",
+        "Tiny central 6-petalled white flower framed by short radial word labels near each arm/head",
+        "Curled gather/quire mark inked in lower-right margin",
+        "Faint bleed-through of starburst motifs from the recto side"
+      ],
+      "story_role": "Opening threshold of Act II: shifts page geometry from vertical plants to concentric cyclical diagrams."
+    },
+    {
+      "scan_id": "S123",
+      "folio": "67v",
+      "act_id": "ACT_II",
+      "observed_layout_note": "Two-panel radial-diagram foldout (matches auto layout).",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Left panel: central square with green corner triangles and pale-blue/ochre swirling vortex emitting 8 compass-like stems",
+        "Four cardinal double-lined scroll-tipped stems and four diagonal stems capped with clouds, drops, crescent-sunburst, and rayed arc",
+        "Outer corners carry 3- and 4-node linked human-face constellations (lower-left in red/blue/green quadrant circle)",
+        "Right panel: central human-faced sun with blue brow band emitting wavy labeled rays to 1-, 2-, and 3-star golden/green clusters",
+        "Segmented rectangular-panel text border enclosing the entire right solar wheel"
+      ],
+      "story_role": "Explicitly links directional vortices, lunar/solar icons, human faces, and multi-star clusters with labeled rays."
+    },
+    {
+      "scan_id": "S128",
+      "folio": "70v (part)",
+      "act_id": "ACT_II",
+      "observed_layout_note": "Direct visual check corrects auto layout (`dense_text_starred`): clearly a large radial wheel foldout.",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Central pair of pale-blue/ochre fish oriented opposite ways along a blue arc with two nearby stars",
+        "Inner ring of 10 female figures standing inside cylindrical patterned tubs/battlemented alcoves holding stars",
+        "Outer ring of 20 female figures in ribbed, dotted, or striped tubs/robes, each paired with a star and short radial label",
+        "Continuous outer circular text ring framing the wheel"
+      ],
+      "story_role": "Establishes the recurring 'star-bearer in tub/vat' motif that directly anticipates Act III's bathing pools."
+    },
+    {
+      "scan_id": "S129",
+      "folio": "70v (part)",
+      "act_id": "ACT_II",
+      "observed_layout_note": "Concentric radial wheel (matches auto layout).",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Central olive-green and ochre horned quadruped (goat/ram-like) nibbling a green leafy sprig on a blue ground arc",
+        "Inner ring of 5 star-holding female figures inside cylindrical striped/patterned tubs",
+        "Outer ring of 10 star-holding female figures inside patterned tubs/tunics, each paired with a star and radial label",
+        "Outer circular text band enclosing the full cycle"
+      ],
+      "story_role": "Compact 5+10 (15-figure) celestial wheel linking quadruped imagery, plant sprig, tub-figures, and individual stars."
+    },
+    {
+      "scan_id": "S132",
+      "folio": "72v (part)",
+      "act_id": "ACT_II",
+      "observed_layout_note": "Double radial-wheel foldout in fainter pale-ochre Q2 ink (matches auto layout).",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Left wheel: central crouching pale lion/cat quadruped with a tiny dark-red spot near its haunch",
+        "Left wheel surrounded by inner ring of 10 and outer ring of 20 star-holding figures (30 total)",
+        "Right wheel: central half-length blue-robed figure holding a star/flower inside a blue-dotted sunburst halo",
+        "Right wheel ringed by two concentric bands of nude figures holding green/ochre stars with radial labels"
+      ],
+      "story_role": "Demonstrates consistent modular wheel architecture across scribe hand Q2 (lighter ink, uniform star-bearer rings)."
+    },
+    {
+      "scan_id": "S143",
+      "folio": "78v",
+      "act_id": "ACT_III",
+      "observed_layout_note": "Conduit-figures page (matches auto layout).",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Horizontal cutaway L-shaped emerald-green pool resting on an arched blue-windowed stone viaduct",
+        "Nine nude women seated shoulder-to-shoulder waist-deep in green water (3 upper-left bay, 6 lower-right bay)",
+        "Curved blue-white conduit pipe descending directly from the opening of the upper prose block into the pool",
+        "Two Q1 prose paragraphs framing the pool above and below"
+      ],
+      "story_role": "Shows Act III's signature physical grammar: text literally feeds into an engineered hydraulic vessel/bath."
+    },
+    {
+      "scan_id": "S145",
+      "folio": "79v",
+      "act_id": "ACT_III",
+      "observed_layout_note": "Conduit-figures page (matches auto layout).",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Left-margin vertical hydraulic cascade spanning the full page height beside 6 Q1 prose paragraphs",
+        "Top blue umbrella-like canopy showerhead over a standing woman in a flared spout",
+        "Bent pipe pouring onto a second bathing woman in a curved cistern, dropping to a third funnel-vase figure",
+        "Narrow vertical drop into a double-spouted lower basin emptying onto a reclining tailed figure in green meadow/pool",
+        "Three small running quadrupeds (dog/fox/lamb-like) flanking the bottom green basin"
+      ],
+      "story_role": "Most elaborate single-page hydraulic process diagram—visually mapping stepped downward flow across tiers."
+    },
+    {
+      "scan_id": "S159",
+      "folio": "85v–86r",
+      "act_id": "ACT_III",
+      "observed_layout_note": "Giant multi-panel foldout (9 linked spheres/rosettes, Q2 hand).",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "R1 (top-left): Concentric rippled oval basin with blue/ochre petal rings and a bundle of 4 cylindrical pipes jutting SE",
+        "R2 (top-center): 12-spoke dark-blue starburst alternating with 12 star-dotted ochre sectors; 10 labeled scalloped bays; dotted hourglass funnel south",
+        "R3 (top-right): Dense circular field of ~100 tiny stars ringed by crenellated turret walls, cloud arcs, and sloped roof discharging south",
+        "R4 (mid-left): Pale radial cloud/scallop disc split by fold crease, joined north and south via blue-green causeways (lozenge junction basin below)",
+        "R5 (center hub): Scalloped masonry rim studded with paired/tripled tubular chimneys/nozzles enclosing 4 bulbous urn-vessels supporting a starry canopy",
+        "R6 (mid-right): Circular basin bordered by thick blue-green droplet/pebble collar around swirling pale-blue water lines and stepped wall notches",
+        "R7 (bottom-left): Star-speckled central oval seed with blue-green wavy radiating arms plus small detached circular seal emblem lower-left",
+        "R8 (bottom-center): 8-spoke dark-blue starburst alternating with 8 star-dotted ochre/pale sectors; 7 labeled bays; chevron funnel north",
+        "R9 (bottom-right): Fortified architectural plan inside a star-field featuring striped crenellated walls/arcades and a blue-white X-cross square"
+      ],
+      "story_role": "The codex's monumental system map: synthesizes pipes, urns, starbursts, star-courts, swirling waters, and walled enclosures into one networked 3×3 diagram."
+    },
+    {
+      "scan_id": "S163",
+      "folio": "88v–89r",
+      "act_id": "ACT_IV",
+      "observed_layout_note": "3-panel foldout catalog matrix (matches auto layout).",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Three vertical columns of stacked ornate turned/glazed apothecary vessels (9 jars total across 3 panels)",
+        "Panel 1 jars: tall tiered red/green/ochre lidded albarelli; Panel 2: slender red/blue/ochre flasks; Panel 3: ribbed green/rust chalices",
+        "27+ detached roots, bulbs, tubers, and leafy sprigs arranged across 3 horizontal tiers with crisp single-word labels beneath",
+        "Compact prose compounding blocks interleaved between root-and-vessel shelves"
+      ],
+      "story_role": "Clearest visual proof of Act IV's modular indexing: whole plants broken into root/leaf parts paired with distinct containers."
+    },
+    {
+      "scan_id": "S179",
+      "folio": "100v–101r",
+      "act_id": "ACT_IV",
+      "observed_layout_note": "3-panel foldout herbal-to-vessel catalog (matches auto layout).",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Four cylindrical apothecary jars: banded blue/red/ochre tall jar (panel 1 top-left), 2 blue-rimmed jars (panel 2 left), 1 pale lidded jar (panel 2 bottom)",
+        "~35+ detached herbs, twigs, bulbous roots, and blue/green blooms arranged in horizontal catalog shelves",
+        "Single-word labels placed neatly beneath specimen rows",
+        "Three compact compounding prose blocks inserted across the lower/middle spread"
+      ],
+      "story_role": "Closing foldout of Act IV showing maximum specimen-to-container density right before the jump to star-keyed prose."
+    },
+    {
+      "scan_id": "S190",
+      "folio": "106r",
+      "act_id": "ACT_V",
+      "observed_layout_note": "Dense text with marginal stars (matches auto layout).",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Folio numeral '106' inked top-right",
+        "15 stacked prose paragraphs filling margin to margin with zero illustrations",
+        "Each paragraph indexed in the left margin by a hand-drawn 7-to-8-pointed star",
+        "Stars alternate rust-red, pale ochre, blue-tinted, and uncolored ink"
+      ],
+      "story_role": "Archetypal Act V operational canon page: replaces pictorial headers with color-coded marginal star markers."
+    },
+    {
+      "scan_id": "S205",
+      "folio": "115v",
+      "act_id": "ACT_V",
+      "observed_layout_note": "Dense text with marginal stars (matches auto layout).",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "13 stacked dark-ink Q0 prose paragraphs with crisp gallows-style paragraph openers",
+        "Left-margin column of alternating ochre, rust-red, and uncolored 7-to-8-pointed stars",
+        "Minor faint bleed-through on bottom-left margin; clean worn edge strip"
+      ],
+      "story_role": "Sustains the uniform star-keyed recipe format right up to the codex's penultimate numbered recto/verso."
+    },
+    {
+      "scan_id": "S206",
+      "folio": "116r",
+      "act_id": "ACT_V",
+      "observed_layout_note": "Dense text with marginal stars plus unstarred coda block (matches auto layout).",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Folio numeral '116' inked top-right",
+        "Upper half: 9 starred prose paragraphs in crisp alternating rust-red, ochre, and dark stars",
+        "Lower half: 1 large unstarred closing prose block (18+ lines) filling the remainder of the page",
+        "No illustrations anywhere on the leaf"
+      ],
+      "story_role": "Visual endpoint of the primary canon: the shift from starred entries to a long unstarred block signals a closing epilogue/summary."
+    },
+    {
+      "scan_id": "S207",
+      "folio": "116v",
+      "act_id": "ACT_V",
+      "observed_layout_note": "Mostly blank aged back leaf with 4-line top inscription and marginal sketches.",
+      "epistemic_tier": "T3",
+      "visual_elements": [
+        "Mostly blank aged/stained vellum bearing diagonal fold creases and scattered wormholes",
+        "Top-left: 4 short horizontal inscription lines; lines 2–3 broken by '+' cross delimiters (23 segments total)",
+        "Far top-left margin: two tiny delicate sketches—a horned quadruped/goat above a small standing human figure",
+        "Optically distinct later ink: dramatically warmer and thinner than the primary manuscript hand"
+      ],
+      "story_role": "Physical coda confirming later reader/owner interaction on the blank back leaf rather than primary scribe prose."
+    }
+  ],
+  "plates": {
+    "five_act_storyboard": "data/v5/plates/narrative_five_act_storyboard.png",
+    "s159_nine_spheres_synthesis": "data/v5/plates/narrative_s159_nine_spheres_synthesis.png",
+    "cosmic_to_body_conduits": "data/v5/plates/narrative_cosmic_to_body_conduits.png",
+    "plant_to_jar_to_star_thread": "data/v5/plates/narrative_plant_to_jar_to_star_thread.png"
+  }
+}

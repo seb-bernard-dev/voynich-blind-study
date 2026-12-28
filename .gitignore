@@ -1,0 +1,49 @@
+# =============================================================================
+# Open-Science & Archival Repository .gitignore
+# Beinecke MS 408 — Independent Blind Computational & Forensic Investigation
+# =============================================================================
+
+# --- Raw Yale Beinecke Public-Domain Facsimile & High-Res Scan Dumps ---
+# NEVER commit Yale's raw 118 MB PDF or extracted full-page scans to Git;
+# researchers should download Beinecke MS 408 (ID 2002046) directly from Yale.
+2002046.pdf
+data/scans/
+
+# --- Large Archival Bundles & >50 MB Monograph PDF ---
+# Attached directly to GitHub Releases (v1.0.0) & Zenodo archival DOI instead
+# of bloating Git history or exceeding GitHub/Cloudflare size limits.
+MANUSCRIPT_MONOGRAPH.pdf
+MANUSCRIPT_FINAL_RELEASE_V18/
+*.zip
+
+# --- Generated Turnkey Cloudflare Pages Deploy & Isolated GitHub Export ---
+# Rebuilt deterministically on demand via: python3 -B src/build_publish_kit_v21.py
+# and ./scripts/publish_all.sh --dry-run
+publish_kit/
+publish_kit/cloudflare_pages/
+
+# --- Internal Workspace Handoffs & Local Publish State ---
+output/handoff/
+scripts/.publish_state.json
+
+# --- Temporary Atomic-Write Files & OS Artifacts ---
+*.tmp
+*.tmp.*
+.*.tmp.*
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# --- Python, Test & Build Caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# --- Cloudflare Wrangler & Node Local Caches ---
+.wrangler/
+node_modules/

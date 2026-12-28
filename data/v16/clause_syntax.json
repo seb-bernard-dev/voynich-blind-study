@@ -1,0 +1,3508 @@
+{
+  "metadata": {
+    "phase": "Phase 16 Track #1 (clause-syntax)",
+    "generated_utc": "2026-12-28T02:58:07Z",
+    "seed": 20261601,
+    "n_perm_primary": 10000,
+    "n_perm_cloze": 5000,
+    "runtime_seconds": 25.64,
+    "canonical_roles_priority_order": [
+      "OP_VERB",
+      "THERMAL_OP",
+      "QUANT_CADENCE_MOD",
+      "VESSEL_PREP",
+      "ASTRAL_TIMING",
+      "BOTANICAL_SPECIMEN"
+    ]
+  },
+  "decontamination_and_parity_audit": {
+    "n_scans": 205,
+    "raw_body_words_total": 36002,
+    "flagged_star_words_excluded": 186,
+    "clean_body_words_retained": 35816,
+    "star_leak_count": 0,
+    "raw_lines_nonempty": 7266,
+    "clean_lines_nonempty": 7265,
+    "raw_labels_total": 1079,
+    "overlapping_labels_excluded": 309,
+    "clean_labels_retained": 770,
+    "overlap_leak_count": 0,
+    "inverse_h2_tau": 0.55,
+    "inverse_h2_beta_bi": 0.45,
+    "inverse_h2_exact_parity": true
+  },
+  "inverse_h2_action_counts": {
+    "keep_raw": 16228,
+    "l1_4d_canon": 7367,
+    "l2a_line_env": 7521,
+    "l2a_env_4d": 2281,
+    "l2b_echo_term": 566,
+    "l2b_echo_term_2g": 215,
+    "l2a_open_onset": 462,
+    "l2a_open_tall": 98,
+    "l2a_close_term": 379,
+    "l2b_echo_onset": 259,
+    "l2b_echo_onset_2g": 30,
+    "l2a_open_2g": 203,
+    "l2a_close_2g": 153,
+    "l2b_echo_both": 54
+  },
+  "clause_chunker": {
+    "n_clean_words": 35816,
+    "n_clean_lines": 7265,
+    "n_clauses": 8297,
+    "n_multi_token_clauses": 6805,
+    "n_internal_g2_splits": 1032,
+    "clause_length_stats": {
+      "mean": 4.317,
+      "std": 3.065,
+      "median": 3.0,
+      "q25": 2.0,
+      "q75": 6.0,
+      "min": 1,
+      "max": 29,
+      "histogram": {
+        "1": 1492,
+        "2": 1660,
+        "3": 1132,
+        "4": 809,
+        "5": 655,
+        "6": 578,
+        "7": 462,
+        "8": 458,
+        "9": 397,
+        "10+": 654
+      }
+    },
+    "coverage_and_honesty_ledger": {
+      "t1_operator_grounded_words": 35598,
+      "t1_operator_grounded_pct": 99.39,
+      "cross_act_anchored_words": 27541,
+      "cross_act_anchored_pct": 76.9,
+      "either_t1_or_cross_act_words": 35623,
+      "either_t1_or_cross_act_pct": 99.46,
+      "botanical_anchored_words": 5141,
+      "botanical_anchored_pct": 14.35,
+      "unanchored_nominal_words": 2540,
+      "unanchored_nominal_pct": 7.09
+    },
+    "codex_role_distribution": {
+      "OP_VERB": {
+        "count": 3634,
+        "pct": 10.15
+      },
+      "THERMAL_OP": {
+        "count": 8590,
+        "pct": 23.98
+      },
+      "QUANT_CADENCE_MOD": {
+        "count": 6191,
+        "pct": 17.29
+      },
+      "VESSEL_PREP": {
+        "count": 5788,
+        "pct": 16.16
+      },
+      "ASTRAL_TIMING": {
+        "count": 3932,
+        "pct": 10.98
+      },
+      "BOTANICAL_SPECIMEN": {
+        "count": 7681,
+        "pct": 21.45
+      }
+    },
+    "sub_label_distribution": {
+      "THERMAL_OP": {
+        "count": 8590,
+        "pct": 23.98
+      },
+      "VESSEL_PREP": {
+        "count": 5788,
+        "pct": 16.16
+      },
+      "BOTANICAL_ANCHORED": {
+        "count": 5141,
+        "pct": 14.35
+      },
+      "G2_OPEN": {
+        "count": 3979,
+        "pct": 11.11
+      },
+      "ASTRAL_TIMING": {
+        "count": 3932,
+        "pct": 10.98
+      },
+      "OP_VERB": {
+        "count": 3634,
+        "pct": 10.15
+      },
+      "UNANCHORED_NOM": {
+        "count": 2540,
+        "pct": 7.09
+      },
+      "G5_MODAL": {
+        "count": 994,
+        "pct": 2.78
+      },
+      "G4_CLOSE": {
+        "count": 929,
+        "pct": 2.59
+      },
+      "X2_REPEAT": {
+        "count": 289,
+        "pct": 0.81
+      }
+    },
+    "per_act_role_composition": [
+      {
+        "act": "Act I Botanical",
+        "n_words": 11748,
+        "role_counts": {
+          "OP_VERB": 620,
+          "THERMAL_OP": 2076,
+          "QUANT_CADENCE_MOD": 2531,
+          "VESSEL_PREP": 1835,
+          "ASTRAL_TIMING": 1294,
+          "BOTANICAL_SPECIMEN": 3392
+        },
+        "role_pcts": {
+          "OP_VERB": 5.28,
+          "THERMAL_OP": 17.67,
+          "QUANT_CADENCE_MOD": 21.54,
+          "VESSEL_PREP": 15.62,
+          "ASTRAL_TIMING": 11.01,
+          "BOTANICAL_SPECIMEN": 28.87
+        },
+        "botanical_anchored_count": 2236,
+        "botanical_anchored_pct": 19.03,
+        "unanchored_nom_count": 1156,
+        "unanchored_nom_pct": 9.84
+      },
+      {
+        "act": "Act II Wheel",
+        "n_words": 2719,
+        "role_counts": {
+          "OP_VERB": 81,
+          "THERMAL_OP": 354,
+          "QUANT_CADENCE_MOD": 732,
+          "VESSEL_PREP": 458,
+          "ASTRAL_TIMING": 482,
+          "BOTANICAL_SPECIMEN": 612
+        },
+        "role_pcts": {
+          "OP_VERB": 2.98,
+          "THERMAL_OP": 13.02,
+          "QUANT_CADENCE_MOD": 26.92,
+          "VESSEL_PREP": 16.84,
+          "ASTRAL_TIMING": 17.73,
+          "BOTANICAL_SPECIMEN": 22.51
+        },
+        "botanical_anchored_count": 265,
+        "botanical_anchored_pct": 9.75,
+        "unanchored_nom_count": 347,
+        "unanchored_nom_pct": 12.76
+      },
+      {
+        "act": "Act III Bath",
+        "n_words": 6229,
+        "role_counts": {
+          "OP_VERB": 1204,
+          "THERMAL_OP": 2080,
+          "QUANT_CADENCE_MOD": 681,
+          "VESSEL_PREP": 905,
+          "ASTRAL_TIMING": 508,
+          "BOTANICAL_SPECIMEN": 851
+        },
+        "role_pcts": {
+          "OP_VERB": 19.33,
+          "THERMAL_OP": 33.39,
+          "QUANT_CADENCE_MOD": 10.93,
+          "VESSEL_PREP": 14.53,
+          "ASTRAL_TIMING": 8.16,
+          "BOTANICAL_SPECIMEN": 13.66
+        },
+        "botanical_anchored_count": 659,
+        "botanical_anchored_pct": 10.58,
+        "unanchored_nom_count": 192,
+        "unanchored_nom_pct": 3.08
+      },
+      {
+        "act": "85-86 Switchboard",
+        "n_words": 1394,
+        "role_counts": {
+          "OP_VERB": 109,
+          "THERMAL_OP": 314,
+          "QUANT_CADENCE_MOD": 255,
+          "VESSEL_PREP": 238,
+          "ASTRAL_TIMING": 185,
+          "BOTANICAL_SPECIMEN": 293
+        },
+        "role_pcts": {
+          "OP_VERB": 7.82,
+          "THERMAL_OP": 22.53,
+          "QUANT_CADENCE_MOD": 18.29,
+          "VESSEL_PREP": 17.07,
+          "ASTRAL_TIMING": 13.27,
+          "BOTANICAL_SPECIMEN": 21.02
+        },
+        "botanical_anchored_count": 192,
+        "botanical_anchored_pct": 13.77,
+        "unanchored_nom_count": 101,
+        "unanchored_nom_pct": 7.25
+      },
+      {
+        "act": "Act IV Pharmacy",
+        "n_words": 3815,
+        "role_counts": {
+          "OP_VERB": 159,
+          "THERMAL_OP": 694,
+          "QUANT_CADENCE_MOD": 866,
+          "VESSEL_PREP": 841,
+          "ASTRAL_TIMING": 373,
+          "BOTANICAL_SPECIMEN": 882
+        },
+        "role_pcts": {
+          "OP_VERB": 4.17,
+          "THERMAL_OP": 18.19,
+          "QUANT_CADENCE_MOD": 22.7,
+          "VESSEL_PREP": 22.04,
+          "ASTRAL_TIMING": 9.78,
+          "BOTANICAL_SPECIMEN": 23.12
+        },
+        "botanical_anchored_count": 443,
+        "botanical_anchored_pct": 11.61,
+        "unanchored_nom_count": 439,
+        "unanchored_nom_pct": 11.51
+      },
+      {
+        "act": "Act V Recipe",
+        "n_words": 9911,
+        "role_counts": {
+          "OP_VERB": 1461,
+          "THERMAL_OP": 3072,
+          "QUANT_CADENCE_MOD": 1126,
+          "VESSEL_PREP": 1511,
+          "ASTRAL_TIMING": 1090,
+          "BOTANICAL_SPECIMEN": 1651
+        },
+        "role_pcts": {
+          "OP_VERB": 14.74,
+          "THERMAL_OP": 31.0,
+          "QUANT_CADENCE_MOD": 11.36,
+          "VESSEL_PREP": 15.25,
+          "ASTRAL_TIMING": 11.0,
+          "BOTANICAL_SPECIMEN": 16.66
+        },
+        "botanical_anchored_count": 1346,
+        "botanical_anchored_pct": 13.58,
+        "unanchored_nom_count": 305,
+        "unanchored_nom_pct": 3.08
+      }
+    ],
+    "top20_clause_templates": [
+      {
+        "rank": 1,
+        "template": "QCM",
+        "count": 220,
+        "pct_of_multi_clauses": 3.23,
+        "pct_of_all_clauses": 2.65,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 110,
+          "Act II Wheel": 23,
+          "Act III Bath": 12,
+          "85-86 Switchboard": 13,
+          "Act IV Pharmacy": 41,
+          "Act V Recipe": 21
+        },
+        "example": {
+          "scan_id": "S004",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "kga",
+            "qo"
+          ],
+          "l1_words": [
+            "kga",
+            "qo"
+          ],
+          "roles": [
+            "QCM",
+            "QCM"
+          ]
+        }
+      },
+      {
+        "rank": 2,
+        "template": "QCM -> BOT",
+        "count": 199,
+        "pct_of_multi_clauses": 2.92,
+        "pct_of_all_clauses": 2.4,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 96,
+          "Act II Wheel": 26,
+          "Act III Bath": 9,
+          "85-86 Switchboard": 7,
+          "Act IV Pharmacy": 48,
+          "Act V Recipe": 13
+        },
+        "example": {
+          "scan_id": "S005",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "gg",
+            "g"
+          ],
+          "l1_words": [
+            "gg",
+            "g"
+          ],
+          "roles": [
+            "QCM",
+            "BOT"
+          ]
+        }
+      },
+      {
+        "rank": 3,
+        "template": "QCM -> THM",
+        "count": 191,
+        "pct_of_multi_clauses": 2.81,
+        "pct_of_all_clauses": 2.3,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 56,
+          "Act II Wheel": 15,
+          "Act III Bath": 38,
+          "85-86 Switchboard": 9,
+          "Act IV Pharmacy": 32,
+          "Act V Recipe": 41
+        },
+        "example": {
+          "scan_id": "S014",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "h",
+            "tqaa"
+          ],
+          "l1_words": [
+            "h",
+            "tqaa"
+          ],
+          "roles": [
+            "QCM",
+            "THM"
+          ]
+        }
+      },
+      {
+        "rank": 4,
+        "template": "BOT -> QCM",
+        "count": 163,
+        "pct_of_multi_clauses": 2.4,
+        "pct_of_all_clauses": 1.96,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 99,
+          "Act II Wheel": 25,
+          "Act III Bath": 3,
+          "85-86 Switchboard": 7,
+          "Act IV Pharmacy": 21,
+          "Act V Recipe": 8
+        },
+        "example": {
+          "scan_id": "S004",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "e",
+            "qiraha"
+          ],
+          "l1_words": [
+            "e",
+            "qiha"
+          ],
+          "roles": [
+            "BOT",
+            "QCM"
+          ]
+        }
+      },
+      {
+        "rank": 5,
+        "template": "QCM -> VSL",
+        "count": 159,
+        "pct_of_multi_clauses": 2.34,
+        "pct_of_all_clauses": 1.92,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 63,
+          "Act II Wheel": 21,
+          "Act III Bath": 20,
+          "85-86 Switchboard": 5,
+          "Act IV Pharmacy": 39,
+          "Act V Recipe": 11
+        },
+        "example": {
+          "scan_id": "S004",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "iegsg",
+            "ia"
+          ],
+          "l1_words": [
+            "isegg",
+            "ia"
+          ],
+          "roles": [
+            "QCM",
+            "VSL"
+          ]
+        }
+      },
+      {
+        "rank": 6,
+        "template": "THM -> BOT",
+        "count": 95,
+        "pct_of_multi_clauses": 1.4,
+        "pct_of_all_clauses": 1.14,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 47,
+          "Act II Wheel": 8,
+          "Act III Bath": 6,
+          "85-86 Switchboard": 7,
+          "Act IV Pharmacy": 18,
+          "Act V Recipe": 9
+        },
+        "example": {
+          "scan_id": "S006",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "bsef",
+            "lem"
+          ],
+          "l1_words": [
+            "ef",
+            "lem"
+          ],
+          "roles": [
+            "THM",
+            "BOT"
+          ]
+        }
+      },
+      {
+        "rank": 7,
+        "template": "BOT -> VSL",
+        "count": 93,
+        "pct_of_multi_clauses": 1.37,
+        "pct_of_all_clauses": 1.12,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 34,
+          "Act II Wheel": 21,
+          "Act III Bath": 4,
+          "85-86 Switchboard": 6,
+          "Act IV Pharmacy": 23,
+          "Act V Recipe": 5
+        },
+        "example": {
+          "scan_id": "S005",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "a",
+            "lk"
+          ],
+          "l1_words": [
+            "a",
+            "lk"
+          ],
+          "roles": [
+            "BOT",
+            "VSL"
+          ]
+        }
+      },
+      {
+        "rank": 8,
+        "template": "QCM -> AST",
+        "count": 92,
+        "pct_of_multi_clauses": 1.35,
+        "pct_of_all_clauses": 1.11,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 34,
+          "Act II Wheel": 19,
+          "Act III Bath": 5,
+          "85-86 Switchboard": 4,
+          "Act IV Pharmacy": 18,
+          "Act V Recipe": 12
+        },
+        "example": {
+          "scan_id": "S005",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "babkg",
+            "ca"
+          ],
+          "l1_words": [
+            "abkg",
+            "ca"
+          ],
+          "roles": [
+            "QCM",
+            "AST"
+          ]
+        }
+      },
+      {
+        "rank": 9,
+        "template": "THM",
+        "count": 92,
+        "pct_of_multi_clauses": 1.35,
+        "pct_of_all_clauses": 1.11,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 37,
+          "Act II Wheel": 7,
+          "Act III Bath": 16,
+          "85-86 Switchboard": 3,
+          "Act IV Pharmacy": 9,
+          "Act V Recipe": 20
+        },
+        "example": {
+          "scan_id": "S008",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "qef",
+            "ito"
+          ],
+          "l1_words": [
+            "qfe",
+            "ito"
+          ],
+          "roles": [
+            "THM",
+            "THM"
+          ]
+        }
+      },
+      {
+        "rank": 10,
+        "template": "BOT -> THM",
+        "count": 89,
+        "pct_of_multi_clauses": 1.31,
+        "pct_of_all_clauses": 1.07,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 50,
+          "Act II Wheel": 3,
+          "Act III Bath": 14,
+          "85-86 Switchboard": 1,
+          "Act IV Pharmacy": 9,
+          "Act V Recipe": 12
+        },
+        "example": {
+          "scan_id": "S004",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "r",
+            "iat"
+          ],
+          "l1_words": [
+            "r",
+            "it"
+          ],
+          "roles": [
+            "BOT",
+            "THM"
+          ]
+        }
+      },
+      {
+        "rank": 11,
+        "template": "BOT",
+        "count": 69,
+        "pct_of_multi_clauses": 1.01,
+        "pct_of_all_clauses": 0.83,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 32,
+          "Act II Wheel": 16,
+          "Act III Bath": 2,
+          "85-86 Switchboard": 4,
+          "Act IV Pharmacy": 12,
+          "Act V Recipe": 3
+        },
+        "example": {
+          "scan_id": "S004",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "a",
+            "pem"
+          ],
+          "l1_words": [
+            "a",
+            "pem"
+          ],
+          "roles": [
+            "BOT",
+            "BOT"
+          ]
+        }
+      },
+      {
+        "rank": 12,
+        "template": "THM -> VSL",
+        "count": 64,
+        "pct_of_multi_clauses": 0.94,
+        "pct_of_all_clauses": 0.77,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 22,
+          "Act II Wheel": 9,
+          "Act III Bath": 8,
+          "85-86 Switchboard": 2,
+          "Act IV Pharmacy": 11,
+          "Act V Recipe": 12
+        },
+        "example": {
+          "scan_id": "S004",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "tgf",
+            "bak"
+          ],
+          "l1_words": [
+            "tgf",
+            "ba"
+          ],
+          "roles": [
+            "THM",
+            "VSL"
+          ]
+        }
+      },
+      {
+        "rank": 13,
+        "template": "VSL -> QCM",
+        "count": 61,
+        "pct_of_multi_clauses": 0.9,
+        "pct_of_all_clauses": 0.74,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 25,
+          "Act II Wheel": 10,
+          "Act III Bath": 1,
+          "85-86 Switchboard": 3,
+          "Act IV Pharmacy": 17,
+          "Act V Recipe": 5
+        },
+        "example": {
+          "scan_id": "S004",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "ag",
+            "k"
+          ],
+          "l1_words": [
+            "ag",
+            "k"
+          ],
+          "roles": [
+            "VSL",
+            "QCM"
+          ]
+        }
+      },
+      {
+        "rank": 14,
+        "template": "QCM -> BOT -> THM",
+        "count": 61,
+        "pct_of_multi_clauses": 0.9,
+        "pct_of_all_clauses": 0.74,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 32,
+          "Act II Wheel": 3,
+          "Act III Bath": 5,
+          "85-86 Switchboard": 1,
+          "Act IV Pharmacy": 7,
+          "Act V Recipe": 13
+        },
+        "example": {
+          "scan_id": "S005",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "alebs",
+            "e",
+            "qucc",
+            "qaf"
+          ],
+          "l1_words": [
+            "ables",
+            "e",
+            "qucc",
+            "qfa"
+          ],
+          "roles": [
+            "QCM",
+            "BOT",
+            "BOT",
+            "THM"
+          ]
+        }
+      },
+      {
+        "rank": 15,
+        "template": "VSL -> BOT",
+        "count": 58,
+        "pct_of_multi_clauses": 0.85,
+        "pct_of_all_clauses": 0.7,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 22,
+          "Act II Wheel": 18,
+          "Act III Bath": 3,
+          "85-86 Switchboard": 2,
+          "Act IV Pharmacy": 9,
+          "Act V Recipe": 4
+        },
+        "example": {
+          "scan_id": "S004",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "hai",
+            "a"
+          ],
+          "l1_words": [
+            "hai",
+            "a"
+          ],
+          "roles": [
+            "VSL",
+            "BOT"
+          ]
+        }
+      },
+      {
+        "rank": 16,
+        "template": "BOT -> AST",
+        "count": 54,
+        "pct_of_multi_clauses": 0.79,
+        "pct_of_all_clauses": 0.65,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 24,
+          "Act II Wheel": 12,
+          "Act III Bath": 2,
+          "85-86 Switchboard": 4,
+          "Act IV Pharmacy": 11,
+          "Act V Recipe": 1
+        },
+        "example": {
+          "scan_id": "S004",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "e",
+            "ao",
+            "recd"
+          ],
+          "l1_words": [
+            "e",
+            "ao",
+            "recd"
+          ],
+          "roles": [
+            "BOT",
+            "AST",
+            "AST"
+          ]
+        }
+      },
+      {
+        "rank": 17,
+        "template": "AST -> BOT",
+        "count": 50,
+        "pct_of_multi_clauses": 0.73,
+        "pct_of_all_clauses": 0.6,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 26,
+          "Act II Wheel": 12,
+          "Act III Bath": 0,
+          "85-86 Switchboard": 4,
+          "Act IV Pharmacy": 6,
+          "Act V Recipe": 2
+        },
+        "example": {
+          "scan_id": "S005",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "nhr",
+            "l",
+            "kdpi"
+          ],
+          "l1_words": [
+            "nhr",
+            "l",
+            "kdp"
+          ],
+          "roles": [
+            "AST",
+            "BOT",
+            "BOT"
+          ]
+        }
+      },
+      {
+        "rank": 18,
+        "template": "QCM -> BOT -> QCM",
+        "count": 49,
+        "pct_of_multi_clauses": 0.72,
+        "pct_of_all_clauses": 0.59,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 25,
+          "Act II Wheel": 13,
+          "Act III Bath": 2,
+          "85-86 Switchboard": 1,
+          "Act IV Pharmacy": 4,
+          "Act V Recipe": 4
+        },
+        "example": {
+          "scan_id": "S010",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "abbuccc",
+            "kref",
+            "qucca",
+            "ehpa"
+          ],
+          "l1_words": [
+            "bbcc",
+            "kref",
+            "qucc",
+            "eph"
+          ],
+          "roles": [
+            "QCM",
+            "BOT",
+            "BOT",
+            "QCM"
+          ]
+        }
+      },
+      {
+        "rank": 19,
+        "template": "QCM -> OP_V",
+        "count": 48,
+        "pct_of_multi_clauses": 0.71,
+        "pct_of_all_clauses": 0.58,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 20,
+          "Act II Wheel": 1,
+          "Act III Bath": 11,
+          "85-86 Switchboard": 1,
+          "Act IV Pharmacy": 6,
+          "Act V Recipe": 9
+        },
+        "example": {
+          "scan_id": "S010",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "bgngaca",
+            "tbsiiok",
+            "bbaqo"
+          ],
+          "l1_words": [
+            "gnca",
+            "bsok",
+            "bbqo"
+          ],
+          "roles": [
+            "QCM",
+            "QCM",
+            "OP_V"
+          ]
+        }
+      },
+      {
+        "rank": 20,
+        "template": "QCM -> VSL -> QCM",
+        "count": 42,
+        "pct_of_multi_clauses": 0.62,
+        "pct_of_all_clauses": 0.51,
+        "dominant_act": "Act I Botanical",
+        "by_act": {
+          "Act I Botanical": 20,
+          "Act II Wheel": 9,
+          "Act III Bath": 2,
+          "85-86 Switchboard": 1,
+          "Act IV Pharmacy": 7,
+          "Act V Recipe": 3
+        },
+        "example": {
+          "scan_id": "S014",
+          "act6": "Act I Botanical",
+          "raw_words": [
+            "bb",
+            "bsa",
+            "h"
+          ],
+          "l1_words": [
+            "bb",
+            "bsa",
+            "h"
+          ],
+          "roles": [
+            "QCM",
+            "VSL",
+            "QCM"
+          ]
+        }
+      }
+    ],
+    "top12_4stage_frames": [
+      {
+        "rank": 1,
+        "frame": "ARGS",
+        "count": 920,
+        "pct_of_all_clauses": 11.09,
+        "by_act": {
+          "Act I Botanical": 379,
+          "Act II Wheel": 205,
+          "Act III Bath": 41,
+          "85-86 Switchboard": 53,
+          "Act IV Pharmacy": 190,
+          "Act V Recipe": 52
+        }
+      },
+      {
+        "rank": 2,
+        "frame": "OPEN",
+        "count": 868,
+        "pct_of_all_clauses": 10.46,
+        "by_act": {
+          "Act I Botanical": 358,
+          "Act II Wheel": 112,
+          "Act III Bath": 94,
+          "85-86 Switchboard": 45,
+          "Act IV Pharmacy": 148,
+          "Act V Recipe": 111
+        }
+      },
+      {
+        "rank": 3,
+        "frame": "OPEN -> ARGS",
+        "count": 585,
+        "pct_of_all_clauses": 7.05,
+        "by_act": {
+          "Act I Botanical": 253,
+          "Act II Wheel": 84,
+          "Act III Bath": 41,
+          "85-86 Switchboard": 27,
+          "Act IV Pharmacy": 131,
+          "Act V Recipe": 49
+        }
+      },
+      {
+        "rank": 4,
+        "frame": "ACTION -> ARGS",
+        "count": 429,
+        "pct_of_all_clauses": 5.17,
+        "by_act": {
+          "Act I Botanical": 171,
+          "Act II Wheel": 31,
+          "Act III Bath": 66,
+          "85-86 Switchboard": 16,
+          "Act IV Pharmacy": 71,
+          "Act V Recipe": 74
+        }
+      },
+      {
+        "rank": 5,
+        "frame": "ACTION",
+        "count": 419,
+        "pct_of_all_clauses": 5.05,
+        "by_act": {
+          "Act I Botanical": 134,
+          "Act II Wheel": 36,
+          "Act III Bath": 105,
+          "85-86 Switchboard": 9,
+          "Act IV Pharmacy": 53,
+          "Act V Recipe": 82
+        }
+      },
+      {
+        "rank": 6,
+        "frame": "ARGS -> CLOSE",
+        "count": 371,
+        "pct_of_all_clauses": 4.47,
+        "by_act": {
+          "Act I Botanical": 201,
+          "Act II Wheel": 60,
+          "Act III Bath": 11,
+          "85-86 Switchboard": 20,
+          "Act IV Pharmacy": 60,
+          "Act V Recipe": 19
+        }
+      },
+      {
+        "rank": 7,
+        "frame": "ARGS -> ACTION",
+        "count": 298,
+        "pct_of_all_clauses": 3.59,
+        "by_act": {
+          "Act I Botanical": 128,
+          "Act II Wheel": 15,
+          "Act III Bath": 41,
+          "85-86 Switchboard": 7,
+          "Act IV Pharmacy": 37,
+          "Act V Recipe": 70
+        }
+      },
+      {
+        "rank": 8,
+        "frame": "ACTION -> ARGS -> ACTION",
+        "count": 269,
+        "pct_of_all_clauses": 3.24,
+        "by_act": {
+          "Act I Botanical": 75,
+          "Act II Wheel": 2,
+          "Act III Bath": 102,
+          "85-86 Switchboard": 8,
+          "Act IV Pharmacy": 12,
+          "Act V Recipe": 70
+        }
+      },
+      {
+        "rank": 9,
+        "frame": "ARGS -> ACTION -> ARGS",
+        "count": 254,
+        "pct_of_all_clauses": 3.06,
+        "by_act": {
+          "Act I Botanical": 103,
+          "Act II Wheel": 20,
+          "Act III Bath": 31,
+          "85-86 Switchboard": 12,
+          "Act IV Pharmacy": 39,
+          "Act V Recipe": 49
+        }
+      },
+      {
+        "rank": 10,
+        "frame": "OPEN -> ACTION",
+        "count": 247,
+        "pct_of_all_clauses": 2.98,
+        "by_act": {
+          "Act I Botanical": 74,
+          "Act II Wheel": 16,
+          "Act III Bath": 58,
+          "85-86 Switchboard": 8,
+          "Act IV Pharmacy": 34,
+          "Act V Recipe": 57
+        }
+      },
+      {
+        "rank": 11,
+        "frame": "OPEN -> CLOSE",
+        "count": 212,
+        "pct_of_all_clauses": 2.56,
+        "by_act": {
+          "Act I Botanical": 108,
+          "Act II Wheel": 23,
+          "Act III Bath": 14,
+          "85-86 Switchboard": 10,
+          "Act IV Pharmacy": 38,
+          "Act V Recipe": 19
+        }
+      },
+      {
+        "rank": 12,
+        "frame": "OPEN -> ARGS -> ACTION",
+        "count": 175,
+        "pct_of_all_clauses": 2.11,
+        "by_act": {
+          "Act I Botanical": 59,
+          "Act II Wheel": 8,
+          "Act III Bath": 19,
+          "85-86 Switchboard": 5,
+          "Act IV Pharmacy": 21,
+          "Act V Recipe": 63
+        }
+      }
+    ]
+  },
+  "family_a_directional_syntax": {
+    "n_permutations": 10000,
+    "n_total_transitions": 28551,
+    "n_multi_token_lines": 6271,
+    "summary_counts": {
+      "n_t1_directed_cells": 20,
+      "n_t1_enriched": 10,
+      "n_t1_forbidden": 10,
+      "n_t1_asymmetric_pairs": 4,
+      "n_t1_interior_only_cells": 3,
+      "n_x2_adjacent_repeats": 555,
+      "n_t1_x2_roles": 5,
+      "n_t1_w1_roles": 5
+    },
+    "roles_order": [
+      "OP_VERB",
+      "THERMAL_OP",
+      "QUANT_CADENCE_MOD",
+      "VESSEL_PREP",
+      "ASTRAL_TIMING",
+      "BOTANICAL_SPECIMEN"
+    ],
+    "obs_matrix_6x6": [
+      [
+        636,
+        1083,
+        336,
+        392,
+        291,
+        465
+      ],
+      [
+        977,
+        1922,
+        725,
+        1219,
+        764,
+        1359
+      ],
+      [
+        316,
+        790,
+        659,
+        720,
+        516,
+        1009
+      ],
+      [
+        445,
+        1165,
+        616,
+        797,
+        651,
+        1115
+      ],
+      [
+        305,
+        728,
+        425,
+        604,
+        416,
+        757
+      ],
+      [
+        535,
+        1368,
+        956,
+        1203,
+        802,
+        1484
+      ]
+    ],
+    "lift_matrix_6x6": [
+      [
+        0.2061,
+        0.2011,
+        -0.1762,
+        -0.1669,
+        -0.0338,
+        -0.1008
+      ],
+      [
+        0.0526,
+        -0.0792,
+        -0.3109,
+        0.1489,
+        0.0692,
+        -0.0065
+      ],
+      [
+        -0.2646,
+        -0.1871,
+        -0.3295,
+        -0.0602,
+        0.0213,
+        -0.0428
+      ],
+      [
+        0.0158,
+        0.0835,
+        -0.2851,
+        0.0439,
+        0.2051,
+        0.0808
+      ],
+      [
+        0.0339,
+        -0.0004,
+        -0.2583,
+        0.0971,
+        0.1336,
+        0.0636
+      ],
+      [
+        0.1013,
+        0.003,
+        -0.1206,
+        0.1903,
+        0.1469,
+        0.08
+      ]
+    ],
+    "z_matrix_6x6": [
+      [
+        5.175,
+        6.423,
+        -2.818,
+        -2.831,
+        -0.488,
+        -1.892
+      ],
+      [
+        1.549,
+        -3.931,
+        -7.579,
+        4.869,
+        1.725,
+        -0.239
+      ],
+      [
+        -4.073,
+        -4.793,
+        -9.536,
+        -1.459,
+        0.407,
+        -1.237
+      ],
+      [
+        0.29,
+        2.638,
+        -6.315,
+        1.204,
+        4.522,
+        2.519
+      ],
+      [
+        0.485,
+        -0.006,
+        -4.64,
+        2.077,
+        2.532,
+        1.544
+      ],
+      [
+        2.062,
+        0.101,
+        -3.466,
+        6.118,
+        3.712,
+        3.333
+      ]
+    ],
+    "q_matrix_6x6": [
+      [
+        0.000327,
+        0.000327,
+        0.011222,
+        0.009899,
+        0.759408,
+        0.09093
+      ],
+      [
+        0.176659,
+        0.000327,
+        0.000327,
+        0.000327,
+        0.130637,
+        0.871113
+      ],
+      [
+        0.0009,
+        0.000327,
+        0.000327,
+        0.199447,
+        0.784947,
+        0.2863
+      ],
+      [
+        0.865113,
+        0.016398,
+        0.000327,
+        0.289957,
+        0.000327,
+        0.022678
+      ],
+      [
+        0.759408,
+        1.0,
+        0.000327,
+        0.065993,
+        0.021029,
+        0.176659
+      ],
+      [
+        0.066266,
+        0.951642,
+        0.001543,
+        0.000327,
+        0.00168,
+        0.001543
+      ]
+    ],
+    "directed_cells_36": [
+      {
+        "from_role": "OP_VERB",
+        "to_role": "OP_VERB",
+        "obs_count": 636,
+        "exp_within_line": 551.29,
+        "perm_mean": 550.98,
+        "fold_lift": 1.1535,
+        "log2_lift": 0.2061,
+        "odds_ratio": 1.157,
+        "z_score": 5.175,
+        "p_perm": 0.0001,
+        "q_bh": 0.000327,
+        "direction": "ENRICHED",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "OP_VERB",
+        "to_role": "THERMAL_OP",
+        "obs_count": 1083,
+        "exp_within_line": 942.03,
+        "perm_mean": 942.2,
+        "fold_lift": 1.1496,
+        "log2_lift": 0.2011,
+        "odds_ratio": 1.1555,
+        "z_score": 6.423,
+        "p_perm": 0.0001,
+        "q_bh": 0.000327,
+        "direction": "ENRICHED",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "OP_VERB",
+        "to_role": "QUANT_CADENCE_MOD",
+        "obs_count": 336,
+        "exp_within_line": 379.72,
+        "perm_mean": 380.05,
+        "fold_lift": 0.885,
+        "log2_lift": -0.1762,
+        "odds_ratio": 0.8836,
+        "z_score": -2.818,
+        "p_perm": 0.005299,
+        "q_bh": 0.011222,
+        "direction": "FORBIDDEN",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "OP_VERB",
+        "to_role": "VESSEL_PREP",
+        "obs_count": 392,
+        "exp_within_line": 440.14,
+        "perm_mean": 440.03,
+        "fold_lift": 0.8908,
+        "log2_lift": -0.1669,
+        "odds_ratio": 0.8892,
+        "z_score": -2.831,
+        "p_perm": 0.0044,
+        "q_bh": 0.009899,
+        "direction": "FORBIDDEN",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "OP_VERB",
+        "to_role": "ASTRAL_TIMING",
+        "obs_count": 291,
+        "exp_within_line": 297.91,
+        "perm_mean": 297.92,
+        "fold_lift": 0.9768,
+        "log2_lift": -0.0338,
+        "odds_ratio": 0.9766,
+        "z_score": -0.488,
+        "p_perm": 0.653935,
+        "q_bh": 0.759408,
+        "direction": "FORBIDDEN",
+        "tier": "[T3]"
+      },
+      {
+        "from_role": "OP_VERB",
+        "to_role": "BOTANICAL_SPECIMEN",
+        "obs_count": 465,
+        "exp_within_line": 498.68,
+        "perm_mean": 498.51,
+        "fold_lift": 0.9325,
+        "log2_lift": -0.1008,
+        "odds_ratio": 0.9314,
+        "z_score": -1.892,
+        "p_perm": 0.058094,
+        "q_bh": 0.09093,
+        "direction": "FORBIDDEN",
+        "tier": "[T3]"
+      },
+      {
+        "from_role": "THERMAL_OP",
+        "to_role": "OP_VERB",
+        "obs_count": 977,
+        "exp_within_line": 942.03,
+        "perm_mean": 942.08,
+        "fold_lift": 1.0371,
+        "log2_lift": 0.0526,
+        "odds_ratio": 1.0384,
+        "z_score": 1.549,
+        "p_perm": 0.124688,
+        "q_bh": 0.176659,
+        "direction": "ENRICHED",
+        "tier": "[T3]"
+      },
+      {
+        "from_role": "THERMAL_OP",
+        "to_role": "THERMAL_OP",
+        "obs_count": 1922,
+        "exp_within_line": 2030.49,
+        "perm_mean": 2030.74,
+        "fold_lift": 0.9466,
+        "log2_lift": -0.0792,
+        "odds_ratio": 0.9427,
+        "z_score": -3.931,
+        "p_perm": 0.0001,
+        "q_bh": 0.000327,
+        "direction": "FORBIDDEN",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "THERMAL_OP",
+        "to_role": "QUANT_CADENCE_MOD",
+        "obs_count": 725,
+        "exp_within_line": 899.45,
+        "perm_mean": 898.85,
+        "fold_lift": 0.8062,
+        "log2_lift": -0.3109,
+        "odds_ratio": 0.8011,
+        "z_score": -7.579,
+        "p_perm": 0.0001,
+        "q_bh": 0.000327,
+        "direction": "FORBIDDEN",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "THERMAL_OP",
+        "to_role": "VESSEL_PREP",
+        "obs_count": 1219,
+        "exp_within_line": 1099.44,
+        "perm_mean": 1099.3,
+        "fold_lift": 1.1087,
+        "log2_lift": 0.1489,
+        "odds_ratio": 1.1135,
+        "z_score": 4.869,
+        "p_perm": 0.0001,
+        "q_bh": 0.000327,
+        "direction": "ENRICHED",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "THERMAL_OP",
+        "to_role": "ASTRAL_TIMING",
+        "obs_count": 764,
+        "exp_within_line": 728.18,
+        "perm_mean": 728.1,
+        "fold_lift": 1.0492,
+        "log2_lift": 0.0692,
+        "odds_ratio": 1.0505,
+        "z_score": 1.725,
+        "p_perm": 0.087091,
+        "q_bh": 0.130637,
+        "direction": "ENRICHED",
+        "tier": "[T3]"
+      },
+      {
+        "from_role": "THERMAL_OP",
+        "to_role": "BOTANICAL_SPECIMEN",
+        "obs_count": 1359,
+        "exp_within_line": 1365.16,
+        "perm_mean": 1365.43,
+        "fold_lift": 0.9955,
+        "log2_lift": -0.0065,
+        "odds_ratio": 0.9953,
+        "z_score": -0.239,
+        "p_perm": 0.822718,
+        "q_bh": 0.871113,
+        "direction": "FORBIDDEN",
+        "tier": "[T3]"
+      },
+      {
+        "from_role": "QUANT_CADENCE_MOD",
+        "to_role": "OP_VERB",
+        "obs_count": 316,
+        "exp_within_line": 379.72,
+        "perm_mean": 379.6,
+        "fold_lift": 0.8324,
+        "log2_lift": -0.2646,
+        "odds_ratio": 0.8305,
+        "z_score": -4.073,
+        "p_perm": 0.0003,
+        "q_bh": 0.0009,
+        "direction": "FORBIDDEN",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "QUANT_CADENCE_MOD",
+        "to_role": "THERMAL_OP",
+        "obs_count": 790,
+        "exp_within_line": 899.45,
+        "perm_mean": 899.47,
+        "fold_lift": 0.8784,
+        "log2_lift": -0.1871,
+        "odds_ratio": 0.8749,
+        "z_score": -4.793,
+        "p_perm": 0.0001,
+        "q_bh": 0.000327,
+        "direction": "FORBIDDEN",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "QUANT_CADENCE_MOD",
+        "to_role": "QUANT_CADENCE_MOD",
+        "obs_count": 659,
+        "exp_within_line": 828.21,
+        "perm_mean": 828.29,
+        "fold_lift": 0.7958,
+        "log2_lift": -0.3295,
+        "odds_ratio": 0.791,
+        "z_score": -9.536,
+        "p_perm": 0.0001,
+        "q_bh": 0.000327,
+        "direction": "FORBIDDEN",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "QUANT_CADENCE_MOD",
+        "to_role": "VESSEL_PREP",
+        "obs_count": 720,
+        "exp_within_line": 750.71,
+        "perm_mean": 750.97,
+        "fold_lift": 0.9591,
+        "log2_lift": -0.0602,
+        "odds_ratio": 0.9581,
+        "z_score": -1.459,
+        "p_perm": 0.149585,
+        "q_bh": 0.199447,
+        "direction": "FORBIDDEN",
+        "tier": "[T3]"
+      },
+      {
+        "from_role": "QUANT_CADENCE_MOD",
+        "to_role": "ASTRAL_TIMING",
+        "obs_count": 516,
+        "exp_within_line": 508.42,
+        "perm_mean": 508.64,
+        "fold_lift": 1.0149,
+        "log2_lift": 0.0213,
+        "odds_ratio": 1.0152,
+        "z_score": 0.407,
+        "p_perm": 0.69773,
+        "q_bh": 0.784947,
+        "direction": "ENRICHED",
+        "tier": "[T3]"
+      },
+      {
+        "from_role": "QUANT_CADENCE_MOD",
+        "to_role": "BOTANICAL_SPECIMEN",
+        "obs_count": 1009,
+        "exp_within_line": 1039.37,
+        "perm_mean": 1038.99,
+        "fold_lift": 0.9708,
+        "log2_lift": -0.0428,
+        "odds_ratio": 0.9697,
+        "z_score": -1.237,
+        "p_perm": 0.222678,
+        "q_bh": 0.2863,
+        "direction": "FORBIDDEN",
+        "tier": "[T3]"
+      },
+      {
+        "from_role": "VESSEL_PREP",
+        "to_role": "OP_VERB",
+        "obs_count": 445,
+        "exp_within_line": 440.14,
+        "perm_mean": 440.08,
+        "fold_lift": 1.011,
+        "log2_lift": 0.0158,
+        "odds_ratio": 1.0112,
+        "z_score": 0.29,
+        "p_perm": 0.793021,
+        "q_bh": 0.865113,
+        "direction": "ENRICHED",
+        "tier": "[T3]"
+      },
+      {
+        "from_role": "VESSEL_PREP",
+        "to_role": "THERMAL_OP",
+        "obs_count": 1165,
+        "exp_within_line": 1099.44,
+        "perm_mean": 1099.4,
+        "fold_lift": 1.0596,
+        "log2_lift": 0.0835,
+        "odds_ratio": 1.0621,
+        "z_score": 2.638,
+        "p_perm": 0.008199,
+        "q_bh": 0.016398,
+        "direction": "ENRICHED",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "VESSEL_PREP",
+        "to_role": "QUANT_CADENCE_MOD",
+        "obs_count": 616,
+        "exp_within_line": 750.71,
+        "perm_mean": 750.76,
+        "fold_lift": 0.8207,
+        "log2_lift": -0.2851,
+        "odds_ratio": 0.8167,
+        "z_score": -6.315,
+        "p_perm": 0.0001,
+        "q_bh": 0.000327,
+        "direction": "FORBIDDEN",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "VESSEL_PREP",
+        "to_role": "VESSEL_PREP",
+        "obs_count": 797,
+        "exp_within_line": 773.11,
+        "perm_mean": 773.34,
+        "fold_lift": 1.0309,
+        "log2_lift": 0.0439,
+        "odds_ratio": 1.0318,
+        "z_score": 1.204,
+        "p_perm": 0.233577,
+        "q_bh": 0.289957,
+        "direction": "ENRICHED",
+        "tier": "[T3]"
+      },
+      {
+        "from_role": "VESSEL_PREP",
+        "to_role": "ASTRAL_TIMING",
+        "obs_count": 651,
+        "exp_within_line": 564.65,
+        "perm_mean": 564.44,
+        "fold_lift": 1.1528,
+        "log2_lift": 0.2051,
+        "odds_ratio": 1.1564,
+        "z_score": 4.522,
+        "p_perm": 0.0001,
+        "q_bh": 0.000327,
+        "direction": "ENRICHED",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "VESSEL_PREP",
+        "to_role": "BOTANICAL_SPECIMEN",
+        "obs_count": 1115,
+        "exp_within_line": 1054.24,
+        "perm_mean": 1054.17,
+        "fold_lift": 1.0576,
+        "log2_lift": 0.0808,
+        "odds_ratio": 1.0599,
+        "z_score": 2.519,
+        "p_perm": 0.012599,
+        "q_bh": 0.022678,
+        "direction": "ENRICHED",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "ASTRAL_TIMING",
+        "to_role": "OP_VERB",
+        "obs_count": 305,
+        "exp_within_line": 297.91,
+        "perm_mean": 298.1,
+        "fold_lift": 1.0238,
+        "log2_lift": 0.0339,
+        "odds_ratio": 1.024,
+        "z_score": 0.485,
+        "p_perm": 0.650335,
+        "q_bh": 0.759408,
+        "direction": "ENRICHED",
+        "tier": "[T3]"
+      },
+      {
+        "from_role": "ASTRAL_TIMING",
+        "to_role": "THERMAL_OP",
+        "obs_count": 728,
+        "exp_within_line": 728.18,
+        "perm_mean": 728.13,
+        "fold_lift": 0.9997,
+        "log2_lift": -0.0004,
+        "odds_ratio": 0.9997,
+        "z_score": -0.006,
+        "p_perm": 1.0,
+        "q_bh": 1.0,
+        "direction": "FORBIDDEN",
+        "tier": "[T3]"
+      },
+      {
+        "from_role": "ASTRAL_TIMING",
+        "to_role": "QUANT_CADENCE_MOD",
+        "obs_count": 425,
+        "exp_within_line": 508.42,
+        "perm_mean": 508.08,
+        "fold_lift": 0.8361,
+        "log2_lift": -0.2583,
+        "odds_ratio": 0.8336,
+        "z_score": -4.64,
+        "p_perm": 0.0001,
+        "q_bh": 0.000327,
+        "direction": "FORBIDDEN",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "ASTRAL_TIMING",
+        "to_role": "VESSEL_PREP",
+        "obs_count": 604,
+        "exp_within_line": 564.65,
+        "perm_mean": 564.68,
+        "fold_lift": 1.0696,
+        "log2_lift": 0.0971,
+        "odds_ratio": 1.0711,
+        "z_score": 2.077,
+        "p_perm": 0.038496,
+        "q_bh": 0.065993,
+        "direction": "ENRICHED",
+        "tier": "[T2]"
+      },
+      {
+        "from_role": "ASTRAL_TIMING",
+        "to_role": "ASTRAL_TIMING",
+        "obs_count": 416,
+        "exp_within_line": 379.15,
+        "perm_mean": 379.17,
+        "fold_lift": 1.0971,
+        "log2_lift": 0.1336,
+        "odds_ratio": 1.0985,
+        "z_score": 2.532,
+        "p_perm": 0.011099,
+        "q_bh": 0.021029,
+        "direction": "ENRICHED",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "ASTRAL_TIMING",
+        "to_role": "BOTANICAL_SPECIMEN",
+        "obs_count": 757,
+        "exp_within_line": 724.31,
+        "perm_mean": 724.55,
+        "fold_lift": 1.0451,
+        "log2_lift": 0.0636,
+        "odds_ratio": 1.0463,
+        "z_score": 1.544,
+        "p_perm": 0.127587,
+        "q_bh": 0.176659,
+        "direction": "ENRICHED",
+        "tier": "[T3]"
+      },
+      {
+        "from_role": "BOTANICAL_SPECIMEN",
+        "to_role": "OP_VERB",
+        "obs_count": 535,
+        "exp_within_line": 498.68,
+        "perm_mean": 498.8,
+        "fold_lift": 1.0728,
+        "log2_lift": 0.1013,
+        "odds_ratio": 1.0741,
+        "z_score": 2.062,
+        "p_perm": 0.040496,
+        "q_bh": 0.066266,
+        "direction": "ENRICHED",
+        "tier": "[T2]"
+      },
+      {
+        "from_role": "BOTANICAL_SPECIMEN",
+        "to_role": "THERMAL_OP",
+        "obs_count": 1368,
+        "exp_within_line": 1365.16,
+        "perm_mean": 1365.28,
+        "fold_lift": 1.0021,
+        "log2_lift": 0.003,
+        "odds_ratio": 1.0022,
+        "z_score": 0.101,
+        "p_perm": 0.925207,
+        "q_bh": 0.951642,
+        "direction": "ENRICHED",
+        "tier": "[T3]"
+      },
+      {
+        "from_role": "BOTANICAL_SPECIMEN",
+        "to_role": "QUANT_CADENCE_MOD",
+        "obs_count": 956,
+        "exp_within_line": 1039.37,
+        "perm_mean": 1039.78,
+        "fold_lift": 0.9198,
+        "log2_lift": -0.1206,
+        "odds_ratio": 0.917,
+        "z_score": -3.466,
+        "p_perm": 0.0006,
+        "q_bh": 0.001543,
+        "direction": "FORBIDDEN",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "BOTANICAL_SPECIMEN",
+        "to_role": "VESSEL_PREP",
+        "obs_count": 1203,
+        "exp_within_line": 1054.24,
+        "perm_mean": 1053.91,
+        "fold_lift": 1.141,
+        "log2_lift": 0.1903,
+        "odds_ratio": 1.1472,
+        "z_score": 6.118,
+        "p_perm": 0.0001,
+        "q_bh": 0.000327,
+        "direction": "ENRICHED",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "BOTANICAL_SPECIMEN",
+        "to_role": "ASTRAL_TIMING",
+        "obs_count": 802,
+        "exp_within_line": 724.31,
+        "perm_mean": 724.22,
+        "fold_lift": 1.1072,
+        "log2_lift": 0.1469,
+        "odds_ratio": 1.1103,
+        "z_score": 3.712,
+        "p_perm": 0.0007,
+        "q_bh": 0.00168,
+        "direction": "ENRICHED",
+        "tier": "[T1]"
+      },
+      {
+        "from_role": "BOTANICAL_SPECIMEN",
+        "to_role": "BOTANICAL_SPECIMEN",
+        "obs_count": 1484,
+        "exp_within_line": 1403.9,
+        "perm_mean": 1403.97,
+        "fold_lift": 1.057,
+        "log2_lift": 0.08,
+        "odds_ratio": 1.0602,
+        "z_score": 3.333,
+        "p_perm": 0.0006,
+        "q_bh": 0.001543,
+        "direction": "ENRICHED",
+        "tier": "[T1]"
+      }
+    ],
+    "directional_asymmetry_15": [
+      {
+        "role_a": "QUANT_CADENCE_MOD",
+        "role_b": "ASTRAL_TIMING",
+        "a_to_b": 516,
+        "b_to_a": 425,
+        "diff_ab_minus_ba": 91,
+        "ratio_ab_over_ba": 1.2139,
+        "log2_asym": 0.2796,
+        "z_score": 3.244,
+        "p_perm": 0.0016,
+        "preferred_order": "QUANT_CADENCE_MOD -> ASTRAL_TIMING",
+        "q_bh": 0.008999,
+        "tier": "[T1]"
+      },
+      {
+        "role_a": "OP_VERB",
+        "role_b": "THERMAL_OP",
+        "a_to_b": 1083,
+        "b_to_a": 977,
+        "diff_ab_minus_ba": 106,
+        "ratio_ab_over_ba": 1.1084,
+        "log2_asym": 0.1485,
+        "z_score": 3.236,
+        "p_perm": 0.0014,
+        "preferred_order": "OP_VERB -> THERMAL_OP",
+        "q_bh": 0.008999,
+        "tier": "[T1]"
+      },
+      {
+        "role_a": "QUANT_CADENCE_MOD",
+        "role_b": "VESSEL_PREP",
+        "a_to_b": 720,
+        "b_to_a": 616,
+        "diff_ab_minus_ba": 104,
+        "ratio_ab_over_ba": 1.1687,
+        "log2_asym": 0.2249,
+        "z_score": 3.099,
+        "p_perm": 0.0018,
+        "preferred_order": "QUANT_CADENCE_MOD -> VESSEL_PREP",
+        "q_bh": 0.008999,
+        "tier": "[T1]"
+      },
+      {
+        "role_a": "OP_VERB",
+        "role_b": "BOTANICAL_SPECIMEN",
+        "a_to_b": 465,
+        "b_to_a": 535,
+        "diff_ab_minus_ba": -70,
+        "ratio_ab_over_ba": 0.8693,
+        "log2_asym": -0.2021,
+        "z_score": -2.647,
+        "p_perm": 0.006999,
+        "preferred_order": "BOTANICAL_SPECIMEN -> OP_VERB",
+        "q_bh": 0.026247,
+        "tier": "[T1]"
+      },
+      {
+        "role_a": "VESSEL_PREP",
+        "role_b": "BOTANICAL_SPECIMEN",
+        "a_to_b": 1115,
+        "b_to_a": 1203,
+        "diff_ab_minus_ba": -88,
+        "ratio_ab_over_ba": 0.9269,
+        "log2_asym": -0.1095,
+        "z_score": -2.385,
+        "p_perm": 0.020598,
+        "preferred_order": "BOTANICAL_SPECIMEN -> VESSEL_PREP",
+        "q_bh": 0.061794,
+        "tier": "[T2]"
+      },
+      {
+        "role_a": "OP_VERB",
+        "role_b": "VESSEL_PREP",
+        "a_to_b": 392,
+        "b_to_a": 445,
+        "diff_ab_minus_ba": -53,
+        "ratio_ab_over_ba": 0.881,
+        "log2_asym": -0.1827,
+        "z_score": -2.055,
+        "p_perm": 0.042596,
+        "preferred_order": "VESSEL_PREP -> OP_VERB",
+        "q_bh": 0.106489,
+        "tier": "[T2]"
+      },
+      {
+        "role_a": "THERMAL_OP",
+        "role_b": "QUANT_CADENCE_MOD",
+        "a_to_b": 725,
+        "b_to_a": 790,
+        "diff_ab_minus_ba": -65,
+        "ratio_ab_over_ba": 0.9178,
+        "log2_asym": -0.1238,
+        "z_score": -1.82,
+        "p_perm": 0.070693,
+        "preferred_order": "QUANT_CADENCE_MOD -> THERMAL_OP",
+        "q_bh": 0.151485,
+        "tier": "[T3]"
+      },
+      {
+        "role_a": "VESSEL_PREP",
+        "role_b": "ASTRAL_TIMING",
+        "a_to_b": 651,
+        "b_to_a": 604,
+        "diff_ab_minus_ba": 47,
+        "ratio_ab_over_ba": 1.0778,
+        "log2_asym": 0.108,
+        "z_score": 1.617,
+        "p_perm": 0.109889,
+        "preferred_order": "VESSEL_PREP -> ASTRAL_TIMING",
+        "q_bh": 0.206042,
+        "tier": "[T3]"
+      },
+      {
+        "role_a": "THERMAL_OP",
+        "role_b": "VESSEL_PREP",
+        "a_to_b": 1219,
+        "b_to_a": 1165,
+        "diff_ab_minus_ba": 54,
+        "ratio_ab_over_ba": 1.0463,
+        "log2_asym": 0.0653,
+        "z_score": 1.455,
+        "p_perm": 0.150685,
+        "preferred_order": "THERMAL_OP -> VESSEL_PREP",
+        "q_bh": 0.238203,
+        "tier": "[T3]"
+      },
+      {
+        "role_a": "ASTRAL_TIMING",
+        "role_b": "BOTANICAL_SPECIMEN",
+        "a_to_b": 757,
+        "b_to_a": 802,
+        "diff_ab_minus_ba": -45,
+        "ratio_ab_over_ba": 0.9439,
+        "log2_asym": -0.0833,
+        "z_score": -1.387,
+        "p_perm": 0.169083,
+        "preferred_order": "BOTANICAL_SPECIMEN -> ASTRAL_TIMING",
+        "q_bh": 0.238203,
+        "tier": "[T3]"
+      },
+      {
+        "role_a": "QUANT_CADENCE_MOD",
+        "role_b": "BOTANICAL_SPECIMEN",
+        "a_to_b": 1009,
+        "b_to_a": 956,
+        "diff_ab_minus_ba": 53,
+        "ratio_ab_over_ba": 1.0554,
+        "log2_asym": 0.0778,
+        "z_score": 1.368,
+        "p_perm": 0.174683,
+        "preferred_order": "QUANT_CADENCE_MOD -> BOTANICAL_SPECIMEN",
+        "q_bh": 0.238203,
+        "tier": "[T3]"
+      },
+      {
+        "role_a": "THERMAL_OP",
+        "role_b": "ASTRAL_TIMING",
+        "a_to_b": 764,
+        "b_to_a": 728,
+        "diff_ab_minus_ba": 36,
+        "ratio_ab_over_ba": 1.0494,
+        "log2_asym": 0.0696,
+        "z_score": 1.14,
+        "p_perm": 0.263974,
+        "preferred_order": "THERMAL_OP -> ASTRAL_TIMING",
+        "q_bh": 0.329967,
+        "tier": "[T3]"
+      },
+      {
+        "role_a": "OP_VERB",
+        "role_b": "QUANT_CADENCE_MOD",
+        "a_to_b": 336,
+        "b_to_a": 316,
+        "diff_ab_minus_ba": 20,
+        "ratio_ab_over_ba": 1.0632,
+        "log2_asym": 0.0884,
+        "z_score": 0.845,
+        "p_perm": 0.40466,
+        "preferred_order": "OP_VERB -> QUANT_CADENCE_MOD",
+        "q_bh": 0.466915,
+        "tier": "[T3]"
+      },
+      {
+        "role_a": "OP_VERB",
+        "role_b": "ASTRAL_TIMING",
+        "a_to_b": 291,
+        "b_to_a": 305,
+        "diff_ab_minus_ba": -14,
+        "ratio_ab_over_ba": 0.9542,
+        "log2_asym": -0.0677,
+        "z_score": -0.658,
+        "p_perm": 0.524248,
+        "preferred_order": "ASTRAL_TIMING -> OP_VERB",
+        "q_bh": 0.561694,
+        "tier": "[T3]"
+      },
+      {
+        "role_a": "THERMAL_OP",
+        "role_b": "BOTANICAL_SPECIMEN",
+        "a_to_b": 1359,
+        "b_to_a": 1368,
+        "diff_ab_minus_ba": -9,
+        "ratio_ab_over_ba": 0.9934,
+        "log2_asym": -0.0095,
+        "z_score": -0.22,
+        "p_perm": 0.828917,
+        "preferred_order": "BOTANICAL_SPECIMEN -> THERMAL_OP",
+        "q_bh": 0.828917,
+        "tier": "[T3]"
+      }
+    ],
+    "interior_only_sensitivity": {
+      "n_interior_transitions": 17409,
+      "n_t1_cells": 3,
+      "top_t1_cells": [
+        {
+          "from_role": "OP_VERB",
+          "to_role": "THERMAL_OP",
+          "obs_interior": 770,
+          "null_mean": 686.27,
+          "log2_lift": 0.166,
+          "z_score": 4.457,
+          "p_perm": 0.0001,
+          "q_bh": 0.0012,
+          "tier": "[T1]"
+        },
+        {
+          "from_role": "OP_VERB",
+          "to_role": "VESSEL_PREP",
+          "obs_interior": 293,
+          "null_mean": 352.82,
+          "log2_lift": -0.2676,
+          "z_score": -4.091,
+          "p_perm": 0.0001,
+          "q_bh": 0.0012,
+          "tier": "[T1]"
+        },
+        {
+          "from_role": "THERMAL_OP",
+          "to_role": "THERMAL_OP",
+          "obs_interior": 1205,
+          "null_mean": 1291.39,
+          "log2_lift": -0.0999,
+          "z_score": -3.955,
+          "p_perm": 0.0001,
+          "q_bh": 0.0012,
+          "tier": "[T1]"
+        }
+      ]
+    },
+    "x2_repeat_targeting": [
+      {
+        "role": "OP_VERB",
+        "obs_x2_count": 77,
+        "obs_x2_pct": 13.87,
+        "within_line_null_mean": 73.93,
+        "within_line_null_pct": 13.32,
+        "corpus_pos1plus_bg_pct": 11.26,
+        "within_line_fold": 1.0412,
+        "corpus_fold": 1.2325,
+        "log2_within_line_lift": 0.0582,
+        "z_score": 0.463,
+        "p_perm": 0.649235,
+        "q_bh": 0.649235,
+        "tier": "[T3]"
+      },
+      {
+        "role": "THERMAL_OP",
+        "obs_x2_count": 189,
+        "obs_x2_pct": 34.05,
+        "within_line_null_mean": 149.89,
+        "within_line_null_pct": 27.01,
+        "corpus_pos1plus_bg_pct": 24.71,
+        "within_line_fold": 1.26,
+        "corpus_fold": 1.3779,
+        "log2_within_line_lift": 0.3335,
+        "z_score": 4.757,
+        "p_perm": 0.0001,
+        "q_bh": 0.0003,
+        "tier": "[T1]"
+      },
+      {
+        "role": "QUANT_CADENCE_MOD",
+        "obs_x2_count": 34,
+        "obs_x2_pct": 6.13,
+        "within_line_null_mean": 58.03,
+        "within_line_null_pct": 10.46,
+        "corpus_pos1plus_bg_pct": 12.13,
+        "within_line_fold": 0.5894,
+        "corpus_fold": 0.5052,
+        "log2_within_line_lift": -0.7627,
+        "z_score": -4.657,
+        "p_perm": 0.0001,
+        "q_bh": 0.0003,
+        "tier": "[T1]"
+      },
+      {
+        "role": "VESSEL_PREP",
+        "obs_x2_count": 48,
+        "obs_x2_pct": 8.65,
+        "within_line_null_mean": 69.57,
+        "within_line_null_pct": 12.54,
+        "corpus_pos1plus_bg_pct": 17.45,
+        "within_line_fold": 0.6922,
+        "corpus_fold": 0.4955,
+        "log2_within_line_lift": -0.5308,
+        "z_score": -3.335,
+        "p_perm": 0.0011,
+        "q_bh": 0.0022,
+        "tier": "[T1]"
+      },
+      {
+        "role": "ASTRAL_TIMING",
+        "obs_x2_count": 24,
+        "obs_x2_pct": 4.32,
+        "within_line_null_mean": 40.91,
+        "within_line_null_pct": 7.37,
+        "corpus_pos1plus_bg_pct": 12.13,
+        "within_line_fold": 0.5917,
+        "corpus_fold": 0.3564,
+        "log2_within_line_lift": -0.757,
+        "z_score": -3.09,
+        "p_perm": 0.0025,
+        "q_bh": 0.00375,
+        "tier": "[T1]"
+      },
+      {
+        "role": "BOTANICAL_SPECIMEN",
+        "obs_x2_count": 183,
+        "obs_x2_pct": 32.97,
+        "within_line_null_mean": 162.66,
+        "within_line_null_pct": 29.31,
+        "corpus_pos1plus_bg_pct": 22.32,
+        "within_line_fold": 1.1246,
+        "corpus_fold": 1.4774,
+        "log2_within_line_lift": 0.1695,
+        "z_score": 2.752,
+        "p_perm": 0.005999,
+        "q_bh": 0.007199,
+        "tier": "[T1]"
+      }
+    ],
+    "w1_opener_targeting": [
+      {
+        "role": "OP_VERB",
+        "obs_w1_count": 408,
+        "obs_w1_pct": 6.51,
+        "exp_within_line": 512.22,
+        "exp_pct": 8.17,
+        "fold_enrichment": 0.7967,
+        "log2_lift": -0.3278,
+        "z_score": -5.574,
+        "p_perm": 0.0001,
+        "q_bh": 0.00015,
+        "tier": "[T1]"
+      },
+      {
+        "role": "THERMAL_OP",
+        "obs_w1_count": 1394,
+        "obs_w1_pct": 22.23,
+        "exp_within_line": 1385.24,
+        "exp_pct": 22.09,
+        "fold_enrichment": 1.0063,
+        "log2_lift": 0.0091,
+        "z_score": 0.333,
+        "p_perm": 0.746225,
+        "q_bh": 0.746225,
+        "tier": "[T3]"
+      },
+      {
+        "role": "QUANT_CADENCE_MOD",
+        "obs_w1_count": 1976,
+        "obs_w1_pct": 31.51,
+        "exp_within_line": 1287.12,
+        "exp_pct": 20.52,
+        "fold_enrichment": 1.535,
+        "log2_lift": 0.6182,
+        "z_score": 26.651,
+        "p_perm": 0.0001,
+        "q_bh": 0.00015,
+        "tier": "[T1]"
+      },
+      {
+        "role": "VESSEL_PREP",
+        "obs_w1_count": 758,
+        "obs_w1_pct": 12.09,
+        "exp_within_line": 1010.72,
+        "exp_pct": 16.12,
+        "fold_enrichment": 0.7501,
+        "log2_lift": -0.4149,
+        "z_score": -9.959,
+        "p_perm": 0.0001,
+        "q_bh": 0.00015,
+        "tier": "[T1]"
+      },
+      {
+        "role": "ASTRAL_TIMING",
+        "obs_w1_count": 435,
+        "obs_w1_pct": 6.94,
+        "exp_within_line": 672.37,
+        "exp_pct": 10.72,
+        "fold_enrichment": 0.6472,
+        "log2_lift": -0.6277,
+        "z_score": -11.149,
+        "p_perm": 0.0001,
+        "q_bh": 0.00015,
+        "tier": "[T1]"
+      },
+      {
+        "role": "BOTANICAL_SPECIMEN",
+        "obs_w1_count": 1300,
+        "obs_w1_pct": 20.73,
+        "exp_within_line": 1403.33,
+        "exp_pct": 22.38,
+        "fold_enrichment": 0.9264,
+        "log2_lift": -0.1103,
+        "z_score": -3.655,
+        "p_perm": 0.0006,
+        "q_bh": 0.00072,
+        "tier": "[T1]"
+      }
+    ]
+  },
+  "family_b_blind_proofs": {
+    "cv_protocol": {
+      "n_folds": 5,
+      "stratified_by": "Act6",
+      "fold_sizes": {
+        "0": 43,
+        "1": 41,
+        "2": 41,
+        "3": 41,
+        "4": 39
+      },
+      "zero_folio_overlap_verified": true,
+      "test_b2_fold_local_anchors_verified": true,
+      "fold_audit": [
+        {
+          "fold": 0,
+          "n_train_folios": 162,
+          "n_test_folios": 43,
+          "fold_cross_stems": 879
+        },
+        {
+          "fold": 1,
+          "n_train_folios": 164,
+          "n_test_folios": 41,
+          "fold_cross_stems": 863
+        },
+        {
+          "fold": 2,
+          "n_train_folios": 164,
+          "n_test_folios": 41,
+          "fold_cross_stems": 861
+        },
+        {
+          "fold": 3,
+          "n_train_folios": 164,
+          "n_test_folios": 41,
+          "fold_cross_stems": 870
+        },
+        {
+          "fold": 4,
+          "n_train_folios": 166,
+          "n_test_folios": 39,
+          "fold_cross_stems": 899
+        }
+      ]
+    },
+    "test_b1_masked_role_cloze": {
+      "n_tokens": 35816,
+      "n_perms_within_line": 5000,
+      "n_perms_interior_only": 2000,
+      "baselines": {
+        "majority_accuracy": 0.2398,
+        "majority_macro_f1": 0.0645,
+        "unigram_draw_accuracy": 0.1819,
+        "unigram_draw_macro_f1": 0.1662
+      },
+      "map_cloze": {
+        "accuracy": 0.2881,
+        "macro_f1": 0.1847,
+        "accuracy_vs_shuffled_null": {
+          "null_mean": 0.2577,
+          "null_std": 0.00177,
+          "null_p95": 0.2607,
+          "z_score": 17.12,
+          "p_perm": 0.0002,
+          "q_bh": 0.0002,
+          "tier": "[T1]"
+        },
+        "macro_f1_vs_shuffled_null": {
+          "null_mean": 0.1629,
+          "null_std": 0.00127,
+          "null_p95": 0.165,
+          "z_score": 17.2,
+          "p_perm": 0.0002,
+          "q_bh": 0.0002,
+          "tier": "[T1]"
+        },
+        "accuracy_vs_interior_null": {
+          "null_mean": 0.2868,
+          "null_std": 0.00144,
+          "null_p95": 0.2892,
+          "z_score": 0.89,
+          "p_perm": 0.186407
+        },
+        "per_role": [
+          {
+            "label": "OP_VERB",
+            "support": 3634,
+            "tp": 28,
+            "fp": 142,
+            "fn": 3606,
+            "precision": 0.1647,
+            "recall": 0.0077,
+            "f1": 0.0147
+          },
+          {
+            "label": "THERMAL_OP",
+            "support": 8590,
+            "tp": 4298,
+            "fp": 10878,
+            "fn": 4292,
+            "precision": 0.2832,
+            "recall": 0.5003,
+            "f1": 0.3617
+          },
+          {
+            "label": "QUANT_CADENCE_MOD",
+            "support": 6191,
+            "tp": 3468,
+            "fp": 7278,
+            "fn": 2723,
+            "precision": 0.3227,
+            "recall": 0.5602,
+            "f1": 0.4095
+          },
+          {
+            "label": "VESSEL_PREP",
+            "support": 5788,
+            "tp": 117,
+            "fp": 407,
+            "fn": 5671,
+            "precision": 0.2233,
+            "recall": 0.0202,
+            "f1": 0.0371
+          },
+          {
+            "label": "ASTRAL_TIMING",
+            "support": 3932,
+            "tp": 0,
+            "fp": 0,
+            "fn": 3932,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "label": "BOTANICAL_SPECIMEN",
+            "support": 7681,
+            "tp": 2407,
+            "fp": 6793,
+            "fn": 5274,
+            "precision": 0.2616,
+            "recall": 0.3134,
+            "f1": 0.2852
+          }
+        ]
+      },
+      "balanced_bayes_cloze": {
+        "accuracy": 0.2348,
+        "macro_f1": 0.2053,
+        "macro_f1_vs_shuffled_null": {
+          "null_mean": 0.1708,
+          "null_std": 0.00181,
+          "null_p95": 0.1738,
+          "z_score": 19.1,
+          "p_perm": 0.0002,
+          "q_bh": 0.0002,
+          "tier": "[T1]"
+        },
+        "macro_f1_vs_interior_null": {
+          "null_mean": 0.1983,
+          "null_std": 0.00162,
+          "null_p95": 0.2009,
+          "z_score": 4.37,
+          "p_perm": 0.0005
+        },
+        "per_role": [
+          {
+            "label": "OP_VERB",
+            "support": 3634,
+            "tp": 1793,
+            "fp": 8270,
+            "fn": 1841,
+            "precision": 0.1782,
+            "recall": 0.4934,
+            "f1": 0.2618
+          },
+          {
+            "label": "THERMAL_OP",
+            "support": 8590,
+            "tp": 396,
+            "fp": 877,
+            "fn": 8194,
+            "precision": 0.3111,
+            "recall": 0.0461,
+            "f1": 0.0803
+          },
+          {
+            "label": "QUANT_CADENCE_MOD",
+            "support": 6191,
+            "tp": 3913,
+            "fp": 8676,
+            "fn": 2278,
+            "precision": 0.3108,
+            "recall": 0.632,
+            "f1": 0.4167
+          },
+          {
+            "label": "VESSEL_PREP",
+            "support": 5788,
+            "tp": 885,
+            "fp": 3451,
+            "fn": 4903,
+            "precision": 0.2041,
+            "recall": 0.1529,
+            "f1": 0.1748
+          },
+          {
+            "label": "ASTRAL_TIMING",
+            "support": 3932,
+            "tp": 691,
+            "fp": 4067,
+            "fn": 3241,
+            "precision": 0.1452,
+            "recall": 0.1757,
+            "f1": 0.159
+          },
+          {
+            "label": "BOTANICAL_SPECIMEN",
+            "support": 7681,
+            "tp": 730,
+            "fp": 2067,
+            "fn": 6951,
+            "precision": 0.261,
+            "recall": 0.095,
+            "f1": 0.1393
+          }
+        ]
+      }
+    },
+    "test_b2_blind_visual_act": {
+      "n_folios": 205,
+      "n_features": 42,
+      "feature_description": "6 normalized role unigrams + 36 normalized role bigrams (0 word IDs, 0 folio IDs, 0 page lengths; fold-local stem anchors)",
+      "n_perms": 10000,
+      "acts_order": [
+        "Act I Botanical",
+        "Act II Wheel",
+        "Act III Bath",
+        "85-86 Switchboard",
+        "Act IV Pharmacy",
+        "Act V Recipe"
+      ],
+      "baselines": {
+        "majority_accuracy": 0.5415,
+        "majority_macro_f1": 0.1171
+      },
+      "logreg_l2_cv": {
+        "accuracy": 0.6341,
+        "macro_f1": 0.452,
+        "accuracy_vs_null": {
+          "null_mean": 0.4877,
+          "null_std": 0.01834,
+          "null_p95": 0.5171,
+          "z_score": 7.99,
+          "p_perm": 0.0001
+        },
+        "macro_f1_vs_null": {
+          "null_mean": 0.1381,
+          "null_std": 0.01857,
+          "null_p95": 0.1719,
+          "z_score": 16.9,
+          "p_perm": 0.0001
+        },
+        "confusion_matrix_6x6": [
+          [
+            86,
+            7,
+            1,
+            0,
+            7,
+            10
+          ],
+          [
+            15,
+            6,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            17,
+            0,
+            0,
+            3
+          ],
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            17,
+            1,
+            0,
+            0,
+            6,
+            0
+          ],
+          [
+            3,
+            1,
+            6,
+            0,
+            0,
+            15
+          ]
+        ],
+        "per_act": [
+          {
+            "label": "Act I Botanical",
+            "support": 111,
+            "tp": 86,
+            "fp": 37,
+            "fn": 25,
+            "precision": 0.6992,
+            "recall": 0.7748,
+            "f1": 0.735
+          },
+          {
+            "label": "Act II Wheel",
+            "support": 21,
+            "tp": 6,
+            "fp": 10,
+            "fn": 15,
+            "precision": 0.375,
+            "recall": 0.2857,
+            "f1": 0.3243
+          },
+          {
+            "label": "Act III Bath",
+            "support": 20,
+            "tp": 17,
+            "fp": 7,
+            "fn": 3,
+            "precision": 0.7083,
+            "recall": 0.85,
+            "f1": 0.7727
+          },
+          {
+            "label": "85-86 Switchboard",
+            "support": 4,
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "label": "Act IV Pharmacy",
+            "support": 24,
+            "tp": 6,
+            "fp": 7,
+            "fn": 18,
+            "precision": 0.4615,
+            "recall": 0.25,
+            "f1": 0.3243
+          },
+          {
+            "label": "Act V Recipe",
+            "support": 25,
+            "tp": 15,
+            "fp": 14,
+            "fn": 10,
+            "precision": 0.5172,
+            "recall": 0.6,
+            "f1": 0.5556
+          }
+        ]
+      },
+      "ridge_exact_perm_cv": {
+        "accuracy": 0.5951,
+        "macro_f1": 0.3867,
+        "accuracy_vs_null": {
+          "null_mean": 0.4877,
+          "null_std": 0.01834,
+          "null_p95": 0.5171,
+          "z_score": 5.86,
+          "p_perm": 0.0001,
+          "q_bh": 0.0002,
+          "tier": "[T1]"
+        },
+        "macro_f1_vs_null": {
+          "null_mean": 0.1381,
+          "null_std": 0.01857,
+          "null_p95": 0.1719,
+          "z_score": 13.39,
+          "p_perm": 0.0001,
+          "q_bh": 0.0002,
+          "tier": "[T1]"
+        },
+        "confusion_matrix_6x6": [
+          [
+            89,
+            6,
+            4,
+            0,
+            7,
+            5
+          ],
+          [
+            15,
+            5,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            15,
+            0,
+            0,
+            3
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            18,
+            1,
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            9,
+            1,
+            7,
+            0,
+            0,
+            8
+          ]
+        ],
+        "per_act": [
+          {
+            "label": "Act I Botanical",
+            "support": 111,
+            "tp": 89,
+            "fp": 47,
+            "fn": 22,
+            "precision": 0.6544,
+            "recall": 0.8018,
+            "f1": 0.7206
+          },
+          {
+            "label": "Act II Wheel",
+            "support": 21,
+            "tp": 5,
+            "fp": 8,
+            "fn": 16,
+            "precision": 0.3846,
+            "recall": 0.2381,
+            "f1": 0.2941
+          },
+          {
+            "label": "Act III Bath",
+            "support": 20,
+            "tp": 15,
+            "fp": 11,
+            "fn": 5,
+            "precision": 0.5769,
+            "recall": 0.75,
+            "f1": 0.6522
+          },
+          {
+            "label": "85-86 Switchboard",
+            "support": 4,
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "label": "Act IV Pharmacy",
+            "support": 24,
+            "tp": 5,
+            "fp": 9,
+            "fn": 19,
+            "precision": 0.3571,
+            "recall": 0.2083,
+            "f1": 0.2632
+          },
+          {
+            "label": "Act V Recipe",
+            "support": 25,
+            "tp": 8,
+            "fp": 8,
+            "fn": 17,
+            "precision": 0.5,
+            "recall": 0.32,
+            "f1": 0.3902
+          }
+        ]
+      },
+      "ridge_sqrt_balanced_cv": {
+        "accuracy": 0.5561,
+        "macro_f1": 0.395
+      },
+      "pure_morphology_ablation": {
+        "n_features": 20,
+        "accuracy": 0.5805,
+        "macro_f1": 0.2518,
+        "accuracy_vs_null": {
+          "null_mean": 0.5278,
+          "null_std": 0.00949,
+          "null_p95": 0.5415,
+          "z_score": 5.55,
+          "p_perm": 0.0001
+        },
+        "macro_f1_vs_null": {
+          "null_mean": 0.1229,
+          "null_std": 0.01097,
+          "null_p95": 0.1445,
+          "z_score": 11.75,
+          "p_perm": 0.0001,
+          "q_bh": 0.0002,
+          "tier": "[T1]"
+        }
+      }
+    },
+    "fdr_family_b_table": [
+      {
+        "test_id": "B1_cloze_map_acc",
+        "metric": "Cloze MAP Accuracy",
+        "obs": 0.2881,
+        "null_mean": 0.2577,
+        "z": 17.12,
+        "p_perm": 0.0002,
+        "q_bh": 0.0002,
+        "tier": "[T1]"
+      },
+      {
+        "test_id": "B1_cloze_map_f1",
+        "metric": "Cloze MAP Macro-F1",
+        "obs": 0.1847,
+        "null_mean": 0.1629,
+        "z": 17.2,
+        "p_perm": 0.0002,
+        "q_bh": 0.0002,
+        "tier": "[T1]"
+      },
+      {
+        "test_id": "B1_cloze_bal_f1",
+        "metric": "Cloze Balanced Macro-F1",
+        "obs": 0.2053,
+        "null_mean": 0.1708,
+        "z": 19.1,
+        "p_perm": 0.0002,
+        "q_bh": 0.0002,
+        "tier": "[T1]"
+      },
+      {
+        "test_id": "B2_act_ridge_acc",
+        "metric": "Blind Act Ridge Accuracy",
+        "obs": 0.5951,
+        "null_mean": 0.4877,
+        "z": 5.86,
+        "p_perm": 0.0001,
+        "q_bh": 0.0002,
+        "tier": "[T1]"
+      },
+      {
+        "test_id": "B2_act_ridge_f1",
+        "metric": "Blind Act Ridge Macro-F1",
+        "obs": 0.3867,
+        "null_mean": 0.1381,
+        "z": 13.39,
+        "p_perm": 0.0001,
+        "q_bh": 0.0002,
+        "tier": "[T1]"
+      },
+      {
+        "test_id": "B2_act_morph_f1",
+        "metric": "Blind Act Pure-Morph Macro-F1",
+        "obs": 0.2518,
+        "null_mean": 0.1229,
+        "z": 11.75,
+        "p_perm": 0.0001,
+        "q_bh": 0.0002,
+        "tier": "[T1]"
+      }
+    ]
+  },
+  "family_c_12wheel_gradient": {
+    "n_permutations": 10000,
+    "total_clean_wheel_tokens": 850,
+    "total_clean_labels_on_wheels": 150,
+    "total_ring_body_words_on_wheels": 700,
+    "populated_9_wheel_ids": [
+      "W01",
+      "W02",
+      "W03",
+      "W05",
+      "W08",
+      "W09",
+      "W10",
+      "W11",
+      "W12"
+    ],
+    "sparse_foldout_wheel_ids": [
+      "W04",
+      "W06",
+      "W07"
+    ],
+    "wheel_profiles_12": [
+      {
+        "wheel_id": "W01",
+        "wheel_index": 0,
+        "angle_deg": 0,
+        "scan_id": "S128",
+        "folio": "70v-1",
+        "emblem": "Paired Fish",
+        "season_slot": "Spring",
+        "n_total_clean_tokens": 79,
+        "n_clean_labels": 25,
+        "n_ring_body_words": 54,
+        "OP_VERB": 0.0,
+        "THERMAL_OP": 0.1519,
+        "VESSEL_PREP": 0.1899,
+        "BOTANICAL_SPECIMEN": 0.0506,
+        "QUANT_CADENCE_MOD": 0.3418,
+        "ASTRAL_TIMING": 0.2658,
+        "book_ib_share": 0.4327,
+        "act5_pf2_share": 0.4133
+      },
+      {
+        "wheel_id": "W02",
+        "wheel_index": 1,
+        "angle_deg": 30,
+        "scan_id": "S129",
+        "folio": "70v-2",
+        "emblem": "Dark Ram",
+        "season_slot": "Spring",
+        "n_total_clean_tokens": 69,
+        "n_clean_labels": 9,
+        "n_ring_body_words": 60,
+        "OP_VERB": 0.0145,
+        "THERMAL_OP": 0.087,
+        "VESSEL_PREP": 0.1739,
+        "BOTANICAL_SPECIMEN": 0.1014,
+        "QUANT_CADENCE_MOD": 0.3043,
+        "ASTRAL_TIMING": 0.3188,
+        "book_ib_share": 0.4683,
+        "act5_pf2_share": 0.4202
+      },
+      {
+        "wheel_id": "W03",
+        "wheel_index": 2,
+        "angle_deg": 60,
+        "scan_id": "S130",
+        "folio": "71r",
+        "emblem": "Light Ram",
+        "season_slot": "Spring",
+        "n_total_clean_tokens": 129,
+        "n_clean_labels": 11,
+        "n_ring_body_words": 118,
+        "OP_VERB": 0.0,
+        "THERMAL_OP": 0.0853,
+        "VESSEL_PREP": 0.2171,
+        "BOTANICAL_SPECIMEN": 0.2326,
+        "QUANT_CADENCE_MOD": 0.3256,
+        "ASTRAL_TIMING": 0.1395,
+        "book_ib_share": 0.3931,
+        "act5_pf2_share": 0.4332
+      },
+      {
+        "wheel_id": "W04",
+        "wheel_index": 3,
+        "angle_deg": 90,
+        "scan_id": "S131",
+        "folio": "71v-L",
+        "emblem": "Light Bull",
+        "season_slot": "Spring",
+        "n_total_clean_tokens": 2,
+        "n_clean_labels": 2,
+        "n_ring_body_words": 0,
+        "OP_VERB": 0.0,
+        "THERMAL_OP": 0.0,
+        "VESSEL_PREP": 0.5,
+        "BOTANICAL_SPECIMEN": 0.0,
+        "QUANT_CADENCE_MOD": 0.0,
+        "ASTRAL_TIMING": 0.5,
+        "book_ib_share": 0.4156,
+        "act5_pf2_share": 0.3302
+      },
+      {
+        "wheel_id": "W05",
+        "wheel_index": 4,
+        "angle_deg": 120,
+        "scan_id": "S131",
+        "folio": "71v-R",
+        "emblem": "Dark Bull",
+        "season_slot": "Spring",
+        "n_total_clean_tokens": 8,
+        "n_clean_labels": 8,
+        "n_ring_body_words": 0,
+        "OP_VERB": 0.0,
+        "THERMAL_OP": 0.75,
+        "VESSEL_PREP": 0.25,
+        "BOTANICAL_SPECIMEN": 0.0,
+        "QUANT_CADENCE_MOD": 0.0,
+        "ASTRAL_TIMING": 0.0,
+        "book_ib_share": 0.4919,
+        "act5_pf2_share": 0.4596
+      },
+      {
+        "wheel_id": "W06",
+        "wheel_index": 5,
+        "angle_deg": 150,
+        "scan_id": "S131",
+        "folio": "72r-L",
+        "emblem": "Twins",
+        "season_slot": "Summer",
+        "n_total_clean_tokens": 3,
+        "n_clean_labels": 2,
+        "n_ring_body_words": 1,
+        "OP_VERB": 0.0,
+        "THERMAL_OP": 0.6667,
+        "VESSEL_PREP": 0.0,
+        "BOTANICAL_SPECIMEN": 0.0,
+        "QUANT_CADENCE_MOD": 0.3333,
+        "ASTRAL_TIMING": 0.0,
+        "book_ib_share": 0.4111,
+        "act5_pf2_share": 0.4314
+      },
+      {
+        "wheel_id": "W07",
+        "wheel_index": 6,
+        "angle_deg": 180,
+        "scan_id": "S131",
+        "folio": "72r-R",
+        "emblem": "Crayfish",
+        "season_slot": "Summer",
+        "n_total_clean_tokens": 1,
+        "n_clean_labels": 0,
+        "n_ring_body_words": 1,
+        "OP_VERB": 0.0,
+        "THERMAL_OP": 0.0,
+        "VESSEL_PREP": 0.0,
+        "BOTANICAL_SPECIMEN": 1.0,
+        "QUANT_CADENCE_MOD": 0.0,
+        "ASTRAL_TIMING": 0.0,
+        "book_ib_share": 0.4108,
+        "act5_pf2_share": 0.3622
+      },
+      {
+        "wheel_id": "W08",
+        "wheel_index": 7,
+        "angle_deg": 210,
+        "scan_id": "S132",
+        "folio": "72v-1L",
+        "emblem": "Lion",
+        "season_slot": "Summer",
+        "n_total_clean_tokens": 50,
+        "n_clean_labels": 19,
+        "n_ring_body_words": 31,
+        "OP_VERB": 0.0,
+        "THERMAL_OP": 0.16,
+        "VESSEL_PREP": 0.14,
+        "BOTANICAL_SPECIMEN": 0.24,
+        "QUANT_CADENCE_MOD": 0.22,
+        "ASTRAL_TIMING": 0.24,
+        "book_ib_share": 0.375,
+        "act5_pf2_share": 0.411
+      },
+      {
+        "wheel_id": "W09",
+        "wheel_index": 8,
+        "angle_deg": 240,
+        "scan_id": "S132",
+        "folio": "72v-1R",
+        "emblem": "Maiden",
+        "season_slot": "Autumn",
+        "n_total_clean_tokens": 28,
+        "n_clean_labels": 22,
+        "n_ring_body_words": 6,
+        "OP_VERB": 0.0,
+        "THERMAL_OP": 0.5357,
+        "VESSEL_PREP": 0.1786,
+        "BOTANICAL_SPECIMEN": 0.0714,
+        "QUANT_CADENCE_MOD": 0.1071,
+        "ASTRAL_TIMING": 0.1071,
+        "book_ib_share": 0.4862,
+        "act5_pf2_share": 0.5221
+      },
+      {
+        "wheel_id": "W10",
+        "wheel_index": 9,
+        "angle_deg": 270,
+        "scan_id": "S133",
+        "folio": "72v-2",
+        "emblem": "Scales",
+        "season_slot": "Autumn",
+        "n_total_clean_tokens": 236,
+        "n_clean_labels": 24,
+        "n_ring_body_words": 212,
+        "OP_VERB": 0.0,
+        "THERMAL_OP": 0.0593,
+        "VESSEL_PREP": 0.2161,
+        "BOTANICAL_SPECIMEN": 0.25,
+        "QUANT_CADENCE_MOD": 0.2881,
+        "ASTRAL_TIMING": 0.1864,
+        "book_ib_share": 0.3689,
+        "act5_pf2_share": 0.4195
+      },
+      {
+        "wheel_id": "W11",
+        "wheel_index": 10,
+        "angle_deg": 300,
+        "scan_id": "S134",
+        "folio": "73r",
+        "emblem": "Scorpion",
+        "season_slot": "Autumn",
+        "n_total_clean_tokens": 162,
+        "n_clean_labels": 11,
+        "n_ring_body_words": 151,
+        "OP_VERB": 0.0,
+        "THERMAL_OP": 0.0556,
+        "VESSEL_PREP": 0.1235,
+        "BOTANICAL_SPECIMEN": 0.321,
+        "QUANT_CADENCE_MOD": 0.321,
+        "ASTRAL_TIMING": 0.179,
+        "book_ib_share": 0.3604,
+        "act5_pf2_share": 0.3811
+      },
+      {
+        "wheel_id": "W12",
+        "wheel_index": 11,
+        "angle_deg": 330,
+        "scan_id": "S135",
+        "folio": "73v",
+        "emblem": "Crossbowman",
+        "season_slot": "Winter",
+        "n_total_clean_tokens": 83,
+        "n_clean_labels": 17,
+        "n_ring_body_words": 66,
+        "OP_VERB": 0.012,
+        "THERMAL_OP": 0.1325,
+        "VESSEL_PREP": 0.1928,
+        "BOTANICAL_SPECIMEN": 0.0723,
+        "QUANT_CADENCE_MOD": 0.1928,
+        "ASTRAL_TIMING": 0.3976,
+        "book_ib_share": 0.4289,
+        "act5_pf2_share": 0.4787
+      }
+    ],
+    "harmonic_k1_tests": [
+      {
+        "metric_id": "OP_VERB",
+        "label": "OP_VERB (-qo) Rate",
+        "values_w01_to_w12": [
+          0.0,
+          0.0145,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.012
+        ],
+        "unweighted_12": {
+          "r2": 0.2978,
+          "amplitude": 0.0038,
+          "b0": 0.0022,
+          "b1_cos": 0.0038,
+          "b2_sin": 0.0002,
+          "peak_phase_deg": 3.0,
+          "peak_wheel": "W01",
+          "p_perm": 0.361464,
+          "q_bh": 0.685731,
+          "tier": "[T3]"
+        },
+        "weighted_sqrt_n_12": {
+          "r2": 0.2497,
+          "amplitude": 0.0043,
+          "b0": 0.0017,
+          "b1_cos": 0.0042,
+          "b2_sin": 0.0006,
+          "peak_phase_deg": 8.5,
+          "peak_wheel": "W01",
+          "p_perm": 0.456654,
+          "q_bh": 0.631017,
+          "tier": "[T3]"
+        },
+        "populated_9_wheels": {
+          "r2": 0.29,
+          "peak_phase_deg": 6.7,
+          "peak_wheel": "W01",
+          "p_perm": 0.381062,
+          "q_bh": 0.676372,
+          "tier": "[T3]"
+        }
+      },
+      {
+        "metric_id": "THERMAL_OP",
+        "label": "THERMAL_OP Rate",
+        "values_w01_to_w12": [
+          0.1519,
+          0.087,
+          0.0853,
+          0.0,
+          0.75,
+          0.6667,
+          0.0,
+          0.16,
+          0.5357,
+          0.0593,
+          0.0556,
+          0.1325
+        ],
+        "unweighted_12": {
+          "r2": 0.2223,
+          "amplitude": 0.1701,
+          "b0": 0.2237,
+          "b1_cos": -0.1577,
+          "b2_sin": 0.0638,
+          "peak_phase_deg": 158.0,
+          "peak_wheel": "W06",
+          "p_perm": 0.324868,
+          "q_bh": 0.685731,
+          "tier": "[T3]"
+        },
+        "weighted_sqrt_n_12": {
+          "r2": 0.2798,
+          "amplitude": 0.1651,
+          "b0": 0.2113,
+          "b1_cos": -0.1513,
+          "b2_sin": 0.066,
+          "peak_phase_deg": 156.4,
+          "peak_wheel": "W06",
+          "p_perm": 0.138486,
+          "q_bh": 0.631017,
+          "tier": "[T3]"
+        },
+        "populated_9_wheels": {
+          "r2": 0.4673,
+          "peak_phase_deg": 151.6,
+          "peak_wheel": "W06",
+          "p_perm": 0.116488,
+          "q_bh": 0.676372,
+          "tier": "[T3]"
+        }
+      },
+      {
+        "metric_id": "VESSEL_PREP",
+        "label": "VESSEL_PREP (Jar/Pharm) Rate",
+        "values_w01_to_w12": [
+          0.1899,
+          0.1739,
+          0.2171,
+          0.5,
+          0.25,
+          0.0,
+          0.0,
+          0.14,
+          0.1786,
+          0.2161,
+          0.1235,
+          0.1928
+        ],
+        "unweighted_12": {
+          "r2": 0.2203,
+          "amplitude": 0.0813,
+          "b0": 0.1818,
+          "b1_cos": 0.057,
+          "b2_sin": 0.0579,
+          "peak_phase_deg": 45.4,
+          "peak_wheel": "W03",
+          "p_perm": 0.340266,
+          "q_bh": 0.685731,
+          "tier": "[T3]"
+        },
+        "weighted_sqrt_n_12": {
+          "r2": 0.0848,
+          "amplitude": 0.0247,
+          "b0": 0.1856,
+          "b1_cos": 0.0109,
+          "b2_sin": 0.0222,
+          "peak_phase_deg": 63.7,
+          "peak_wheel": "W03",
+          "p_perm": 0.525847,
+          "q_bh": 0.631017,
+          "tier": "[T3]"
+        },
+        "populated_9_wheels": {
+          "r2": 0.3124,
+          "peak_phase_deg": 104.0,
+          "peak_wheel": "W04",
+          "p_perm": 0.328367,
+          "q_bh": 0.676372,
+          "tier": "[T3]"
+        }
+      },
+      {
+        "metric_id": "BOTANICAL_SPECIMEN",
+        "label": "BOTANICAL_SPECIMEN Rate",
+        "values_w01_to_w12": [
+          0.0506,
+          0.1014,
+          0.2326,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.24,
+          0.0714,
+          0.25,
+          0.321,
+          0.0723
+        ],
+        "unweighted_12": {
+          "r2": 0.1639,
+          "amplitude": 0.1519,
+          "b0": 0.1949,
+          "b1_cos": -0.1276,
+          "b2_sin": -0.0823,
+          "peak_phase_deg": 212.8,
+          "peak_wheel": "W08",
+          "p_perm": 0.523348,
+          "q_bh": 0.685731,
+          "tier": "[T3]"
+        },
+        "weighted_sqrt_n_12": {
+          "r2": 0.1254,
+          "amplitude": 0.0669,
+          "b0": 0.1842,
+          "b1_cos": -0.0458,
+          "b2_sin": -0.0488,
+          "peak_phase_deg": 226.8,
+          "peak_wheel": "W09",
+          "p_perm": 0.470953,
+          "q_bh": 0.631017,
+          "tier": "[T3]"
+        },
+        "populated_9_wheels": {
+          "r2": 0.161,
+          "peak_phase_deg": 270.3,
+          "peak_wheel": "W10",
+          "p_perm": 0.563644,
+          "q_bh": 0.676372,
+          "tier": "[T3]"
+        }
+      },
+      {
+        "metric_id": "book_ib_share",
+        "label": "Act Ib / (Ia + Ib) Linkage",
+        "values_w01_to_w12": [
+          0.4327,
+          0.4683,
+          0.3931,
+          0.4156,
+          0.4919,
+          0.4111,
+          0.4108,
+          0.375,
+          0.4862,
+          0.3689,
+          0.3604,
+          0.4289
+        ],
+        "unweighted_12": {
+          "r2": 0.109,
+          "amplitude": 0.0196,
+          "b0": 0.4202,
+          "b1_cos": 0.001,
+          "b2_sin": 0.0196,
+          "peak_phase_deg": 87.2,
+          "peak_wheel": "W04",
+          "p_perm": 0.586241,
+          "q_bh": 0.685731,
+          "tier": "[T3]"
+        },
+        "weighted_sqrt_n_12": {
+          "r2": 0.1873,
+          "amplitude": 0.0255,
+          "b0": 0.4128,
+          "b1_cos": 0.0034,
+          "b2_sin": 0.0253,
+          "peak_phase_deg": 82.4,
+          "peak_wheel": "W04",
+          "p_perm": 0.50075,
+          "q_bh": 0.631017,
+          "tier": "[T3]"
+        },
+        "populated_9_wheels": {
+          "r2": 0.1996,
+          "peak_phase_deg": 108.3,
+          "peak_wheel": "W05",
+          "p_perm": 0.486651,
+          "q_bh": 0.676372,
+          "tier": "[T3]"
+        }
+      },
+      {
+        "metric_id": "act5_pf2_share",
+        "label": "Act V PF2 / (PF1 + PF2) Linkage",
+        "values_w01_to_w12": [
+          0.4133,
+          0.4202,
+          0.4332,
+          0.3302,
+          0.4596,
+          0.4314,
+          0.3622,
+          0.411,
+          0.5221,
+          0.4195,
+          0.3811,
+          0.4787
+        ],
+        "unweighted_12": {
+          "r2": 0.0813,
+          "amplitude": 0.0197,
+          "b0": 0.4219,
+          "b1_cos": 0.0027,
+          "b2_sin": -0.0195,
+          "peak_phase_deg": 278.0,
+          "peak_wheel": "W10",
+          "p_perm": 0.685731,
+          "q_bh": 0.685731,
+          "tier": "[T3]"
+        },
+        "weighted_sqrt_n_12": {
+          "r2": 0.0056,
+          "amplitude": 0.0048,
+          "b0": 0.4278,
+          "b1_cos": -0.0048,
+          "b2_sin": 0.0003,
+          "peak_phase_deg": 176.1,
+          "peak_wheel": "W07",
+          "p_perm": 0.978002,
+          "q_bh": 0.978002,
+          "tier": "[T3]"
+        },
+        "populated_9_wheels": {
+          "r2": 0.0748,
+          "peak_phase_deg": 175.6,
+          "peak_wheel": "W07",
+          "p_perm": 0.80062,
+          "q_bh": 0.80062,
+          "tier": "[T3]"
+        }
+      }
+    ],
+    "summary": {
+      "n_t1_unweighted": 0,
+      "n_t2_unweighted": 0,
+      "n_t3_unweighted": 6,
+      "n_t1_weighted": 0,
+      "n_t2_weighted": 0,
+      "n_t3_weighted": 6,
+      "thermal_vs_botanical_phase_sep_deg": 54.8,
+      "honest_verdict": "Honest [T3] Null Across All 6 Declared Signals: 0/6 weighted and 0/6 unweighted harmonic k=1 sinusoidal fits survive BH FDR (q < 0.05) across W01..W12 (850 clean tokens). Strongest weighted wave is THERMAL_OP (R2=0.280, p=0.1385, q=0.6310 [T3]; 9-populated-wheel R2=0.467, p=0.1165); strongest unweighted wave is OP_VERB (R2=0.298, p=0.3615, q=0.6857 [T3]). Act II's verified circular progression (Phase 15 [T1] 6.4x adjacent stem overlap) is therefore lexical/sequential rather than a sinusoidal role-proportion gradient."
+    }
+  },
+  "plates": {
+    "clause_syntax_grammar_tree": "data/v16/plates/p16_clause_syntax_grammar_tree.png",
+    "blind_comprehension_and_wheel_cycle": "data/v16/plates/p16_blind_comprehension_and_wheel_cycle.png"
+  }
+}

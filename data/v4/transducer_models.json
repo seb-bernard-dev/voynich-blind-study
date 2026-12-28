@@ -1,0 +1,7419 @@
+{
+  "metadata": {
+    "phase": "Phase 4 — Attack 1: Line-Reset Stateful Transducer Inversion",
+    "corpus_version": "v4",
+    "corpus_path": "data/v4/corpus_v4.json",
+    "text_field_used": "v4_text",
+    "n_pages": 205,
+    "n_lines": 7266,
+    "n_tokens": 36002,
+    "cv_scheme": "5-fold genre-stratified physical-folio-grouped cross-validation",
+    "n_perms": 5000,
+    "runtime_sec": {
+      "cv_tournament": 13.07,
+      "regime_collapse": 5.04,
+      "kasiski_discovery": 5.29,
+      "total": 23.39
+    }
+  },
+  "cv_tournament": {
+    "n_folds": 5,
+    "slot_mode": "6slot",
+    "total_tokens": 36002,
+    "n_unique_folio_groups": 103,
+    "primary_winner": "M1_grille_6slot",
+    "overall_winner": "M2_word_reset",
+    "primary_runner_up": "M0_bigram",
+    "cv_bits_per_word_by_model": {
+      "M0_unigram": 14.52984,
+      "M0_bigram": 14.51402,
+      "M0_factored": 15.93736,
+      "M0_factored_bigram_noreset": 15.92584,
+      "M1_grille_4slot": 14.51011,
+      "M1_grille_6slot": 14.51009,
+      "M1_grille_8slot": 14.51641,
+      "M1_factored_grille": 15.9196,
+      "M2_word_reset_noslot": 14.51309,
+      "M2_word_reset": 14.50589,
+      "M2_transducer_noreset": 15.80322,
+      "M2_transducer": 15.77494,
+      "M3_tablewalk": 17.04986
+    },
+    "model_table": [
+      {
+        "model": "M2_word_reset",
+        "is_primary": false,
+        "cv_bits_per_word": 14.50589,
+        "cv_se_fold": 0.11363,
+        "train_bits_per_word": 10.69915,
+        "gen_gap_bits": 3.80674,
+        "delta_vs_m0_unigram": 0.02396,
+        "delta_vs_m0_bigram": 0.00813,
+        "k_eff_mean": 33296.8,
+        "nll_nats": 361989.9,
+        "bic": 1073307.4,
+        "fold_bits_per_word": [
+          14.45052,
+          14.52936,
+          14.11612,
+          14.79404,
+          14.6461
+        ]
+      },
+      {
+        "model": "M1_grille_6slot",
+        "is_primary": true,
+        "cv_bits_per_word": 14.51009,
+        "cv_se_fold": 0.11204,
+        "train_bits_per_word": 11.12644,
+        "gen_gap_bits": 3.38365,
+        "delta_vs_m0_unigram": 0.01975,
+        "delta_vs_m0_bigram": 0.00392,
+        "k_eff_mean": 20932.4,
+        "nll_nats": 362094.8,
+        "bic": 943798.3,
+        "fold_bits_per_word": [
+          14.4543,
+          14.52507,
+          14.12934,
+          14.79854,
+          14.64989
+        ]
+      },
+      {
+        "model": "M1_grille_4slot",
+        "is_primary": false,
+        "cv_bits_per_word": 14.51011,
+        "cv_se_fold": 0.11248,
+        "train_bits_per_word": 11.14058,
+        "gen_gap_bits": 3.36953,
+        "delta_vs_m0_unigram": 0.01973,
+        "delta_vs_m0_bigram": 0.0039,
+        "k_eff_mean": 19164.4,
+        "nll_nats": 362095.2,
+        "bic": 925250.5,
+        "fold_bits_per_word": [
+          14.45398,
+          14.51956,
+          14.13001,
+          14.80219,
+          14.65157
+        ]
+      },
+      {
+        "model": "M2_word_reset_noslot",
+        "is_primary": false,
+        "cv_bits_per_word": 14.51309,
+        "cv_se_fold": 0.11433,
+        "train_bits_per_word": 10.61248,
+        "gen_gap_bits": 3.90061,
+        "delta_vs_m0_unigram": 0.01675,
+        "delta_vs_m0_bigram": 0.00093,
+        "k_eff_mean": 32456.4,
+        "nll_nats": 362169.6,
+        "bic": 1064849.9,
+        "fold_bits_per_word": [
+          14.45834,
+          14.54222,
+          14.11857,
+          14.80023,
+          14.65278
+        ]
+      },
+      {
+        "model": "M0_bigram",
+        "is_primary": true,
+        "cv_bits_per_word": 14.51402,
+        "cv_se_fold": 0.1128,
+        "train_bits_per_word": 9.54219,
+        "gen_gap_bits": 4.97182,
+        "delta_vs_m0_unigram": 0.01583,
+        "delta_vs_m0_bigram": 0.0,
+        "k_eff_mean": 35074.2,
+        "nll_nats": 362192.7,
+        "bic": 1092360.3,
+        "fold_bits_per_word": [
+          14.4595,
+          14.53312,
+          14.12738,
+          14.79817,
+          14.6586
+        ]
+      },
+      {
+        "model": "M1_grille_8slot",
+        "is_primary": false,
+        "cv_bits_per_word": 14.51641,
+        "cv_se_fold": 0.11242,
+        "train_bits_per_word": 11.12411,
+        "gen_gap_bits": 3.3923,
+        "delta_vs_m0_unigram": 0.01343,
+        "delta_vs_m0_bigram": -0.0024,
+        "k_eff_mean": 22492.0,
+        "nll_nats": 362252.5,
+        "bic": 960475.9,
+        "fold_bits_per_word": [
+          14.46048,
+          14.5356,
+          14.13303,
+          14.80468,
+          14.65493
+        ]
+      },
+      {
+        "model": "M0_unigram",
+        "is_primary": true,
+        "cv_bits_per_word": 14.52984,
+        "cv_se_fold": 0.11137,
+        "train_bits_per_word": 11.36892,
+        "gen_gap_bits": 3.16093,
+        "delta_vs_m0_unigram": 0.0,
+        "delta_vs_m0_bigram": -0.01583,
+        "k_eff_mean": 8343.8,
+        "nll_nats": 362587.7,
+        "bic": 812712.9,
+        "fold_bits_per_word": [
+          14.47487,
+          14.54839,
+          14.15039,
+          14.81689,
+          14.66528
+        ]
+      },
+      {
+        "model": "M2_transducer",
+        "is_primary": true,
+        "cv_bits_per_word": 15.77494,
+        "cv_se_fold": 0.15519,
+        "train_bits_per_word": 11.76499,
+        "gen_gap_bits": 4.00995,
+        "delta_vs_m0_unigram": -1.2451,
+        "delta_vs_m0_bigram": -1.26093,
+        "k_eff_mean": 39738.2,
+        "nll_nats": 393658.7,
+        "bic": 1204224.0,
+        "fold_bits_per_word": [
+          15.69776,
+          15.95752,
+          15.21838,
+          16.12148,
+          15.88698
+        ]
+      },
+      {
+        "model": "M2_transducer_noreset",
+        "is_primary": false,
+        "cv_bits_per_word": 15.80322,
+        "cv_se_fold": 0.15996,
+        "train_bits_per_word": 10.80315,
+        "gen_gap_bits": 5.00006,
+        "delta_vs_m0_unigram": -1.27337,
+        "delta_vs_m0_bigram": -1.2892,
+        "k_eff_mean": 36228.4,
+        "nll_nats": 394364.3,
+        "bic": 1168812.6,
+        "fold_bits_per_word": [
+          15.71639,
+          16.00448,
+          15.23217,
+          16.15759,
+          15.91294
+        ]
+      },
+      {
+        "model": "M1_factored_grille",
+        "is_primary": false,
+        "cv_bits_per_word": 15.9196,
+        "cv_se_fold": 0.15097,
+        "train_bits_per_word": 12.46464,
+        "gen_gap_bits": 3.45496,
+        "delta_vs_m0_unigram": -1.38976,
+        "delta_vs_m0_bigram": -1.40559,
+        "k_eff_mean": 9609.8,
+        "nll_nats": 397268.7,
+        "bic": 895357.0,
+        "fold_bits_per_word": [
+          15.84101,
+          16.07574,
+          15.38329,
+          16.2731,
+          16.03236
+        ]
+      },
+      {
+        "model": "M0_factored_bigram_noreset",
+        "is_primary": false,
+        "cv_bits_per_word": 15.92584,
+        "cv_se_fold": 0.15288,
+        "train_bits_per_word": 11.58593,
+        "gen_gap_bits": 4.33991,
+        "delta_vs_m0_unigram": -1.396,
+        "delta_vs_m0_bigram": -1.41182,
+        "k_eff_mean": 25189.2,
+        "nll_nats": 397424.3,
+        "bic": 1059116.8,
+        "fold_bits_per_word": [
+          15.83877,
+          16.08277,
+          15.38823,
+          16.29243,
+          16.03462
+        ]
+      },
+      {
+        "model": "M0_factored",
+        "is_primary": false,
+        "cv_bits_per_word": 15.93736,
+        "cv_se_fold": 0.14895,
+        "train_bits_per_word": 12.67853,
+        "gen_gap_bits": 3.25883,
+        "delta_vs_m0_unigram": -1.40752,
+        "delta_vs_m0_bigram": -1.42335,
+        "k_eff_mean": 6451.4,
+        "nll_nats": 397711.9,
+        "bic": 863107.6,
+        "fold_bits_per_word": [
+          15.85222,
+          16.09443,
+          15.41258,
+          16.29096,
+          16.04401
+        ]
+      },
+      {
+        "model": "M3_tablewalk",
+        "is_primary": true,
+        "cv_bits_per_word": 17.04986,
+        "cv_se_fold": 0.20197,
+        "train_bits_per_word": 12.72242,
+        "gen_gap_bits": 4.32744,
+        "delta_vs_m0_unigram": -2.52001,
+        "delta_vs_m0_bigram": -2.53584,
+        "k_eff_mean": 35777.0,
+        "nll_nats": 425473.8,
+        "bic": 1226296.0,
+        "fold_bits_per_word": [
+          17.00424,
+          17.39018,
+          16.30412,
+          17.41455,
+          17.14389
+        ]
+      }
+    ],
+    "paired_folio_tests": {
+      "M1_grille_6slot_vs_M0_bigram": {
+        "mean_gain_bits": -0.00599,
+        "se_gain_bits": 0.00311,
+        "wins": 50,
+        "n_folios": 103,
+        "wilcoxon_p": 0.8405802131564415
+      },
+      "M1_grille_6slot_vs_M0_unigram": {
+        "mean_gain_bits": 0.01298,
+        "se_gain_bits": 0.00238,
+        "wins": 78,
+        "n_folios": 103,
+        "wilcoxon_p": 2.41732977030246e-09
+      },
+      "M1_grille_6slot_vs_M1_grille_6slot": {
+        "mean_gain_bits": 0.0,
+        "se_gain_bits": 0.0,
+        "wins": 0,
+        "n_folios": 103,
+        "wilcoxon_p": 1.0
+      },
+      "M2_transducer_vs_M2_noreset": {
+        "mean_gain_bits": 0.02381,
+        "se_gain_bits": 0.00563,
+        "wins": 70,
+        "n_folios": 103,
+        "wilcoxon_p": 3.2943258858960444e-05
+      },
+      "M2_word_reset_vs_M0_bigram": {
+        "mean_gain_bits": 0.00667,
+        "se_gain_bits": 0.00296,
+        "wins": 64,
+        "n_folios": 103,
+        "wilcoxon_p": 0.003927329879306655
+      },
+      "M2_transducer_vs_M3_tablewalk": {
+        "mean_gain_bits": 1.20015,
+        "se_gain_bits": 0.03073,
+        "wins": 102,
+        "n_folios": 103,
+        "wilcoxon_p": 6.42054767025258e-19
+      },
+      "M3_tablewalk_vs_M1_grille_6slot": {
+        "mean_gain_bits": -2.36581,
+        "se_gain_bits": 0.06446,
+        "wins": 1,
+        "n_folios": 103,
+        "wilcoxon_p": 1.0
+      }
+    },
+    "m3_tablewalk_diagnostics": {
+      "representative_grid": {
+        "n_rows": 8,
+        "n_cols": 8,
+        "row_order": [
+          "h",
+          "f",
+          "ai",
+          "b",
+          "k",
+          "ii",
+          "aa",
+          "o",
+          "i",
+          "pe",
+          "p",
+          "g",
+          "ef",
+          "a",
+          "q",
+          "th",
+          "pi",
+          "t",
+          "eh",
+          "e",
+          ""
+        ],
+        "col_order": [
+          "r",
+          "ia",
+          "k",
+          "c",
+          "i",
+          "l",
+          "t",
+          "aa",
+          "f",
+          "e",
+          "eg",
+          "b",
+          "g",
+          "n",
+          "a",
+          "io",
+          "em",
+          "ef",
+          "o",
+          "qo",
+          ""
+        ],
+        "pfx_to_r": {
+          "h": 0,
+          "f": 0,
+          "ai": 0,
+          "b": 1,
+          "k": 1,
+          "ii": 1,
+          "aa": 2,
+          "o": 2,
+          "i": 3,
+          "pe": 3,
+          "p": 3,
+          "g": 4,
+          "ef": 4,
+          "a": 4,
+          "q": 5,
+          "th": 5,
+          "pi": 6,
+          "t": 6,
+          "eh": 6,
+          "e": 7,
+          "": 7
+        },
+        "sfx_to_c": {
+          "r": 0,
+          "ia": 0,
+          "k": 0,
+          "c": 1,
+          "i": 1,
+          "l": 1,
+          "t": 2,
+          "aa": 2,
+          "f": 3,
+          "e": 3,
+          "eg": 3,
+          "b": 4,
+          "g": 4,
+          "n": 4,
+          "a": 5,
+          "io": 5,
+          "em": 6,
+          "ef": 6,
+          "o": 6,
+          "qo": 7,
+          "": 7
+        }
+      },
+      "local_step_frac_obs": 0.64247,
+      "local_step_frac_shuffled_mean": 0.19057,
+      "local_step_frac_shuffled_std": 0.0022,
+      "local_step_z": 205.217,
+      "both_affixed_local_step_frac_obs": 0.1547,
+      "both_affixed_total_steps": 181,
+      "top_steps": [
+        {
+          "dr": 0,
+          "dc": 0,
+          "count": 13600
+        },
+        {
+          "dr": 1,
+          "dc": 0,
+          "count": 1134
+        },
+        {
+          "dr": -1,
+          "dc": 0,
+          "count": 1123
+        },
+        {
+          "dr": 0,
+          "dc": -1,
+          "count": 1026
+        },
+        {
+          "dr": 0,
+          "dc": 1,
+          "count": 982
+        },
+        {
+          "dr": 4,
+          "dc": 0,
+          "count": 973
+        },
+        {
+          "dr": 3,
+          "dc": 0,
+          "count": 916
+        },
+        {
+          "dr": -2,
+          "dc": 0,
+          "count": 891
+        },
+        {
+          "dr": -3,
+          "dc": 0,
+          "count": 879
+        },
+        {
+          "dr": 2,
+          "dc": 0,
+          "count": 866
+        },
+        {
+          "dr": 0,
+          "dc": -3,
+          "count": 148
+        },
+        {
+          "dr": 0,
+          "dc": 4,
+          "count": 136
+        }
+      ],
+      "both_affixed_top_steps": [
+        {
+          "dr": -2,
+          "dc": 0,
+          "count": 7
+        },
+        {
+          "dr": 1,
+          "dc": 0,
+          "count": 7
+        },
+        {
+          "dr": 0,
+          "dc": 3,
+          "count": 7
+        },
+        {
+          "dr": -3,
+          "dc": 0,
+          "count": 6
+        },
+        {
+          "dr": 4,
+          "dc": 0,
+          "count": 5
+        },
+        {
+          "dr": 3,
+          "dc": 0,
+          "count": 5
+        },
+        {
+          "dr": 3,
+          "dc": -1,
+          "count": 4
+        },
+        {
+          "dr": -2,
+          "dc": 3,
+          "count": 4
+        },
+        {
+          "dr": 1,
+          "dc": -3,
+          "count": 4
+        },
+        {
+          "dr": 4,
+          "dc": 1,
+          "count": 2
+        }
+      ]
+    },
+    "affix_wrapper_tournament": {
+      "M0_pfx_bits": 1.8773,
+      "M1_pfx_bits": 1.8753,
+      "M2nr_pfx_bits": 1.87782,
+      "M2_pfx_bits": 1.87878,
+      "M0_sfx_bits": 1.897,
+      "M1_sfx_bits": 1.902,
+      "M2nr_sfx_bits": 1.9089,
+      "M2_sfx_bits": 1.91686,
+      "M0_affix_total_bits": 3.7743,
+      "M1_affix_total_bits": 3.7773,
+      "M2nr_affix_total_bits": 3.78671,
+      "M2_affix_total_bits": 3.79564,
+      "affix_winner": "M0_unigram"
+    },
+    "dedrift_summary": {
+      "surface_unique_types": 9961,
+      "core_unique_types": 8933,
+      "stem_unique_types": 6329,
+      "pfx_stripped_rate": 0.1306,
+      "sfx_stripped_rate": 0.17207,
+      "any_wrapper_stripped_rate": 0.29243,
+      "mean_baseline_bits": 14.52985,
+      "mean_surprise_bits": 14.51009,
+      "mean_wrapper_saved_bits": 0.01975,
+      "mean_factored_baseline_bits": 15.93736,
+      "mean_factored_m2_bits": 15.77494,
+      "mean_factored_saved_bits": 0.16242
+    },
+    "fold_summaries": [
+      {
+        "fold": 0,
+        "n_train_folios": 83,
+        "n_test_folios": 20,
+        "n_train_tokens": 28762,
+        "n_test_tokens": 7240,
+        "n_induced_prefixes": 20,
+        "n_induced_suffixes": 20,
+        "top_prefixes": [
+          "e",
+          "a",
+          "i",
+          "b",
+          "k",
+          "g",
+          "q",
+          "p"
+        ],
+        "top_suffixes": [
+          "a",
+          "o",
+          "e",
+          "i",
+          "g",
+          "b",
+          "ef",
+          "k"
+        ]
+      },
+      {
+        "fold": 1,
+        "n_train_folios": 82,
+        "n_test_folios": 21,
+        "n_train_tokens": 28763,
+        "n_test_tokens": 7239,
+        "n_induced_prefixes": 20,
+        "n_induced_suffixes": 20,
+        "top_prefixes": [
+          "e",
+          "a",
+          "i",
+          "b",
+          "k",
+          "g",
+          "q",
+          "p"
+        ],
+        "top_suffixes": [
+          "a",
+          "o",
+          "e",
+          "i",
+          "g",
+          "b",
+          "ef",
+          "qo"
+        ]
+      },
+      {
+        "fold": 2,
+        "n_train_folios": 83,
+        "n_test_folios": 20,
+        "n_train_tokens": 28752,
+        "n_test_tokens": 7250,
+        "n_induced_prefixes": 20,
+        "n_induced_suffixes": 20,
+        "top_prefixes": [
+          "e",
+          "a",
+          "i",
+          "b",
+          "k",
+          "g",
+          "q",
+          "p"
+        ],
+        "top_suffixes": [
+          "a",
+          "o",
+          "e",
+          "i",
+          "g",
+          "b",
+          "k",
+          "ef"
+        ]
+      },
+      {
+        "fold": 3,
+        "n_train_folios": 82,
+        "n_test_folios": 21,
+        "n_train_tokens": 28867,
+        "n_test_tokens": 7135,
+        "n_induced_prefixes": 20,
+        "n_induced_suffixes": 20,
+        "top_prefixes": [
+          "e",
+          "a",
+          "i",
+          "b",
+          "k",
+          "g",
+          "q",
+          "p"
+        ],
+        "top_suffixes": [
+          "a",
+          "o",
+          "e",
+          "i",
+          "g",
+          "b",
+          "k",
+          "ef"
+        ]
+      },
+      {
+        "fold": 4,
+        "n_train_folios": 82,
+        "n_test_folios": 21,
+        "n_train_tokens": 28864,
+        "n_test_tokens": 7138,
+        "n_induced_prefixes": 20,
+        "n_induced_suffixes": 20,
+        "top_prefixes": [
+          "e",
+          "a",
+          "i",
+          "b",
+          "k",
+          "g",
+          "q",
+          "p"
+        ],
+        "top_suffixes": [
+          "a",
+          "o",
+          "e",
+          "g",
+          "b",
+          "i",
+          "k",
+          "ef"
+        ]
+      }
+    ]
+  },
+  "regime_collapse_test": {
+    "n_perms": 5000,
+    "regimes": [
+      "G0",
+      "G1",
+      "G2",
+      "G3",
+      "G4"
+    ],
+    "n_tokens_tested": 36002,
+    "entropies_bits": {
+      "surface": 11.0865,
+      "core": 10.5862,
+      "rand_core_sample": 10.9184,
+      "stem": 9.889
+    },
+    "global_summary": {
+      "mean_jsd_surface": 0.50642,
+      "mean_jsd_core": 0.4451,
+      "mean_jsd_core_null_mean": 0.46638,
+      "mean_jsd_core_null_std": 0.0014,
+      "core_drop_vs_surface": 0.06132,
+      "core_drop_pct": 12.11,
+      "core_excess_collapse_vs_null": 0.02127,
+      "core_global_p": 0.0002,
+      "core_global_q": 0.0002,
+      "mean_jsd_norm_surface": 0.05104,
+      "mean_jsd_norm_core": 0.04643,
+      "mean_jsd_norm_core_null_mean": 0.04803,
+      "core_norm_global_p": 0.0002,
+      "core_norm_global_q": 0.0002,
+      "mean_jsd_stem": 0.36711,
+      "mean_jsd_stem_null_mean": 0.41109,
+      "mean_jsd_stem_null_std": 0.0017,
+      "stem_drop_vs_surface": 0.13931,
+      "stem_drop_pct": 27.51,
+      "stem_excess_collapse_vs_null": 0.04398,
+      "stem_global_p": 0.0002,
+      "stem_global_q": 0.0002,
+      "mean_jsd_norm_stem": 0.04023,
+      "mean_jsd_norm_stem_null_mean": 0.0438,
+      "stem_norm_global_p": 0.0002,
+      "stem_norm_global_q": 0.0002
+    },
+    "pairwise_results": [
+      {
+        "pair": "G0-G1",
+        "r1": "G0",
+        "r2": "G1",
+        "jsd_surface": 0.38913,
+        "jsd_core": 0.34548,
+        "jsd_core_null_mean": 0.36131,
+        "jsd_core_drop": 0.04364,
+        "p_core_vs_rand": 0.0002,
+        "jsd_stem": 0.273,
+        "jsd_stem_null_mean": 0.31111,
+        "jsd_stem_drop": 0.11612,
+        "p_stem_vs_rand": 0.0002,
+        "q_core_vs_rand": 0.0002,
+        "q_stem_vs_rand": 0.0002
+      },
+      {
+        "pair": "G0-G2",
+        "r1": "G0",
+        "r2": "G2",
+        "jsd_surface": 0.55586,
+        "jsd_core": 0.48302,
+        "jsd_core_null_mean": 0.50753,
+        "jsd_core_drop": 0.07284,
+        "p_core_vs_rand": 0.0002,
+        "jsd_stem": 0.39674,
+        "jsd_stem_null_mean": 0.4468,
+        "jsd_stem_drop": 0.15912,
+        "p_stem_vs_rand": 0.0002,
+        "q_core_vs_rand": 0.0002,
+        "q_stem_vs_rand": 0.0002
+      },
+      {
+        "pair": "G0-G3",
+        "r1": "G0",
+        "r2": "G3",
+        "jsd_surface": 0.49046,
+        "jsd_core": 0.43617,
+        "jsd_core_null_mean": 0.45373,
+        "jsd_core_drop": 0.05429,
+        "p_core_vs_rand": 0.0002,
+        "jsd_stem": 0.3607,
+        "jsd_stem_null_mean": 0.39735,
+        "jsd_stem_drop": 0.12976,
+        "p_stem_vs_rand": 0.0002,
+        "q_core_vs_rand": 0.0002,
+        "q_stem_vs_rand": 0.0002
+      },
+      {
+        "pair": "G0-G4",
+        "r1": "G0",
+        "r2": "G4",
+        "jsd_surface": 0.46801,
+        "jsd_core": 0.41526,
+        "jsd_core_null_mean": 0.43154,
+        "jsd_core_drop": 0.05276,
+        "p_core_vs_rand": 0.0002,
+        "jsd_stem": 0.3379,
+        "jsd_stem_null_mean": 0.37354,
+        "jsd_stem_drop": 0.13011,
+        "p_stem_vs_rand": 0.0002,
+        "q_core_vs_rand": 0.0002,
+        "q_stem_vs_rand": 0.0002
+      },
+      {
+        "pair": "G1-G2",
+        "r1": "G1",
+        "r2": "G2",
+        "jsd_surface": 0.58439,
+        "jsd_core": 0.50274,
+        "jsd_core_null_mean": 0.52957,
+        "jsd_core_drop": 0.08165,
+        "p_core_vs_rand": 0.0002,
+        "jsd_stem": 0.41951,
+        "jsd_stem_null_mean": 0.47434,
+        "jsd_stem_drop": 0.16488,
+        "p_stem_vs_rand": 0.0002,
+        "q_core_vs_rand": 0.0002,
+        "q_stem_vs_rand": 0.0002
+      },
+      {
+        "pair": "G1-G3",
+        "r1": "G1",
+        "r2": "G3",
+        "jsd_surface": 0.38688,
+        "jsd_core": 0.34469,
+        "jsd_core_null_mean": 0.35889,
+        "jsd_core_drop": 0.04219,
+        "p_core_vs_rand": 0.0002,
+        "jsd_stem": 0.27731,
+        "jsd_stem_null_mean": 0.31092,
+        "jsd_stem_drop": 0.10957,
+        "p_stem_vs_rand": 0.0002,
+        "q_core_vs_rand": 0.0002,
+        "q_stem_vs_rand": 0.0002
+      },
+      {
+        "pair": "G1-G4",
+        "r1": "G1",
+        "r2": "G4",
+        "jsd_surface": 0.53226,
+        "jsd_core": 0.46933,
+        "jsd_core_null_mean": 0.49108,
+        "jsd_core_drop": 0.06293,
+        "p_core_vs_rand": 0.0002,
+        "jsd_stem": 0.39839,
+        "jsd_stem_null_mean": 0.44023,
+        "jsd_stem_drop": 0.13387,
+        "p_stem_vs_rand": 0.0002,
+        "q_core_vs_rand": 0.0002,
+        "q_stem_vs_rand": 0.0002
+      },
+      {
+        "pair": "G2-G3",
+        "r1": "G2",
+        "r2": "G3",
+        "jsd_surface": 0.58455,
+        "jsd_core": 0.50538,
+        "jsd_core_null_mean": 0.53438,
+        "jsd_core_drop": 0.07917,
+        "p_core_vs_rand": 0.0002,
+        "jsd_stem": 0.41864,
+        "jsd_stem_null_mean": 0.47387,
+        "jsd_stem_drop": 0.16591,
+        "p_stem_vs_rand": 0.0002,
+        "q_core_vs_rand": 0.0002,
+        "q_stem_vs_rand": 0.0002
+      },
+      {
+        "pair": "G2-G4",
+        "r1": "G2",
+        "r2": "G4",
+        "jsd_surface": 0.49712,
+        "jsd_core": 0.44051,
+        "jsd_core_null_mean": 0.46216,
+        "jsd_core_drop": 0.0566,
+        "p_core_vs_rand": 0.0002,
+        "jsd_stem": 0.35018,
+        "jsd_stem_null_mean": 0.40076,
+        "jsd_stem_drop": 0.14694,
+        "p_stem_vs_rand": 0.0002,
+        "q_core_vs_rand": 0.0002,
+        "q_stem_vs_rand": 0.0002
+      },
+      {
+        "pair": "G3-G4",
+        "r1": "G3",
+        "r2": "G4",
+        "jsd_surface": 0.57554,
+        "jsd_core": 0.50844,
+        "jsd_core_null_mean": 0.53357,
+        "jsd_core_drop": 0.0671,
+        "p_core_vs_rand": 0.0002,
+        "jsd_stem": 0.43875,
+        "jsd_stem_null_mean": 0.48194,
+        "jsd_stem_drop": 0.13679,
+        "p_stem_vs_rand": 0.0002,
+        "q_core_vs_rand": 0.0002,
+        "q_stem_vs_rand": 0.0002
+      }
+    ],
+    "global_fdr_family": {
+      "names": [
+        "core_raw_jsd",
+        "core_norm_jsd",
+        "stem_raw_jsd",
+        "stem_norm_jsd"
+      ],
+      "p_values": [
+        0.0002,
+        0.0002,
+        0.0002,
+        0.0002
+      ],
+      "q_values": [
+        0.0002,
+        0.0002,
+        0.0002,
+        0.0002
+      ]
+    },
+    "matrices": {
+      "jsd_surface": [
+        [
+          0.0,
+          0.38913,
+          0.55586,
+          0.49046,
+          0.46801
+        ],
+        [
+          0.38913,
+          0.0,
+          0.58439,
+          0.38688,
+          0.53226
+        ],
+        [
+          0.55586,
+          0.58439,
+          0.0,
+          0.58455,
+          0.49712
+        ],
+        [
+          0.49046,
+          0.38688,
+          0.58455,
+          0.0,
+          0.57554
+        ],
+        [
+          0.46801,
+          0.53226,
+          0.49712,
+          0.57554,
+          0.0
+        ]
+      ],
+      "jsd_core": [
+        [
+          0.0,
+          0.34548,
+          0.48302,
+          0.43617,
+          0.41526
+        ],
+        [
+          0.34548,
+          0.0,
+          0.50274,
+          0.34469,
+          0.46933
+        ],
+        [
+          0.48302,
+          0.50274,
+          0.0,
+          0.50538,
+          0.44051
+        ],
+        [
+          0.43617,
+          0.34469,
+          0.50538,
+          0.0,
+          0.50844
+        ],
+        [
+          0.41526,
+          0.46933,
+          0.44051,
+          0.50844,
+          0.0
+        ]
+      ],
+      "jsd_stem": [
+        [
+          0.0,
+          0.273,
+          0.39674,
+          0.3607,
+          0.3379
+        ],
+        [
+          0.273,
+          0.0,
+          0.41951,
+          0.27731,
+          0.39839
+        ],
+        [
+          0.39674,
+          0.41951,
+          0.0,
+          0.41864,
+          0.35018
+        ],
+        [
+          0.3607,
+          0.27731,
+          0.41864,
+          0.0,
+          0.43875
+        ],
+        [
+          0.3379,
+          0.39839,
+          0.35018,
+          0.43875,
+          0.0
+        ]
+      ]
+    },
+    "null_distributions_sample": {
+      "core_mean_jsd_hist": [
+        2,
+        4,
+        4,
+        6,
+        15,
+        20,
+        32,
+        44,
+        63,
+        90,
+        118,
+        148,
+        173,
+        254,
+        294,
+        307,
+        372,
+        386,
+        347,
+        342,
+        329,
+        321,
+        285,
+        217,
+        250,
+        182,
+        121,
+        93,
+        65,
+        39,
+        32,
+        10,
+        17,
+        7,
+        2,
+        1,
+        1,
+        3,
+        1,
+        3
+      ],
+      "core_mean_jsd_edges": [
+        0.46156,
+        0.46182,
+        0.46207,
+        0.46233,
+        0.46259,
+        0.46285,
+        0.46311,
+        0.46337,
+        0.46363,
+        0.46389,
+        0.46415,
+        0.46441,
+        0.46467,
+        0.46493,
+        0.46519,
+        0.46545,
+        0.46571,
+        0.46597,
+        0.46623,
+        0.46649,
+        0.46675,
+        0.46701,
+        0.46727,
+        0.46753,
+        0.46779,
+        0.46805,
+        0.46831,
+        0.46857,
+        0.46882,
+        0.46908,
+        0.46934,
+        0.4696,
+        0.46986,
+        0.47012,
+        0.47038,
+        0.47064,
+        0.4709,
+        0.47116,
+        0.47142,
+        0.47168,
+        0.47194
+      ],
+      "stem_mean_jsd_hist": [
+        2,
+        3,
+        1,
+        3,
+        8,
+        7,
+        19,
+        25,
+        29,
+        57,
+        61,
+        78,
+        112,
+        155,
+        191,
+        211,
+        280,
+        306,
+        357,
+        351,
+        403,
+        336,
+        339,
+        309,
+        282,
+        257,
+        194,
+        175,
+        140,
+        85,
+        77,
+        49,
+        29,
+        22,
+        12,
+        14,
+        11,
+        7,
+        1,
+        2
+      ],
+      "stem_mean_jsd_edges": [
+        0.40476,
+        0.40507,
+        0.40538,
+        0.40568,
+        0.40599,
+        0.4063,
+        0.4066,
+        0.40691,
+        0.40721,
+        0.40752,
+        0.40783,
+        0.40813,
+        0.40844,
+        0.40875,
+        0.40905,
+        0.40936,
+        0.40967,
+        0.40997,
+        0.41028,
+        0.41058,
+        0.41089,
+        0.4112,
+        0.4115,
+        0.41181,
+        0.41212,
+        0.41242,
+        0.41273,
+        0.41304,
+        0.41334,
+        0.41365,
+        0.41395,
+        0.41426,
+        0.41457,
+        0.41487,
+        0.41518,
+        0.41549,
+        0.41579,
+        0.4161,
+        0.41641,
+        0.41671,
+        0.41702
+      ]
+    }
+  },
+  "kasiski_discovery": {
+    "n_perms": 5000,
+    "surface_3gram": {
+      "cross_page_types": 34,
+      "cross_page_occ": 83,
+      "cross_section_types": 17,
+      "masked_types": 0,
+      "masked_cross_section_types": 0,
+      "newly_unlocked_types": 0,
+      "top_repeats": [
+        {
+          "ngram": [
+            "a",
+            "a",
+            "a"
+          ],
+          "n_occ": 6,
+          "n_pages": 6,
+          "pages": [
+            "S005",
+            "S067",
+            "S080",
+            "S087",
+            "S177",
+            "S182"
+          ],
+          "n_genres": 3,
+          "genres": [
+            "botanical_single",
+            "conduit_figures",
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "a",
+                "a"
+              ],
+              "count": 6
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "a",
+            "t"
+          ],
+          "n_occ": 4,
+          "n_pages": 4,
+          "pages": [
+            "S032",
+            "S183",
+            "S200",
+            "S203"
+          ],
+          "n_genres": 3,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred",
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "a",
+                "t"
+              ],
+              "count": 4
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "thaqo",
+            "thaqo",
+            "thao"
+          ],
+          "n_occ": 4,
+          "n_pages": 4,
+          "pages": [
+            "S140",
+            "S195",
+            "S204",
+            "S205"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 4
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "k",
+            "k"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S037",
+            "S173",
+            "S199"
+          ],
+          "n_genres": 3,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred",
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "k",
+                "k"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "t",
+            "a"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S069",
+            "S125",
+            "S187"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "dense_text_starred",
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "t",
+                "a"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "e",
+            "a"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S125",
+            "S182",
+            "S187"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "e",
+                "a"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "ef",
+            "kiqo",
+            "thao"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S137",
+            "S138",
+            "S194"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "ef",
+                "kiqo",
+                "thao"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "thaqo",
+            "thao",
+            "thao"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S140",
+            "S194",
+            "S195"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "thao"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "thao",
+            "thaqo",
+            "thaqo"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S140",
+            "S190",
+            "S194"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "a",
+            "i"
+          ],
+          "n_occ": 3,
+          "n_pages": 2,
+          "pages": [
+            "S125",
+            "S175"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "a",
+                "i"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "e",
+            "e",
+            "e"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S004",
+            "S164"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "dense_text_starred",
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "e",
+                "e",
+                "e"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "em",
+            "em",
+            "em"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S014",
+            "S180"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "em",
+                "em",
+                "em"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "t",
+            "a",
+            "t"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S032",
+            "S143"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "conduit_figures"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "t",
+                "a",
+                "t"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "t",
+            "a",
+            "a"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S043",
+            "S106"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "t",
+                "a",
+                "a"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "i",
+            "i",
+            "rc"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S070",
+            "S098"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "botanical_single"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "i",
+                "i",
+                "rc"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "k",
+            "t",
+            "a"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S086",
+            "S181"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "k",
+                "t",
+                "a"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "e",
+            "bb",
+            "pc"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S098",
+            "S113"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "botanical_single"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "e",
+                "bb",
+                "pc"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "q",
+            "be",
+            "r"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S098",
+            "S124"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "radial_wheel"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "q",
+                "be",
+                "r"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "i",
+            "i",
+            "b"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S098",
+            "S122"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "radial_wheel"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "i",
+                "i",
+                "b"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "i",
+            "b",
+            "n"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S098",
+            "S122"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "radial_wheel"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "i",
+                "b",
+                "n"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "h",
+            "pa"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S102",
+            "S206"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "h",
+                "pa"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "a",
+            "ba"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S117",
+            "S126"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "a",
+                "ba"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "i",
+            "i"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S134",
+            "S164"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "dense_text_starred",
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "i",
+                "i"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "thao",
+            "thaqo",
+            "thao"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S136",
+            "S193"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "thao"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "paqo",
+            "thaqo",
+            "ehao"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S139",
+            "S194"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "paqo",
+                "thaqo",
+                "ehao"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "gkqo",
+            "thaqo",
+            "thao"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S139",
+            "S140"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "gkqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "thao",
+            "aiqo",
+            "thaqo"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S141",
+            "S155"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "aiqo",
+                "thaqo"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "gkqo",
+            "thaqo",
+            "thaqo"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S142",
+            "S150"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "gkqo",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "thaqo",
+            "piqo",
+            "thao"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S148",
+            "S152"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "piqo",
+                "thao"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tko",
+            "thao",
+            "piqo"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S152",
+            "S186"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "tko",
+                "thao",
+                "piqo"
+              ],
+              "count": 2
+            }
+          ]
+        }
+      ],
+      "top_masked": []
+    },
+    "surface_4gram": {
+      "cross_page_types": 1,
+      "cross_page_occ": 2,
+      "cross_section_types": 1,
+      "masked_types": 0,
+      "masked_cross_section_types": 0,
+      "newly_unlocked_types": 0,
+      "top_repeats": [
+        {
+          "ngram": [
+            "i",
+            "i",
+            "b",
+            "n"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S098",
+            "S122"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "radial_wheel"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "i",
+                "i",
+                "b",
+                "n"
+              ],
+              "count": 2
+            }
+          ]
+        }
+      ],
+      "top_masked": []
+    },
+    "core_3gram": {
+      "cross_page_types": 47,
+      "cross_page_occ": 128,
+      "cross_section_types": 22,
+      "masked_types": 25,
+      "masked_cross_section_types": 7,
+      "newly_unlocked_types": 20,
+      "top_repeats": [
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 15,
+          "n_pages": 9,
+          "pages": [
+            "S136",
+            "S140",
+            "S152",
+            "S190",
+            "S193",
+            "S194",
+            "S195",
+            "S204",
+            "S205"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 9,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 3
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 3
+            },
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "thao"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "thao"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "tha"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thao",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pi",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 7,
+          "n_pages": 6,
+          "pages": [
+            "S136",
+            "S138",
+            "S140",
+            "S188",
+            "S195",
+            "S205"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 7,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "pio",
+                "tha",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pia",
+                "tha",
+                "tha"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "piqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pio",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pio",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pief",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "a",
+            "a"
+          ],
+          "n_occ": 6,
+          "n_pages": 6,
+          "pages": [
+            "S005",
+            "S067",
+            "S080",
+            "S087",
+            "S177",
+            "S182"
+          ],
+          "n_genres": 3,
+          "genres": [
+            "botanical_single",
+            "conduit_figures",
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "a",
+                "a"
+              ],
+              "count": 6
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "eha",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 5,
+          "n_pages": 5,
+          "pages": [
+            "S138",
+            "S188",
+            "S190",
+            "S194",
+            "S196"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 4,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "ehao",
+                "thaqo",
+                "thao"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "ehaqo",
+                "tha",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehaqo",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehan",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "a",
+            "t"
+          ],
+          "n_occ": 4,
+          "n_pages": 4,
+          "pages": [
+            "S032",
+            "S183",
+            "S200",
+            "S203"
+          ],
+          "n_genres": 3,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred",
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "a",
+                "t"
+              ],
+              "count": 4
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "pef"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S187",
+            "S199",
+            "S204"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "pef"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "tha",
+                "tha",
+                "pefqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "k",
+            "k"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S037",
+            "S173",
+            "S199"
+          ],
+          "n_genres": 3,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred",
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "k",
+                "k"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "t",
+            "a"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S069",
+            "S125",
+            "S187"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "dense_text_starred",
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "t",
+                "a"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "e",
+            "a"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S125",
+            "S182",
+            "S187"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "e",
+                "a"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "ef",
+            "kiqo",
+            "tha"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S137",
+            "S138",
+            "S194"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "ef",
+                "kiqo",
+                "thao"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "piqo",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 3,
+          "n_pages": 2,
+          "pages": [
+            "S147",
+            "S197"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 3,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thpiqo",
+                "thaqo",
+                "tha"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehpiqo",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "piqo",
+                "tha",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "a",
+            "i"
+          ],
+          "n_occ": 3,
+          "n_pages": 2,
+          "pages": [
+            "S125",
+            "S175"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "a",
+                "i"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "ie",
+            "a",
+            "eg"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S004",
+            "S182"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "ie",
+                "a",
+                "eg"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ie",
+                "a",
+                "aeg"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "kiqo"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S138",
+            "S140"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "tha",
+                "thao",
+                "kiqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thao",
+                "thao",
+                "kiqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "gkqo",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S139",
+            "S142"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "gkqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "gkqo",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "eg"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S139",
+            "S140"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "theg"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "theg"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "eha",
+            "kiqo",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S140",
+            "S145"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "ehaqo",
+                "kiqo",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehaqo",
+                "kiqo",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "thaqo"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S140",
+            "S147"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "thao"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S140",
+            "S194"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pa",
+            "tha",
+            "thucd"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S144",
+            "S147"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "paqo",
+                "thaqo",
+                "thucd"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "paqo",
+                "tha",
+                "thucd"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "fki",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S145",
+            "S194"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "tfkiqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "fkiqo",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "piqo",
+            "tk",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S151",
+            "S192"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "piqo",
+                "tko",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "piqo",
+                "tko",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tiaqotaqo",
+            "uccd"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S151",
+            "S194"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "tiaqotaqo",
+                "thuccd"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thao",
+                "tiaqotaqo",
+                "uccd"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "pa",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S153",
+            "S204"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "pao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thpa",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "ehuccd"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S153",
+            "S194"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "ehuccd"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thao",
+                "thao",
+                "ehuccd"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "piqo",
+            "tha",
+            "kiqo"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S155",
+            "S194"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "piqo",
+                "thao",
+                "kiqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "piqo",
+                "tha",
+                "kiqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "ka",
+            "ef",
+            "peq"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S161",
+            "S168"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "botanical_single"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "ka",
+                "ef",
+                "peq"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "kaef",
+                "ef",
+                "peq"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "kiqo",
+            "th"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S187",
+            "S203"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "kiqo",
+                "tho"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "tha",
+                "kiqo",
+                "th"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pa",
+            "fe",
+            "uccd"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S189",
+            "S205"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "pa",
+                "fe",
+                "uccd"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "paqo",
+                "fe",
+                "uccd"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pef",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S195",
+            "S204"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "pef",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pefqo",
+                "thao",
+                "tha"
+              ],
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "top_masked": [
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 15,
+          "n_pages": 9,
+          "pages": [
+            "S136",
+            "S140",
+            "S152",
+            "S190",
+            "S193",
+            "S194",
+            "S195",
+            "S204",
+            "S205"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 9,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 3
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 3
+            },
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "thao"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "thao"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "tha"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thao",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pi",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 7,
+          "n_pages": 6,
+          "pages": [
+            "S136",
+            "S138",
+            "S140",
+            "S188",
+            "S195",
+            "S205"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 7,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "pio",
+                "tha",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pia",
+                "tha",
+                "tha"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "piqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pio",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pio",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pief",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "eha",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 5,
+          "n_pages": 5,
+          "pages": [
+            "S138",
+            "S188",
+            "S190",
+            "S194",
+            "S196"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 4,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "ehao",
+                "thaqo",
+                "thao"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "ehaqo",
+                "tha",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehaqo",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehan",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "pef"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S187",
+            "S199",
+            "S204"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "pef"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "tha",
+                "tha",
+                "pefqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "piqo",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 3,
+          "n_pages": 2,
+          "pages": [
+            "S147",
+            "S197"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 3,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thpiqo",
+                "thaqo",
+                "tha"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehpiqo",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "piqo",
+                "tha",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "ie",
+            "a",
+            "eg"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S004",
+            "S182"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "ie",
+                "a",
+                "eg"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ie",
+                "a",
+                "aeg"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "kiqo"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S138",
+            "S140"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "tha",
+                "thao",
+                "kiqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thao",
+                "thao",
+                "kiqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "gkqo",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S139",
+            "S142"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "gkqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "gkqo",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "eg"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S139",
+            "S140"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "theg"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "theg"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "eha",
+            "kiqo",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S140",
+            "S145"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "ehaqo",
+                "kiqo",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehaqo",
+                "kiqo",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "thaqo"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S140",
+            "S147"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "thao"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S140",
+            "S194"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pa",
+            "tha",
+            "thucd"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S144",
+            "S147"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "paqo",
+                "thaqo",
+                "thucd"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "paqo",
+                "tha",
+                "thucd"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "fki",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S145",
+            "S194"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "tfkiqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "fkiqo",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "piqo",
+            "tk",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S151",
+            "S192"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "piqo",
+                "tko",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "piqo",
+                "tko",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tiaqotaqo",
+            "uccd"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S151",
+            "S194"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "tiaqotaqo",
+                "thuccd"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thao",
+                "tiaqotaqo",
+                "uccd"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "pa",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S153",
+            "S204"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "pao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thpa",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "ehuccd"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S153",
+            "S194"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "ehuccd"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thao",
+                "thao",
+                "ehuccd"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "piqo",
+            "tha",
+            "kiqo"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S155",
+            "S194"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "piqo",
+                "thao",
+                "kiqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "piqo",
+                "tha",
+                "kiqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "ka",
+            "ef",
+            "peq"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S161",
+            "S168"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "botanical_single"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "ka",
+                "ef",
+                "peq"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "kaef",
+                "ef",
+                "peq"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "kiqo",
+            "th"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S187",
+            "S203"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "kiqo",
+                "tho"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "tha",
+                "kiqo",
+                "th"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pa",
+            "fe",
+            "uccd"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S189",
+            "S205"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "pa",
+                "fe",
+                "uccd"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "paqo",
+                "fe",
+                "uccd"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pef",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S195",
+            "S204"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "pef",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pefqo",
+                "thao",
+                "tha"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pie",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S196",
+            "S200"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "pieqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "bpieem",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pa",
+            "ucd",
+            "ef"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S201",
+            "S204"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "pa",
+                "thucd",
+                "ef"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "paqo",
+                "thucd",
+                "ehef"
+              ],
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    "core_4gram": {
+      "cross_page_types": 1,
+      "cross_page_occ": 2,
+      "cross_section_types": 1,
+      "masked_types": 0,
+      "masked_cross_section_types": 0,
+      "newly_unlocked_types": 0,
+      "top_repeats": [
+        {
+          "ngram": [
+            "i",
+            "i",
+            "b",
+            "n"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S098",
+            "S122"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "radial_wheel"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "i",
+                "i",
+                "b",
+                "n"
+              ],
+              "count": 2
+            }
+          ]
+        }
+      ],
+      "top_masked": []
+    },
+    "stem_3gram": {
+      "cross_page_types": 69,
+      "cross_page_occ": 179,
+      "cross_section_types": 30,
+      "masked_types": 47,
+      "masked_cross_section_types": 16,
+      "newly_unlocked_types": 42,
+      "top_repeats": [
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 19,
+          "n_pages": 10,
+          "pages": [
+            "S136",
+            "S140",
+            "S147",
+            "S152",
+            "S190",
+            "S193",
+            "S194",
+            "S195",
+            "S204",
+            "S205"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 11,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 4
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "thao"
+              ],
+              "count": 3
+            },
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 3
+            },
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "thao"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "tha"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thao",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pi",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 7,
+          "n_pages": 6,
+          "pages": [
+            "S136",
+            "S138",
+            "S140",
+            "S188",
+            "S195",
+            "S205"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 7,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "pio",
+                "tha",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pia",
+                "tha",
+                "tha"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "piqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pio",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pio",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pief",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "a",
+            "a"
+          ],
+          "n_occ": 6,
+          "n_pages": 6,
+          "pages": [
+            "S005",
+            "S067",
+            "S080",
+            "S087",
+            "S177",
+            "S182"
+          ],
+          "n_genres": 3,
+          "genres": [
+            "botanical_single",
+            "conduit_figures",
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "a",
+                "a"
+              ],
+              "count": 6
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "eha",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 5,
+          "n_pages": 5,
+          "pages": [
+            "S138",
+            "S188",
+            "S190",
+            "S194",
+            "S196"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 4,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "ehao",
+                "thaqo",
+                "thao"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "ehaqo",
+                "tha",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehaqo",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehan",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "gk",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 4,
+          "n_pages": 4,
+          "pages": [
+            "S139",
+            "S140",
+            "S142",
+            "S150"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "gkqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "gkqo",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "a",
+            "t"
+          ],
+          "n_occ": 4,
+          "n_pages": 4,
+          "pages": [
+            "S032",
+            "S183",
+            "S200",
+            "S203"
+          ],
+          "n_genres": 3,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred",
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "a",
+                "t"
+              ],
+              "count": 4
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "pi",
+            "tha"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S148",
+            "S152",
+            "S195"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "piqo",
+                "thao"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "thaqo",
+                "pio",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "pef"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S187",
+            "S199",
+            "S204"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "pef"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "tha",
+                "tha",
+                "pefqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "k",
+            "k"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S037",
+            "S173",
+            "S199"
+          ],
+          "n_genres": 3,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred",
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "k",
+                "k"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "t",
+            "a"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S069",
+            "S125",
+            "S187"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "dense_text_starred",
+            "miniature_grid_catalog"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "t",
+                "a"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "e",
+            "a"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S125",
+            "S182",
+            "S187"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "e",
+                "a"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "ef",
+            "kiqo",
+            "tha"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S137",
+            "S138",
+            "S194"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "ef",
+                "kiqo",
+                "thao"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "piqo",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 3,
+          "n_pages": 2,
+          "pages": [
+            "S147",
+            "S197"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 3,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thpiqo",
+                "thaqo",
+                "tha"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehpiqo",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "piqo",
+                "tha",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "a",
+            "i"
+          ],
+          "n_occ": 3,
+          "n_pages": 2,
+          "pages": [
+            "S125",
+            "S175"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "a",
+                "i"
+              ],
+              "count": 3
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "e",
+            "bb"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S004",
+            "S013"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "e",
+                "bb"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ao",
+                "e",
+                "bb"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "ie",
+            "a",
+            "eg"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S004",
+            "S182"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "ie",
+                "a",
+                "eg"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ie",
+                "a",
+                "aeg"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pa",
+            "accd",
+            "pe"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S010",
+            "S190"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "pan",
+                "accd",
+                "pea"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "opa",
+                "ehaccd",
+                "pe"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pie",
+            "pa",
+            "m"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S011",
+            "S041"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "dense_text_starred",
+            "radial_wheel"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "pieqo",
+                "pa",
+                "m"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pie",
+                "pa",
+                "m"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "hp",
+            "pef",
+            "gt"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S022",
+            "S047"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "botanical_single"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "aahpef",
+                "pef",
+                "gto"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "hpef",
+                "pef",
+                "gtef"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "k",
+            "ar"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S053",
+            "S067"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "botanical_single"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "k",
+                "art"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "a",
+                "k",
+                "ar"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "ir",
+            "a",
+            "eka"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S062",
+            "S182"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "botanical_single"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "iro",
+                "a",
+                "lekag"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ir",
+                "a",
+                "eka"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "eha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S136",
+            "S196"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "tha",
+                "ehaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "ehao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "kiqo",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S137",
+            "S140"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "kiqo",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "kiqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "kiqo"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S138",
+            "S140"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "tha",
+                "thao",
+                "kiqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thao",
+                "thao",
+                "kiqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "eg"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S139",
+            "S140"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "theg"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "theg"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "aia",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S140",
+            "S195"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "gaia",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "aiao",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "eha",
+            "kiqo",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S140",
+            "S145"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "ehaqo",
+                "kiqo",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehaqo",
+                "kiqo",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "ef",
+            "uf",
+            "pi"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S140",
+            "S204"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "ef",
+                "piufem",
+                "pia"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ef",
+                "ufeg",
+                "pia"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "gaa",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S141",
+            "S150"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "gaao",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "gaao",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pa",
+            "tha",
+            "thucd"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S144",
+            "S147"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "paqo",
+                "thaqo",
+                "thucd"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "paqo",
+                "tha",
+                "thucd"
+              ],
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "top_masked": [
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 19,
+          "n_pages": 10,
+          "pages": [
+            "S136",
+            "S140",
+            "S147",
+            "S152",
+            "S190",
+            "S193",
+            "S194",
+            "S195",
+            "S204",
+            "S205"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 11,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 4
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "thao"
+              ],
+              "count": 3
+            },
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 3
+            },
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "thao"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "tha"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thao",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pi",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 7,
+          "n_pages": 6,
+          "pages": [
+            "S136",
+            "S138",
+            "S140",
+            "S188",
+            "S195",
+            "S205"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 7,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "pio",
+                "tha",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pia",
+                "tha",
+                "tha"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "piqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pio",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pio",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pief",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "eha",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 5,
+          "n_pages": 5,
+          "pages": [
+            "S138",
+            "S188",
+            "S190",
+            "S194",
+            "S196"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 4,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "ehao",
+                "thaqo",
+                "thao"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "ehaqo",
+                "tha",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehaqo",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehan",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "gk",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 4,
+          "n_pages": 4,
+          "pages": [
+            "S139",
+            "S140",
+            "S142",
+            "S150"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "gkqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "gkqo",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 2
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "pi",
+            "tha"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S148",
+            "S152",
+            "S195"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "piqo",
+                "thao"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "thaqo",
+                "pio",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "pef"
+          ],
+          "n_occ": 3,
+          "n_pages": 3,
+          "pages": [
+            "S187",
+            "S199",
+            "S204"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "pef"
+              ],
+              "count": 2
+            },
+            {
+              "forms": [
+                "tha",
+                "tha",
+                "pefqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "piqo",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 3,
+          "n_pages": 2,
+          "pages": [
+            "S147",
+            "S197"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 3,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thpiqo",
+                "thaqo",
+                "tha"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehpiqo",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "piqo",
+                "tha",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "e",
+            "bb"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S004",
+            "S013"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "e",
+                "bb"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ao",
+                "e",
+                "bb"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "ie",
+            "a",
+            "eg"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S004",
+            "S182"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "ie",
+                "a",
+                "eg"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ie",
+                "a",
+                "aeg"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pa",
+            "accd",
+            "pe"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S010",
+            "S190"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "pan",
+                "accd",
+                "pea"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "opa",
+                "ehaccd",
+                "pe"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pie",
+            "pa",
+            "m"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S011",
+            "S041"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "dense_text_starred",
+            "radial_wheel"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "pieqo",
+                "pa",
+                "m"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "pie",
+                "pa",
+                "m"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "hp",
+            "pef",
+            "gt"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S022",
+            "S047"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "botanical_single"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "aahpef",
+                "pef",
+                "gto"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "hpef",
+                "pef",
+                "gtef"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "a",
+            "k",
+            "ar"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S053",
+            "S067"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "botanical_single"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "a",
+                "k",
+                "art"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "a",
+                "k",
+                "ar"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "ir",
+            "a",
+            "eka"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S062",
+            "S182"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "botanical_single"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "iro",
+                "a",
+                "lekag"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ir",
+                "a",
+                "eka"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "eha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S136",
+            "S196"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "tha",
+                "ehaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "ehao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "kiqo",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S137",
+            "S140"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "kiqo",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "kiqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "kiqo"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S138",
+            "S140"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "tha",
+                "thao",
+                "kiqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thao",
+                "thao",
+                "kiqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "eg"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S139",
+            "S140"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "theg"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "theg"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "aia",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S140",
+            "S195"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "gaia",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "aiao",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "eha",
+            "kiqo",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S140",
+            "S145"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "ehaqo",
+                "kiqo",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehaqo",
+                "kiqo",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "ef",
+            "uf",
+            "pi"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S140",
+            "S204"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "ef",
+                "piufem",
+                "pia"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ef",
+                "ufeg",
+                "pia"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "gaa",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S141",
+            "S150"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "gaao",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "gaao",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "pa",
+            "tha",
+            "thucd"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S144",
+            "S147"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "paqo",
+                "thaqo",
+                "thucd"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "paqo",
+                "tha",
+                "thucd"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "fki",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S145",
+            "S194"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "tfkiqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "fkiqo",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "eha",
+            "ka",
+            "a"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S145",
+            "S155"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "oehat",
+                "ka",
+                "a"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehaqo",
+                "efka",
+                "ao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "th",
+            "qo",
+            "eha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S145",
+            "S185"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "th",
+                "qo",
+                "ehao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "tho",
+                "qo",
+                "beha"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "gko",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S145",
+            "S195"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "conduit_figures",
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "gko",
+                "thaqo",
+                "tha"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "igko",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "th",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S146",
+            "S184"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "tho",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thqo",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "ehia"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S146",
+            "S195"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "ehia"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "oehia"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "ef",
+            "ef",
+            "pa"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S146",
+            "S188"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "ef",
+                "ef",
+                "paqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "efb",
+                "qef",
+                "paqo"
+              ],
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    "stem_4gram": {
+      "cross_page_types": 3,
+      "cross_page_occ": 8,
+      "cross_section_types": 1,
+      "masked_types": 2,
+      "masked_cross_section_types": 0,
+      "newly_unlocked_types": 2,
+      "top_repeats": [
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 4,
+          "n_pages": 2,
+          "pages": [
+            "S140",
+            "S195"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 4,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "thao",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "thao",
+                "tha"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "eha",
+            "tha",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S190",
+            "S194"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "ehaqo",
+                "thao",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehao",
+                "thaqo",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "i",
+            "i",
+            "b",
+            "n"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S098",
+            "S122"
+          ],
+          "n_genres": 2,
+          "genres": [
+            "botanical_single",
+            "radial_wheel"
+          ],
+          "n_distinct_surface": 1,
+          "is_masked": false,
+          "newly_unlocked": false,
+          "surface_variants": [
+            {
+              "forms": [
+                "i",
+                "i",
+                "b",
+                "n"
+              ],
+              "count": 2
+            }
+          ]
+        }
+      ],
+      "top_masked": [
+        {
+          "ngram": [
+            "tha",
+            "tha",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 4,
+          "n_pages": 2,
+          "pages": [
+            "S140",
+            "S195"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 4,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "thao",
+                "thao",
+                "thao",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thao",
+                "thaqo",
+                "thaqo",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thaqo",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "thaqo",
+                "thao",
+                "thao",
+                "tha"
+              ],
+              "count": 1
+            }
+          ]
+        },
+        {
+          "ngram": [
+            "eha",
+            "tha",
+            "tha",
+            "tha"
+          ],
+          "n_occ": 2,
+          "n_pages": 2,
+          "pages": [
+            "S190",
+            "S194"
+          ],
+          "n_genres": 1,
+          "genres": [
+            "dense_text_starred"
+          ],
+          "n_distinct_surface": 2,
+          "is_masked": true,
+          "newly_unlocked": true,
+          "surface_variants": [
+            {
+              "forms": [
+                "ehaqo",
+                "thao",
+                "thaqo",
+                "thaqo"
+              ],
+              "count": 1
+            },
+            {
+              "forms": [
+                "ehao",
+                "thaqo",
+                "thao",
+                "thao"
+              ],
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    "summary_counts": {
+      "surface_3gram_cross_page": 34,
+      "core_3gram_cross_page": 47,
+      "stem_3gram_cross_page": 69,
+      "core_3gram_masked": 25,
+      "core_3gram_newly_unlocked": 20,
+      "stem_3gram_masked": 47,
+      "stem_3gram_newly_unlocked": 42,
+      "surface_4gram_cross_page": 1,
+      "core_4gram_cross_page": 1,
+      "stem_4gram_cross_page": 3,
+      "core_4gram_masked": 0,
+      "core_4gram_newly_unlocked": 0,
+      "stem_4gram_masked": 2,
+      "stem_4gram_newly_unlocked": 2,
+      "core_3gram_cross_section": 22,
+      "core_4gram_cross_section": 1,
+      "stem_3gram_cross_section": 30,
+      "stem_4gram_cross_section": 1
+    },
+    "fdr_tests": [
+      {
+        "test": "core_3gram_cross_page_vs_shuffle",
+        "obs": 47,
+        "null_mean": 11.83,
+        "null_std": 3.43,
+        "enrichment_x": 3.973,
+        "p_value": 0.0002,
+        "q_value": 0.0008
+      },
+      {
+        "test": "core_4gram_cross_page_vs_shuffle",
+        "obs": 1,
+        "null_mean": 0.03,
+        "null_std": 0.17,
+        "enrichment_x": 35.211,
+        "p_value": 0.027794,
+        "q_value": 0.047351
+      },
+      {
+        "test": "masked_3gram_vs_shuffle",
+        "obs": 25,
+        "null_mean": 8.08,
+        "null_std": 2.8,
+        "enrichment_x": 3.096,
+        "p_value": 0.0002,
+        "q_value": 0.0008
+      },
+      {
+        "test": "masked_4gram_vs_shuffle",
+        "obs": 0,
+        "null_mean": 0.02,
+        "null_std": 0.15,
+        "enrichment_x": 0.0,
+        "p_value": 1.0,
+        "q_value": 1.0
+      },
+      {
+        "test": "core_3gram_cross_page_vs_randstrip",
+        "obs": 47,
+        "null_mean": 37.1,
+        "null_std": 4.06,
+        "enrichment_x": 1.267,
+        "p_value": 0.029594,
+        "q_value": 0.047351
+      },
+      {
+        "test": "core_4gram_cross_page_vs_randstrip",
+        "obs": 1,
+        "null_mean": 1.08,
+        "null_std": 0.31,
+        "enrichment_x": 0.927,
+        "p_value": 1.0,
+        "q_value": 1.0
+      },
+      {
+        "test": "masked_3gram_vs_randstrip",
+        "obs": 25,
+        "null_mean": 10.98,
+        "null_std": 4.85,
+        "enrichment_x": 2.278,
+        "p_value": 0.022196,
+        "q_value": 0.047351
+      },
+      {
+        "test": "masked_4gram_vs_randstrip",
+        "obs": 0,
+        "null_mean": 0.08,
+        "null_std": 0.31,
+        "enrichment_x": 0.0,
+        "p_value": 1.0,
+        "q_value": 1.0
+      }
+    ]
+  },
+  "plates": [
+    "data/v4/plates/transducer_model_tournament.png",
+    "data/v4/plates/transducer_regime_collapse_kasiski.png"
+  ]
+}

@@ -1,0 +1,2794 @@
+{
+  "metadata": {
+    "module": "Phase 7 Frontier #4 — Physical, Iconographic & Architectural Sister-Manuscript Hunting Dossier (~1450-1520)",
+    "version": "7.0.0",
+    "generated_utc": "2026-12-23T00:06:56Z",
+    "epistemic_tiers": {
+      "t1_t2": "[T1/T2]",
+      "t3": "[T3 — Controlled ~1450-1520 Codicological & Iconographic Provenance Dossier]"
+    },
+    "methodological_firewall": {
+      "zero_web_searches": true,
+      "zero_external_transliteration_alphabets": true,
+      "zero_phonetic_word_guessing": true,
+      "zero_modern_conspiracy_names": true,
+      "read_only_phase1_to_6_consumption": true
+    },
+    "seeds": {
+      "monte_carlo_seed": 20260704,
+      "permutation_seed": 20260705
+    }
+  },
+  "headline_findings": {
+    "bifid_swallowtail_merlons": "4/4 bifid V-notched swallowtail merlons on S159_R3 West Rocca (mean V-notch ratio 0.486 vs 0.000 flat, p = 0.01380)",
+    "apothecary_vessel_bifurcation": "Act IV separates Subtype B1 turned pedestal/finial confettiere jars (Early 88v-90r, flare 1.60x) from Subtype B2 polychrome-banded sleeve albarelli (Late 99r-101v, flare 1.15x, BH q = 0.05379)",
+    "crossbow_and_quire_horizon_lock": "S135 (73v) wooden-stock crossbow + blue box-pleated tunic + trailing liripipe hood & S131 (72r) high-waisted red gown converge with 10 pre-1500 verso quire signatures (open-looped ribbon '4^9' on 32v, lambda '7m9/17^9' on 56v/96v) on a ~1450-1500 workshop production window",
+    "top_regional_milieu_t3": {
+      "winner_id": "M1",
+      "winner_name": "Po-Valley / Sub-Alpine Cisalpine Municipal-Courtly Balneo-Apothecary & Spagyric Circle (~1450-1510)",
+      "posterior_tempered_tau3": 0.8966,
+      "delta_log10_bf_vs_runner_up": 3.23,
+      "mc_1000_win_rate": 1.0,
+      "row_perm_bh_q": 0.0012,
+      "signed_perm_bh_q": 0.0024
+    }
+  },
+  "evidence_classes": {
+    "class_a_architecture": {
+      "epistemic_tier_measurements": "[T1/T2]",
+      "epistemic_tier_comparative": "[T3 — Controlled ~1450-1520 Codicological & Iconographic Provenance Dossier]",
+      "merlon_contour_forensics": {
+        "parapet_source": "S159 (85v-86r*) Sphere R3 West Double-Curtain Castle (uprighted 270 deg CCW, 4x bicubic trace)",
+        "n_measured_merlons": 4,
+        "n_bifid_swallowtail_merlons": 4,
+        "bifid_swallowtail_fraction": 1.0,
+        "mean_v_notch_depth_ratio": 0.4861,
+        "max_v_notch_depth_ratio": 0.8137,
+        "mean_twin_horn_symmetry": 0.7964,
+        "flat_rectangular_control_mean_ratio": 0.0,
+        "perm_diff_vs_flat_rectangular_p": 0.013797,
+        "crest_waveform_upright_4x_sample": [
+          0.484,
+          1.319,
+          1.221,
+          1.641,
+          1.695,
+          1.634,
+          0.758,
+          0.0,
+          0.623,
+          5.397,
+          8.757,
+          8.774,
+          8.809,
+          8.907,
+          8.907,
+          8.907,
+          8.907,
+          8.907,
+          8.907,
+          8.87,
+          6.482,
+          1.644,
+          3.033,
+          3.104,
+          2.891,
+          3.183,
+          4.231,
+          4.733,
+          4.982,
+          5.737,
+          7.325,
+          7.238,
+          4.821,
+          0.477,
+          0.0,
+          1.74,
+          3.687,
+          4.137,
+          4.721,
+          5.116,
+          4.871,
+          4.531,
+          4.099,
+          3.53,
+          3.591,
+          4.353,
+          5.712,
+          6.199,
+          6.057,
+          5.875,
+          5.023,
+          3.197,
+          0.93,
+          0.011,
+          0.079,
+          1.601,
+          4.91,
+          5.73,
+          6.142,
+          6.231,
+          6.154,
+          5.667,
+          4.634,
+          4.607,
+          5.473,
+          6.518,
+          7.58,
+          6.737,
+          6.752,
+          6.646,
+          5.898,
+          3.945,
+          1.926,
+          0.0,
+          1.273,
+          4.712,
+          5.313,
+          5.564,
+          5.739,
+          5.717,
+          4.953,
+          3.843,
+          3.769,
+          4.034,
+          4.678,
+          5.253,
+          4.538,
+          2.38,
+          1.747,
+          0.579
+        ],
+        "flat_control_waveform_sample": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005,
+          0.533,
+          4.041,
+          5.926,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          5.995,
+          5.467,
+          1.959,
+          0.074,
+          0.0,
+          0.0,
+          0.005,
+          0.533,
+          4.041,
+          5.926,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          5.995,
+          5.467,
+          1.959,
+          0.074,
+          0.0,
+          0.0,
+          0.005,
+          0.533,
+          4.041,
+          5.926,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          5.995,
+          5.467,
+          1.959,
+          0.074,
+          0.0,
+          0.0,
+          0.005,
+          0.533,
+          4.041,
+          5.926,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          5.995,
+          5.467,
+          1.959,
+          0.074,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "individual_merlons": [
+          {
+            "merlon_id": "R3W_L1",
+            "parapet_zone": "S159_R3_WEST_LOWER_BAILEY",
+            "x_span_upright_px": [
+              25.75,
+              33.5
+            ],
+            "width_px": 8.0,
+            "left_horn_height_px": 5.301,
+            "valley_height_px": 3.504,
+            "right_horn_height_px": 6.199,
+            "v_notch_depth_px": 2.247,
+            "v_notch_depth_ratio": 0.3907,
+            "strict_min_horn_notch_ratio": 0.3391,
+            "twin_horn_symmetry": 0.8552,
+            "contour_class": "bifid_swallowtail_M_merlon"
+          },
+          {
+            "merlon_id": "R3W_L2",
+            "parapet_zone": "S159_R3_WEST_LOWER_BAILEY",
+            "x_span_upright_px": [
+              35.75,
+              43.75
+            ],
+            "width_px": 8.25,
+            "left_horn_height_px": 6.231,
+            "valley_height_px": 4.449,
+            "right_horn_height_px": 7.982,
+            "v_notch_depth_px": 2.658,
+            "v_notch_depth_ratio": 0.374,
+            "strict_min_horn_notch_ratio": 0.286,
+            "twin_horn_symmetry": 0.7806,
+            "contour_class": "bifid_swallowtail_M_merlon"
+          },
+          {
+            "merlon_id": "R3W_L3",
+            "parapet_zone": "S159_R3_WEST_LOWER_BAILEY",
+            "x_span_upright_px": [
+              45.25,
+              52.75
+            ],
+            "width_px": 7.75,
+            "left_horn_height_px": 5.75,
+            "valley_height_px": 3.761,
+            "right_horn_height_px": 6.116,
+            "v_notch_depth_px": 2.171,
+            "v_notch_depth_ratio": 0.366,
+            "strict_min_horn_notch_ratio": 0.3458,
+            "twin_horn_symmetry": 0.9401,
+            "contour_class": "bifid_swallowtail_M_merlon"
+          },
+          {
+            "merlon_id": "R3W_U1",
+            "parapet_zone": "S159_R3_WEST_UPPER_KEEP",
+            "x_span_upright_px": [
+              22.0,
+              29.5
+            ],
+            "width_px": 7.75,
+            "left_horn_height_px": 7.734,
+            "valley_height_px": 1.902,
+            "right_horn_height_px": 12.685,
+            "v_notch_depth_px": 8.307,
+            "v_notch_depth_ratio": 0.8137,
+            "strict_min_horn_notch_ratio": 0.7541,
+            "twin_horn_symmetry": 0.6097,
+            "contour_class": "bifid_swallowtail_M_merlon"
+          }
+        ]
+      },
+      "arcade_and_vault_metrics": {
+        "s159_r9_ribbed_vault_count": 3,
+        "s159_r9_rib_pitch_px": 17.0,
+        "s159_r9_saltire_mirror_correlation": 0.2054,
+        "s159_r9_saltire_lapis_blue_fraction": 0.0998,
+        "s143_bath_viaduct_arch_bays": 5,
+        "s143_arch_pier_pitch_px": 160.0,
+        "s154_bath_niche_bays": 8,
+        "s154_niche_pier_pitch_px": 155.57
+      },
+      "surveyed_structures": [
+        {
+          "structure_id": "S159_R3_WEST_ROCCA",
+          "scan_id": "S159",
+          "folio": "85v-86r*",
+          "zone": "R3 (NE Firmament Perimeter — West Quadrant)",
+          "bbox_px": [
+            1475,
+            255,
+            1560,
+            360
+          ],
+          "upright_rotation_deg": 270,
+          "architectural_elements_t1": "Double-curtain masonry castle: lower bailey + upper keep crowned by bifid V-notched swallowtail merlons, vertical arrow-slit loopholes, tall central overhanging belfry keep with steep conical spire, left blue bulbous cupola, right ochre/blue bastion roof",
+          "pigment_fractions": {
+            "rust_red": 0.0063,
+            "lapis_blue": 0.0117,
+            "verdigris_green": 0.0009,
+            "ochre_wash": 0.1764,
+            "dark_ink": 0.0994,
+            "vellum_reserve": 0.7054
+          },
+          "routing_port_t2": "Act Ia/Ib Botanical Catalog -> S009 (3v), S011 (4v), S019 (8v)",
+          "regional_parallel_t3": "15th-century Po-Valley / Sub-Alpine Cisalpine brick-and-stone rocca / castello (swallowtail merli a coda di rondine + overhanging machicolated torrazzo spire)"
+        },
+        {
+          "structure_id": "S159_R3_SOUTH_WATCHTOWER",
+          "scan_id": "S159",
+          "folio": "85v-86r*",
+          "zone": "R3 (NE Firmament Perimeter — South Quadrant)",
+          "bbox_px": [
+            1620,
+            430,
+            1730,
+            515
+          ],
+          "upright_rotation_deg": 180,
+          "architectural_elements_t1": "Square masonry watchtower rising from loopholed curtain arc, overhanging eaves cornice, steep pyramidal/conical roof with bifurcated weathervane finial",
+          "pigment_fractions": {
+            "rust_red": 0.0,
+            "lapis_blue": 0.0003,
+            "verdigris_green": 0.0001,
+            "ochre_wash": 0.0051,
+            "dark_ink": 0.0613,
+            "vellum_reserve": 0.9332
+          },
+          "routing_port_t2": "Shared R3 perimeter ring (22 lexical tokens, Op/Nom = 0.00)",
+          "regional_parallel_t3": "Cisalpine / Alpine municipal curtain watchtower (torretta di guardia)"
+        },
+        {
+          "structure_id": "S159_C36_TRI_SPIRE_CAUSEWAY",
+          "scan_id": "S159",
+          "folio": "85v-86r*",
+          "zone": "C_36 (Eastern Twin Hydraulic/Architectural Causeway linking R3 <-> R6)",
+          "bbox_px": [
+            1630,
+            575,
+            1715,
+            655
+          ],
+          "upright_rotation_deg": 180,
+          "architectural_elements_t1": "Symmetrical three-spired gatehouse castle (tall central conical belfry flanked by twin crowned/notched cylindrical corner turrets and blue round-arched portal) nested in scalloped cartouche",
+          "pigment_fractions": {
+            "rust_red": 0.0,
+            "lapis_blue": 0.0066,
+            "verdigris_green": 0.0003,
+            "ochre_wash": 0.0453,
+            "dark_ink": 0.0591,
+            "vellum_reserve": 0.8887
+          },
+          "routing_port_t2": "Causeway stem bridge (aabb, tio) -> S098 (49r), S170 (94r)",
+          "regional_parallel_t3": "Fortified Cisalpine river/canal bridge-gatehouse (ponte fortificato / rocca d'acqua)"
+        },
+        {
+          "structure_id": "S159_R5_FOUR_URN_PAVILION",
+          "scan_id": "S159",
+          "folio": "85v-86r*",
+          "zone": "R5 (Central Master Hub Pavilion)",
+          "bbox_px": [
+            780,
+            620,
+            1340,
+            1170
+          ],
+          "upright_rotation_deg": 0,
+          "architectural_elements_t1": "Four monumental lathe-turned gadrooned baluster urn-pillars on multi-ring trumpet pedestals supporting a starry blue baldachin canopy, encircled by 8 batteries of paired/tripled tubular nozzles",
+          "pigment_fractions": {
+            "rust_red": 0.015,
+            "lapis_blue": 0.0323,
+            "verdigris_green": 0.0153,
+            "ochre_wash": 0.2953,
+            "dark_ink": 0.0996,
+            "vellum_reserve": 0.5425
+          },
+          "routing_port_t2": "#1 internal foldout lexical anchor (6 stems w/ S158, 8 w/ S157) -> Act III Bath S144 (79r)",
+          "regional_parallel_t3": "15th-century thermal-fountain canopy pavilion & lathe-turned baluster pharmacy column matching Early Act IV (S164/S165) confettiere jars"
+        },
+        {
+          "structure_id": "S159_R9_LOGGIA_SALTIRE_CITADEL",
+          "scan_id": "S159",
+          "folio": "85v-86r*",
+          "zone": "R9 (SE Fortified Arcade & Saltire Citadel)",
+          "bbox_px": [
+            1465,
+            1300,
+            1805,
+            1595
+          ],
+          "upright_rotation_deg": 0,
+          "architectural_elements_t1": "Bird's-eye courtyard plan: 3-rib barrel-vaulted round-arch cloister loggia (mean rib pitch 17.0 px), diagonal blue-white X-saltire cross-vaulted square court (mirror r = 0.205, blue = 10.0%), radial loophole casemates",
+          "pigment_fractions": {
+            "rust_red": 0.0022,
+            "lapis_blue": 0.0998,
+            "verdigris_green": 0.0226,
+            "ochre_wash": 0.0935,
+            "dark_ink": 0.1858,
+            "vellum_reserve": 0.5961
+          },
+          "routing_port_t2": "Act IV Pharmacy Port (z = +3.63, p = 0.0024; 14 tokens) -> S165 (89v-90r), S169 (93v)",
+          "regional_parallel_t3": "15th-century Cisalpine hospital/monastic cloister courtyard (chiostro a loggia & quadripartite cross-ribbed pharmacy precinct, cf. Po-Valley Ospedale Maggiore / monastic spezieria plans)"
+        },
+        {
+          "structure_id": "S158_FOUR_CORNER_SPIRES",
+          "scan_id": "S158",
+          "folio": "86v*",
+          "zone": "S158_D0 (Right-Panel 4-Angle Rotational Pinwheel Frame)",
+          "bbox_px": [
+            980,
+            35,
+            1935,
+            1465
+          ],
+          "upright_rotation_deg": 0,
+          "architectural_elements_t1": "Four inward-pointing scale-tiled finials: NW round-arched cupola with miniature human faces, NE scale pinecone dome, SW beaded scale nozzle turret, SE beaded tower with twin horn spouts + central faint stepped masonry wall sketch",
+          "pigment_fractions": {
+            "rust_red": 0.0681,
+            "lapis_blue": 0.0006,
+            "verdigris_green": 0.0052,
+            "ochre_wash": 0.77,
+            "dark_ink": 0.0599,
+            "vellum_reserve": 0.0963
+          },
+          "routing_port_t2": "Frames #1 codex betweenness hub S158 (bc = 0.1860, BH q = 0.0410; verified D0 non-text at all 4 angles)",
+          "regional_parallel_t3": "Imbricated tile/scale cupola & alembic-turret architectural marginalia (~1450-1500)"
+        },
+        {
+          "structure_id": "S143_S154_BATHHOUSE_ARCADES",
+          "scan_id": "S143",
+          "folio": "78v & 84r",
+          "zone": "Act III Communal Thermal Pool Loggias (S143 & S154)",
+          "bbox_px": [
+            410,
+            815,
+            1360,
+            965
+          ],
+          "upright_rotation_deg": 0,
+          "architectural_elements_t1": "S143 (78v): 5-bay round-arch masonry viaduct gallery (pier pitch 160.0 px) over 7-bather green pool; S154 (84r): 8-niche cusped ogival bath arcade (pitch 155.6 px)",
+          "pigment_fractions": {
+            "rust_red": 0.0023,
+            "lapis_blue": 0.0111,
+            "verdigris_green": 0.2405,
+            "ochre_wash": 0.2859,
+            "dark_ink": 0.049,
+            "vellum_reserve": 0.4112
+          },
+          "routing_port_t2": "Act III Hydro-Thermal Core (Op/Nom = 2.21, Q1 = 87.5%, coupled z = +11.28 to Act V)",
+          "regional_parallel_t3": "Vaulted masonry thermal-bath loggias in 15th-century De Balneis treatises (Sub-Alpine / Padane spas)"
+        }
+      ]
+    },
+    "class_b_apothecary_vessels": {
+      "epistemic_tier_measurements": "[T1/T2]",
+      "epistemic_tier_comparative": "[T3 — Controlled ~1450-1520 Codicological & Iconographic Provenance Dossier]",
+      "global_act4_inventory": {
+        "total_jar_vessel_labels_v4": 61,
+        "jar_bearing_scan_count": 11,
+        "per_scan_jar_label_counts": {
+          "S162": 4,
+          "S163": 8,
+          "S164": 8,
+          "S165": 9,
+          "S176": 5,
+          "S177": 6,
+          "S179": 12,
+          "S180": 2,
+          "S181": 4,
+          "S182": 1,
+          "S183": 2
+        },
+        "total_mini_root_bulb_labels": 152,
+        "total_mini_leaf_flower_labels": 39,
+        "jar_label_dominant_pigment_counts": {
+          "red": 16,
+          "green": 32,
+          "blue": 13
+        },
+        "jar_label_mean_aspect_ratio": 2.595
+      },
+      "two_family_morphological_split": {
+        "early_act4_stratum": "Folios 88v-90r (S163, S164, S165; n = 10 reference vessels)",
+        "late_act4_stratum": "Folios 99r-101v (S176, S177, S179, S180; n = 8 reference vessels)",
+        "early_b1_pedestal_finial_share": 0.8,
+        "late_b2_albarello_sleeve_share": 0.875,
+        "early_mean_foot_to_stem_flare": 1.599,
+        "late_mean_foot_to_stem_flare": 1.153,
+        "foot_flare_diff": 0.447,
+        "foot_flare_perm_p": 0.053789,
+        "foot_flare_bh_q": 0.053789,
+        "early_mean_finial_lid_taper": 0.509,
+        "late_mean_open_mouth_taper": 0.919,
+        "lid_vs_open_mouth_diff": 0.41,
+        "lid_vs_open_mouth_perm_p": 0.0002,
+        "lid_vs_open_mouth_bh_q": 0.0006,
+        "early_mean_rust_red_share": 0.1211,
+        "late_mean_rust_red_share": 0.371,
+        "rust_red_band_perm_p": 0.0008,
+        "rust_red_band_bh_q": 0.0012,
+        "all_vessels_ring_count_range": [
+          3,
+          9
+        ],
+        "all_vessels_mean_ring_count": 5.33,
+        "historical_material_interpretation_t3": "Act IV physically separates two authentic 15th-century apothecary container classes: (1) Subtype B1 (88v-90r): lathe-turned wooden/horn/pewter or footed glazed confettiere & electuary chalice jars with 4-7 turned flange collars, narrow pedestal stems, and conical finial lids (matching S159_R5's 4 turned urn-pillars); and (2) Subtype B2 (99r-102v): tin-glazed Maiolica-style cylindrical & concave-waisted albarello dry-drug/unguent sleeve jars with polychrome red/lapis/verdigris horizontal bands and parchment-tie rim collars."
+      },
+      "measured_reference_vessels": [
+        {
+          "bbox_px": [
+            115,
+            35,
+            195,
+            225
+          ],
+          "crop_size_px": [
+            80,
+            190
+          ],
+          "effective_height_px": 190.0,
+          "mid_waist_width_px": 56.3,
+          "height_to_waist_ratio": 3.375,
+          "height_to_median_width_ratio": 3.516,
+          "foot_to_stem_flare_ratio": 1.065,
+          "waist_concavity_index": 0.954,
+          "finial_lid_taper_ratio": 0.782,
+          "turned_collar_ring_count": 6,
+          "pigment_fractions": {
+            "rust_red": 0.2207,
+            "lapis_blue": 0.0,
+            "verdigris_green": 0.0652,
+            "ochre_wash": 0.3412,
+            "dark_ink": 0.1803,
+            "vellum_reserve": 0.1925
+          },
+          "vessel_id": "S163_V1",
+          "scan_id": "S163",
+          "folio": "88v",
+          "section_stratum": "early_act4_88v_90r",
+          "morphological_subtype": "B2_flat_base_banded_albarello_sleeve",
+          "visual_description_t1": "Red 6-ring finial jar on green scalloped pedestal"
+        },
+        {
+          "bbox_px": [
+            110,
+            270,
+            195,
+            420
+          ],
+          "crop_size_px": [
+            85,
+            150
+          ],
+          "effective_height_px": 150.0,
+          "mid_waist_width_px": 70.0,
+          "height_to_waist_ratio": 2.143,
+          "height_to_median_width_ratio": 2.143,
+          "foot_to_stem_flare_ratio": 1.063,
+          "waist_concavity_index": 1.037,
+          "finial_lid_taper_ratio": 0.682,
+          "turned_collar_ring_count": 6,
+          "pigment_fractions": {
+            "rust_red": 0.1696,
+            "lapis_blue": 0.0,
+            "verdigris_green": 0.187,
+            "ochre_wash": 0.2054,
+            "dark_ink": 0.1722,
+            "vellum_reserve": 0.2659
+          },
+          "vessel_id": "S163_V2",
+          "scan_id": "S163",
+          "folio": "88v",
+          "section_stratum": "early_act4_88v_90r",
+          "morphological_subtype": "B2_flat_base_banded_albarello_sleeve",
+          "visual_description_t1": "Red bulbous electuary jar w/ spire finial & scalloped foot"
+        },
+        {
+          "bbox_px": [
+            95,
+            450,
+            200,
+            705
+          ],
+          "crop_size_px": [
+            105,
+            255
+          ],
+          "effective_height_px": 254.0,
+          "mid_waist_width_px": 86.9,
+          "height_to_waist_ratio": 2.924,
+          "height_to_median_width_ratio": 3.06,
+          "foot_to_stem_flare_ratio": 1.275,
+          "waist_concavity_index": 1.03,
+          "finial_lid_taper_ratio": 0.645,
+          "turned_collar_ring_count": 6,
+          "pigment_fractions": {
+            "rust_red": 0.1665,
+            "lapis_blue": 0.0,
+            "verdigris_green": 0.0729,
+            "ochre_wash": 0.4616,
+            "dark_ink": 0.164,
+            "vellum_reserve": 0.1349
+          },
+          "vessel_id": "S163_V3",
+          "scan_id": "S163",
+          "folio": "88v",
+          "section_stratum": "early_act4_88v_90r",
+          "morphological_subtype": "B1_pedestal_turned_confettiere_baluster",
+          "visual_description_t1": "Monumental 7-ring pagoda-tiered red jar on green trumpet base"
+        },
+        {
+          "bbox_px": [
+            645,
+            220,
+            710,
+            385
+          ],
+          "crop_size_px": [
+            65,
+            165
+          ],
+          "effective_height_px": 98.0,
+          "mid_waist_width_px": 42.4,
+          "height_to_waist_ratio": 2.311,
+          "height_to_median_width_ratio": 2.508,
+          "foot_to_stem_flare_ratio": 1.199,
+          "waist_concavity_index": 0.867,
+          "finial_lid_taper_ratio": 0.285,
+          "turned_collar_ring_count": 3,
+          "pigment_fractions": {
+            "rust_red": 0.2145,
+            "lapis_blue": 0.0,
+            "verdigris_green": 0.0019,
+            "ochre_wash": 0.3386,
+            "dark_ink": 0.0233,
+            "vellum_reserve": 0.4218
+          },
+          "vessel_id": "S163_V4",
+          "scan_id": "S163",
+          "folio": "89r",
+          "section_stratum": "early_act4_88v_90r",
+          "morphological_subtype": "B1_pedestal_turned_confettiere_baluster",
+          "visual_description_t1": "Red ovoid ampulla w/ green collared neck & trumpet pedestal"
+        },
+        {
+          "bbox_px": [
+            640,
+            480,
+            715,
+            680
+          ],
+          "crop_size_px": [
+            75,
+            200
+          ],
+          "effective_height_px": 175.0,
+          "mid_waist_width_px": 49.2,
+          "height_to_waist_ratio": 3.559,
+          "height_to_median_width_ratio": 3.042,
+          "foot_to_stem_flare_ratio": 1.037,
+          "waist_concavity_index": 1.237,
+          "finial_lid_taper_ratio": 0.522,
+          "turned_collar_ring_count": 6,
+          "pigment_fractions": {
+            "rust_red": 0.2257,
+            "lapis_blue": 0.0,
+            "verdigris_green": 0.0377,
+            "ochre_wash": 0.6067,
+            "dark_ink": 0.029,
+            "vellum_reserve": 0.101
+          },
+          "vessel_id": "S163_V5",
+          "scan_id": "S163",
+          "folio": "89r",
+          "section_stratum": "early_act4_88v_90r",
+          "morphological_subtype": "B1_pedestal_turned_confettiere_baluster",
+          "visual_description_t1": "Double-chamber beaded orb & red chalice on narrow pedestal stem"
+        },
+        {
+          "bbox_px": [
+            140,
+            120,
+            335,
+            555
+          ],
+          "crop_size_px": [
+            195,
+            435
+          ],
+          "effective_height_px": 361.0,
+          "mid_waist_width_px": 147.4,
+          "height_to_waist_ratio": 2.449,
+          "height_to_median_width_ratio": 2.647,
+          "foot_to_stem_flare_ratio": 2.281,
+          "waist_concavity_index": 1.02,
+          "finial_lid_taper_ratio": 0.613,
+          "turned_collar_ring_count": 5,
+          "pigment_fractions": {
+            "rust_red": 0.0268,
+            "lapis_blue": 0.0574,
+            "verdigris_green": 0.2871,
+            "ochre_wash": 0.4588,
+            "dark_ink": 0.0328,
+            "vellum_reserve": 0.1371
+          },
+          "vessel_id": "S164_V1",
+          "scan_id": "S164",
+          "folio": "89v",
+          "section_stratum": "early_act4_88v_90r",
+          "morphological_subtype": "B1_pedestal_turned_confettiere_baluster",
+          "visual_description_t1": "Monumental green/lapis baluster confettiere w/ spire finial & splayed foot"
+        },
+        {
+          "bbox_px": [
+            150,
+            620,
+            340,
+            1070
+          ],
+          "crop_size_px": [
+            190,
+            450
+          ],
+          "effective_height_px": 422.0,
+          "mid_waist_width_px": 99.9,
+          "height_to_waist_ratio": 4.223,
+          "height_to_median_width_ratio": 4.146,
+          "foot_to_stem_flare_ratio": 1.447,
+          "waist_concavity_index": 1.4,
+          "finial_lid_taper_ratio": 0.387,
+          "turned_collar_ring_count": 6,
+          "pigment_fractions": {
+            "rust_red": 0.0869,
+            "lapis_blue": 0.1119,
+            "verdigris_green": 0.0052,
+            "ochre_wash": 0.5514,
+            "dark_ink": 0.0321,
+            "vellum_reserve": 0.2126
+          },
+          "vessel_id": "S164_V2",
+          "scan_id": "S164",
+          "folio": "89v",
+          "section_stratum": "early_act4_88v_90r",
+          "morphological_subtype": "B1_pedestal_turned_confettiere_baluster",
+          "visual_description_t1": "Monumental lapis double-bulbous lathe-turned jar on tall trumpet stem"
+        },
+        {
+          "bbox_px": [
+            175,
+            1090,
+            345,
+            1410
+          ],
+          "crop_size_px": [
+            170,
+            320
+          ],
+          "effective_height_px": 289.0,
+          "mid_waist_width_px": 160.9,
+          "height_to_waist_ratio": 1.796,
+          "height_to_median_width_ratio": 2.227,
+          "foot_to_stem_flare_ratio": 2.703,
+          "waist_concavity_index": 0.902,
+          "finial_lid_taper_ratio": 0.269,
+          "turned_collar_ring_count": 5,
+          "pigment_fractions": {
+            "rust_red": 0.0789,
+            "lapis_blue": 0.2172,
+            "verdigris_green": 0.0395,
+            "ochre_wash": 0.2567,
+            "dark_ink": 0.0284,
+            "vellum_reserve": 0.3793
+          },
+          "vessel_id": "S164_V3",
+          "scan_id": "S164",
+          "folio": "89v",
+          "section_stratum": "early_act4_88v_90r",
+          "morphological_subtype": "B1_pedestal_turned_confettiere_baluster",
+          "visual_description_t1": "Lapis bulbous urn w/ ochre knob stopper & green trumpet pedestal"
+        },
+        {
+          "bbox_px": [
+            170,
+            55,
+            295,
+            285
+          ],
+          "crop_size_px": [
+            125,
+            230
+          ],
+          "effective_height_px": 228.0,
+          "mid_waist_width_px": 81.4,
+          "height_to_waist_ratio": 2.801,
+          "height_to_median_width_ratio": 3.065,
+          "foot_to_stem_flare_ratio": 2.822,
+          "waist_concavity_index": 0.974,
+          "finial_lid_taper_ratio": 0.638,
+          "turned_collar_ring_count": 5,
+          "pigment_fractions": {
+            "rust_red": 0.0147,
+            "lapis_blue": 0.0,
+            "verdigris_green": 0.2395,
+            "ochre_wash": 0.3818,
+            "dark_ink": 0.0121,
+            "vellum_reserve": 0.3519
+          },
+          "vessel_id": "S165_V1",
+          "scan_id": "S165",
+          "folio": "89v-90r",
+          "section_stratum": "early_act4_88v_90r",
+          "morphological_subtype": "B1_pedestal_turned_confettiere_baluster",
+          "visual_description_t1": "Green gadrooned chalice jar w/ ochre coiled dome lid & trumpet foot"
+        },
+        {
+          "bbox_px": [
+            185,
+            345,
+            295,
+            680
+          ],
+          "crop_size_px": [
+            110,
+            335
+          ],
+          "effective_height_px": 306.0,
+          "mid_waist_width_px": 30.5,
+          "height_to_waist_ratio": 10.034,
+          "height_to_median_width_ratio": 6.523,
+          "foot_to_stem_flare_ratio": 1.103,
+          "waist_concavity_index": 2.095,
+          "finial_lid_taper_ratio": 0.267,
+          "turned_collar_ring_count": 5,
+          "pigment_fractions": {
+            "rust_red": 0.007,
+            "lapis_blue": 0.1221,
+            "verdigris_green": 0.108,
+            "ochre_wash": 0.2084,
+            "dark_ink": 0.0579,
+            "vellum_reserve": 0.4965
+          },
+          "vessel_id": "S165_V2",
+          "scan_id": "S165",
+          "folio": "89v-90r",
+          "section_stratum": "early_act4_88v_90r",
+          "morphological_subtype": "B1_pedestal_turned_confettiere_baluster",
+          "visual_description_t1": "Tall multi-tier blue/green turreted baluster jar w/ conical spire finial"
+        },
+        {
+          "bbox_px": [
+            165,
+            130,
+            315,
+            445
+          ],
+          "crop_size_px": [
+            150,
+            315
+          ],
+          "effective_height_px": 304.0,
+          "mid_waist_width_px": 126.4,
+          "height_to_waist_ratio": 2.405,
+          "height_to_median_width_ratio": 2.431,
+          "foot_to_stem_flare_ratio": 1.171,
+          "waist_concavity_index": 0.987,
+          "finial_lid_taper_ratio": 0.852,
+          "turned_collar_ring_count": 4,
+          "pigment_fractions": {
+            "rust_red": 0.5558,
+            "lapis_blue": 0.0,
+            "verdigris_green": 0.0008,
+            "ochre_wash": 0.3524,
+            "dark_ink": 0.029,
+            "vellum_reserve": 0.0621
+          },
+          "vessel_id": "S176_V1",
+          "scan_id": "S176",
+          "folio": "99r",
+          "section_stratum": "late_act4_99r_102v",
+          "morphological_subtype": "B2_flat_base_banded_albarello_sleeve",
+          "visual_description_t1": "Cylindrical rust-red albarello w/ beaded reserve band & open mouth"
+        },
+        {
+          "bbox_px": [
+            175,
+            555,
+            305,
+            815
+          ],
+          "crop_size_px": [
+            130,
+            260
+          ],
+          "effective_height_px": 259.0,
+          "mid_waist_width_px": 94.8,
+          "height_to_waist_ratio": 2.733,
+          "height_to_median_width_ratio": 2.733,
+          "foot_to_stem_flare_ratio": 1.101,
+          "waist_concavity_index": 0.985,
+          "finial_lid_taper_ratio": 0.713,
+          "turned_collar_ring_count": 4,
+          "pigment_fractions": {
+            "rust_red": 0.5608,
+            "lapis_blue": 0.0,
+            "verdigris_green": 0.0001,
+            "ochre_wash": 0.3136,
+            "dark_ink": 0.0362,
+            "vellum_reserve": 0.0894
+          },
+          "vessel_id": "S176_V2",
+          "scan_id": "S176",
+          "folio": "99r",
+          "section_stratum": "late_act4_99r_102v",
+          "morphological_subtype": "B2_flat_base_banded_albarello_sleeve",
+          "visual_description_t1": "Concave-waisted rust-red albarello w/ inscribed reserve waist band"
+        },
+        {
+          "bbox_px": [
+            205,
+            95,
+            360,
+            465
+          ],
+          "crop_size_px": [
+            155,
+            370
+          ],
+          "effective_height_px": 339.0,
+          "mid_waist_width_px": 121.5,
+          "height_to_waist_ratio": 2.79,
+          "height_to_median_width_ratio": 2.778,
+          "foot_to_stem_flare_ratio": 1.09,
+          "waist_concavity_index": 1.085,
+          "finial_lid_taper_ratio": 0.819,
+          "turned_collar_ring_count": 9,
+          "pigment_fractions": {
+            "rust_red": 0.2924,
+            "lapis_blue": 0.0337,
+            "verdigris_green": 0.0034,
+            "ochre_wash": 0.5069,
+            "dark_ink": 0.1026,
+            "vellum_reserve": 0.061
+          },
+          "vessel_id": "S177_V1",
+          "scan_id": "S177",
+          "folio": "99v",
+          "section_stratum": "late_act4_99r_102v",
+          "morphological_subtype": "B2_flat_base_banded_albarello_sleeve",
+          "visual_description_t1": "Tall 7-tier tapered red-and-reserve banded albarello w/ lapis rim"
+        },
+        {
+          "bbox_px": [
+            220,
+            495,
+            360,
+            800
+          ],
+          "crop_size_px": [
+            140,
+            305
+          ],
+          "effective_height_px": 284.0,
+          "mid_waist_width_px": 105.0,
+          "height_to_waist_ratio": 2.706,
+          "height_to_median_width_ratio": 2.742,
+          "foot_to_stem_flare_ratio": 1.307,
+          "waist_concavity_index": 0.983,
+          "finial_lid_taper_ratio": 0.825,
+          "turned_collar_ring_count": 5,
+          "pigment_fractions": {
+            "rust_red": 0.4395,
+            "lapis_blue": 0.022,
+            "verdigris_green": 0.0174,
+            "ochre_wash": 0.3572,
+            "dark_ink": 0.0556,
+            "vellum_reserve": 0.1083
+          },
+          "vessel_id": "S177_V2",
+          "scan_id": "S177",
+          "folio": "99v",
+          "section_stratum": "late_act4_99r_102v",
+          "morphological_subtype": "B1_pedestal_turned_confettiere_baluster",
+          "visual_description_t1": "Concave-waisted red albarello w/ lapis mouth & scalloped parchment-tie skirt"
+        },
+        {
+          "bbox_px": [
+            225,
+            835,
+            365,
+            1150
+          ],
+          "crop_size_px": [
+            140,
+            315
+          ],
+          "effective_height_px": 315.0,
+          "mid_waist_width_px": 111.0,
+          "height_to_waist_ratio": 2.838,
+          "height_to_median_width_ratio": 2.911,
+          "foot_to_stem_flare_ratio": 1.069,
+          "waist_concavity_index": 0.961,
+          "finial_lid_taper_ratio": 0.829,
+          "turned_collar_ring_count": 4,
+          "pigment_fractions": {
+            "rust_red": 0.4461,
+            "lapis_blue": 0.0148,
+            "verdigris_green": 0.012,
+            "ochre_wash": 0.2659,
+            "dark_ink": 0.1045,
+            "vellum_reserve": 0.1568
+          },
+          "vessel_id": "S177_V3",
+          "scan_id": "S177",
+          "folio": "99v",
+          "section_stratum": "late_act4_99r_102v",
+          "morphological_subtype": "B2_flat_base_banded_albarello_sleeve",
+          "visual_description_t1": "Concave-waisted red albarello w/ lapis mouth & 5 beaded collar rings"
+        },
+        {
+          "bbox_px": [
+            1095,
+            30,
+            1185,
+            175
+          ],
+          "crop_size_px": [
+            90,
+            145
+          ],
+          "effective_height_px": 145.0,
+          "mid_waist_width_px": 49.9,
+          "height_to_waist_ratio": 2.904,
+          "height_to_median_width_ratio": 2.635,
+          "foot_to_stem_flare_ratio": 1.181,
+          "waist_concavity_index": 1.295,
+          "finial_lid_taper_ratio": 0.976,
+          "turned_collar_ring_count": 5,
+          "pigment_fractions": {
+            "rust_red": 0.0267,
+            "lapis_blue": 0.0412,
+            "verdigris_green": 0.1956,
+            "ochre_wash": 0.1691,
+            "dark_ink": 0.1695,
+            "vellum_reserve": 0.3978
+          },
+          "vessel_id": "S179_V1",
+          "scan_id": "S179",
+          "folio": "101r",
+          "section_stratum": "late_act4_99r_102v",
+          "morphological_subtype": "B2_flat_base_banded_albarello_sleeve",
+          "visual_description_t1": "Compact lapis/reserve/green horizontal-banded sleeve albarello"
+        },
+        {
+          "bbox_px": [
+            150,
+            55,
+            285,
+            385
+          ],
+          "crop_size_px": [
+            135,
+            330
+          ],
+          "effective_height_px": 330.0,
+          "mid_waist_width_px": 85.6,
+          "height_to_waist_ratio": 3.856,
+          "height_to_median_width_ratio": 3.874,
+          "foot_to_stem_flare_ratio": 1.155,
+          "waist_concavity_index": 1.206,
+          "finial_lid_taper_ratio": 1.486,
+          "turned_collar_ring_count": 6,
+          "pigment_fractions": {
+            "rust_red": 0.4043,
+            "lapis_blue": 0.0182,
+            "verdigris_green": 0.0181,
+            "ochre_wash": 0.37,
+            "dark_ink": 0.088,
+            "vellum_reserve": 0.1014
+          },
+          "vessel_id": "S180_V1",
+          "scan_id": "S180",
+          "folio": "101v",
+          "section_stratum": "late_act4_99r_102v",
+          "morphological_subtype": "B2_flat_base_banded_albarello_sleeve",
+          "visual_description_t1": "Tall cylindrical albarello w/ lapis upper drum, beaded ring & red barrel"
+        },
+        {
+          "bbox_px": [
+            160,
+            420,
+            300,
+            725
+          ],
+          "crop_size_px": [
+            140,
+            305
+          ],
+          "effective_height_px": 305.0,
+          "mid_waist_width_px": 116.8,
+          "height_to_waist_ratio": 2.612,
+          "height_to_median_width_ratio": 2.626,
+          "foot_to_stem_flare_ratio": 1.146,
+          "waist_concavity_index": 1.025,
+          "finial_lid_taper_ratio": 0.849,
+          "turned_collar_ring_count": 6,
+          "pigment_fractions": {
+            "rust_red": 0.2424,
+            "lapis_blue": 0.0565,
+            "verdigris_green": 0.1531,
+            "ochre_wash": 0.3032,
+            "dark_ink": 0.1549,
+            "vellum_reserve": 0.0898
+          },
+          "vessel_id": "S180_V2",
+          "scan_id": "S180",
+          "folio": "101v",
+          "section_stratum": "late_act4_99r_102v",
+          "morphological_subtype": "B2_flat_base_banded_albarello_sleeve",
+          "visual_description_t1": "Tri-color polychrome albarello (verdigris top, lapis waist, rust-red base)"
+        }
+      ],
+      "interstitial_collared_botanicals": [
+        {
+          "scan_id": "S169",
+          "folio": "93v",
+          "bbox_px": [
+            480,
+            1290,
+            1260,
+            1890
+          ],
+          "role": "Act IV interstitial whole-plant-to-organ extraction plate",
+          "visual_note_t1": "Bulbous ochre twin-tuber root crown w/ stepped cupule collar (linked directly from S159_R9)",
+          "pigment_fractions": {
+            "rust_red": 0.3055,
+            "lapis_blue": 0.0,
+            "verdigris_green": 0.0953,
+            "ochre_wash": 0.161,
+            "dark_ink": 0.0104,
+            "vellum_reserve": 0.4276
+          }
+        },
+        {
+          "scan_id": "S170",
+          "folio": "94r",
+          "bbox_px": [
+            420,
+            1420,
+            1140,
+            1910
+          ],
+          "role": "Act IV interstitial whole-plant-to-organ extraction plate",
+          "visual_note_t1": "Spreading ochre rhizome crown w/ ringed stem collar (linked from S159_C36 causeway)",
+          "pigment_fractions": {
+            "rust_red": 0.208,
+            "lapis_blue": 0.0,
+            "verdigris_green": 0.017,
+            "ochre_wash": 0.3067,
+            "dark_ink": 0.0096,
+            "vellum_reserve": 0.4588
+          }
+        },
+        {
+          "scan_id": "S173",
+          "folio": "95v",
+          "bbox_px": [
+            230,
+            1520,
+            1340,
+            1910
+          ],
+          "role": "Act IV interstitial whole-plant-to-organ extraction plate",
+          "visual_note_t1": "Monumental rust-red 6-clawed rhizome bar feeding blue-blossom stalks (linked from S158_P2/P3/P7 & S159_R7)",
+          "pigment_fractions": {
+            "rust_red": 0.3478,
+            "lapis_blue": 0.0044,
+            "verdigris_green": 0.042,
+            "ochre_wash": 0.3675,
+            "dark_ink": 0.0161,
+            "vellum_reserve": 0.2222
+          }
+        }
+      ]
+    },
+    "class_c_costume_weaponry_and_medallions": {
+      "epistemic_tier_measurements": "[T1/T2]",
+      "epistemic_tier_comparative": "[T3 — Controlled ~1450-1520 Codicological & Iconographic Provenance Dossier]",
+      "s135_crossbowman_forensics": {
+        "scan_id": "S135",
+        "folio": "73v",
+        "bbox_px": [
+          775,
+          805,
+          975,
+          1030
+        ],
+        "figure_height_px": 212.0,
+        "crossbow_prod_chord_px": 79.76,
+        "crossbow_arbrier_stock_px": 102.0,
+        "stock_to_prod_ratio": 1.279,
+        "liripipe_tail_length_px": 113.32,
+        "liripipe_to_figure_height_ratio": 0.535,
+        "tunic_lapis_blue_fraction": 0.1679,
+        "tunic_verdigris_green_fraction": 0.117,
+        "detected_skirt_box_pleat_ridges": 5,
+        "mechanical_and_costume_lock_t3": "Combines three convergent ~1450-1500 European civilian & militia markers: (1) soft rolled-brim chaperon with long shoulder-length trailing liripipe (becchetto / Sendelbinde, peak civic fashion ~1435-1495); (2) waist-cinched short pleated skirted tunic (Cisalpine giornea / trans-Alpine Schecke, ~1445-1500) over fitted hose without 16th-century slashed trunk-hose or codpiece; and (3) light wooden-stock hand/belt-spanned hunting/target crossbow (balestra) lacking post-1520 heavy wheel-lock or baroque stock."
+      },
+      "s131_couple_costume_forensics": {
+        "scan_id": "S131",
+        "folio": "72r",
+        "bbox_px": [
+          1425,
+          245,
+          1555,
+          455
+        ],
+        "pigment_fractions": {
+          "rust_red": 0.0002,
+          "lapis_blue": 0.0,
+          "verdigris_green": 0.0,
+          "ochre_wash": 0.6825,
+          "dark_ink": 0.0015,
+          "vellum_reserve": 0.3158
+        },
+        "costume_lock_t3": "Paired ~1450-1495 civilian dress: male in short waisted tunic & hose matching S135 (73v); female in high-waisted red floor-length pleated gown (gamurra / houppelande) with veiled coiffure, devoid of 16th-century rigid Spanish farthingale or Baroque ruff."
+      },
+      "s152_coronet_and_act3_plumbing_summary": {
+        "s152_crown_bbox_px": [
+          35,
+          1345,
+          210,
+          1690
+        ],
+        "s152_crown_pigments": {
+          "rust_red": 0.0007,
+          "lapis_blue": 0.0222,
+          "verdigris_green": 0.0066,
+          "ochre_wash": 0.8021,
+          "dark_ink": 0.0532,
+          "vellum_reserve": 0.1152
+        },
+        "s152_visual_t1": "Three-point foliate coronet crown worn by standing left-margin bather beside coiled-hair bathers & nozzle pipes",
+        "act3_conduit_figure_labels": 47,
+        "act2_wheel_tub_figure_labels": 25,
+        "act3_op_to_nom_ratio": 2.2147
+      },
+      "calendar_medallions_s128_s135": [
+        {
+          "medallion_id": "M01_S128",
+          "scan_id": "S128",
+          "folio": "70v (part 1)",
+          "center_bbox_px": [
+            820,
+            790,
+            1175,
+            1120
+          ],
+          "emblem_t1": "Paired scaly fish facing left (upper & lower fish joined by bifurcated tether line; blue wash accents)",
+          "outer_ring_structure": "30 labeled free/star sector figures across two concentric rings",
+          "pigment_fractions": {
+            "rust_red": 0.0006,
+            "lapis_blue": 0.002,
+            "verdigris_green": 0.0078,
+            "ochre_wash": 0.273,
+            "dark_ink": 0.0348,
+            "vellum_reserve": 0.6818
+          }
+        },
+        {
+          "medallion_id": "M02_S129",
+          "scan_id": "S129",
+          "folio": "70v (part 2)",
+          "center_bbox_px": [
+            670,
+            820,
+            960,
+            1110
+          ],
+          "emblem_t1": "Curved-horn quadruped #1 facing left, browsing green leafy bush inside concentric ring",
+          "outer_ring_structure": "15 figures emerging from cylindrical wooden/masonry bathing tubs across 2 rings",
+          "pigment_fractions": {
+            "rust_red": 0.0,
+            "lapis_blue": 0.0,
+            "verdigris_green": 0.0321,
+            "ochre_wash": 0.3818,
+            "dark_ink": 0.0731,
+            "vellum_reserve": 0.513
+          }
+        },
+        {
+          "medallion_id": "M03_S130",
+          "scan_id": "S130",
+          "folio": "71r",
+          "center_bbox_px": [
+            585,
+            815,
+            875,
+            1095
+          ],
+          "emblem_t1": "Curved-horn quadruped #2 facing left, browsing green foliage tuft",
+          "outer_ring_structure": "15 figures in painted blue/red/green cylindrical tubs holding tethered stars",
+          "pigment_fractions": {
+            "rust_red": 0.0059,
+            "lapis_blue": 0.0,
+            "verdigris_green": 0.0263,
+            "ochre_wash": 0.5874,
+            "dark_ink": 0.0285,
+            "vellum_reserve": 0.3518
+          }
+        },
+        {
+          "medallion_id": "M04_S131_LEFT",
+          "scan_id": "S131",
+          "folio": "71v",
+          "center_bbox_px": [
+            355,
+            250,
+            480,
+            435
+          ],
+          "emblem_t1": "Rust-red horned bull facing left toward green plant; pre-existing oval calfskin hole along left wheel ring",
+          "outer_ring_structure": "30 star-bearing figures across concentric rings",
+          "pigment_fractions": {
+            "rust_red": 0.0159,
+            "lapis_blue": 0.0,
+            "verdigris_green": 0.0,
+            "ochre_wash": 0.8374,
+            "dark_ink": 0.0002,
+            "vellum_reserve": 0.1464
+          }
+        },
+        {
+          "medallion_id": "M05_S131_RIGHT",
+          "scan_id": "S131",
+          "folio": "72r",
+          "center_bbox_px": [
+            1425,
+            245,
+            1555,
+            455
+          ],
+          "emblem_t1": "Clothed human male/female pair clasping hands: male in short waisted tunic & hose, female in high-waisted red gown & veil",
+          "outer_ring_structure": "30 star-bearing figures across concentric rings",
+          "pigment_fractions": {
+            "rust_red": 0.0002,
+            "lapis_blue": 0.0,
+            "verdigris_green": 0.0,
+            "ochre_wash": 0.6825,
+            "dark_ink": 0.0015,
+            "vellum_reserve": 0.3158
+          }
+        },
+        {
+          "medallion_id": "M06_S132_LEFT",
+          "scan_id": "S132",
+          "folio": "72v (part 1, left wheel)",
+          "center_bbox_px": [
+            365,
+            510,
+            560,
+            755
+          ],
+          "emblem_t1": "Clawed feline/lion quadruped facing left with raised tail",
+          "outer_ring_structure": "30 sector figures",
+          "pigment_fractions": {
+            "rust_red": 0.1992,
+            "lapis_blue": 0.0,
+            "verdigris_green": 0.0,
+            "ochre_wash": 0.7801,
+            "dark_ink": 0.0112,
+            "vellum_reserve": 0.0095
+          }
+        },
+        {
+          "medallion_id": "M07_S132_RIGHT",
+          "scan_id": "S132",
+          "folio": "72v (part 1, right wheel)",
+          "center_bbox_px": [
+            1395,
+            505,
+            1585,
+            760
+          ],
+          "emblem_t1": "Standing clothed/draped human figure in long pleated robe",
+          "outer_ring_structure": "30 sector figures",
+          "pigment_fractions": {
+            "rust_red": 0.0163,
+            "lapis_blue": 0.0036,
+            "verdigris_green": 0.0057,
+            "ochre_wash": 0.8989,
+            "dark_ink": 0.0199,
+            "vellum_reserve": 0.0555
+          }
+        },
+        {
+          "medallion_id": "M08_S133",
+          "scan_id": "S133",
+          "folio": "72v (part 2)",
+          "center_bbox_px": [
+            670,
+            860,
+            910,
+            1110
+          ],
+          "emblem_t1": "Equal-arm mechanical balance beam with twin suspended triangular weighing pans",
+          "outer_ring_structure": "30 sector figures across 2 concentric rings (linked to S158_P6/P7/P8)",
+          "pigment_fractions": {
+            "rust_red": 0.0041,
+            "lapis_blue": 0.0009,
+            "verdigris_green": 0.0033,
+            "ochre_wash": 0.732,
+            "dark_ink": 0.0209,
+            "vellum_reserve": 0.2387
+          }
+        },
+        {
+          "medallion_id": "M09_S134",
+          "scan_id": "S134",
+          "folio": "73r",
+          "center_bbox_px": [
+            585,
+            865,
+            880,
+            1125
+          ],
+          "emblem_t1": "Dark-green painted quadrupedal creature with long tapering tail & tethered star-like object",
+          "outer_ring_structure": "30 sector figures across 2 concentric rings (linked to S157_B2/B3 & S158_P8)",
+          "pigment_fractions": {
+            "rust_red": 0.0049,
+            "lapis_blue": 0.0004,
+            "verdigris_green": 0.0251,
+            "ochre_wash": 0.669,
+            "dark_ink": 0.0731,
+            "vellum_reserve": 0.2274
+          }
+        },
+        {
+          "medallion_id": "M10_S135",
+          "scan_id": "S135",
+          "folio": "73v",
+          "center_bbox_px": [
+            775,
+            805,
+            975,
+            1030
+          ],
+          "emblem_t1": "Standing male archer aiming mechanical wooden-stock crossbow left; blue box-pleated knee tunic, trailing liripipe chaperon, fitted hose",
+          "outer_ring_structure": "30 sector figures across 2 concentric rings (immediately precedes excised f.74 gap!)",
+          "pigment_fractions": {
+            "rust_red": 0.002,
+            "lapis_blue": 0.0366,
+            "verdigris_green": 0.0323,
+            "ochre_wash": 0.5718,
+            "dark_ink": 0.1064,
+            "vellum_reserve": 0.2509
+          }
+        }
+      ]
+    },
+    "class_d_codicology_quires_and_hands": {
+      "epistemic_tier_measurements": "[T1/T2]",
+      "epistemic_tier_comparative": "[T3 — Controlled ~1450-1520 Codicological & Iconographic Provenance Dossier]",
+      "quire_signature_paleography": {
+        "n_verified_quire_signatures": 10,
+        "pre_1500_numeral_locks": [
+          "Open-looped ribbon decimal '4' on S065 (32v, Quire 4^9)",
+          "Inverted-V lambda decimal '7' on S113 (56v, Quire 7m9) and S175 (96v, Quire 17^9)",
+          "Tironian superscript '-us / -mus / -tus' ordinal abbreviation hooks across Quires 1..17"
+        ],
+        "dating_implication_t3": "The combination of open-looped ribbon '4', lambda-shaped '^' '7', and superscript '-us' ordinal hooks in lower-right verso quire corners (partially clipped by later edge trimming) is diagnostic of ~1430-1500 European cursive workshop collation prior to early-16th-century print-standardized upright angular '4' and crossbar/flat-top '7' forms—independently falsifying any post-1550 Baroque production hypothesis.",
+        "signatures": [
+          {
+            "quire_id": "Q01",
+            "scan_id": "S019",
+            "folio": "8v",
+            "bbox_px": [
+              999,
+              1760,
+              1323,
+              1960
+            ],
+            "ink_contrast_delta_lum": 171.16,
+            "paleographic_form_t1": "1m9 (ordinal 1 + superscript -mus hook)"
+          },
+          {
+            "quire_id": "Q02",
+            "scan_id": "S033",
+            "folio": "16v",
+            "bbox_px": [
+              1137,
+              1820,
+              1392,
+              1970
+            ],
+            "ink_contrast_delta_lum": 177.17,
+            "paleographic_form_t1": "2^9 (cursive 2 + superscript -us hook)"
+          },
+          {
+            "quire_id": "Q03",
+            "scan_id": "S049",
+            "folio": "24v",
+            "bbox_px": [
+              1139,
+              1780,
+              1397,
+              1970
+            ],
+            "ink_contrast_delta_lum": 180.6,
+            "paleographic_form_t1": "3^9 (cursive 3 + superscript -us hook)"
+          },
+          {
+            "quire_id": "Q04",
+            "scan_id": "S065",
+            "folio": "32v",
+            "bbox_px": [
+              1239,
+              1820,
+              1466,
+              1970
+            ],
+            "ink_contrast_delta_lum": 181.72,
+            "paleographic_form_t1": "Open-looped ribbon '4^9' (~1430-1500 pre-print decimal 4 lock!)"
+          },
+          {
+            "quire_id": "Q05",
+            "scan_id": "S081",
+            "folio": "40v",
+            "bbox_px": [
+              1146,
+              1780,
+              1406,
+              1970
+            ],
+            "ink_contrast_delta_lum": 178.46,
+            "paleographic_form_t1": "5t9 (15th-c. cursive 5 + superscript -tus)"
+          },
+          {
+            "quire_id": "Q06",
+            "scan_id": "S097",
+            "folio": "48v",
+            "bbox_px": [
+              1158,
+              1800,
+              1408,
+              1970
+            ],
+            "ink_contrast_delta_lum": 185.03,
+            "paleographic_form_t1": "6t9 (cursive 6 + superscript -tus)"
+          },
+          {
+            "quire_id": "Q07",
+            "scan_id": "S113",
+            "folio": "56v",
+            "bbox_px": [
+              1201,
+              1760,
+              1501,
+              1950
+            ],
+            "ink_contrast_delta_lum": 131.65,
+            "paleographic_form_t1": "Lambda-shaped '^' '7m9' (~1430-1500 pre-print decimal 7 lock!)"
+          },
+          {
+            "quire_id": "Q08",
+            "scan_id": "S121",
+            "folio": "66v",
+            "bbox_px": [
+              1240,
+              1780,
+              1510,
+              1950
+            ],
+            "ink_contrast_delta_lum": 127.55,
+            "paleographic_form_t1": "8u9 (figure-8 + superscript -vus)"
+          },
+          {
+            "quire_id": "Q13",
+            "scan_id": "S155",
+            "folio": "84v",
+            "bbox_px": [
+              1135,
+              1800,
+              1396,
+              1960
+            ],
+            "ink_contrast_delta_lum": 82.68,
+            "paleographic_form_t1": "13^9 (confirms Quires 9-12 span Act II foldouts & Act III baths)"
+          },
+          {
+            "quire_id": "Q17",
+            "scan_id": "S175",
+            "folio": "96v",
+            "bbox_px": [
+              1144,
+              1760,
+              1453,
+              1970
+            ],
+            "ink_contrast_delta_lum": 88.04,
+            "paleographic_form_t1": "Lambda-shaped '17^9' (1 + lambda-7 + superscript -us preceding f.97-98 gap!)"
+          }
+        ]
+      },
+      "vellum_and_pigment_economy": {
+        "single_leaf_count": 188,
+        "foldout_scan_count": 17,
+        "total_content_scans": 205,
+        "missing_folio_numbers": [
+          12,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          74,
+          91,
+          92,
+          97,
+          98,
+          109,
+          110
+        ],
+        "missing_folio_count": 14,
+        "single_leaf_aspect_ratio_median": 0.7465,
+        "single_leaf_aspect_ratio_iqr": [
+          0.7235,
+          0.7615
+        ],
+        "s131_original_calfskin_hole_px": {
+          "scan_id": "S131",
+          "folio": "71v",
+          "bbox_px": [
+            285,
+            250,
+            355,
+            370
+          ],
+          "void_width_px": 38,
+          "void_height_px": 116,
+          "forensic_note_t1": "Circular wheel perimeter lines stop cleanly around pre-existing calfskin defect, proving utilitarian grade-B workshop vellum rather than ducal luxury parchment."
+        },
+        "burnished_gold_leaf_fraction": 0.0,
+        "global_layer_fractions": {
+          "vellum": 0.79867,
+          "dark_ink": 0.12837,
+          "green": 0.04931,
+          "rust_red": 0.0102,
+          "blue": 0.00378,
+          "ochre_wash": 0.00967
+        },
+        "stratigraphy_locks": {
+          "drawing_first_contour_p": 2.608e-08,
+          "ltr_writing_z_recto": 19.192864389876604,
+          "ltr_writing_z_verso": 17.944324116824305,
+          "wash_over_ink_wilcoxon_p": 3.924e-15
+        }
+      },
+      "binding_and_workshop_hands": {
+        "cover_type_s002_s214": "Un-tooled limp vellum wrapper lacking heraldic gold tooling or wooden boards",
+        "spine_s213_station_count": 4,
+        "spine_s213_station_norm_heights": [
+          0.2521,
+          0.4825,
+          0.7529,
+          0.9265
+        ],
+        "spine_s213_inter_station_intervals": [
+          0.2304,
+          0.2704,
+          0.1736
+        ],
+        "head_s210_estimated_major_quires": 14,
+        "tail_s211_estimated_major_quires": 15,
+        "k_hands": 3,
+        "hand_contiguity_runs_z": -5.909621977506624,
+        "shared_master_chart_3way_z": 38.452,
+        "scribe_mdl_savings_pct": 31.4
+      }
+    }
+  },
+  "regional_milieu_tournament": {
+    "epistemic_tier": "[T3 — Controlled ~1450-1520 Codicological & Iconographic Provenance Dossier]",
+    "laplace_floor_eps": 0.05,
+    "tempering_tau": 3.0,
+    "n_monte_carlo_draws": 1000,
+    "n_permutations": 5000,
+    "milieus": [
+      {
+        "id": "M1",
+        "short_name": "Po-Valley / Sub-Alpine Cisalpine Circle",
+        "full_name": "Po-Valley / Sub-Alpine Cisalpine Municipal-Courtly Balneo-Apothecary & Spagyric Circle (~1450-1510)",
+        "region_horizon": "Sub-Alpine thermal-spa & Padane civic spezieria belt (Lombard-Venetian / Ferrarese-Paduan-Pavian corridor), ~1450-1510"
+      },
+      {
+        "id": "M2",
+        "short_name": "Upper-Rhine / Trans-Alpine Destillierbuch",
+        "full_name": "Upper-Rhine / Danubian Trans-Alpine Printed-Style Destillierbuch & Guild Workshop (~1460-1520)",
+        "region_horizon": "Strasbourg-Basel-Augsburg-Nuremberg operative distillation & municipal herbal workshop belt, ~1460-1520"
+      },
+      {
+        "id": "M3",
+        "short_name": "Iberian / Catalan Maritime Astronomical",
+        "full_name": "Iberian / Catalan-Aragonese Maritime Lullian-Astronomical & Combinatorial Circle (~1450-1515)",
+        "region_horizon": "Barcelona-Valencia-Majorca combinatorial wheel, almanac & Mediterranean pharmacy tradition, ~1450-1515"
+      },
+      {
+        "id": "M4",
+        "short_name": "Northern French / Flemish Ducal Atelier",
+        "full_name": "Northern French / Franco-Flemish Ducal Court Presentation Illumination Atelier (~1450-1515)",
+        "region_horizon": "Burgundian / Ghent-Bruges-Loire luxury courtly presentation scriptorium, ~1450-1515"
+      },
+      {
+        "id": "M5",
+        "short_name": "Insular English Monastic Infirmary",
+        "full_name": "Insular English Monastic Infirmary & Vernacular Remedy Scriptorium (~1440-1510)",
+        "region_horizon": "English monastic/collegiate leechbook, herbal & computus miscellany workshop, ~1440-1510"
+      },
+      {
+        "id": "M6",
+        "short_name": "Post-1550 Baroque Curio Forgery",
+        "full_name": "Post-1550 Baroque Print-Era Antiquarian Curio Forgery (~1580-1650)",
+        "region_horizon": "Early-modern cabinet-of-curiosities pseudo-manuscript hoax fabrication hypothesis, ~1580-1650"
+      }
+    ],
+    "observables_16": [
+      {
+        "id": "O01",
+        "evidence_class": "CLASS_A_ARCH",
+        "label": "Bifid V-notched swallowtail battlements on turreted rocca & causeway",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "S159_R3 West Castle: 4/4 bifid M-merlons (mean V-notch ratio = 0.486 vs 0.000 flat, perm p = 0.0138) + C_36 tri-spired gatehouse",
+        "priors": [
+          1.0,
+          0.5,
+          0.5,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "O02",
+        "evidence_class": "CLASS_A_ARCH",
+        "label": "Round-arch ribbed cloister loggia + X-saltire groin vault + conical belfry spires",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "S159_R9: 3-rib barrel-vault loggia (pitch 17.0 px) & X-saltire court (sym r = 0.205, Act IV port z = +3.63); S143 5-arch bath loggia",
+        "priors": [
+          1.0,
+          0.5,
+          1.0,
+          0.5,
+          0.5,
+          0.0
+        ]
+      },
+      {
+        "id": "O03",
+        "evidence_class": "CLASS_B_VESSELS",
+        "label": "Polychrome-banded cylindrical & concave-waisted albarello apothecary sleeve jars",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "Late Act IV (S176-S180): 88% flat-base sleeve albarelli (foot flare 1.15, rust-red/lapis/verdigris bands, 61 jar labels)",
+        "priors": [
+          1.0,
+          0.5,
+          1.0,
+          0.5,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "id": "O04",
+        "evidence_class": "CLASS_B_VESSELS",
+        "label": "Lathe-turned pedestal/trumpet-foot multi-flange confettiere & electuary baluster jars",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "Early Act IV (S163-S165): 80% pedestal/finial baluster jars (flare 1.60 vs 1.15, BH q = 0.0538, 3-7 turned rings) matching S159_R5 4 turned urn-pillars",
+        "priors": [
+          1.0,
+          1.0,
+          0.5,
+          0.5,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "O05",
+        "evidence_class": "CLASS_C_HYDRO",
+        "label": "Architecturally plumbed De Balneis communal thermal pools, viaducts & vapor canopies",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "Act III (S136-S156): 20 hydro-thermal scans, Op/Nom = 2.21, S143 5-arch viaduct pool, S154 8-niche bath arcade, S136 canopy shower, coupled z = +11.28 to Act V",
+        "priors": [
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "O06",
+        "evidence_class": "CLASS_C_COSTUME",
+        "label": "~1450-1500 pleated knee-tunic, trailing liripipe chaperon & wooden-stock crossbow",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "S135 (73v): blue box-pleated tunic (5 folds, blue = 16.8%), liripipe/height = 0.54, stock/prod = 1.28; S131 (72r) high-waisted red gown",
+        "priors": [
+          1.0,
+          1.0,
+          0.5,
+          1.0,
+          0.5,
+          0.0
+        ]
+      },
+      {
+        "id": "O07",
+        "evidence_class": "CLASS_D_CODICOLOGY",
+        "label": "15th-century pre-print open-looped '4', lambda '^' '7' & superscript '-us' quire signatures",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "10 verified verso lower-right quire signatures: open-looped ribbon '4^9' (S065 32v), lambda '7m9' (S113 56v) & '17^9' (S175 96v)",
+        "priors": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "id": "O08",
+        "evidence_class": "CLASS_D_CODICOLOGY",
+        "label": "Un-gilded (0% gold) grade-B calfskin bench codex, 4-station limp vellum & 17 foldouts",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "0.0% gold leaf, vellum 79.9%, 4 washes, S131 skin-hole ring wrap, S213 4 sewing stations, 17 working foldout scans",
+        "priors": [
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          0.5
+        ]
+      },
+      {
+        "id": "O09",
+        "evidence_class": "CLASS_D_CODICOLOGY",
+        "label": "3-hand collaborative workshop stratigraphy (drawing -> LTR text -> wash) + later bench passes",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "Underdrawing p = 2.61e-08 -> LTR ink z = +19.19/+17.94 -> wash-over-ink p = 3.92e-15; k = 3 contiguous hands (runs z = -5.91) + multi-pass wheel marks & S207 (116v) later-ink coda (d = +1.581)",
+        "priors": [
+          1.0,
+          1.0,
+          0.5,
+          0.5,
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "id": "O10",
+        "evidence_class": "CLASS_B_VESSELS",
+        "label": "Two-tier botanical herbarium pairing descriptive simples (Ia) with operative extraction plants (Ib)",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "Book Ia (Q0, 63 pp, Op/Nom = 0.95) vs Book Ib (Q1, 46 pp, Op/Nom = 1.57, -qo 2.55x, BH q = 0.0014) feeding Act III conduits 1.41x (q = 0.00069)",
+        "priors": [
+          1.0,
+          1.0,
+          0.5,
+          0.5,
+          0.5,
+          0.0
+        ]
+      },
+      {
+        "id": "O11",
+        "evidence_class": "CLASS_C_COSTUME",
+        "label": "Static 15/30-sector circular astral-seasonal & tub-regimen lookup wheels (non-rotatable)",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "Act II peak 16.38 lbl/p, codex-min Op/Nom = 0.63, 15/30-sector wheels (S128..S135) + S157 Solar/Lunar wheels; physical rotatable cipher volvelle falsified (0/315 BH hits)",
+        "priors": [
+          1.0,
+          0.5,
+          1.0,
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "O12",
+        "evidence_class": "CLASS_A_ARCH",
+        "label": "6-panel 85r-86v spatial-to-operational broadsheet switchboard & 4-angle rotational pinwheel",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "S159 9-sphere map (Op/Nom = 0.28) vs S158 4-angle pinwheel (0/90/180/270 deg, Op/Nom = 2.65, z = +7.41, q = 0.0012); S158 #1 codex betweenness hub (bc = 0.1860, BH q = 0.0410, 5/5 Acts)",
+        "priors": [
+          1.0,
+          0.5,
+          0.5,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "O13",
+        "evidence_class": "CLASS_B_VESSELS",
+        "label": "Star-keyed (~306 entries) pure-text operational recipe canon coupled to hydro-thermal baths",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "Act V (S184-S206): 340 paragraphs, 259+ verified marginal stars, codex-max Op/Nom = 2.76, coupled z = +11.28 (53 strong edges, q = 0.0010) to Act III hydro-thermal conduits",
+        "priors": [
+          1.0,
+          0.5,
+          0.5,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      {
+        "id": "O14",
+        "evidence_class": "CLASS_D_CODICOLOGY",
+        "label": "1-page Coupled Orthogonal L-Chart (100x30 + 22x30, 18 blocks) & non-phonetic slot-grid grammar",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "18 contiguous rectangles (1,671.1 bits; 3.97x MDL compression) enforce 438/438 Boolean exclusions at 99.93%; 3-hand sharing z = +38.45; phonetic/homophonic natural-language cipher falsified (HYP_C = 0.04%)",
+        "priors": [
+          1.0,
+          0.5,
+          1.0,
+          0.0,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "id": "O15",
+        "evidence_class": "CLASS_D_CODICOLOGY",
+        "label": "Full-codex closed K=21 proprietary workshop script carrying 99.9% long-range topical payload",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "Single frozen K = 21 glyph inventory across 36,002 tokens & 1,079/1,079 labels; Allan Factor z = +14.28, +1,602.0 excess Cache-LM bits over RQ-SHUF, HYP_A = 99.86%",
+        "priors": [
+          0.5,
+          0.5,
+          0.5,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "id": "O16",
+        "evidence_class": "CLASS_C_HYDRO",
+        "label": "Integrated 5-Act synthesis uniting balneotherapy, plant distillation, jar pharmacy & astral timing",
+        "observed_value": 1.0,
+        "live_measurement_t1_t2": "Phase 6 G7 Integrated Balneo-Spagyric & Apothecary Guild Compendium lock (Log-L = -1.5651, delta_log10_BF = +3.79 over single-domain Distillandi, 100% MC win)",
+        "priors": [
+          1.0,
+          0.5,
+          0.5,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "negative_controls_4": [
+      {
+        "id": "N01",
+        "evidence_class": "NEG_CTRL",
+        "label": "Burnished gold-leaf courtly presentation illumination & heraldic border acanthus",
+        "observed_value": 0.0,
+        "live_measurement_t1_t2": "0.0% gold leaf across all 205 content scans; un-tooled limp vellum cover",
+        "priors": [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "id": "N02",
+        "evidence_class": "NEG_CTRL",
+        "label": "Post-1550 print-derived layout, copperplate hatching & modern angular '4'/'7' numerals",
+        "observed_value": 0.0,
+        "live_measurement_t1_t2": "Pre-1500 looped '4^9' & lambda '7m9/17^9' quire signatures + ~1450-1500 crossbow/tunic iconography",
+        "priors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "id": "N03",
+        "evidence_class": "NEG_CTRL",
+        "label": "Memoryless pseudo-text hoax stream devoid of multi-folio topical & cross-Act hub coherence",
+        "observed_value": 0.0,
+        "live_measurement_t1_t2": "Falsified at 0.10% posterior (Allan Factor z = +14.28, Cache-LM +1,602 bits, S158 hub q = 0.0410)",
+        "priors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "id": "N04",
+        "evidence_class": "NEG_CTRL",
+        "label": "Open vernacular/scholastic natural-language prose or homophonic phonetic cipher stream",
+        "observed_value": 0.0,
+        "live_measurement_t1_t2": "0/5 fixed natural-language archetypes survive de-drifting (q >= 0.235); HYP_C = 0.04%",
+        "priors": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.5
+        ]
+      }
+    ],
+    "prior_matrix_16x6": [
+      [
+        1.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.5,
+        1.0,
+        0.5,
+        0.5,
+        0.0
+      ],
+      [
+        1.0,
+        0.5,
+        1.0,
+        0.5,
+        0.0,
+        0.5
+      ],
+      [
+        1.0,
+        1.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        0.5,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.5
+      ],
+      [
+        1.0,
+        1.0,
+        0.5,
+        0.5,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.5,
+        0.5,
+        0.5,
+        0.0
+      ],
+      [
+        1.0,
+        0.5,
+        1.0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        1.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      [
+        1.0,
+        0.5,
+        1.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      [
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "signed_matrix_20x6": [
+      [
+        1.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.5,
+        1.0,
+        0.5,
+        0.5,
+        0.0
+      ],
+      [
+        1.0,
+        0.5,
+        1.0,
+        0.5,
+        0.0,
+        0.5
+      ],
+      [
+        1.0,
+        1.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        0.5,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.5
+      ],
+      [
+        1.0,
+        1.0,
+        0.5,
+        0.5,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.5,
+        0.5,
+        0.5,
+        0.0
+      ],
+      [
+        1.0,
+        0.5,
+        1.0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        1.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      [
+        1.0,
+        0.5,
+        1.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      [
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ]
+    ],
+    "rankings": [
+      {
+        "rank": 1,
+        "milieu_id": "M1",
+        "short_name": "Po-Valley / Sub-Alpine Cisalpine Circle",
+        "full_name": "Po-Valley / Sub-Alpine Cisalpine Municipal-Courtly Balneo-Apothecary & Spagyric Circle (~1450-1510)",
+        "region_horizon": "Sub-Alpine thermal-spa & Padane civic spezieria belt (Lombard-Venetian / Ferrarese-Paduan-Pavian corridor), ~1450-1510",
+        "log_likelihood_16_pos": -1.4625,
+        "log_likelihood_20_signed": -2.3096,
+        "delta_log10_bf_vs_top": 0.0,
+        "posterior_tempered_tau3": 0.8966,
+        "posterior_untempered": 0.999381,
+        "weighted_jaccard_16": 0.9688,
+        "cosine_similarity_16": 0.9923,
+        "mc_1000_gauss_pm015_win_rate": 1.0,
+        "mc_1000_dirichlet_beta_win_rate": 1.0,
+        "row_perm_z": 3.671,
+        "row_perm_p": 0.0002,
+        "row_perm_bh_q": 0.0012,
+        "signed_perm_z": 4.017,
+        "signed_perm_p": 0.0004,
+        "signed_perm_bh_q": 0.0024
+      },
+      {
+        "rank": 2,
+        "milieu_id": "M2",
+        "short_name": "Upper-Rhine / Trans-Alpine Destillierbuch",
+        "full_name": "Upper-Rhine / Danubian Trans-Alpine Printed-Style Destillierbuch & Guild Workshop (~1460-1520)",
+        "region_horizon": "Strasbourg-Basel-Augsburg-Nuremberg operative distillation & municipal herbal workshop belt, ~1460-1520",
+        "log_likelihood_16_pos": -6.5974,
+        "log_likelihood_20_signed": -9.747,
+        "delta_log10_bf_vs_top": -3.23,
+        "posterior_tempered_tau3": 0.07515,
+        "posterior_untempered": 0.000588,
+        "weighted_jaccard_16": 0.7188,
+        "cosine_similarity_16": 0.9453,
+        "mc_1000_gauss_pm015_win_rate": 0.0,
+        "mc_1000_dirichlet_beta_win_rate": 0.0,
+        "row_perm_z": 2.57,
+        "row_perm_p": 0.002799,
+        "row_perm_bh_q": 0.008398,
+        "signed_perm_z": 2.315,
+        "signed_perm_p": 0.026395,
+        "signed_perm_bh_q": 0.079184
+      },
+      {
+        "rank": 3,
+        "milieu_id": "M3",
+        "short_name": "Iberian / Catalan Maritime Astronomical",
+        "full_name": "Iberian / Catalan-Aragonese Maritime Lullian-Astronomical & Combinatorial Circle (~1450-1515)",
+        "region_horizon": "Barcelona-Valencia-Majorca combinatorial wheel, almanac & Mediterranean pharmacy tradition, ~1450-1515",
+        "log_likelihood_16_pos": -9.5418,
+        "log_likelihood_20_signed": -12.6914,
+        "delta_log10_bf_vs_top": -4.5088,
+        "posterior_tempered_tau3": 0.02816,
+        "posterior_untempered": 3.1e-05,
+        "weighted_jaccard_16": 0.6562,
+        "cosine_similarity_16": 0.9139,
+        "mc_1000_gauss_pm015_win_rate": 0.0,
+        "mc_1000_dirichlet_beta_win_rate": 0.0,
+        "row_perm_z": 1.933,
+        "row_perm_p": 0.026195,
+        "row_perm_bh_q": 0.05239,
+        "signed_perm_z": 1.931,
+        "signed_perm_p": 0.060588,
+        "signed_perm_bh_q": 0.121176
+      },
+      {
+        "rank": 4,
+        "milieu_id": "M5",
+        "short_name": "Insular English Monastic Infirmary",
+        "full_name": "Insular English Monastic Infirmary & Vernacular Remedy Scriptorium (~1440-1510)",
+        "region_horizon": "English monastic/collegiate leechbook, herbal & computus miscellany workshop, ~1440-1510",
+        "log_likelihood_16_pos": -27.5855,
+        "log_likelihood_20_signed": -30.7351,
+        "delta_log10_bf_vs_top": -12.345,
+        "posterior_tempered_tau3": 7e-05,
+        "posterior_untempered": 0.0,
+        "weighted_jaccard_16": 0.3438,
+        "cosine_similarity_16": 0.667,
+        "mc_1000_gauss_pm015_win_rate": 0.0,
+        "mc_1000_dirichlet_beta_win_rate": 0.0,
+        "row_perm_z": -2.091,
+        "row_perm_p": 0.985003,
+        "row_perm_bh_q": 1.0,
+        "signed_perm_z": 0.4,
+        "signed_perm_p": 0.494301,
+        "signed_perm_bh_q": 0.741452
+      },
+      {
+        "rank": 5,
+        "milieu_id": "M4",
+        "short_name": "Northern French / Flemish Ducal Atelier",
+        "full_name": "Northern French / Franco-Flemish Ducal Court Presentation Illumination Atelier (~1450-1515)",
+        "region_horizon": "Burgundian / Ghent-Bruges-Loire luxury courtly presentation scriptorium, ~1450-1515",
+        "log_likelihood_16_pos": -28.2273,
+        "log_likelihood_20_signed": -34.3214,
+        "delta_log10_bf_vs_top": -13.9026,
+        "posterior_tempered_tau3": 2e-05,
+        "posterior_untempered": 0.0,
+        "weighted_jaccard_16": 0.3125,
+        "cosine_similarity_16": 0.6682,
+        "mc_1000_gauss_pm015_win_rate": 0.0,
+        "mc_1000_dirichlet_beta_win_rate": 0.0,
+        "row_perm_z": -2.242,
+        "row_perm_p": 0.988202,
+        "row_perm_bh_q": 1.0,
+        "signed_perm_z": -0.863,
+        "signed_perm_p": 0.883223,
+        "signed_perm_bh_q": 0.999
+      },
+      {
+        "rank": 6,
+        "milieu_id": "M6",
+        "short_name": "Post-1550 Baroque Curio Forgery",
+        "full_name": "Post-1550 Baroque Print-Era Antiquarian Curio Forgery (~1580-1650)",
+        "region_horizon": "Early-modern cabinet-of-curiosities pseudo-manuscript hoax fabrication hypothesis, ~1580-1650",
+        "log_likelihood_16_pos": -35.7769,
+        "log_likelihood_20_signed": -43.1547,
+        "delta_log10_bf_vs_top": -17.7388,
+        "posterior_tempered_tau3": 0.0,
+        "posterior_untempered": 0.0,
+        "weighted_jaccard_16": 0.1875,
+        "cosine_similarity_16": 0.5303,
+        "mc_1000_gauss_pm015_win_rate": 0.0,
+        "mc_1000_dirichlet_beta_win_rate": 0.0,
+        "row_perm_z": -3.835,
+        "row_perm_p": 1.0,
+        "row_perm_bh_q": 1.0,
+        "signed_perm_z": -2.694,
+        "signed_perm_p": 0.999,
+        "signed_perm_bh_q": 0.999
+      }
+    ],
+    "m1_worst_case_mc_margin_log10_bf": 2.1235,
+    "m1_median_mc_margin_log10_bf": 3.1146,
+    "leave_one_class_out_ablations": [
+      {
+        "ablation_id": "drop_class_a_arch",
+        "description": "Drop Class A (Fortifications, Swallowtail Merlons, Arcades & 85-86 Hub)",
+        "retained_positive_locks": 13,
+        "winner_milieu_id": "M1",
+        "runner_up_milieu_id": "M2",
+        "delta_log10_bf_vs_runner_up": 2.3938
+      },
+      {
+        "ablation_id": "drop_class_b_vessels",
+        "description": "Drop Class B (Albarello & Turned Pharmacy Jars, Herbarium, Recipes)",
+        "retained_positive_locks": 12,
+        "winner_milieu_id": "M1",
+        "runner_up_milieu_id": "M2",
+        "delta_log10_bf_vs_runner_up": 2.6725
+      },
+      {
+        "ablation_id": "drop_class_c",
+        "description": "Drop Class C (Crossbow/Tunic Dress, Wheels & De Balneis Thermal Pools)",
+        "retained_positive_locks": 12,
+        "winner_milieu_id": "M1",
+        "runner_up_milieu_id": "M2",
+        "delta_log10_bf_vs_runner_up": 2.6725
+      },
+      {
+        "ablation_id": "drop_class_d_codicology",
+        "description": "Drop Class D (Quire Paleography, Limp Vellum, 3-Hand & Desk-Chart Locks)",
+        "retained_positive_locks": 11,
+        "winner_milieu_id": "M1",
+        "runner_up_milieu_id": "M2",
+        "delta_log10_bf_vs_runner_up": 2.9513
+      }
+    ],
+    "failure_diagnoses_t3": {
+      "M6_post1550_baroque_forgery": "Fails decisively (Rank #6, 0.0% MC wins, signed BH q >= 0.90): physically refuted by pre-1500 open-looped '4^9' & lambda '7m9/17^9' quire signatures (O07), ~1450-1500 liripipe/pleated-tunic crossbow dress (O06), swallowtail rocca battlements (O01), 3-hand drawing-first/wash-last workshop production (O09), and Phase 5's 99.86% long-range topical payload + S158 5-Act network hub (N03).",
+      "M4_ducal_illumination_atelier": "Fails on physical workshop economy & technical apparatus (Rank #5, 0.0% MC wins): lacks burnished gold leaf (0.0% gold vs ducal presentation norm, O08/N01), uses grade-B calfskin with natural skin holes (S131 71v), and lacks De Balneis communal plumbing (O05), star-indexed operational compounding recipes (O13), and 4D tabular guild desk-chart notation (O14).",
+      "M1_vs_M2_trans_alpine_corridor": "M1 (Po-Valley / Sub-Alpine Cisalpine Balneo-Apothecary Circle) wins 100.0% of 1,000 +-0.15 MC draws and 4/4 Leave-One-Class-Out ablations because it alone unites swallowtail battlements (O01), round-arch cloister loggias (O02), Maiolica albarello + lathe-turned confettiere jars (O03-O04), De Balneis thermal pools (O05), and tabular guild secrecy (O14-O16). Runner-up M2 (Upper-Rhine / Trans-Alpine Destillierbuch) captures the real historical trade overlap in operative plant extraction (O10), turned vessels (O04), and Alpine mineral baths (O05) across the Brenner/Gotthard Sub-Alpine corridor."
+    }
+  },
+  "authentication_protocol_60s": {
+    "epistemic_tier_locks": "[T1/T2]",
+    "epistemic_tier_archival_application": "[T3 — Controlled ~1450-1520 Codicological & Iconographic Provenance Dossier]",
+    "track_1_lost_1page_desk_chart": {
+      "target_artifact": "The Scribes' Missing 1-Page Coupled Orthogonal Workshop Desk Chart (100x30 + 22x30 L-Grid)",
+      "total_verification_time_sec": 60,
+      "mdl_geometry_bits": 380.26,
+      "full_sheet_mdl_bits": 1671.1,
+      "checkpoints": [
+        {
+          "step": 1,
+          "window_sec": "0-10s",
+          "check": "Physical Support & Ruling Format",
+          "quantitative_criterion": "Single loose calfskin/parchment broadsheet (~220-320 x 160-240 mm) or pastedown/maculatura insert, 0% gold leaf, ruled iron-gall ink grid with shaded/hatched illegal sub-blocks."
+        },
+        {
+          "step": 2,
+          "window_sec": "10-25s",
+          "check": "Coupled Orthogonal Dual-Deck L-Matrix Dimensions",
+          "quantitative_criterion": "Two vertically docked rectangular tables sharing ONE common ~28-30 column Medial_Nucleus bridge: Upper Deck (~21-22 Terminal rows x ~30 columns = ~660 cells) directly aligned above Lower Deck (~40 core rows [94.78% corpus] up to 100 full Onset x Tall_Core rows x ~30 columns)."
+        },
+        {
+          "step": 3,
+          "window_sec": "25-40s",
+          "check": "Closed K = 21 Glyph Inventory & Optional Bilingual Guild Rubrics",
+          "quantitative_criterion": "Row/column headers strictly drawn from the frozen K = 21 glyph inventory (6 tall core anchors b, f, k, p, s, t paired with 15 non-tall onsets; bench h, loop q, minim c in medial columns), optionally glossed with ~1450-1510 medical-apothecary category headers."
+        },
+        {
+          "step": 4,
+          "window_sec": "40-52s",
+          "check": "18-Block Shaded Legality Footprint & #1 Anti-Collision Lock",
+          "quantitative_criterion": "~18 contiguous unshaded legal rectangles (13 Lower + 5 Upper, enforcing 438 exclusions at 99.93%): verify instant litmus lock that '-q' columns (hq, iq, aq, q, eq) leave terminal '-o' OPEN while '-c' minim columns (hc, c, uc, ec, ac, ic) SHADE/BLOCK terminal '-o' 100%."
+        },
+        {
+          "step": 5,
+          "window_sec": "52-60s",
+          "check": "3-Zone Line-Cursor Slider / Marginal Pinholes",
+          "quantitative_criterion": "Marginal 3-position cursor ticks or wear marks separating Line-Initial opener rows, Line-Medial core rows, and Line-Final cadence terminals."
+        }
+      ]
+    },
+    "track_2_fourteen_excised_leaves": {
+      "target_artifact": "The 14 Excised 'Ghost Folios' Across 6 Physical Gap Loci (ff.12, 59-64, 74, 91-92, 97-98, 109-110)",
+      "total_verification_time_sec": 60,
+      "physical_gauge_benchmarks": {
+        "single_leaf_aspect_ratio_w_over_h": 0.7465,
+        "single_leaf_aspect_tolerance": 0.03,
+        "estimated_trimmed_leaf_mm": "160-165 x 220-230 mm (unfolded foldout panels: 225 x 320-640 mm)",
+        "spine_4_sewing_station_norm_y": [
+          0.2521,
+          0.4825,
+          0.7529,
+          0.9265
+        ],
+        "spine_inter_station_intervals": [
+          0.2304,
+          0.2704,
+          0.1736
+        ],
+        "station_tolerance_norm": 0.025,
+        "target_recto_folio_integers": [
+          12,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          74,
+          91,
+          92,
+          97,
+          98,
+          109,
+          110
+        ],
+        "expected_missing_quire_signatures": [
+          "9^9",
+          "10^9",
+          "11^9",
+          "12^9",
+          "18^9",
+          "19^9"
+        ],
+        "numeral_paleography_lock": "Open-looped ribbon '4' (on ff.64, 74) and lambda '^' '7' (on ff.74, 97)!"
+      },
+      "six_excision_loci": [
+        {
+          "locus_id": "GAP_1_F12",
+          "missing_folios": [
+            12
+          ],
+          "leaf_count": 1,
+          "flanking_surviving_scans": [
+            "S025 (11v)",
+            "S026 (13r)"
+          ],
+          "codex_norm_depth": 0.103,
+          "quire_context": "Quire 2 interior single leaf (conjugate stub check at f.13)",
+          "predicted_act_and_genre": "Act Ia Single-Plant Botanical Herbarium Leaf",
+          "predicted_hand_and_palette": "Hand Q0; 1 full-page plant contour + verdigris green / rust-red / ochre wash",
+          "expected_op_nom_range": [
+            0.8,
+            1.25
+          ],
+          "rapid_60s_visual_cue": "Upper-right recto numeral '12'; 1-3 upright prose paragraphs wrapping around single plant stem"
+        },
+        {
+          "locus_id": "GAP_2_FF59_64",
+          "missing_folios": [
+            59,
+            60,
+            61,
+            62,
+            63,
+            64
+          ],
+          "leaf_count": 6,
+          "flanking_surviving_scans": [
+            "S117 (58v)",
+            "S118 (65r)"
+          ],
+          "codex_norm_depth": 0.53,
+          "quire_context": "3 conjugate bifolia (6 leaves) at Quire 8 interior/boundary bridging Act Ib -> Act II",
+          "predicted_act_and_genre": "Act Ib -> Act II Botanical-to-Astral Transition & Master Wheel/Table Concordance",
+          "predicted_hand_and_palette": "Hands Q1 / Q2 (fine 2.00 px nib); star/sector diagrams or multi-column lookup tables",
+          "expected_op_nom_range": [
+            0.6,
+            1.45
+          ],
+          "rapid_60s_visual_cue": "Recto numerals in {59..64} (with open-looped ribbon '4' on f.64!); circular star rings or index columns"
+        },
+        {
+          "locus_id": "GAP_3_F74",
+          "missing_folios": [
+            74
+          ],
+          "leaf_count": 1,
+          "flanking_surviving_scans": [
+            "S135 (73v Crossbowman)",
+            "S136 (75r Canopy Shower Bath)"
+          ],
+          "codex_norm_depth": 0.638,
+          "quire_context": "Single leaf or foldout sheet at exact Act II -> Act III boundary!",
+          "predicted_act_and_genre": "Act II Missing Winter Calendar-Emblem Wheel Leaf (completing 10 medallions on 70v-73v to 12!)",
+          "predicted_hand_and_palette": "Hand Q2 (fine 2.00 px nib); 2 concentric 15/30-sector star/tub wheels w/ central horned-goat & water-bearer emblems",
+          "expected_op_nom_range": [
+            0.45,
+            0.75
+          ],
+          "rapid_60s_visual_cue": "Recto numeral '74' combining lambda '^' '7' + open-looped ribbon '4' (!); 15 or 30 radially labeled spoke sectors"
+        },
+        {
+          "locus_id": "GAP_4_FF91_92",
+          "missing_folios": [
+            91,
+            92
+          ],
+          "leaf_count": 2,
+          "flanking_surviving_scans": [
+            "S167 (90v)",
+            "S168 (93r)"
+          ],
+          "codex_norm_depth": 0.785,
+          "quire_context": "2-leaf bifolio or excised foldout panel inside Act IV Early Pharmacy",
+          "predicted_act_and_genre": "Act IV Detached Plant-Organ -> Turned Pedestal Confettiere Jar Compounding Spread",
+          "predicted_hand_and_palette": "Hand Q0; painted left-margin baluster/chalice jars + horizontal rows of labeled roots/leaves",
+          "expected_op_nom_range": [
+            0.95,
+            1.3
+          ],
+          "rapid_60s_visual_cue": "Recto numerals '91' or '92'; 2-4 painted multi-ring pedestal jars flanking K=21 prose blocks"
+        },
+        {
+          "locus_id": "GAP_5_FF97_98",
+          "missing_folios": [
+            97,
+            98
+          ],
+          "leaf_count": 2,
+          "flanking_surviving_scans": [
+            "S175 (96v Quire '17^9')",
+            "S176 (99r Red Albarelli)"
+          ],
+          "codex_norm_depth": 0.835,
+          "quire_context": "Opening 2 leaves of Quire 18 immediately following Quire 17 signature '17^9' on 96v!",
+          "predicted_act_and_genre": "Act IV Polychrome Albarello Jar & Root-Bulb Storage Concordance Spread",
+          "predicted_hand_and_palette": "Hand Q0; rust-red / lapis-blue banded cylindrical albarelli + labeled miniature roots",
+          "expected_op_nom_range": [
+            1.0,
+            1.35
+          ],
+          "rapid_60s_visual_cue": "Recto numeral '97' (with lambda '^' '7') or '98'; red/blue banded sleeve jars + pure-ink organ tags"
+        },
+        {
+          "locus_id": "GAP_6_FF109_110",
+          "missing_folios": [
+            109,
+            110
+          ],
+          "leaf_count": 2,
+          "flanking_surviving_scans": [
+            "S195 (108v)",
+            "S196 (111r)"
+          ],
+          "codex_norm_depth": 0.94,
+          "quire_context": "Conjugate bifolio (2 leaves = 4 text pages) inside Act V Star-Recipe Formulary",
+          "predicted_act_and_genre": "Act V Star-Indexed Pure-Text Operational Recipe Canon (~24-34 missing star-entries)",
+          "predicted_hand_and_palette": "Hand Q0/Q1 dense prose; left-margin tailed stars (alternating red-painted / unpainted reserve)",
+          "expected_op_nom_range": [
+            2.35,
+            2.95
+          ],
+          "rapid_60s_visual_cue": "Recto numerals '109' or '110'; column of 6-10 marginal tailed stars per page + high '-qo' line density"
+        }
+      ]
+    },
+    "priority_archival_repositories_t3": [
+      {
+        "priority_rank": 1,
+        "collection_category": "Po-Valley & Sub-Alpine Municipal Spezieria, Hospital & Guild Statuta/Ricettari Fonds",
+        "target_fonds": "15th-century Ospedale Maggiore / monastery apothecary inventories, Collegio degli Speziali miscellanies, and uncatalogued medical-spagyric Segreti bundles (~1450-1520)",
+        "what_to_inspect": "Loose ruled vellum grids bound as flyleaves/maculatura; herbal-jar concordances with looped-'4' foliation"
+      },
+      {
+        "priority_rank": 2,
+        "collection_category": "Cisalpine & Alpine Thermal-Spa Courtly Medical Collections (De Balneis Fonds)",
+        "target_fonds": "Courtly & municipal balneotherapy collections along the Sub-Alpine / Padane thermal belt (Euganean, Lombard-Piedmontese, Ferrarese-Mantuan & Tyrolean-Baden spa treatises, ~1440-1515)",
+        "what_to_inspect": "Plumbed pool/viaduct drawings paired with non-standard tabular cipher tables or excised bifolia"
+      },
+      {
+        "priority_rank": 3,
+        "collection_category": "Trans-Alpine Upper-Rhine / Danubian Destillierbuch & Alchemical-Herbal Miscellanies",
+        "target_fonds": "Pre-print & early-print transition operative plant-extraction notebooks along the Augsburg-Basel-Strasbourg trans-Alpine trade route (~1460-1520)",
+        "what_to_inspect": "Two-tier operative herbals, turned wooden/pewter electuary vessel drawings, and 15/30-sector calendar wheels"
+      },
+      {
+        "priority_rank": 4,
+        "collection_category": "Early-Modern Binder's Waste (Maculatura) & Limp-Vellum Wrapper Pastedowns",
+        "target_fonds": "16th/17th-century rebound medical/natural-philosophy quartos containing recycled 15th-c. vellum stiffeners",
+        "what_to_inspect": "1-page ruled 30-column orthogonal key chart folded inside a limp-vellum cover or spine lining"
+      }
+    ]
+  },
+  "plates": [
+    {
+      "plate_id": "archive_architectural_merlon_and_turret_forensics",
+      "rel_path": "data/v7/plates/archive_architectural_merlon_and_turret_forensics.png",
+      "atlas_rel_path": "assets/plates/v7/archive_architectural_merlon_and_turret_forensics.png",
+      "width_px": 2400,
+      "height_px": 1760,
+      "caption": "Class A Architectural Forensics: Counter-rotated swallowtail merlon waveforms, S159_R9 loggia/saltire citadel & Act III bath arcades."
+    },
+    {
+      "plate_id": "archive_apothecary_vessel_and_crossbow_typology",
+      "rel_path": "data/v7/plates/archive_apothecary_vessel_and_crossbow_typology.png",
+      "atlas_rel_path": "assets/plates/v7/archive_apothecary_vessel_and_crossbow_typology.png",
+      "width_px": 2400,
+      "height_px": 1800,
+      "caption": "Classes B-D Material & Paleographic Forensics: Turned pedestal confettiere vs banded albarello jars, S135 crossbowman dress & pre-1500 quire numerals."
+    },
+    {
+      "plate_id": "archive_sister_manuscript_hunting_protocol",
+      "rel_path": "data/v7/plates/archive_sister_manuscript_hunting_protocol.png",
+      "atlas_rel_path": "assets/plates/v7/archive_sister_manuscript_hunting_protocol.png",
+      "width_px": 2400,
+      "height_px": 1820,
+      "caption": "6-Milieu Regional Compatibility Matrix (1,000-MC & BH FDR) and 60-Second Field Authentication Gauge for the Lost 1-Page Desk Chart & 14 Ghost Folios."
+    }
+  ]
+}

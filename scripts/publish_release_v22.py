@@ -661,7 +661,7 @@ def _push_export_main(repo_slug: str, commit_message: str | None = None) -> None
 def _deploy_cloudflare_pages(cf_project: str, ensure_project: bool = False) -> None:
     if ensure_project:
         create_res = _run(
-            ["npx", "wrangler", "pages", "project", "create", cf_project, "--production-branch=main"],
+            ["npx", "wrangler", "pages", "project", "create", cf_project, "--production-branch=main", "--force"],
             check=False,
         )
         if create_res.returncode != 0:
@@ -679,6 +679,7 @@ def _deploy_cloudflare_pages(cf_project: str, ensure_project: bool = False) -> N
             str(CF_DIR),
             f"--project-name={cf_project}",
             "--branch=main",
+            "--force",
         ],
         check=True,
     )

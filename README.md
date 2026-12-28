@@ -7,7 +7,7 @@
 [![Languages](https://img.shields.io/badge/Edition-EN%20%7C%20FR--CA-9d6718?style=flat-square)](public_edition/index.html)
 [![License](https://img.shields.io/badge/License-MIT%20%2B%20CC%20BY%204.0-393282?style=flat-square)](LICENSE)
 [![Source Facsimile](https://img.shields.io/badge/Source-Yale%20Beinecke%20MS%20408-17657a?style=flat-square)](https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript)
-[![Cloudflare Pages](https://img.shields.io/badge/Static%20Web%20Bundle-Cloudflare%20Pages%20Ready-f38020?style=flat-square)](PUBLISHING_GUIDE_CLOUDFLARE_GITHUB_ZENODO.md)
+[![Live Interactive Site](https://img.shields.io/badge/Live%20Interactive%20Site-voynich--blind--study.pages.dev-f38020?style=flat-square)](https://voynich-blind-study.pages.dev/)
 
 **Directed by Sébastien Bernard — Independent Blind Computational & Forensic Investigation**  
 **Source Manuscript:** *Beinecke MS 408 ("The Voynich Manuscript")*, **Beinecke Rare Book and Manuscript Library, Yale University** (Digital Facsimile ID `2002046` · [Official Yale Collection Portal](https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript))  
@@ -114,7 +114,7 @@ In the same spirit of radical transparency that governed our Two-Chamber Blindfo
 | **30-Tab Sealed Blind Observatory** | Full Phase 1–18 forensic workbench (Chamber 1) | Web | [`atlas/index.html`](atlas/index.html) |
 | **57-Page 18-Chapter Blind Monograph (Archival)** | Complete Chamber-1 monograph (Zenodo / GitHub Releases) | `73.94 MiB` | Attached on GitHub Release `v1.0.0` & Zenodo *(excluded from Git & Cloudflare 25 MiB limit)* |
 
-Ready to publish to GitHub, mint a permanent Zenodo DOI, deploy to Cloudflare Pages, or share with journalists and research communities? Follow [`PUBLISHING_GUIDE_CLOUDFLARE_GITHUB_ZENODO.md`](PUBLISHING_GUIDE_CLOUDFLARE_GITHUB_ZENODO.md) and [`LAUNCH_KIT_PRESS_AND_COMMUNITY_EN_FR.md`](LAUNCH_KIT_PRESS_AND_COMMUNITY_EN_FR.md)!
+Explore the interactive bilingual edition live at **[voynich-blind-study.pages.dev](https://voynich-blind-study.pages.dev/)** (**[Français (CA)](https://voynich-blind-study.pages.dev/fr)**) — including the 205-page **[Interactive Reader](https://voynich-blind-study.pages.dev/reader)** and 30-tab **[Blind Observatory](https://voynich-blind-study.pages.dev/observatory)**.
 
 ---
 

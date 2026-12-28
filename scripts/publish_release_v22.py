@@ -99,8 +99,6 @@ ROOT_EXPLICIT_FILES: tuple[str, ...] = (
     "LICENSE",
     ".gitignore",
     "wrangler.jsonc",
-    "PUBLISHING_GUIDE_CLOUDFLARE_GITHUB_ZENODO.md",
-    "LAUNCH_KIT_PRESS_AND_COMMUNITY_EN_FR.md",
     "README_PUBLIC_EDITION_V19.md",
     "README_BILINGUAL_PUBLIC_V20.md",
     "FINDINGS.md",
@@ -144,6 +142,9 @@ FORBIDDEN_FILENAMES: frozenset[str] = frozenset(
         ".DS_Store",
         "Thumbs.db",
         ".publish_state.json",
+        "AGENT_HANDOFF.md",
+        "LAUNCH_KIT_PRESS_AND_COMMUNITY_EN_FR.md",
+        "PUBLISHING_GUIDE_CLOUDFLARE_GITHUB_ZENODO.md",
     }
 )
 

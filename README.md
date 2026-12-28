@@ -8,12 +8,11 @@
 [![License](https://img.shields.io/badge/License-MIT%20%2B%20CC%20BY%204.0-393282?style=flat-square)](LICENSE)
 [![Source Facsimile](https://img.shields.io/badge/Source-Yale%20Beinecke%20MS%20408-17657a?style=flat-square)](https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript)
 [![Live Interactive Site](https://img.shields.io/badge/Live%20Interactive%20Site-voynich--blind--study.pages.dev-f38020?style=flat-square)](https://voynich-blind-study.pages.dev/)
-[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25727580.svg)](https://doi.org/10.5281/zenodo.25727580)
 
 **Directed by Sébastien Bernard — Independent Blind Computational & Forensic Investigation**  
 **Source Manuscript:** *Beinecke MS 408 ("The Voynich Manuscript")*, **Beinecke Rare Book and Manuscript Library, Yale University** (Digital Facsimile ID `2002046` · [Official Yale Collection Portal](https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript))  
 **Contact & Open Archive:** [`sbernard-qc@proton.me`](mailto:sbernard-qc@proton.me) · [LinkedIn](https://www.linkedin.com/in/s%C3%A9bastien-bernard-a739a730/) · [GitHub Repository](https://github.com/seb-bernard-dev/voynich-blind-study) · [GitHub Releases (`v1.0.0`)](https://github.com/seb-bernard-dev/voynich-blind-study/releases/tag/v1.0.0) · [Zenodo Archive](https://zenodo.org/)  
-**Version:** `1.0.0` · **Release Date:** `2026-12-28` · **Zenodo DOI:** [`10.5281/zenodo.25727580`](https://doi.org/10.5281/zenodo.25727580)
+**Version:** `1.0.0` · **Release Date:** `2026-12-28`
 
 > **Résumé en français canadien (`fr-CA`) :**  
 > Conçue et dirigée par **Sébastien Bernard**, cette enquête informatique et forensique menée en **18 phases à l'aveugle** sur les `205` folios survivants du manuscrit de Voynich (*Beinecke MS 408*, Université Yale) prouve que l'ouvrage n'est pas un canular aléatoire, mais un **compendium médico-astrologique, balnéologique et apothicaire** (`G7`, Jaccard `97.22` %) issu d'un milieu cisalpin / de la vallée du Pô (`~1450–1510`), rédigé dans une écriture compositionnelle à deux couches (`H2`, `RMS-z = 0.4742`, `12/12` invariants à `< 1σ`) dont le cahier-clé de 12 pages (**Quire 8**, ff. 59–64) a été excisé chirurgicalement (`7/7` tests FDR, `z = +4.95`).  
@@ -62,7 +61,7 @@
 This project used a strict **Two-Chamber Scientific Architecture** to eliminate confirmation bias and pareidolia:
 
 - **Chamber 1 — Permanently Frozen Blind Proof Vault (Phases 1–18 · `638 / 638` automated unit tests across `80` suites):** Every physical, paleographic, grammatical, cryptanalytic, and information-theoretic measurement was produced inside an automated zero-reference firewall (no EVA transcription, no prior Voynich literature, no external historical guesses). All Chamber-1 deliverables (`atlas/`, `FINDINGS.md`, `FINAL_RESEARCH_PAPER_V18.*`, `MANUSCRIPT_MONOGRAPH.pdf`, `data/v3..v18/`) are cryptographically frozen ([`RELEASE_SHA256_V18.txt`](RELEASE_SHA256_V18.txt), `23/23 OK`).
-- **Chamber 2 — Public Attribution, Bilingual Edition & Pro Publishing Kit (Phases 19–22):** Unmasks *Beinecke MS 408* to honor Yale University's Beinecke Library, delivers fluent illustrated English & Canadian French (`fr-CA`) translations separating **`[T1 PROVEN]`** operational structure from **`[T3 BOUNDED CANDIDATE]`** `~1500` apothecary readings, maps all 18 blind phases against a century of classical scholarship, and packages a turnkey automated GitHub + Zenodo + Cloudflare Pages release.
+- **Chamber 2 — Public Attribution, Bilingual Edition & Scholarship Concordance:** Credits *Beinecke MS 408* and Yale University's Beinecke Library, delivers illustrated English & Canadian French (`fr-CA`) editions separating **`[T1 PROVEN]`** operational structure from **`[T3 BOUNDED CANDIDATE]`** `~1500` apothecary readings, and maps all 18 blind phases against a century of classical scholarship.
 
 ### Cornerstone Verified Findings (All Dynamically Verified from Chamber-1 JSONs)
 
@@ -113,7 +112,7 @@ In the same spirit of radical transparency that governed our Two-Chamber Blindfo
 | **15-Page Frozen Blind Scientific Paper (Chamber 1)** | Technical cryptanalytic paper, strictly untouched (`EN`) | `11.57 MiB` | [`FINAL_RESEARCH_PAPER_V18.pdf`](FINAL_RESEARCH_PAPER_V18.pdf) · [MD](FINAL_RESEARCH_PAPER_V18.md) |
 | **205-Page Interactive Reader & Key-Tester** | Every folio + 324 recipes + live 5-gate sandbox (Chamber 1) | Web | [`atlas/translations.html`](atlas/translations.html) |
 | **30-Tab Sealed Blind Observatory** | Full Phase 1–18 forensic workbench (Chamber 1) | Web | [`atlas/index.html`](atlas/index.html) |
-| **57-Page 18-Chapter Blind Monograph (Archival)** | Complete Chamber-1 monograph (Zenodo / GitHub Releases) | `73.94 MiB` | Attached on GitHub Release `v1.0.0` & Zenodo *(excluded from Git & Cloudflare 25 MiB limit)* |
+| **57-Page 18-Chapter Blind Monograph (Archival)** | Complete Chamber-1 monograph (Zenodo / GitHub Releases) | `73.94 MiB` | [GitHub Release `v1.0.0`](https://github.com/seb-bernard-dev/voynich-blind-study/releases/tag/v1.0.0) · [Zenodo Archive](https://zenodo.org/) *(excluded from Git & Cloudflare 25 MiB limit)* |
 
 Explore the interactive bilingual edition live at **[voynich-blind-study.pages.dev](https://voynich-blind-study.pages.dev/)** (**[Français (CA)](https://voynich-blind-study.pages.dev/fr)**) — including the 205-page **[Interactive Reader](https://voynich-blind-study.pages.dev/reader)** and 30-tab **[Blind Observatory](https://voynich-blind-study.pages.dev/observatory)**.
 
@@ -130,16 +129,9 @@ python3 -m unittest discover -s tests -v
 # 2. Test ANY proposed lexical or semantic Voynich key against our 5-Gate Anti-Pareidolia Harness (0/100 false positives)
 python3 src/reading_truth_harness_v16.py --test-key <candidate.json>
 
-# 3. Verify cryptographic SHA-256 integrity of Chamber 1 (Frozen Blind Vault) and Chamber 2 (Public Editions)
+# 3. Verify cryptographic SHA-256 integrity of Chamber 1 (Frozen Blind Vault) and Chamber 2 (Bilingual Edition)
 shasum -a 256 -c RELEASE_SHA256_V18.txt
 shasum -a 256 -c PUBLIC_RELEASE_SHA256_V20.txt
-shasum -a 256 -c PUBLIC_RELEASE_SHA256_V21.txt
-
-# 4. Rebuild the turnkey Cloudflare Pages static bundle & Open-Science kit locally
-python3 -B src/build_publish_kit_v21.py
-
-# 5. Run the safe local dry-run audit & spotless GitHub export staging
-./scripts/publish_all.sh --dry-run
 ```
 
 ---
@@ -155,8 +147,6 @@ Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff)
   year        = {2026},
   month       = dec,
   version     = {1.0.0},
-  doi         = {10.5281/zenodo.25727580},
-  url         = {https://doi.org/10.5281/zenodo.25727580},
   institution = {Independent Research (Canada)},
   note        = {Human-Directed AI Research Experiment executed locally in open-source Python 3.13 (NumPy, SciPy, Pillow, scikit-image, NetworkX) with Google Gemini (Helium, Neon, Carbon) and OpenAI (Astra) multi-agent swarms; source facsimile: Beinecke MS 408 (ID 2002046), Beinecke Rare Book and Manuscript Library, Yale University.}
 }

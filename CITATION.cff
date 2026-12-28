@@ -4,6 +4,8 @@ type: software
 title: "Unmasking the Voynich Manuscript (Beinecke MS 408): An 18-Phase Blind Computational & Forensic Investigation"
 version: "1.0.0"
 date-released: "2026-12-28"
+doi: "10.5281/zenodo.25727580"
+url: "https://doi.org/10.5281/zenodo.25727580"
 license: CC-BY-4.0
 authors:
   - family-names: "Bernard"

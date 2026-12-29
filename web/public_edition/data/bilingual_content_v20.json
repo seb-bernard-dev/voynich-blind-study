@@ -12,8 +12,8 @@
     "shelfmark": "Beinecke MS 408",
     "digital_facsimile_id": "2002046",
     "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript",
-    "bibtex": "@techreport{bernard2026voynich,\n  author      = {Bernard, S{\\'e}bastien},\n  title       = {Beinecke MS 408 (The Voynich Manuscript): An Independent Computational \\& Forensic Study},\n  year        = {2026},\n  month       = dec,\n  doi         = {10.5281/zenodo.25727580},\n  url         = {https://doi.org/10.5281/zenodo.25727580},\n  institution = {Independent Research (Canada)},\n  note        = {Source facsimile: Beinecke MS 408 (ID 2002046), Yale University Beinecke Library.}\n}",
-    "bibtex_fr_ca": "@techreport{bernard2026voynich,\n  author      = {Bernard, S{\\'e}bastien},\n  title       = {Beinecke MS 408 (Le manuscrit de Voynich) : {\\'E}tude informatique et forensique ind{\\'e}pendante},\n  year        = {2026},\n  month       = dec,\n  doi         = {10.5281/zenodo.25727580},\n  url         = {https://doi.org/10.5281/zenodo.25727580},\n  institution = {Recherche ind{\\'e}pendante (Canada)},\n  note        = {Fac-simil{\\'e} source : Beinecke MS 408 (ID 2002046), Biblioth{\\`e}que Beinecke, Universit{\\'e} Yale.}\n}",
+    "bibtex": "@techreport{bernard2026voynich,\n  author      = {Bernard, S{\\'e}bastien},\n  title       = {Beinecke MS 408 (The Voynich Manuscript): An Independent Computational \\& Forensic Study},\n  year        = {2026},\n  month       = dec,\n  doi         = {10.5281/zenodo.25727579},\n  url         = {https://doi.org/10.5281/zenodo.25727579},\n  institution = {Independent Research (Canada)},\n  note        = {Source facsimile: Beinecke MS 408 (ID 2002046), Yale University Beinecke Library.}\n}",
+    "bibtex_fr_ca": "@techreport{bernard2026voynich,\n  author      = {Bernard, S{\\'e}bastien},\n  title       = {Beinecke MS 408 (Le manuscrit de Voynich) : {\\'E}tude informatique et forensique ind{\\'e}pendante},\n  year        = {2026},\n  month       = dec,\n  doi         = {10.5281/zenodo.25727579},\n  url         = {https://doi.org/10.5281/zenodo.25727579},\n  institution = {Recherche ind{\\'e}pendante (Canada)},\n  note        = {Fac-simil{\\'e} source : Beinecke MS 408 (ID 2002046), Biblioth{\\`e}que Beinecke, Universit{\\'e} Yale.}\n}",
     "direction_credit_en": "Directed by Sébastien Bernard — Independent Blind Computational & Forensic Investigation",
     "direction_credit_fr_ca": "Dirigé par Sébastien Bernard — Enquête informatique et forensique indépendante à l'aveugle",
     "attribution_en": {
@@ -374,8 +374,8 @@
             "href": "https://github.com/seb-bernard-dev/voynich-blind-study"
           },
           {
-            "label": "Zenodo DOI (10.5281/zenodo.25727580)",
-            "href": "https://doi.org/10.5281/zenodo.25727580"
+            "label": "Zenodo DOI (10.5281/zenodo.25727579)",
+            "href": "https://doi.org/10.5281/zenodo.25727579"
           },
           {
             "label": "Yale Digital Collection",
@@ -516,7 +516,7 @@
         "github_label": "GitHub",
         "github_href": "https://github.com/seb-bernard-dev/voynich-blind-study",
         "zenodo_label": "Zenodo DOI",
-        "zenodo_href": "https://doi.org/10.5281/zenodo.25727580",
+        "zenodo_href": "https://doi.org/10.5281/zenodo.25727579",
         "yale_label": "Yale Beinecke MS 408",
         "yale_href": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
@@ -530,8 +530,8 @@
         "github_href": "https://github.com/seb-bernard-dev/voynich-blind-study",
         "key_tester_label": "205-Folio Structural Workbench (Technical)",
         "key_tester_href": "../atlas/translations.html",
-        "zenodo_label": "Zenodo DOI (10.5281/zenodo.25727580)",
-        "zenodo_href": "https://doi.org/10.5281/zenodo.25727580",
+        "zenodo_label": "Zenodo DOI (10.5281/zenodo.25727579)",
+        "zenodo_href": "https://doi.org/10.5281/zenodo.25727579",
         "linkedin_label": "LinkedIn"
       },
       "filters": {
@@ -691,8 +691,8 @@
             "href": "https://github.com/seb-bernard-dev/voynich-blind-study"
           },
           {
-            "label": "DOI Zenodo (10.5281/zenodo.25727580)",
-            "href": "https://doi.org/10.5281/zenodo.25727580"
+            "label": "DOI Zenodo (10.5281/zenodo.25727579)",
+            "href": "https://doi.org/10.5281/zenodo.25727579"
           },
           {
             "label": "Collection numérique de Yale",
@@ -833,7 +833,7 @@
         "github_label": "GitHub",
         "github_href": "https://github.com/seb-bernard-dev/voynich-blind-study",
         "zenodo_label": "DOI Zenodo",
-        "zenodo_href": "https://doi.org/10.5281/zenodo.25727580",
+        "zenodo_href": "https://doi.org/10.5281/zenodo.25727579",
         "yale_label": "Yale Beinecke MS 408",
         "yale_href": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
@@ -847,8 +847,8 @@
         "github_href": "https://github.com/seb-bernard-dev/voynich-blind-study",
         "key_tester_label": "Atelier structural des 205 folios (technique)",
         "key_tester_href": "../atlas/translations.html",
-        "zenodo_label": "DOI Zenodo (10.5281/zenodo.25727580)",
-        "zenodo_href": "https://doi.org/10.5281/zenodo.25727580",
+        "zenodo_label": "DOI Zenodo (10.5281/zenodo.25727579)",
+        "zenodo_href": "https://doi.org/10.5281/zenodo.25727579",
         "linkedin_label": "LinkedIn"
       },
       "filters": {

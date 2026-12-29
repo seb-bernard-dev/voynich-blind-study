@@ -1,10 +1,10 @@
 # Beinecke MS 408 (The Voynich Manuscript): An Independent Computational & Forensic Study
 
-[![Tests](https://img.shields.io/badge/Tests-732%2B%20Passing-1e563f?style=flat-square)](tests/) [![Blind Suite](https://img.shields.io/badge/Blind%20Suite-638%2F638%20Frozen-1b365d?style=flat-square)](docs/checksums/RELEASE_SHA256_V18.txt) [![Edition](https://img.shields.io/badge/Edition-EN%20%7C%20FR--CA-9a732e?style=flat-square)](web/public_edition/index.html) [![License](https://img.shields.io/badge/License-MIT%20%2B%20CC%20BY%204.0-4a5568?style=flat-square)](LICENSE) [![Live Site](https://img.shields.io/badge/Live%20Site-voynich--blind--study.pages.dev-1b365d?style=flat-square)](https://voynich-blind-study.pages.dev/) [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25727580.svg)](https://doi.org/10.5281/zenodo.25727580)
+[![Tests](https://img.shields.io/badge/Tests-732%2B%20Passing-1e563f?style=flat-square)](tests/) [![Blind Suite](https://img.shields.io/badge/Blind%20Suite-638%2F638%20Frozen-1b365d?style=flat-square)](docs/checksums/RELEASE_SHA256_V18.txt) [![Edition](https://img.shields.io/badge/Edition-EN%20%7C%20FR--CA-9a732e?style=flat-square)](web/public_edition/index.html) [![License](https://img.shields.io/badge/License-MIT%20%2B%20CC%20BY%204.0-4a5568?style=flat-square)](LICENSE) [![Live Site](https://img.shields.io/badge/Live%20Site-voynich--blind--study.pages.dev-1b365d?style=flat-square)](https://voynich-blind-study.pages.dev/) [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25727579.svg)](https://doi.org/10.5281/zenodo.25727579)
 
 **Author & Contact:** Sébastien Bernard · [`sbernard-qc@proton.me`](mailto:sbernard-qc@proton.me) · [LinkedIn](https://www.linkedin.com/in/s%C3%A9bastien-bernard-a739a730/) · Version `1.1.0` (`2026-12-29`)  
 **Source Facsimile:** *Beinecke MS 408*, [Beinecke Rare Book and Manuscript Library, Yale University](https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript) (Digital Facsimile ID `2002046`, raw PDF excluded)  
-**Live Bilingual Site & Archive:** [voynich-blind-study.pages.dev](https://voynich-blind-study.pages.dev/) ([Français (CA) `/fr`](https://voynich-blind-study.pages.dev/fr)) · [Zenodo DOI `10.5281/zenodo.25727580`](https://doi.org/10.5281/zenodo.25727580) *(Concept DOI [`10.5281/zenodo.25727579`](https://doi.org/10.5281/zenodo.25727579))* · [GitHub Releases](https://github.com/seb-bernard-dev/voynich-blind-study/releases/tag/v1.1.0)
+**Live Bilingual Site & Archive:** [voynich-blind-study.pages.dev](https://voynich-blind-study.pages.dev/) ([Français (CA) `/fr`](https://voynich-blind-study.pages.dev/fr)) · [Zenodo DOI `10.5281/zenodo.25727579`](https://doi.org/10.5281/zenodo.25727579) *(Concept DOI [`10.5281/zenodo.25727579`](https://doi.org/10.5281/zenodo.25727579))* · [GitHub Releases](https://github.com/seb-bernard-dev/voynich-blind-study/releases/tag/v1.1.0)
 
 > **Résumé en français canadien (`fr-CA`) :** Beinecke MS 408 (Le manuscrit de Voynich) : Étude informatique et forensique indépendante. Étude informatique et forensique à l'aveugle (18 phases, `205` folios, `638/638` tests figés) dirigée par **Sébastien Bernard** : profil médico-astrologique, balnéologique et apothicaire cisalpin (`~1450–1510`), encodage compositionnel à deux couches (`H2`, `RMS-z = 0,4742`), excision chirurgicale du cahier 8 (`z = +4,95`), et barrière mathématique botanique de `7,14` bits laissant la porte 5 honnêtement ouverte.  
 > **Lire en français (CA) :** [Synthèse en 5 minutes (`PDF`)](reports/Voynich_MS408_Synthese_FR_CA.pdf) · [Étude complète (`27 p., PDF`)](reports/Voynich_MS408_Etude_FR_CA.pdf) · [Portail interactif (`#lang=fr`)](web/public_edition/index.html#lang=fr)
@@ -98,8 +98,8 @@ python3 src/reading_truth_harness_v16.py --test-key <candidate.json>
   year        = {2026},
   month       = dec,
   version     = {1.1.0},
-  doi         = {10.5281/zenodo.25727580},
-  url         = {https://doi.org/10.5281/zenodo.25727580},
+  doi         = {10.5281/zenodo.25727579},
+  url         = {https://doi.org/10.5281/zenodo.25727579},
   institution = {Independent Research (Canada)},
   note        = {Local Python 3.13 + Google Gemini (Helium, Neon, Carbon) and OpenAI (Astra) multi-agent verification; source facsimile: Beinecke MS 408 (ID 2002046), Beinecke Rare Book and Manuscript Library, Yale University.}
 }

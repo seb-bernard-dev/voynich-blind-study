@@ -4,7 +4,7 @@ type: software
 title: "Beinecke MS 408 (The Voynich Manuscript): An Independent Computational & Forensic Study"
 version: "1.1.0"
 date-released: "2026-12-29"
-doi: "10.5281/zenodo.25727580"
+doi: "10.5281/zenodo.25727579"
 url: "https://voynich-blind-study.pages.dev"
 repository-code: "https://github.com/seb-bernard-dev/voynich-blind-study"
 license: CC-BY-4.0

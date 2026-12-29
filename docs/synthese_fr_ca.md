@@ -33,7 +33,7 @@ Connu officiellement sous la cote Beinecke MS 408 — et dans le monde entier co
 
 Voici le piège dans lequel presque tout le monde est tombé pendant cent ans : si l'on fixe assez longtemps des mots courts et étranges, notre cerveau finit par y lire la langue qu'il rêve d'y trouver — exactement comme quand on voit des dragons dans les nuages. Alors Sébastien et notre équipe ont fait tout le contraire : nous avons contraint nos programmes à travailler strictement à l'aveugle, sans aucune référence aux théories ni aux transcriptions antérieures.
 
-Pendant 18 grandes phases d'enquête — verrouillées par 638 tests automatisés à l'aveugle — nos programmes n'avaient même pas le droit de connaître le mot « Voynich », de lire les vieilles théories ou d'utiliser les transcriptions modernes. Chaque indice devait sortir directement des pixels bruts du parchemin et résister à un banc d'essai impitoyable (notre bouclier à 5 verrous a rejeté 100 fausses clés sur 100, avec zéro fausse alerte, AUC = 0,999). C'est seulement une fois les 638 preuves scellées pour de bon que nous avons confronté nos résultats à la littérature existante.
+Pendant 18 grandes phases d'enquête — verrouillées par 638 tests automatisés à l'aveugle — nos programmes n'avaient même pas le droit de connaître le mot « Voynich », de lire les vieilles théories ou d'utiliser les transcriptions modernes. Chaque indice devait sortir directement des pixels bruts du parchemin et résister à un banc d'essai rigoureux (notre bouclier à 5 verrous a rejeté 100 fausses clés sur 100, avec zéro fausse alerte, AUC = 0,999). C'est seulement une fois les 638 preuves scellées pour de bon que nous avons confronté nos résultats à la littérature existante.
 
 ![Folio 50r — Plante n° 1 la plus citée](atlas/assets/thumbs/S100.jpg)
 *Folio 50r — La plante à fleurs bleues n° 1 la plus citée du manuscrit (reliée à 206 des 324 recettes!). Beinecke MS 408, Bibliothèque Beinecke, Université Yale.*
@@ -44,9 +44,9 @@ Pendant 18 grandes phases d'enquête — verrouillées par 638 tests automatisé
 
 ---
 
-## 2. Cinq découvertes étonnantes que nous avons vraiment prouvées
+## 2. Cinq constats empiriques clés
 
-Chacune de ces cinq découvertes a été démontrée directement à partir des pixels haute résolution de l'Université Yale — sans jamais rien inventer.
+Chacun de ces cinq constats a été mesuré directement à partir des scans haute résolution de l'Université Yale sous contrôles statistiques stricts.
 
 ### 1. Les dessins d'abord, l'encre ensuite, la peinture en dernier (*FORENSIQUE D'ATELIER*)
 
@@ -70,35 +70,35 @@ Un farceur aurait-il pu fabriquer tout le livre avec une simple table de mots vi
 ![Découverte 2](atlas/assets/thumbs/S159.jpg)
 *Dépliant 85v–86r — La grande carte des neuf sphères reliant plantes, bains, calendriers et pots (avec 4/4 créneaux gibelins d'Italie du Nord!).*
 
-### 3. Une seule langue secrète, et non deux! (*ÉNIGME DE 50 ANS RÉSOLUE*)
+### 3. Un seul système sous-jacent hors de l'herbier (*CURRIER A/B RÉEXAMINÉ*)
 
-> **Image simple :** Cinq collègues dans un même atelier parlant le même code — qui ont simplement recopié deux carnets de plantes différents.
+> **Image simple :** Cinq collègues dans un même atelier utilisant les mêmes conventions — tout en compilant deux carnets de plantes distincts.
 
-Depuis 1976, les chercheurs avaient repéré deux « saveurs » statistiques dans le livre, baptisées « langue A » et « langue B ». Le manuscrit cachait-il deux langues différentes? Nous avons identifié les 5 scribes de l'atelier (k = 5, chacun affecté à ses cahiers), puis retiré délicatement la fine couche de style propre aux scribes. D'un coup, l'énigme vieille de 50 ans a disparu! En dehors de l'herbier, les langues A et B affichent exactement ZÉRO différence linguistique. Toute la scission restante se trouve dans l'herbier, où l'atelier a réuni deux livrets de plantes : l'un plutôt descriptif aux teintes chaudes, l'autre débordant de fleurs peintes en bleu (9,64× plus de fleurs bleues!).
+Depuis 1976, les chercheurs ont relevé deux « saveurs » statistiques dans le livre, baptisées « langue A » et « langue B ». Le manuscrit cachait-il deux langues différentes? Nous avons identifié 5 scribes d'atelier (k = 5, chacun affecté à ses cahiers), puis retiré la couche de style de surface. En dehors de l'herbier, les régimes A et B ne présentent aucune divergence excédentaire statistiquement significative (EXCESS = -0,00439, q = 0,8821). La scission restante se concentre dans l'herbier, où l'atelier a réuni deux livrets de plantes — l'un plutôt descriptif, l'autre nettement plus riche en fleurs peintes en bleu (9,64× plus de fleurs bleues).
 
-- **Preuve vérifiée :** `5 scribes · 1 seule langue unifiée (zéro écart hors de l'herbier)`
+- **Preuve vérifiée :** `5 scribes · Aucun écart significatif A/B hors de l'herbier`
 
 ![Découverte 3](atlas/assets/thumbs/S163.jpg)
 *Dépliant 88v–89r — Les grands pots d'apothicaire et racines coupées qui alimentent 220 des 324 recettes.*
 
-### 4. L'encre a démasqué les graffiti ultérieurs — et sauvé la vraie clé du scribe! (*EMPREINTES CHIMIQUES DE L'ENCRE*)
+### 4. Les profils optiques distinguent les notes ultérieures de la colonne-clé de 66r (*PROFILS OPTIQUES D'ENCRE*)
 
-> **Image simple :** Mesurer les empreintes chimiques de l'encre a pris les gribouillis d'anciens propriétaires la main dans le sac!
+> **Image simple :** Comparer la teinte d'encre et la largeur du trait sur le même feuillet sépare les ajouts ultérieurs du texte principal.
 
-Pendant plus d'un siècle, les déchiffreurs ont scruté avec espoir les noms de mois européens inscrits au centre des 12 roues zodiacales ainsi que les curieuses lignes à consonance allemande et latine sur la toute dernière page (116v). Nos ordinateurs ont mesuré la signature optique de l'encre et la largeur de la plume sur le même morceau de parchemin — et le verdict est tombé! Les 12 noms de mois des roues (DM_joint = 8,81), la marge droite du folio 1r (4,64), la note griffonnée au bas du folio 66r (10,82) et la dernière page 116v (6,58 / 4,53) ont tous été ajoutés plus tard par des propriétaires intrigués utilisant une autre encre. En revanche, une énorme surprise a réussi l'examen haut la main : la grande colonne verticale de 34 symboles sur le bord gauche du folio 66r a été écrite avec l'encre et la plume originales de l'atelier (DM_joint = 2,75) — et 33 de ses 34 symboles (97,1 %) proviennent tout droit du célèbre anneau-clé du folio 57v!
+Pendant plus d'un siècle, les chercheurs ont examiné les noms de mois européens inscrits au centre des 12 roues zodiacales ainsi que les lignes à consonance allemande et latine sur la dernière page (116v). La mesure optique de l'encre et de la largeur du trait sur le même feuillet dégage un écart net : les 12 noms de mois des roues (DM_joint = 8,81), la marge droite du folio 1r (4,64), la note au bas du folio 66r (10,82) et la dernière page 116v (6,58 / 4,53) divergent fortement du texte principal, ce qui concorde avec des ajouts ultérieurs. En revanche, la grande colonne verticale de 34 symboles sur le bord gauche du folio 66r concorde étroitement avec l'encre et le trait du texte principal (DM_joint = 2,75) — et 33 de ses 34 symboles (97,1 %) proviennent de l'anneau-clé du folio 57v. (Ces mesures proviennent des fac-similés numériques et restent ouvertes à une vérification matérielle.)
 
-- **Preuve vérifiée :** `12 roues (8,81) et 116v (6,58) = ULTÉRIEURS · Colonne 66r (2,75) = ORIGINALE!`
+- **Preuve vérifiée :** `12 roues (8,81) et 116v (6,58) = ULTÉRIEURS · Colonne 66r (2,75) = CONCORDE`
 
 ![Découverte 4](atlas/assets/thumbs/S120.jpg)
 *Folio 66r — À gauche, la colonne-clé verticale en encre originale (2,75) ; en bas à gauche, une note ultérieure bien différente (10,82)!*
 
-### 5. Quelqu'un a découpé 12 pages clés en plein milieu du manuscrit! (*LES PAGES ARRACHÉES*)
+### 5. Concentration aux charnières autour des 12 pages manquantes du cahier 8 (*CAHIER 8 MANQUANT*)
 
-> **Image simple :** Comme si on avait arraché le lexique en plein milieu d'un livre de recettes codé — en laissant des panneaux de chaque côté pointant tout droit dans le vide.
+> **Image simple :** Comme si on avait retiré les pages d'index au milieu d'un manuel technique — laissant des renvois sur les pages voisines qui pointent vers la lacune.
 
-On savait déjà qu'il manquait 14 feuillets dans le manuscrit, dont un cahier entier de 12 pages en plein milieu (le cahier 8, folios 59 à 64). Simple accident de reliure? Dix mille simulations d'usure aléatoire ont prouvé que ce n'était PAS un hasard : 7 tests forensiques sur 7 confirment un retrait chirurgical aux charnières exactes entre les chapitres! Encore plus frappant : les deux pages-repères survivantes qui bordent le trou — les folios 58 et 66 — conservent 45 pointeurs lexicaux orphelins qui pointent droit dans le vide, encadrés par le duo de pages-clés 57v et 66r. La personne qui a découpé le cahier 8 est partie avec le livret-clé de 12 pages du manuscrit!
+On savait déjà qu'il manquait 14 feuillets dans le manuscrit, dont un cahier entier de 12 pages en plein milieu (le cahier 8, folios 59 à 64). Simple accident de reliure? Dix mille simulations d'usure aléatoire dégagent un motif statistique net : 7 tests sur 7 indiquent que les lacunes se concentrent aux charnières clés entre sections (z = +4,95). De plus, les deux pages voisines — les folios 58 et 66 — conservent 45 pointeurs lexicaux orphelins bordant la lacune, encadrés par les pages-clés 57v et 66r, ce qui est compatible avec un livret de référence ou d'index manquant.
 
-- **Preuve vérifiée :** `12 pages découpées (ff. 59–64) · 45 pointeurs orphelins sur f. 58 et f. 66`
+- **Preuve vérifiée :** `12 pages manquantes (ff. 59–64) · 45 pointeurs orphelins sur f. 58 et f. 66`
 
 ![Découverte 5](atlas/assets/thumbs/S115.jpg)
 *Folio 57v — La couverture-clé en anneau juste avant le trou de 12 pages du cahier 8 arraché.*
@@ -142,24 +142,24 @@ Dès la toute première page du recueil de recettes (folio 103r), cette formule 
 
 ---
 
-## 4. Ce qui reste ENCORE secret — et pourquoi l'honnêteté bat toujours les fausses promesses!
+## 4. Ce qui reste ouvert — et pourquoi des limites honnêtes comptent
 
-Si nous avons percé l'ordre de fabrication, l'encre, la grammaire et les étapes des recettes, pourquoi ne pas coller un joli nom de plante moderne sur la fleur bleue du folio 50r? Parce que la vraie science trace clairement la frontière de ce qu'on peut prouver!
+Si notre pipeline a cartographié l'ordre de fabrication, les mesures d'encre, la grammaire et les renvois des recettes, pourquoi ne pas coller un nom de plante moderne sur la fleur bleue du folio 50r? Parce que la démarche scientifique trace clairement la frontière de ce que les données soutiennent.
 
-Premièrement, nous avons prouvé pourquoi un siècle de « déchiffrements » lettre par lettre s'est effondré : lorsque nous avons testé notre programme sur des textes romans cachés de contrôle, il a retrouvé 89,5 % à 100 % des sons sans peine — mais sur le vrai manuscrit de Voynich, il a trouvé 0 verrou phonétique sur 14. Les quatre positions d'un mot fonctionnent comme des cases d'opérateurs codés, et non comme des lettres prononcées!
+Premièrement, nos tests aident à expliquer pourquoi un siècle de « déchiffrements » lettre par lettre s'est effondré : lorsque nous avons testé notre programme sur des textes romans implantés de contrôle, il a retrouvé 89,5 % à 100 % des sons avec précision — mais sur le vrai manuscrit de Voynich, il a trouvé 0 verrou phonétique sur 14. Les quatre positions d'un mot se comportent comme des cases d'opérateurs compositionnels, et non comme des lettres prononcées.
 
-Deuxièmement, grâce à la théorie de l'information de Shannon, nous avons prouvé que l'analyse interne élimine déjà -81,6 % de toute l'incertitude des mots (passant de 12,705 à 2,341 bits par mot), en cernant très finement les verbes d'action et les mots pivots. MAIS les noms exacts des plantes rares restent derrière un mur mathématique 6,92× plus élevé (7,14 bits) : comme deux plantes rares jouent exactement le même rôle dans la grammaire, on pourrait échanger leurs noms de code sans briser une seule règle interne du livre!
+Deuxièmement, grâce à la théorie de l'information de Shannon, nos mesures montrent que les contraintes internes réduisent de -81,6 % l'incertitude des mots (passant de 12,705 à 2,341 bits par mot), en cernant finement les verbes d'action et les mots pivots. Toutefois, les noms exacts des plantes rares restent derrière une barrière mathématique 6,92× plus élevée (7,14 bits) : comme deux plantes rares jouent exactement le même rôle dans la grammaire, on pourrait échanger leurs étiquettes sans enfreindre une seule règle interne du livre.
 
-Voilà pourquoi ces 12 pages arrachées du cahier 8 (ff. 59–64) valent de l'or. Nos calculs montrent que retrouver seulement 18 mots-clés optimaux (ou les ~168 entrées du cahier 8, qui déverrouilleraient 68,54 % des recettes!) dans une vieille archive du nord de l'Italie suffirait à faire tomber les derniers verrous. D'ici là, nous refusons d'inventer de faux noms de plantes — car une carte honnête de la vérité vaut mille déchiffrements imaginaires.
+Voilà pourquoi les 12 pages manquantes du cahier 8 (ff. 59–64) sont si importantes. Nos calculs indiquent que retrouver seulement 18 ancres clés optimales (ou les ~168 entrées du cahier 8, qui déverrouilleraient 68,54 % des recettes) dans une archive du nord de l'Italie permettrait d'ancrer les noms de plantes de l'extérieur. D'ici là, nous refusons d'inventer des noms d'espèces — car une carte honnête des limites vaut bien plus qu'une hypothèse surajustée.
 
 ### Le bilan honnête en chiffres exacts
 
-- -81,6 % de l'incertitude lexicale éliminée mathématiquement (12,705 → 2,341 bits/mot)
+- -81,6 % de l'incertitude lexicale réduite par les contraintes internes (12,705 → 2,341 bits/mot)
 - 0 / 14 verrous phonétiques réels (contre 89,5 % à 100 % sur les témoins implantés)
-- 0 / 100 fausses clés n'ont trompé notre bouclier anti-paréidolie à 5 verrous (AUC = 0,999)
-- Barrière de 6,92× (7,14 bits) sur les espèces végétales : il suffirait de 18 ancres optimales — ou des 168 entrées du cahier 8 disparu (68,54 %)!
+- 0 / 100 fausses clés admises par notre banc anti-paréidolie à 5 verrous (AUC = 0,999)
+- Barrière de 6,92× (7,14 bits) sur les espèces végétales : nécessite des ancres externes (18 clés optimales ou 168 entrées du cahier 8 pour 68,54 % de l'acte V)
 
-> **La vraie chasse au trésor : quelque part dans des archives des années 1420–1520 à Padoue, Venise, Milan ou dans une abbaye alpine, 12 feuillets volants en peau de veau (~165 × 235 mm) numérotés 8 ou 59–64 et bordés d'une colonne verticale de 17 symboles répétés dorment peut-être encore dans un vieux dossier!**
+> **Critères de recherche archivistique : dans les archives des années 1420–1520 à Padoue, Venise, Milan ou dans une abbaye alpine, des feuillets volants en peau de veau (~165 × 235 mm) numérotés 8 ou 59–64 et bordés d'une colonne verticale de 17 symboles répétés seraient de précieux candidats à vérifier dans notre banc 0/100.**
 
 ---
 

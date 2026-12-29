@@ -94,7 +94,7 @@ REPORT_SUBTITLE_FR = (
     "structure d'écriture à deux couches et limites statistiques d'identifiabilité"
 )
 
-T1_TAG_FR = "[T1 STRUCTURE PROUVÉE — Zéro hallucination]"
+T1_TAG_FR = "[T1 STRUCTURE VÉRIFIÉE — Zéro hallucination]"
 T3_TAG_FR = "[T3 SURCOUCHE CANDIDATE — Incertitude explicitement bornée]"
 
 # French hallucinated botanical species names strictly forbidden (mirroring EN list)
@@ -154,7 +154,7 @@ FORBIDDEN_EN_LEAKS_IN_FR: tuple[str, ...] = (
     "exact botanical species locked behind",
     "LATER OWNER INK",
     "ORIGINAL WORKSHOP INK",
-    "PROVEN STRUCTURE — Zero Hallucination",
+    "VERIFIED STRUCTURE — Zero Hallucination",
     "CANDIDATE OVERLAY — Uncertainty Explicitly Bounded",
     "Click to zoom",
     "Showing ",
@@ -287,7 +287,7 @@ PROTOCOL_FAMILY_FR: dict[str, str] = {
 VERDICT_BADGE_FR: dict[str, str] = {
     "INDEPENDENT CONVERGENCE": "CONVERGENCE INDÉPENDANTE",
     "DEBATE SETTLED": "DÉBAT TRANCHÉ",
-    "DECISIVE BREAKTHROUGH": "PERCÉE DÉCISIVE",
+    "KEY FINDING": "CONSTAT MAJEUR",
     "HYPOTHESIS REFUTED": "HYPOTHÈSE RÉFUTÉE",
     "FORMAL BOUNDARY": "FRONTIÈRE FORMELLE",
 }
@@ -462,7 +462,7 @@ PLATES_FR: dict[str, dict[str, str]] = {
     "1": {
         "title": "Preuve de stratigraphie physique : dessin d'abord → encre de gauche à droite → lavis de peinture en dernier",
         "caption": (
-            "La stratigraphie par pixels sur 80 folios illustrés prouve que les dessins ont été tracés en premier "
+            "La stratigraphie par pixels sur 80 folios illustrés indique que les dessins ont été tracés en premier "
             "(le texte épouse les contours à l'encre, r = 0,9796, p = 2,61e-08), que l'encre a été écrite strictement "
             "de gauche à droite (recto z = +19,19, verso z = +17,94) et que les lavis de peinture ont été posés en dernier "
             "pour les quatre teintes (p = 3,92e-15). Source des images : Beinecke MS 408, Bibliothèque Beinecke de livres rares et de manuscrits, Université Yale."
@@ -471,7 +471,7 @@ PLATES_FR: dict[str, dict[str, str]] = {
     "2": {
         "title": "Excision chirurgicale aux charnières : les 14 feuillets arrachés et le livret-clé du cahier 8 (12 pages)",
         "caption": (
-            "Dix mille permutations préservant la taille exacte des blocs prouvent que les 14 feuillets manquants (6 lacunes, "
+            "Dix mille permutations préservant la taille exacte des blocs indiquent que les 14 feuillets manquants (6 lacunes, "
             "dominées par le cahier 8 de 12 pages, ff. 59–64) ont été retirés précisément aux charnières entre sections "
             "(7 tests sur 7 significatifs après correction FDR ; concentration aux charnières de 78,6 % contre 8,9 % par hasard, "
             "z = +4,95). Le décapage de la couche 2 renforce le pic de pointeurs orphelins autour de f. 58 et f. 66 jusqu'à z = +5,113. "
@@ -482,7 +482,7 @@ PLATES_FR: dict[str, dict[str, str]] = {
         "title": "Chronométrie spectrale de l'encre et du bec de plume sur le même feuillet pour tous les sites marginaux",
         "caption": (
             "L'analyse spectrale de l'encre et de la largeur de plume sur un même feuillet (12 feuillets témoins, p95 DM_joint <= 3,27) "
-            "prouve que les 12 noms de mois au centre des roues (DM = 8,81), la marge droite du folio 1r (DM = 4,64), la glose inférieure "
+            "indique que les 12 noms de mois au centre des roues (DM = 8,81), la marge droite du folio 1r (DM = 4,64), la glose inférieure "
             "du folio 66r (DM = 10,82) et le texte final du folio 116v (DM = 6,58 / 4,53) sont des ajouts ultérieurs — tandis que "
             "la colonne verticale de 34 glyphes du folio 66r est tracée dans l'encre originale de l'atelier (DM = 2,75). "
             "Source : Beinecke MS 408, Bibliothèque Beinecke, Université Yale."
@@ -519,7 +519,7 @@ PLATES_FR: dict[str, dict[str, str]] = {
         "caption": (
             "La paléographie multimodale retrouve k = 5 scribes liés aux cahiers (W1–W5, NMI z = +20,88). Après décapage des échos de couche 2, "
             "86,09 % de la divergence brute A/B provient du plancher zipfien des mots rares ; hors de l'herbier, les langues A et B de Currier "
-            "affichent une divergence excédentaire exactement nulle (EXCESS = -0,00439, q = 0,8821) — une seule et même langue. "
+            "ne présentent aucune divergence excédentaire statistiquement significative (EXCESS = -0,00439, q = 0,8821) — compatible avec un système unifié. "
             "Source : Beinecke MS 408, Bibliothèque Beinecke, Université Yale."
         ),
     },
@@ -535,13 +535,13 @@ PLATES_FR: dict[str, dict[str, str]] = {
     "9": {
         "title": "Planches de lecture humaine illustrée couvrant les cinq sections de Beinecke MS 408",
         "caption": (
-            "Présentation côte à côte des traductions opérationnelles prouvées [T1] et des lectures candidates bornées d'atelier vers 1500 [T3], "
+            "Présentation côte à côte des lectures opérationnelles vérifiées [T1] et des lectures candidates bornées d'atelier vers 1500 [T3], "
             "accompagnées de véritables fac-similés de parchemin et de vignettes de plantes, roues, bains et pots cités dans les cinq sections du manuscrit. "
             "Source : Beinecke MS 408, Bibliothèque Beinecke de livres rares et de manuscrits, Université Yale."
         ),
     },
     "10": {
-        "title": "Recettes étoilées du cahier 20 : lecture opérationnelle prouvée [T1] contre surcouche d'atelier vers 1500 [T3]",
+        "title": "Recettes étoilées du cahier 20 : lecture opérationnelle vérifiée [T1] contre surcouche d'atelier vers 1500 [T3]",
         "caption": (
             "Cinq recettes étoilées vedettes du cahier 20 (CR238, CR294, CR211, CR143, CR014) présentées avec de vraies bandes de parchemin, "
             "les vignettes des plantes et pots cités, les décomptes exacts de verbes, d'opérations thermiques et de répétitions, ainsi que les barres "
@@ -621,7 +621,7 @@ CONCORDANCE_FR: dict[str, dict[str, str]] = {
             "si les lavis de couleur avaient précédé ou suivi les contours à l'encre et si toutes les sections suivaient un tracé uniforme de gauche à droite."
         ),
         "blind_discovery": (
-            "La stratigraphie par pixels à l'aveugle sur 80 pages prouve la séquence exacte : dessin d'abord (le texte contourne fidèlement les silhouettes, "
+            "La stratigraphie par pixels à l'aveugle sur 80 pages indique la séquence exacte : dessin d'abord (le texte contourne fidèlement les silhouettes, "
             "r = 0,9796, Wilcoxon p = 2,61e-08) → encre de gauche à droite (asymétrie contrôlée pour l'ombre de reliure : recto z = +19,19, verso z = +17,94, "
             "combiné z = +26,00, p = 0,0005) → lavis de peinture en dernier sur les 4 teintes de pigments (80 pages, Wilcoxon p = 3,92e-15)."
         ),
@@ -634,7 +634,7 @@ CONCORDANCE_FR: dict[str, dict[str, str]] = {
     "P03": {
         "title": "« Langue A contre langue B » de Currier et paléographie à 5 scribes",
         "short_title": "Currier A/B et 5 scribes",
-        "verdict_badge": "PERCÉE DÉCISIVE",
+        "verdict_badge": "CONSTAT MAJEUR",
         "classical_scholarship": (
             "Prescott Currier (1976) a découvert deux variétés textuelles statistiquement distinctes (« langue A » et « langue B ») associées à "
             "différentes mains de scribes, et la paléographie moderne (Davis, 2020) a distingué cinq scribes répartis par cahiers — laissant ouverte "
@@ -643,7 +643,7 @@ CONCORDANCE_FR: dict[str, dict[str, str]] = {
         "blind_discovery": (
             "Le regroupement multimodal à l'aveugle retrouve k = 5 mains liées aux cahiers (W1, W2, W3, W4, W5 ; ARI = 0,7330, NMI par cahier = 0,3508, z = +20,88). "
             "Après décapage de l'enveloppe de couche 2 (inverse-H2), 86,09 % de la divergence brute Q0/Q1 relève du plancher zipfien des mots rares, "
-            "et sur les actes II + IV + V réunis, Q0 et Q1 affichent une divergence excédentaire de couche 1 EXACTEMENT NULLE (EXCESS = -0,00439, z = -1,13, "
+            "et sur les actes II + IV + V réunis, Q0 et Q1 ne montrent aucune divergence excédentaire de couche 1 statistiquement significative (EXCESS = -0,00439, z = -1,13, "
             "q = 0,8821 ; 0 règle orthographique sur 447 ne passe le seuil FDR). Cent pour cent de la véritable scission intra-section réside dans l'herbier "
             "(livre Ia contre livre Ib, z = +10,05, q = 0,0004), jumelée à un écart de 9,64× en pigments floraux bleus (q = 0,00070)."
         ),
@@ -656,13 +656,13 @@ CONCORDANCE_FR: dict[str, dict[str, str]] = {
     "P04": {
         "title": "Conception de l'alphabet et de l'écriture (EVA contre K = 21 à traits)",
         "short_title": "Écriture à traits K = 21",
-        "verdict_badge": "PERCÉE DÉCISIVE",
+        "verdict_badge": "CONSTAT MAJEUR",
         "classical_scholarship": (
             "Depuis les années 1990, la majorité des études informatiques se sont appuyées sur la transcription EVA, qui découpe les ligatures "
             "complexes (bancs et potences) en séquences de plusieurs lettres ASCII — un choix soupçonné depuis longtemps de fausser l'entropie et les bigrammes."
         ),
         "blind_discovery": (
-            "La segmentation Viterbi sans référence dérive K = 21 graphèmes atomiques (G01–G21). La colonne 14 du folio 57v prouve physiquement la construction "
+            "La segmentation Viterbi sans référence dérive K = 21 graphèmes atomiques (G01–G21). La colonne 14 du folio 57v montre physiquement la construction "
             "en ligature composée (2,90× la masse d'encre médiane, 4,23× l'aire, z = +3,06). La décomposition NMF-8 en traits de plume (R² = 0,8982) démontre "
             "la loi de l'écriture à traits (Mantel r = +0,4289, z = +6,45, q = 0,0002 ; plus forte sur la reconnaissance haute confiance 0,415 contre 0,319), "
             "organisant 42 opérateurs en un tableau périodique (84 déplacements vectoriels sur 249 ; trait SP7 → finale ρ = +0,7486, q = 0,0256) et une "
@@ -693,19 +693,19 @@ CONCORDANCE_FR: dict[str, dict[str, str]] = {
         "headline_metric": "99,86 % sens réel · +1 602 b Cache · Allan z = +14,28 · H2 RMS-z = 0,4742",
         "convergence_vs_advance": (
             "Réfute en même temps le canular sans sens ET le chiffre naïf à une seule couche : explique exactement POURQUOI Rugg observait une surface "
-            "d'apparence tabulaire (la grille de 18 blocs et la couche 2), tout en prouvant l'existence d'un vrai contenu thématique de couche 1 en dessous."
+            "d'apparence tabulaire (la grille de 18 blocs et la couche 2), tout en mettant en évidence un vrai contenu thématique de couche 1 en dessous."
         ),
     },
     "P06": {
         "title": "Feuillets manquants et excision du cahier 8 (ff. 59–64)",
         "short_title": "Livret-clé arraché (cahier 8)",
-        "verdict_badge": "PERCÉE DÉCISIVE",
+        "verdict_badge": "CONSTAT MAJEUR",
         "classical_scholarship": (
             "Les codicologues ont répertorié 14 folios manquants répartis sur 6 lacunes (notamment le cahier 8 entier, folios 59 à 64, "
             "entre la fin de l'herbier / 57v et la transition 66r / astronomie), en attribuant généralement ces pertes à l'usure accidentelle ou à la reliure."
         ),
         "blind_discovery": (
-            "Dix mille permutations préservant la taille des blocs [1, 6, 1, 2, 2, 2] prouvent une excision chirurgicale ciblée aux charnières "
+            "Dix mille permutations préservant la taille des blocs [1, 6, 1, 2, 2, 2] indiquent une excision ciblée aux charnières "
             "(7 tests sur 7 significatifs à q < 0,03 ; concentration aux charnières de 78,6 % contre 8,9 % par hasard, z = +4,95, q = 0,0021 ; "
             "92,9 % après l'acte I). Fait décisif, la phase 17 montre que le signal des pointeurs orphelins SE RENFORCE après décapage inverse-H2 "
             "(z brut = +3,724 → couche 1 z = +5,113, p = 0,0007), verrouillant les folios adjacents f. 66 (n° 1, 25 pointeurs) et f. 58 "
@@ -742,13 +742,13 @@ CONCORDANCE_FR: dict[str, dict[str, str]] = {
     "P08": {
         "title": "Unité fonctionnelle du livre entier et flux de travail opérationnel",
         "short_title": "Unité en 5 actes et syntaxe",
-        "verdict_badge": "PERCÉE DÉCISIVE",
+        "verdict_badge": "CONSTAT MAJEUR",
         "classical_scholarship": (
             "Les études classiques ont habituellement cloisonné l'herbier, les roues astronomiques, les bains, les rosettes, la pharmacie "
             "et les recettes étoilées comme des traités séparés, ou multiplié les spéculations sans lien sur leur contenu."
         ),
         "blind_discovery": (
-            "Prouve un flux de travail d'atelier cohérent en 5 actes (pouls Opérationnel/Nominal : 0,63 dans l'acte II → 1,24 acte I → 1,11 acte IV → "
+            "Met en évidence un flux de travail d'atelier cohérent en 5 actes (pouls Opérationnel/Nominal : 0,63 dans l'acte II → 1,24 acte I → 1,11 acte IV → "
             "2,21 acte III → 2,76 dans l'acte V) : 28/28 preuves [T1] d'approvisionnement Bains → Recettes (cosinus thermique 2,04×), progression circulaire "
             "de 6,4× sur les 12 roues calendaires (Mantel r = +0,3175, q = 0,0132), verrouillage à 81,8 % contre 61,5 % des étiquettes sur grands pots "
             "à l'intérieur des mêmes pages (q = 0,0496), falaise 84v | 85r chez un même scribe Q1 (6/6 [T1], z = +5,74) et compréhension hors échantillon "
@@ -791,7 +791,7 @@ CONCORDANCE_FR: dict[str, dict[str, str]] = {
         "blind_discovery": (
             "Le banc d'essai anti-paréidolie à 5 verrous (phase 16) rejette 100 fausses clés sur 100 (0,0 % de faux positifs, ROC AUC = 0,999) ; "
             "l'alignement par transport optimal de la phase 18 franchit les verrous 1 à 3 (z = +3,88 / +7,05 / +4,97) tout en déclarant honnêtement "
-            "le verrou 5 ouvert. Le théorème d'identifiabilité de Shannon prouve que les contraintes internes éliminent -81,6 % de l'incertitude par mot "
+            "le verrou 5 ouvert. L'analyse d'identifiabilité de Shannon montre que les contraintes internes éliminent -81,6 % de l'incertitude par mot "
             "(12,705 → 2,341 bits/mot, z = -23,39), ramenant les moteurs fonctionnels à 1,03 bit (pivots à 0,56 bit), mais laissant les espèces végétales rares "
             "derrière une barrière d'automorphisme de 7,14 bits (6,92×) exigeant k_min = 18 ancres optimales (40 par fréquence) ou 168 entrées du cahier 8 (68,54 % de l'acte V)."
         ),
@@ -811,7 +811,7 @@ TIMELINE_FR: dict[int, dict[str, str]] = {
     1: {
         "title": "Forensique physique et référence à l'aveugle",
         "goal": "Mesurer la stratigraphie brute des images, le sens de l'écriture, la transparence du parchemin et les régimes visuels sans aucune référence externe.",
-        "breakthrough": "Prouvé l'ordre Dessin → Encre → Lavis (p = 2,61e-08, p = 3,92e-15), l'écriture de gauche à droite (z = +19,19) et 5 régimes visuo-lexicaux sur 205 scans.",
+        "breakthrough": "Mesuré l'ordre Dessin → Encre → Lavis (p = 2,61e-08, p = 3,92e-15), l'écriture de gauche à droite (z = +19,19) et 5 régimes visuo-lexicaux sur 205 scans.",
         "honest_falsification": "Écarté l'écriture boustrophédon ou de droite à gauche (p = 0,96) ainsi que le bruit pur ou la marche aléatoire.",
     },
     2: {
@@ -823,7 +823,7 @@ TIMELINE_FR: dict[int, dict[str, str]] = {
     3: {
         "title": "Viterbi v3, étiquettes et index croisé",
         "goal": "Segmenter des glyphes entiers par décodage Viterbi, recueillir les étiquettes de schémas et tester les liens entre sections.",
-        "breakthrough": "Recueilli 1 079 étiquettes initiales, prouvé les hyperliens lexicaux entre actes (BH q < 0,05) et lancé l'Observatoire hors ligne v3.",
+        "breakthrough": "Recueilli 1 079 étiquettes initiales, vérifié les hyperliens lexicaux entre actes (BH q < 0,05) et lancé l'Observatoire hors ligne v3.",
         "honest_falsification": "Signalé la fragmentation initiale et les chevauchements étiquettes/texte en vue d'un nettoyage ultérieur rigoureux.",
     },
     4: {
@@ -847,7 +847,7 @@ TIMELINE_FR: dict[int, dict[str, str]] = {
     7: {
         "title": "Folios fantômes et dossier cisalpin",
         "goal": "Vérifier si les 14 feuillets disparus ont été ciblés et mener une enquête de provenance purement visuelle sur l'architecture et les pots.",
-        "breakthrough": "Prouvé l'excision ciblée aux charnières (7/7 tests, z = +4,95), les créneaux gibelins (p = 0,0138) et le milieu cisalpin M1 (96,9 % Jaccard).",
+        "breakthrough": "Mesuré l'excision ciblée aux charnières (7/7 tests, z = +4,95), les créneaux gibelins (p = 0,0138) et le milieu cisalpin M1 (96,9 % Jaccard).",
         "honest_falsification": "Réfuté l'hypothèse d'un faux baroque après 1550 (rang n° 6, 0,0 % des victoires Monte-Carlo) et d'un codex princier de luxe.",
     },
     8: {
@@ -859,8 +859,8 @@ TIMELINE_FR: dict[int, dict[str, str]] = {
     9: {
         "title": "Anneau du folio 57v et nettoyage des 186 étoiles",
         "goal": "Vérifier la périodicité de l'anneau de 57v et assainir les boîtes de mots proches des marges étoilées.",
-        "breakthrough": "Prouvé l'anneau répétitif 4×17 de 57v (p = 0,0001) et retiré 186 boîtes engloutissant des étoiles, assainissant le corpus à 35 816 mots.",
-        "honest_falsification": "Prouvé que la séquence exacte de l'anneau de 57v ne réapparaît PAS sur le scan S129 (p = 0,6704).",
+        "breakthrough": "Vérifié l'anneau répétitif 4×17 de 57v (p = 0,0001) et retiré 186 boîtes engloutissant des étoiles, assainissant le corpus à 35 816 mots.",
+        "honest_falsification": "Confirmé que la séquence exacte de l'anneau de 57v ne réapparaît PAS sur le scan S129 (p = 0,6704).",
     },
     10: {
         "title": "Audit des formes sur 204 scans et hygiène des étiquettes",
@@ -884,12 +884,12 @@ TIMELINE_FR: dict[int, dict[str, str]] = {
         "title": "Décapage inverse-H2 et tableau périodique",
         "goal": "Inverser à l'aveugle l'enveloppe de couche 2 par validation croisée en 5 volets et cartographier les 42 opérateurs dans un espace SVD 32D.",
         "breakthrough": "Le décapage inverse-H2 réduit les formes uniques de -32,93 % (9 955 → 6 677), rapproche 10/10 paires de sections et dresse le tableau des 42 opérateurs (84/249).",
-        "honest_falsification": "Prouvé que les traits isolés gouvernent la géométrie de position (SP7 q = 0,0256), mais PAS la polarité Op/Nom prise isolément (0/64).",
+        "honest_falsification": "Montré que les traits isolés gouvernent la géométrie de position (SP7 q = 0,0256), mais PAS la polarité Op/Nom prise isolément (0/64).",
     },
     14: {
         "title": "324 recettes étoilées et pont des 48 plantes",
         "goal": "Traduire structurellement les 324 recettes étoilées assainies et tester le lien entre morphologie végétale et radicaux de couche 1.",
-        "breakthrough": "Ancrage à 100 % des 42 opérateurs et 99,8 % [T1] sur les 324 recettes (9 835 mots) ; prouvé l'écart 9,64× de fleurs bleues entre livres Ia et Ib.",
+        "breakthrough": "Ancrage à 100 % des 42 opérateurs et 99,8 % [T1] sur les 324 recettes (9 835 mots) ; mesuré l'écart 9,64× de fleurs bleues entre livres Ia et Ib.",
         "honest_falsification": "Résultat nul honnête : les 6 grands archétypes morphologiques de plantes ne séparent PAS proprement le livre Ia du livre Ib (p = 0,211).",
     },
     15: {
@@ -900,20 +900,20 @@ TIMELINE_FR: dict[int, dict[str, str]] = {
     },
     16: {
         "title": "Syntaxe des propositions et bouclier anti-paréidolie",
-        "goal": "Prouver la compréhension syntaxique hors échantillon à l'aveugle et bâtir un banc d'essai à 5 verrous rejetant les fausses clés.",
+        "goal": "Tester la compréhension syntaxique hors échantillon à l'aveugle et bâtir un banc d'essai à 5 verrous rejetant les fausses clés.",
         "breakthrough": "8 297 propositions, 20/36 transitions dirigées, test à trous z = +19,10, acte aveugle 63,41 % ; bouclier 5 verrous 0/100 faux positifs (AUC = 0,999).",
         "honest_falsification": "L'audit strict du verrou 5 confirme que la grammaire interne seule ne peut verrouiller des gloses externes en langue vulgaire.",
     },
     17: {
         "title": "Chronométrie de l'encre et preuve du cahier 8",
         "goal": "Distinguer les marginalia contemporains des ajouts ultérieurs sur un même feuillet et retester le cahier 8 après décapage.",
-        "breakthrough": "Prouvé que les 12 roues (DM = 8,81), 1r, bas de 66r et 116v sont en encre ULTÉRIEURE, mais que la colonne de 34 glyphes de 66r est ORIGINALE (DM = 2,75) ; pic décapé z = +5,113.",
+        "breakthrough": "Mesuré que les 12 roues (DM = 8,81), 1r, bas de 66r et 116v s'écartent comme encre ULTÉRIEURE, alors que la colonne de 34 glyphes de 66r concorde avec l'encre ORIGINALE (DM = 2,75) ; pic décapé z = +5,113.",
         "honest_falsification": "La cursive en haut de 17r demeure [T3] mixte (encre proche, plume différente DM = 4,59) ; S208 confirmé comme feuillet de garde vierge.",
     },
     18: {
         "title": "Attaque phonétique et théorème de Shannon",
         "goal": "Exécuter le solveur MCMC phonétique sur couche 1 décapée, le lexique d'atelier Top-300 par transport optimal et la preuve exacte d'identifiabilité.",
-        "breakthrough": "Prouvé -81,6 % d'équivocation (12,705 → 2,341 b), verrou 66r/57v à 97,1 %, 4/8 classes OT [T1] et barrière des espèces de 6,92× (k_min = 18 / 168).",
+        "breakthrough": "Mesuré -81,6 % d'équivocation (12,705 → 2,341 b), verrou 66r/57v à 97,1 %, 4/8 classes OT [T1] et barrière des espèces de 6,92× (k_min = 18 / 168).",
         "honest_falsification": "0/14 verrous phonétiques réels (contre 89,5 % sur témoins) ; la colonne de 66r n'est ni cyclique (q = 0,85) ni acrostiche (q = 0,98).",
     },
 }
@@ -929,7 +929,7 @@ PASSAGES_FR: dict[str, dict[str, Any]] = {
         "visual_description": (
             "Le recto d'ouverture patiné de Beinecke MS 408, entièrement en texte, disposé en quatre paragraphes aérés du livre Ia "
             "ornés d'initiales rubriquées agrandies, avec une légère transparence verte de la plante peinte au verso (folio 1v) et une "
-            "étroite colonne verticale dans la marge droite que la forensique spectrale de la phase 17 prouve être d'une main ultérieure."
+            "étroite colonne verticale dans la marge droite que l'analyse spectrale de la phase 17 associe à une main ultérieure."
         ),
         "t1_headline": (
             "Une monographie d'ouverture en quatre paragraphes (292 mots propres) qui présente le vocabulaire transversal du manuscrit "
@@ -954,7 +954,7 @@ PASSAGES_FR: dict[str, dict[str, Any]] = {
             "Acheminement en aval : les radicaux transversaux de ce folio se prolongent directement vers la page de pots du folio 101v, le dépliant 88v–89r et la recette étoilée CR079 au folio 105v (37 recettes liées dans l'index du codex).",
         ],
         "t1_highlights": [
-            "Forensique de l'encre et du bec de plume (phase 17) [T1] : l'étroite colonne verticale dans la marge droite du folio 1r est prouvée d'une encre et d'une plume ULTÉRIEURES non originales (distance conjointe DM = 4,64, encre = 2,99, plume = 3,70 ; bien au-delà du seuil p95 de même main fixé à 3,27).",
+            "Forensique de l'encre et du bec de plume (phase 17) [T1] : les mesures sur fac-similé indiquent que l'étroite colonne verticale dans la marge droite du folio 1r relève d'une encre et d'une plume ULTÉRIEURES non originales (distance conjointe DM = 4,64, encre = 2,99, plume = 3,70 ; bien au-delà du seuil p95 de même main fixé à 3,27).",
             "Pont entre sections [T1] : 98,3 % des mots portent des marqueurs opérationnels ou structurels vérifiés et 61,0 % partagent des radicaux transversaux reliés à 37 recettes étoilées.",
         ],
         "t3_reading": (
@@ -966,8 +966,8 @@ PASSAGES_FR: dict[str, dict[str, Any]] = {
         "t3_boundary": (
             "Frontière scientifique honnête : 125 des 292 mots propres (42,8 %) s'alignent sur le lexique d'atelier Top-300 de la phase 18 avec une "
             "équivocation moyenne de H = 5,33 bits (~40,2 candidats plausibles par radical apparié). Le vocabulaire transversal d'ouverture du folio 1r "
-            "et la date ultérieure de sa colonne marginale droite sont physiquement prouvés. La structure opérationnelle, les décomptes d'actions et "
-            "les renvois de folios sont prouvés [T1] ; les gloses latines/volgare vers 1500 restent des candidats expérimentaux [T3], et les noms "
+            "et l'écart spectral de sa colonne marginale droite sont directement mesurés sur les scans. La structure opérationnelle, les décomptes d'actions et "
+            "les renvois de folios sont vérifiés [T1] ; les gloses latines/volgare vers 1500 restent des candidats expérimentaux [T3], et les noms "
             "d'espèces botaniques exacts demeurent verrouillés derrière la barrière d'automorphisme de 7,14 bits tant que le cahier 8 arraché (folios 59–64) "
             "ou un glossaire d'archive contemporain ne sera pas retrouvé."
         ),
@@ -1001,7 +1001,7 @@ PASSAGES_FR: dict[str, dict[str, Any]] = {
         ],
         "t1_highlights": [
             "Anatomie végétale mesurée par pixels [T1] : classée dans la cohorte équilibrée de 48 plantes de la phase 14 sous Racine bulbeuse/tubéreuse (B1), avec 19,1 % de pigment floral rouge rouille au sommet et 0,0 % de lavis bleu — emblématique de la palette terre chaude du livre Ia.",
-            "Résultat nul botanique honnête [T3] : contrôler le dialecte du scribe élimine tout regroupement entre forme de racine et mot (p = 0,362), prouvant que la silhouette visuelle seule ne suffit pas à révéler le nom latin historique de la plante.",
+            "Résultat nul botanique honnête [T3] : contrôler le dialecte du scribe élimine tout regroupement entre forme de racine et mot (p = 0,362), montrant que la silhouette visuelle seule ne suffit pas à révéler le nom latin historique de la plante.",
         ],
         "t3_reading": (
             "Dans la surcouche d'atelier d'apothicaire vers 1500, la notice du folio 16r se lit comme une fiche de pressage et de chauffe douce : "
@@ -1012,7 +1012,7 @@ PASSAGES_FR: dict[str, dict[str, Any]] = {
             "Frontière scientifique honnête : 44 des 104 mots propres (42,3 %) s'alignent sur le lexique d'atelier Top-300 avec une équivocation "
             "moyenne de H = 5,60 bits (~48,5 équivalents plausibles par radical). Même si le rhizome ocre épais et les épis rouge rouille du folio 16r "
             "sont physiquement évidents, nous refusons délibérément d'inventer un nom d'espèce moderne. La structure opérationnelle, les décomptes et "
-            "les liens sont prouvés [T1] ; les gloses vers 1500 restent [T3], et les espèces botaniques exactes demeurent derrière la barrière de 7,14 bits "
+            "les liens sont vérifiés [T1] ; les gloses vers 1500 restent [T3], et les espèces botaniques exactes demeurent derrière la barrière de 7,14 bits "
             "jusqu'à la découverte éventuelle du cahier 8 (folios 59–64) ou d'un glossaire d'époque."
         ),
     },
@@ -1057,7 +1057,7 @@ PASSAGES_FR: dict[str, dict[str, Any]] = {
         "t3_boundary": (
             "Frontière scientifique honnête : 49 des 105 mots propres (46,7 %) s'alignent sur le lexique Top-300 avec une équivocation moyenne de "
             "H = 5,20 bits (~36,8 candidats plausibles par radical). Le statut de pivot botanique n° 1 du folio 50r et sa grammaire thermique "
-            "intense sont prouvés [T1], mais son nom historique d'espèce reste verrouillé derrière la barrière de 7,14 bits tant que le cahier 8 "
+            "intense sont vérifiés [T1], mais son nom historique d'espèce reste verrouillé derrière la barrière de 7,14 bits tant que le cahier 8 "
             "(folios 59–64) ou un glossaire d'archive contemporain ne sera pas retrouvé."
         ),
     },
@@ -1101,7 +1101,7 @@ PASSAGES_FR: dict[str, dict[str, Any]] = {
         "t3_boundary": (
             "Frontière scientifique honnête : 18 des 70 mots propres (25,7 %) s'alignent sur le lexique d'atelier Top-300 avec une équivocation "
             "moyenne de H = 5,71 bits (~52,4 candidats plausibles par radical). La structure 4×17 de l'anneau et son lien conjugué avec le folio 66r "
-            "sont prouvés [T1] ; seulement 25,7 % de ses 70 courts mots circulaires figurent dans le dictionnaire du texte courant. Les gloses vers 1500 "
+            "sont vérifiés [T1] ; seulement 25,7 % de ses 70 courts mots circulaires figurent dans le dictionnaire du texte courant. Les gloses vers 1500 "
             "restent [T3], et les espèces botaniques exactes demeurent derrière la barrière de 7,14 bits."
         ),
     },
@@ -1144,7 +1144,7 @@ PASSAGES_FR: dict[str, dict[str, Any]] = {
         "t3_boundary": (
             "Frontière scientifique honnête : 64 des 152 mots propres (42,1 %) s'alignent sur le lexique Top-300 avec une équivocation moyenne "
             "de H = 5,44 bits (~43,4 équivalents plausibles par radical). Son rôle calendaire radial et ses 79 liens vers les recettes sont "
-            "prouvés [T1] ; les gloses temporelles vers 1500 restent des candidats expérimentaux [T3], et les espèces botaniques exactes demeurent "
+            "vérifiés [T1] ; les gloses temporelles vers 1500 restent des candidats expérimentaux [T3], et les espèces botaniques exactes demeurent "
             "verrouillées derrière la barrière de 7,14 bits."
         ),
     },
@@ -1152,12 +1152,12 @@ PASSAGES_FR: dict[str, dict[str, Any]] = {
         "title": "Folio 72v — Roue calendaire de la Balance (emblème Libra, W10)",
         "visual_description": (
             "Une roue calendaire zodiacale centrée sur une balance suspendue (emblème de la Balance) dans un médaillon central — portant "
-            "juste en dessous une inscription de mois nettement plus foncée prouvée ultérieure — entourée de 10 figures féminines "
+            "juste en dessous une inscription de mois nettement plus foncée mesurée comme ultérieure — entourée de 10 figures féminines "
             "porteuses d'étoiles sur l'anneau intérieur et de 20 sur l'anneau extérieur."
         ),
         "t1_headline": (
             "Une roue-preuve phare à quatre étapes (212 mots propres, 24 étiquettes isolées) : ses 29 radicaux rares bondissent de 10,5× "
-            "en registre opératoire dans les recettes étoilées, tandis que le nom de mois central est prouvé ultérieur (DM = 13,02)."
+            "en registre opératoire dans les recettes étoilées, tandis que le nom de mois central s'écarte comme encre ultérieure (DM = 13,02)."
         ),
         "t1_narrative": (
             "Sur le folio 72v lui-même, les 212 mots propres et 24 étiquettes d'anneau isolées (13 intérieures, 11 extérieures) sont massivement "
@@ -1178,7 +1178,7 @@ PASSAGES_FR: dict[str, dict[str, Any]] = {
         ],
         "t1_highlights": [
             "Bascule grammaticale de 10,5× sur quatre étapes [T1] : les 29 radicaux rares de la roue W10 bondissent de 10,52× en registre opératoire entre le folio 72v (3,2 %), les pots pharmaceutiques (13,3 %) et les recettes étoilées (33,9 % ; q = 0,0032, test apparié par radical q = 0,0147) et de 2,86× en affixation morphologique.",
-            "Encre ultérieure du mois central [T1] : la chronométrie spectrale de la phase 17 prouve que le nom de mois roman/latin plus foncé sous la balance est un ajout ULTÉRIEUR non original (DM_joint = 13,02, DM_ink = 12,53 ; moyenne combinée des 12 roues DM = 8,81).",
+            "Encre ultérieure du mois central [T1] : la chronométrie spectrale de la phase 17 sur fac-similé indique que le nom de mois roman/latin plus foncé sous la balance est un ajout ULTÉRIEUR non original (DM_joint = 13,02, DM_ink = 12,53 ; moyenne combinée des 12 roues DM = 8,81).",
             "Progression circulaire annuelle [T1] : sur les 11 roues calendaires peuplées, les roues voisines partagent beaucoup plus de radicaux que les roues opposées (Mantel circulaire r = 0,318, q = 0,013).",
         ],
         "t3_reading": (
@@ -1189,7 +1189,7 @@ PASSAGES_FR: dict[str, dict[str, Any]] = {
         "t3_boundary": (
             "Frontière scientifique honnête : 84 des 212 mots propres (39,6 %) s'alignent sur le lexique Top-300 avec une équivocation moyenne de "
             "H = 5,27 bits (~38,5 candidats plausibles par radical). La bascule grammaticale de 10,5× entre sections et le caractère ultérieur "
-            "du nom de mois central sont prouvés [T1] ; la lecture exacte des 24 étiquettes d'anneau reste candidate [T3], et les espèces botaniques "
+            "du nom de mois central sont vérifiés [T1] ; la lecture exacte des 24 étiquettes d'anneau reste candidate [T3], et les espèces botaniques "
             "exactes demeurent verrouillées derrière la barrière de 7,14 bits."
         ),
     },
@@ -1233,7 +1233,7 @@ PASSAGES_FR: dict[str, dict[str, Any]] = {
         "t3_boundary": (
             "Frontière scientifique honnête : 176 des 331 mots propres (53,2 %) s'alignent sur le lexique Top-300 avec une équivocation moyenne de "
             "H = 5,40 bits (~42,4 candidats plausibles par radical). La grammaire thermique extrême du folio 75r et ses liens vers le folio 50r et "
-            "les recettes thermiques du cahier 20 sont prouvés [T1] ; les noms thermiques latins/volgare vers 1500 restent [T3], et les espèces "
+            "les recettes thermiques du cahier 20 sont vérifiés [T1] ; les noms thermiques latins/volgare vers 1500 restent [T3], et les espèces "
             "botaniques exactes demeurent verrouillées derrière la barrière de 7,14 bits."
         ),
     },
@@ -1276,7 +1276,7 @@ PASSAGES_FR: dict[str, dict[str, Any]] = {
         ),
         "t3_boundary": (
             "Frontière scientifique honnête : 165 des 326 mots propres (50,6 %) s'alignent sur le lexique Top-300 avec une équivocation moyenne de "
-            "H = 5,30 bits (~39,4 équivalents plausibles par radical). La grammaire hydro-thermale unifiée et les renvois entre folios sont prouvés [T1] ; "
+            "H = 5,30 bits (~39,4 équivalents plausibles par radical). La grammaire hydro-thermale unifiée et les renvois entre folios sont vérifiés [T1] ; "
             "les gloses latines/volgare demeurent candidates [T3], et les noms d'espèces botaniques exacts restent verrouillés derrière la barrière de 7,14 bits."
         ),
     },
@@ -1319,8 +1319,8 @@ PASSAGES_FR: dict[str, dict[str, Any]] = {
         ),
         "t3_boundary": (
             "Frontière scientifique honnête : 179 des 295 mots propres (60,7 %) s'alignent sur le lexique Top-300 avec une équivocation moyenne de "
-            "H = 5,35 bits (~40,8 candidats plausibles par radical). La falaise brutale 84v | 85r et les 71 verbes d'action actifs du folio 84v "
-            "sont prouvés [T1] ; les termes latins/volgare vers 1500 restent expérimentaux [T3], et les espèces botaniques exactes demeurent "
+            "H = 5,35 bits (~40,8 candidats plausibles par radical). La transition nette 84v | 85r et les 71 verbes d'action actifs du folio 84v "
+            "sont vérifiés [T1] ; les termes latins/volgare vers 1500 restent expérimentaux [T3], et les espèces botaniques exactes demeurent "
             "verrouillées derrière la barrière de 7,14 bits."
         ),
     },
@@ -1370,7 +1370,7 @@ PASSAGES_FR.update(
                 "Frontière scientifique honnête : 29 des 63 mots propres (46,0 %) s'alignent sur le lexique Top-300 avec une équivocation moyenne de "
                 "H = 5,54 bits (~46,5 candidats plausibles par radical). Les créneaux en queue d'aronde, les 44 étiquettes isolées et le verrou "
                 "2,12× vers les recettes astrales sont mesurés physiquement ; le sens allégorique ou géographique exact de chaque sphère dépasse "
-                "ce que l'analyse statistique interne peut prouver. Les gloses vers 1500 restent [T3], et les espèces botaniques exactes demeurent "
+                "ce que l'analyse statistique interne peut établir. Les gloses vers 1500 restent [T3], et les espèces botaniques exactes demeurent "
                 "derrière la barrière de 7,14 bits."
             ),
         },
@@ -1382,7 +1382,7 @@ PASSAGES_FR.update(
                 "tracés dans l'encre originale du scribe, tandis qu'une glose cursive et un croquis tout autres sont tassés dans le coin inférieur gauche."
             ),
             "t1_headline": (
-                "La couverture arrière survivante du cadre-clé du cahier 8 (301 mots propres) : sa colonne verticale de 34 glyphes est prouvée "
+                "La couverture arrière survivante du cadre-clé du cahier 8 (301 mots propres) : sa colonne verticale de 34 glyphes concorde avec "
                 "en encre originale contemporaine (DM = 2,75) avec 33/34 (97,1 %) issus de l'anneau du folio 57v — en contraste total avec sa glose "
                 "cursive inférieure ultérieure (DM = 10,82)."
             ),
@@ -1407,7 +1407,7 @@ PASSAGES_FR.update(
             "t1_highlights": [
                 "Preuve d'encre originale contemporaine [T1] : la chronométrie spectrale de la phase 17 situe la colonne marginale de 34 glyphes du folio 66r À L'INTÉRIEUR de l'enveloppe originale du scribe (DM_joint = 2,75 contre un seuil p95 de 3,27), tout en exposant la glose cursive du bas à gauche comme un ajout ULTÉRIEUR (DM_joint = 10,82!).",
                 "Verrou conjugué 57v ↔ 66r [T1] : 33/34 (97,1 %) des glyphes de la colonne du folio 66r proviennent de l'anneau de 17 glyphes de 57v (les glyphes G08/G18/G20 étant absents des deux à 100 %), et les glyphes d'ouverture de proposition bondissent de 3,7× (z = +4,61, q = 0,001).",
-                "Impact quantifié de la clé perdue de 12 pages [T1] : l'identifiabilité de Shannon (phase 18) prouve que retrouver le seul livret du cahier 8 (~144–180 entrées) ramènerait 67 % à 69 % des mots de recettes du cahier 20 sous 1 bit d'ambiguïté.",
+                "Impact quantifié de la clé perdue de 12 pages [T1] : la modélisation d'identifiabilité de Shannon (phase 18) indique que retrouver le seul livret du cahier 8 (~144–180 entrées) ramènerait 67 % à 69 % des mots de recettes du cahier 20 sous 1 bit d'ambiguïté.",
             ],
             "t3_reading": (
                 "Dans la surcouche d'atelier vers 1500, le folio 66r se lit comme un index technique de distillation et de calendrier : "
@@ -1417,7 +1417,7 @@ PASSAGES_FR.update(
             "t3_boundary": (
                 "Frontière scientifique honnête : 130 des 301 mots propres (43,2 %) s'alignent sur le lexique Top-300 avec une équivocation moyenne de "
                 "H = 5,61 bits (~48,9 candidats plausibles par radical). L'encre originale de la colonne de 34 glyphes, le caractère ultérieur de la glose "
-                "inférieure et le chevauchement de 97,1 % avec 57v sont prouvés [T1] ; sans les folios 59–64 disparus, les gloses individuelles restent "
+                "inférieure et le chevauchement de 97,1 % avec 57v sont vérifiés [T1] ; sans les folios 59–64 disparus, les gloses individuelles restent "
                 "candidates [T3], et les espèces botaniques exactes demeurent derrière la barrière de 7,14 bits."
             ),
         },
@@ -1461,7 +1461,7 @@ PASSAGES_FR.update(
             "t3_boundary": (
                 "Frontière scientifique honnête : 79 des 195 mots propres (40,5 %) s'alignent sur le lexique Top-300 avec une équivocation moyenne de "
                 "H = 5,45 bits (~43,8 candidats plausibles par radical). L'écart morphologique 81,8 % contre 61,5 % entre étiquettes de pots et "
-                "d'organes ainsi que les 220 liens vers les recettes sont prouvés [T1] ; le contenu exact de chaque pot reste candidat [T3], et les "
+                "d'organes ainsi que les 220 liens vers les recettes sont vérifiés [T1] ; le contenu exact de chaque pot reste candidat [T3], et les "
                 "espèces botaniques exactes demeurent verrouillées derrière la barrière de 7,14 bits."
             ),
         },
@@ -1505,7 +1505,7 @@ PASSAGES_FR.update(
             "t3_boundary": (
                 "Frontière scientifique honnête : 117 des 237 mots propres (49,4 %) s'alignent sur le lexique Top-300 avec une équivocation moyenne de "
                 "H = 5,43 bits (~43,0 candidats plausibles par radical). Les 15 étiquettes isolées, les 56 marqueurs thermiques et les 50 liens vers "
-                "des recettes sont prouvés [T1] ; les noms botaniques exacts des racines coupées demeurent derrière la barrière d'automorphisme de 7,14 bits."
+                "des recettes sont vérifiés [T1] ; les noms botaniques exacts des racines coupées demeurent derrière la barrière d'automorphisme de 7,14 bits."
             ),
         },
         "P14": {
@@ -1551,7 +1551,7 @@ PASSAGES_FR.update(
             "t3_boundary": (
                 "Frontière scientifique honnête : 27 des 41 mots propres (65,9 %) s'alignent sur le lexique Top-300 avec une équivocation moyenne de "
                 "H = 5,27 bits (~38,5 candidats plausibles par radical). Les 41 mots, 5 verbes d'action, 17 marqueurs thermiques, la répétition doublée "
-                "thaqo thaqo et chaque folio cité sont prouvés [T1] ; les gloses latines/volgare vers 1500 restent [T3], et les espèces végétales "
+                "thaqo thaqo et chaque folio cité sont vérifiés [T1] ; les gloses latines/volgare vers 1500 restent [T3], et les espèces végétales "
                 "exactes demeurent verrouillées derrière la barrière de 7,14 bits."
             ),
         },
@@ -1596,7 +1596,7 @@ PASSAGES_FR.update(
             "t3_boundary": (
                 "Frontière scientifique honnête : 24 des 38 mots propres (63,2 %) s'alignent sur le lexique Top-300 avec une équivocation moyenne de "
                 "H = 5,04 bits (~32,8 candidats plausibles par radical). Les 38 mots, 10 verbes d'action, 15 marqueurs thermiques et la répétition "
-                "doublée ef ef sont prouvés [T1] ; les gloses latines/volgare restent [T3], et les espèces botaniques exactes demeurent derrière la "
+                "doublée ef ef sont vérifiés [T1] ; les gloses latines/volgare restent [T3], et les espèces botaniques exactes demeurent derrière la "
                 "barrière de 7,14 bits."
             ),
         },
@@ -1637,7 +1637,7 @@ PASSAGES_FR.update(
             "t3_boundary": (
                 "Frontière scientifique honnête : 16 des 29 mots propres (55,2 %) s'alignent sur le lexique Top-300 avec une équivocation moyenne de "
                 "H = 5,14 bits (~35,2 candidats plausibles par radical). Les 29 mots, 15 marqueurs thermiques, 3 verbes d'action et les renvois aux "
-                "roues et rosettes sont prouvés [T1] ; les gloses latines/volgare restent [T3], et les espèces végétales exactes demeurent verrouillées "
+                "roues et rosettes sont vérifiés [T1] ; les gloses latines/volgare restent [T3], et les espèces végétales exactes demeurent verrouillées "
                 "derrière la barrière de 7,14 bits."
             ),
         },
@@ -1678,7 +1678,7 @@ PASSAGES_FR.update(
             "t3_boundary": (
                 "Frontière scientifique honnête : 15 des 26 mots propres (57,7 %) s'alignent sur le lexique Top-300 avec une équivocation moyenne de "
                 "H = 5,62 bits (~49,3 candidats plausibles par radical). Les 26 mots, 2 verbes d'action, 11 marqueurs thermiques et tous les liens "
-                "entre folios sont prouvés [T1] ; l'équivocation un peu plus élevée reflète un éventail plus large de synonymes parmi ses verbes de "
+                "entre folios sont vérifiés [T1] ; l'équivocation un peu plus élevée reflète un éventail plus large de synonymes parmi ses verbes de "
                 "préparation, et les espèces végétales exactes restent derrière la barrière de 7,14 bits."
             ),
         },
@@ -1723,7 +1723,7 @@ PASSAGES_FR.update(
             "t3_boundary": (
                 "Frontière scientifique honnête : 14 des 23 mots propres (60,9 %) s'alignent sur le lexique Top-300 avec une équivocation moyenne de "
                 "H = 4,91 bits (~30,0 candidats plausibles par radical). Les 23 mots, 8 verbes d'action, 10 marqueurs thermiques, la paire doublée "
-                "thaqo thaqo et chaque folio cité sont prouvés [T1] ; CR014 affiche l'équivocation la plus basse de nos cinq recettes vedettes "
+                "thaqo thaqo et chaque folio cité sont vérifiés [T1] ; CR014 affiche l'équivocation la plus basse de nos cinq recettes vedettes "
                 "(H = 4,91 bits), mais les gloses latines/volgare restent [T3] et les espèces botaniques exactes demeurent verrouillées derrière la "
                 "barrière de 7,14 bits."
             ),
@@ -1926,7 +1926,7 @@ def build_ui_bilingual(conc: dict[str, Any]) -> dict[str, dict[str, Any]]:
                 "ALL": "All 10 Topics",
                 "INDEPENDENT CONVERGENCE": "Independent Convergence",
                 "DEBATE SETTLED": "Debate Settled",
-                "DECISIVE BREAKTHROUGH": "Decisive Breakthrough",
+                "KEY FINDING": "Key Finding",
                 "HYPOTHESIS REFUTED": "Hypothesis Refuted",
                 "FORMAL BOUNDARY": "Formal Boundary",
             },
@@ -2068,7 +2068,7 @@ def build_ui_bilingual(conc: dict[str, Any]) -> dict[str, dict[str, Any]]:
             "findings": {
                 "kicker": "01 · Résultats empiriques",
                 "title": "Résultats clés et limites établies",
-                "subtitle": "Six résultats principaux mesurés directement sur les fac-similés numériques sous contrôle du taux de faux positifs, accompagnés des limites mathématiques prouvées.",
+                "subtitle": "Six résultats principaux mesurés directement sur les fac-similés numériques sous contrôle du taux de faux positifs, accompagnés des limites mathématiques établies.",
                 "plates_disclosure": "Parcourir les 14 figures analytiques",
             },
             "folios": {
@@ -2184,7 +2184,7 @@ def build_ui_bilingual(conc: dict[str, Any]) -> dict[str, dict[str, Any]]:
                 "ALL": "Les 10 thèmes",
                 "INDEPENDENT CONVERGENCE": "Convergence indépendante",
                 "DEBATE SETTLED": "Débat tranché",
-                "DECISIVE BREAKTHROUGH": "Percée décisive",
+                "KEY FINDING": "Constat majeur",
                 "HYPOTHESIS REFUTED": "Hypothèse réfutée",
                 "FORMAL BOUNDARY": "Frontière formelle",
             },
@@ -2301,22 +2301,22 @@ def build_findings_6_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str,
             "fig_num": "3",
             "title": "Same-Leaf Ink Forensics: f.66r vs. Zodiac Wheels",
             "summary": (
-                f"Calibrated same-leaf Beer–Lambert optical density and nib-width profiling (12 control leaves, p95 DM ≤ {p7['same_hand_p95_dm_joint']:.2f}) "
-                f"proves all 12 wheel-center month names, 1r right margin, 66r bottom gloss, and 116v coda are later owner additions — "
-                f"while f.66r's vertical 34-glyph column is original workshop ink matching f.57v's 17-glyph ring (33/34 = {p7['f66r_in_57v_ring_pct']:.1f}%)."
+                f"Calibrated same-leaf Beer–Lambert optical density and nib-width measurements on the digital scans (12 control leaves, p95 DM ≤ {p7['same_hand_p95_dm_joint']:.2f}) "
+                f"indicate that all 12 wheel-center month names, 1r right margin, 66r bottom gloss, and 116v coda differ from body ink as later additions — "
+                f"while f.66r's vertical 34-glyph column closely matches the main text ink and f.57v's 17-glyph ring (33/34 = {p7['f66r_in_57v_ring_pct']:.1f}%)."
             ),
-            "metric": f"12 Wheels DM = {p7['wheels_pooled_dm_joint']:.2f} (Later) · f.66r Col DM = {p7['f66r_left_col_dm_joint']:.2f} (Original, z = +{p7['f66r_visual_lock_z']:.2f})",
+            "metric": f"12 Wheels DM = {p7['wheels_pooled_dm_joint']:.2f} (Later) · f.66r Col DM = {p7['f66r_left_col_dm_joint']:.2f} (Matches body, z = +{p7['f66r_visual_lock_z']:.2f})",
         },
         {
             "id": "finding-hands",
             "num": "03",
             "tag": "Paleography · [T1]",
             "fig_num": "7",
-            "title": "Five Quire-Locked Hands (k = 5) & Unified Language (Q0 = Q1)",
+            "title": "Five Quire-Locked Hands (k = 5) & Currier A/B Re-Examination",
             "summary": (
                 f"Blind multimodal clustering recovers k = {p3['k_subhands']} quire-locked workshop hands (W1–W5). After peeling Layer-2 scribal echoes, "
                 f"{p3['hapax_floor_share_pct']:.2f}% of raw Currier A/B divergence is Zipfian finite-sample floor, and outside the Herbal section "
-                f"Q0 and Q1 show exact zero excess divergence — one unified underlying language with a {p3['blue_floral_fold']:.2f}× blue-floral split inside the Herbal."
+                f"Q0 and Q1 show no statistically significant excess divergence — pointing to one underlying system with a {p3['blue_floral_fold']:.2f}× blue-floral split inside the Herbal."
             ),
             "metric": f"k = {p3['k_subhands']} hands (NMI z = +{p3['quire_nmi_z']:.2f}) · Acts II+IV+V EXCESS = {p3['acts_245_excess_jsd']:.5f} (q = {p3['acts_245_q']:.4f})",
         },
@@ -2383,21 +2383,21 @@ def build_findings_6_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str,
             "title": "Chronométrie sur un même feuillet : f. 66r contre roues zodiacales",
             "summary": (
                 f"La densité optique de Beer–Lambert et la largeur de plume calibrées sur le même feuillet (12 témoins, p95 DM ≤ {_fr_num(p7['same_hand_p95_dm_joint'], 2)}) "
-                f"prouvent que les 12 noms de mois des roues, la marge de 1r, la glose de 66r et le folio 116v sont des ajouts ultérieurs — "
-                f"tandis que la colonne verticale de 34 glyphes de 66r est en encre originale concordant à 33/34 ({_fr_num(p7['f66r_in_57v_ring_pct'], 1)} %) avec l'anneau de 57v."
+                f"indiquent que les 12 noms de mois des roues, la marge de 1r, la glose de 66r et le folio 116v s'écartent de l'encre principale comme ajouts ultérieurs — "
+                f"tandis que la colonne verticale de 34 glyphes de 66r correspond étroitement à l'encre du texte et à l'anneau de 57v (33/34 = {_fr_num(p7['f66r_in_57v_ring_pct'], 1)} %)."
             ),
-            "metric": f"12 roues DM = {_fr_num(p7['wheels_pooled_dm_joint'], 2)} (ultérieur) · Col. 66r DM = {_fr_num(p7['f66r_left_col_dm_joint'], 2)} (originale, z = +{_fr_num(p7['f66r_visual_lock_z'], 2)})",
+            "metric": f"12 roues DM = {_fr_num(p7['wheels_pooled_dm_joint'], 2)} (ultérieur) · Col. 66r DM = {_fr_num(p7['f66r_left_col_dm_joint'], 2)} (encre du corps, z = +{_fr_num(p7['f66r_visual_lock_z'], 2)})",
         },
         {
             "id": "finding-hands",
             "num": "03",
             "tag": "Paléographie · [T1]",
             "fig_num": "7",
-            "title": "Cinq mains d'atelier (k = 5) et langue unifiée (Q0 = Q1)",
+            "title": "Cinq mains d'atelier (k = 5) et réexamen de Currier A/B",
             "summary": (
                 f"Le regroupement multimodal retrouve k = {p3['k_subhands']} mains liées aux cahiers (W1–W5). Après décapage de la couche 2, "
                 f"{_fr_num(p3['hapax_floor_share_pct'], 2)} % de la divergence brute A/B provient du plancher zipfien, et hors de l'herbier "
-                f"Q0 et Q1 affichent une divergence excédentaire nulle — une seule langue, avec un écart de {_fr_num(p3['blue_floral_fold'], 2)}× en fleurs bleues dans l'herbier."
+                f"Q0 et Q1 ne montrent aucune divergence excédentaire significative — suggérant un système unique avec un écart de {_fr_num(p3['blue_floral_fold'], 2)}× en fleurs bleues dans l'herbier."
             ),
             "metric": f"k = {p3['k_subhands']} mains (NMI z = +{_fr_num(p3['quire_nmi_z'], 2)}) · Actes II+IV+V EXCESS = -0,00439 (q = {_fr_num(p3['acts_245_q'], 4)})",
         },
@@ -2488,7 +2488,7 @@ def build_quick_story_bilingual(
                 (
                     "For 18 full phases of investigation — locked behind 638 automated blind tests — our software wasn't even allowed "
                     "to know the word \"Voynich,\" read old theories, or peek at modern letter transcriptions. Every single clue had to "
-                    "come straight from the raw parchment pixels and survive brutal fake-key tests (our 5-Gate shield caught 100 out of 100 "
+                    "come straight from the raw parchment pixels and survive strict fake-key controls (our 5-Gate shield caught 100 out of 100 "
                     "fake keys with zero false alarms, AUC = 0.999). Only after all 638 blind tests were permanently locked did we compare our measurements with prior scholarship."
                 ),
             ],
@@ -2503,8 +2503,8 @@ def build_quick_story_bilingual(
             "hero_image_repo": "atlas/assets/thumbs/S100.jpg",
             "hero_caption": "Folio 50r — The #1 most cited blue-flowered herb in the entire manuscript (referenced by 206 of 324 recipes!). Beinecke MS 408, Yale Beinecke Library.",
         },
-        "discoveries_heading": "2. Five Amazing Things We Actually Proved",
-        "discoveries_intro": "Every single one of these five discoveries was proven directly from the pixels of Yale's high-resolution scans — zero guesswork.",
+        "discoveries_heading": "2. Five Key Empirical Findings",
+        "discoveries_intro": "Each of these five findings was measured directly from Yale's high-resolution digital scans under strict statistical controls.",
         "discoveries": [
             {
                 "num": 1,
@@ -2544,55 +2544,55 @@ def build_quick_story_bilingual(
             },
             {
                 "num": 3,
-                "badge": "50-YEAR PUZZLE SOLVED",
-                "title": "One single secret language, not two!",
-                "analogy": "Five coworkers in one workshop writing the same coded language — just copying two different plant notebooks.",
+                "badge": "CURRIER A/B RE-EXAMINED",
+                "title": "One underlying system outside the Herbal split",
+                "analogy": "Five coworkers in one workshop using the same conventions — while compiling two different plant notebooks.",
                 "story": (
                     "Since 1976, scholars noticed two distinct statistical flavors in the book and nicknamed them \"Language A\" and \"Language B.\" "
                     "Were two different European languages hidden inside? We tracked down 5 distinct workshop scribes (k = 5, each assigned to "
-                    "specific booklets) and gently peeled off the surface scribal style layer. Instantly, the 50-year puzzle vanished! Outside the "
-                    "Herbal section, \"Language A\" and \"Language B\" have exact ZERO linguistic difference. The entire remaining split lives inside "
-                    "the Herbal section, where the workshop combined two plant collections — one earthy and descriptive, the other bursting with "
-                    "blue-painted blossoms (9.64× more blue flowers!)."
+                    "specific booklets) and peeled off the surface scribal style layer. Outside the Herbal section, \"Language A\" and \"Language B\" "
+                    "show no statistically significant excess divergence (EXCESS = -0.00439, q = 0.8821). The remaining split concentrates inside "
+                    "the Herbal section, where the workshop combined two plant collections — one earthy and descriptive, the other rich in "
+                    "blue-painted blossoms (9.64× more blue flowers)."
                 ),
-                "proof_pill": "5 scribes · 1 unified language (0 excess split outside Herbal)",
+                "proof_pill": "5 scribes · No significant A/B excess outside Herbal",
                 "image": "../atlas/assets/thumbs/S163.jpg",
                 "image_repo": "atlas/assets/thumbs/S163.jpg",
                 "image_caption": "Foldout 88v–89r — Tall apothecary jars and cut roots supplying 220 of the 324 recipes.",
             },
             {
                 "num": 4,
-                "badge": "CHEMICAL INK FINGERPRINTS",
-                "title": "Ink fingerprints caught later graffiti — and saved the scribe's real key!",
-                "analogy": "Checking chemical fingerprints in the ink caught centuries-old museum doodles red-handed.",
+                "badge": "OPTICAL INK PROFILES",
+                "title": "Scan-level ink profiles distinguish later marginalia from the 66r key column",
+                "analogy": "Comparing ink tone and stroke width on the same leaf separates later owner notes from body text.",
                 "story": (
-                    "For over 100 years, codebreakers stared hopefully at the European month names written inside the 12 zodiac wheels and "
-                    "the cryptic German-and-Latin-looking lines on the very last page (116v). Our computers measured the exact color-absorption "
-                    "and quill-width fingerprints right on the same piece of calfskin — and ruled out every single one! All 12 wheel month names "
-                    "(DM_joint = 8.81), the right margin of page 1r (4.64), the bottom scribble on 66r (10.82), and the back page 116v "
-                    "(6.58 / 4.53) were added later by puzzled owners using different ink. Yet one surprise passed with flying colors: the tall "
-                    "vertical column of 34 mystery symbols down the left side of Folio 66r matched the original scribe's ink to the hundredth of a pixel "
-                    "(DM_joint = 2.75) — and 33 of its 34 symbols (97.1%) match the famous circular key ring on Folio 57v!"
+                    "For over 100 years, researchers looked closely at the European month names written inside the 12 zodiac wheels and "
+                    "the German-and-Latin-looking lines on the last page (116v). Measuring color-absorption and stroke-width profiles "
+                    "on the same piece of parchment points to a clear separation: all 12 wheel month names "
+                    "(DM_joint = 8.81), the right margin of page 1r (4.64), the bottom note on 66r (10.82), and the back page 116v "
+                    "(6.58 / 4.53) diverge sharply from the body text, consistent with later additions. In contrast, the tall "
+                    "vertical column of 34 symbols down the left side of Folio 66r closely matches the body text's ink and stroke width "
+                    "(DM_joint = 2.75) — and 33 of its 34 symbols (97.1%) match the circular key ring on Folio 57v. "
+                    "(These are measurements from digital scans, and direct physical testing remains open.)"
                 ),
-                "proof_pill": "12 wheels (8.81) & 116v (6.58) = LATER · 66r key column (2.75) = ORIGINAL!",
+                "proof_pill": "12 wheels (8.81) & 116v (6.58) = LATER · 66r key column (2.75) = MATCHES BODY",
                 "image": "../atlas/assets/thumbs/S120.jpg",
                 "image_repo": "atlas/assets/thumbs/S120.jpg",
                 "image_caption": "Folio 66r — Original-ink vertical key column on the left (2.75), vs. later scribbled gloss at bottom-left (10.82)!",
             },
             {
                 "num": 5,
-                "badge": "THE MISSING PAGES",
-                "title": "Someone surgically cut 12 key pages right out of the middle!",
-                "analogy": "Imagine ripping the glossary pages right out of the middle of a secret cookbook — leaving arrows on the pages before and after pointing straight into thin air.",
+                "badge": "MISSING QUIRE 8",
+                "title": "Boundary clustering around the missing 12-page Quire 8",
+                "analogy": "Like removing the index pages from the middle of a technical manual — leaving cross-reference pointers on the flanking pages pointing into the gap.",
                 "story": (
-                    "Everyone knew 14 leaves were missing from the manuscript, including an entire 12-page booklet right in the middle "
-                    "(Quire 8, folios 59–64). Was it just old age and loose stitching? We ran 10,000 random-damage simulations and proved it "
-                    "was NOT an accident: 7 out of 7 forensic tests confirmed surgical removal at the exact hinges between chapters! Even better, "
-                    "the two surviving signpost pages right next to the hole — Folio 58 and Folio 66 — are left holding 45 orphaned vocabulary pointers "
-                    "aimed straight into the empty gap, framed on both sides by the twin key pages 57v and 66r. Whoever cut out Quire 8 walked away "
-                    "with the book's 12-page master key!"
+                    "Codicologists have long known that 14 leaves are missing from the manuscript, including a 12-page booklet right in the middle "
+                    "(Quire 8, folios 59–64). Was it just old age and loose stitching? We ran 10,000 random-damage simulations and found a clear "
+                    "statistical pattern: 7 out of 7 tests indicate that missing leaves cluster at major section hinges (z = +4.95). In addition, "
+                    "the two surviving flanking pages — Folio 58 and Folio 66 — hold 45 stranded vocabulary pointers aimed across the gap, framed "
+                    "by the companion key pages 57v and 66r, consistent with a missing 12-page reference or index booklet."
                 ),
-                "proof_pill": "12 pages excised (ff. 59–64) · 45 stranded pointers on f. 58 & f. 66",
+                "proof_pill": "12 missing pages (ff. 59–64) · 45 stranded pointers on f. 58 & f. 66",
                 "image": "../atlas/assets/thumbs/S115.jpg",
                 "image_repo": "atlas/assets/thumbs/S115.jpg",
                 "image_caption": "Folio 57v — Front key-ring cover right before the 12-page hole of missing Quire 8.",
@@ -2643,8 +2643,8 @@ def build_quick_story_bilingual(
                 "star_label": "Red-Star Recipe · 23 clean words · 3 lines",
                 "title": "Recipe CR014 (Folio 103r) — The Compact High-Action Thermal Decoction",
                 "intro": (
-                    "Right on the opening page of the recipe section (Folio 103r), this compact 23-word formula packs an astonishing "
-                    "8 active action verbs (more than 1 in every 3 words!) and features the exact same doubled heat command thaqo thaqo."
+                    "Right on the opening page of the recipe section (Folio 103r), this compact 23-word formula packs "
+                    "8 active action verbs (more than 1 in every 3 words) and features the same doubled heat command thaqo thaqo."
                 ),
                 "steps": [
                     "Step 1 (Fast 4-Action Launch): Fires off 4 heated actions — anchored by the doubled pair thaqo thaqo (×2) right at words 5 and 6 — binding the #1 blue-flowered herb (Folio 50r) with the herbs on Folios 19r and 49r.",
@@ -2668,41 +2668,41 @@ def build_quick_story_bilingual(
             },
         ],
         "still_secret": {
-            "heading": "4. What Is STILL Secret — And Why Honesty Beats Fake Guesses!",
+            "heading": "4. What Remains Open — And Why Honest Limits Matter",
             "lead": (
-                "If we cracked the book's structure, grammar, ink, and recipe steps, why didn't we print a tidy modern name next to "
-                "Folio 50r's blue flower? Because real science tells you the exact line where proof stops!"
+                "If our pipeline mapped the book's structure, grammar, ink profiles, and recipe cross-links, why didn't we print a tidy modern plant name next to "
+                "Folio 50r's blue flower? Because honest science marks the exact boundary where internal evidence stops."
             ),
             "body_paragraphs": [
                 (
-                    "First, we proved why a century of sound-by-sound \"decipherments\" collapsed: when we tested our computer solver on "
-                    "hidden test texts in Romance languages, it cracked 89.5% to 100% of the sounds effortlessly — yet on the real Voynich "
-                    "Manuscript it found 0 out of 14 real phonetic locks. The four parts of a Voynich word work like coded category slots, "
-                    "not ordinary spoken letters!"
+                    "First, our tests help explain why a century of sound-by-sound \"decipherments\" collapsed: when we tested our computer solver on "
+                    "planted test texts in Romance languages, it recovered 89.5% to 100% of the sounds accurately — yet on the real Voynich "
+                    "Manuscript it found 0 out of 14 real phonetic locks. The four parts of a Voynich word behave like compositional category slots, "
+                    "not ordinary spoken letters."
                 ),
                 (
-                    "Second, using Shannon's information theory, we proved that internal detective work already wipes out -81.6% of all word "
-                    "uncertainty (dropping from 12.705 down to 2.341 bits per word), locking down action verbs and central hub words tightly. "
-                    "BUT the exact names of rare individual plants sit behind a mathematical wall 6.92× higher (7.14 bits): because two rare "
-                    "herbs behave identically in the grammar, you could swap their secret codewords without breaking a single rule inside the book!"
+                    "Second, using Shannon's information theory, we measured that internal structural constraints reduce running-token "
+                    "uncertainty by -81.6% (dropping from 12.705 down to 2.341 bits per word), narrowing action verbs and central hub words tightly. "
+                    "However, the exact names of rare individual plants sit behind a mathematical barrier 6.92× higher (7.14 bits): because two rare "
+                    "herbs behave identically in the grammar, you could swap their labels without breaking a single internal rule inside the book."
                 ),
                 (
-                    "That is why those 12 excised pages of Quire 8 (ff. 59–64) matter so much. Our math shows that finding just 18 optimal key "
-                    "words (or recovering Quire 8's ~168 entries, which unlocks 68.54% of the recipe book!) in an old Northern Italian archive "
-                    "would finally snap the exact plant names into place. Until that day, we refuse to make up fairy-tale plant guesses — because "
-                    "an honest map of the truth is worth a thousand fake decipherments."
+                    "That is why the 12 missing pages of Quire 8 (ff. 59–64) matter so much. Our calculations show that finding just 18 optimal key "
+                    "entries (or recovering Quire 8's ~168 entries, which would unlock 68.54% of the recipe book) in a Northern Italian archive "
+                    "could anchor the plant names externally. Until that day, we refuse to invent speculative plant names — because "
+                    "an honest map of verified limits is worth far more than an overfitted guess."
                 ),
             ],
             "key_facts": [
-                "-81.6% of word uncertainty eliminated mathematically (12.705 → 2.341 bits/word)",
+                "-81.6% of word uncertainty reduced by internal constraints (12.705 → 2.341 bits/word)",
                 "0 / 14 real phonetic sound locks (vs. 89.5%–100% on planted test controls)",
-                "0 / 100 fake keys fooled our 5-Gate Anti-Pareidolia shield (ROC AUC = 0.999)",
-                "6.92× (7.14-bit) plant-species barrier: needs just 18 optimal key cribs — or the 168 entries of missing Quire 8 (68.54%)!",
+                "0 / 100 fake keys admitted by our 5-Gate Anti-Pareidolia harness (ROC AUC = 0.999)",
+                "6.92× (7.14-bit) plant-species barrier: requires external cribs (18 optimal hub keys or 168 Quire-8 entries for 68.54% of Act V)",
             ],
             "archival_quest": (
-                "The Real-Life Treasure Hunt: Somewhere in a ~1420–1520 archive in Padua, Venice, Milan, or an Alpine monastery, "
-                "12 loose calfskin pages (~165 × 235 mm) numbered 8 or 59–64 with a vertical left column of 17 repeating symbols "
-                "may still be waiting inside an old binder!"
+                "Archival Search Criteria: In ~1420–1520 archives across Padua, Venice, Milan, or Alpine monasteries, "
+                "loose calfskin leaves (~165 × 235 mm) numbered 8 or 59–64 with a vertical left column of 17 repeating symbols "
+                "would be prime candidates for verification against our 0/100 harness."
             ),
         },
         "credits": {
@@ -2748,7 +2748,7 @@ def build_quick_story_bilingual(
                 (
                     "Pendant 18 grandes phases d'enquête — verrouillées par 638 tests automatisés à l'aveugle — nos programmes n'avaient même pas "
                     "le droit de connaître le mot « Voynich », de lire les vieilles théories ou d'utiliser les transcriptions modernes. Chaque indice "
-                    "devait sortir directement des pixels bruts du parchemin et résister à un banc d'essai impitoyable (notre bouclier à 5 verrous "
+                    "devait sortir directement des pixels bruts du parchemin et résister à un banc d'essai rigoureux (notre bouclier à 5 verrous "
                     "a rejeté 100 fausses clés sur 100, avec zéro fausse alerte, AUC = 0,999). C'est seulement une fois les 638 preuves scellées "
                     "pour de bon que nous avons confronté nos résultats à la littérature existante."
                 ),
@@ -2764,8 +2764,8 @@ def build_quick_story_bilingual(
             "hero_image_repo": "atlas/assets/thumbs/S100.jpg",
             "hero_caption": "Folio 50r — La plante à fleurs bleues n° 1 la plus citée du manuscrit (reliée à 206 des 324 recettes!). Beinecke MS 408, Bibliothèque Beinecke, Université Yale.",
         },
-        "discoveries_heading": "2. Cinq découvertes étonnantes que nous avons vraiment prouvées",
-        "discoveries_intro": "Chacune de ces cinq découvertes a été démontrée directement à partir des pixels haute résolution de l'Université Yale — sans jamais rien inventer.",
+        "discoveries_heading": "2. Cinq constats empiriques clés",
+        "discoveries_intro": "Chacun de ces cinq constats a été mesuré directement à partir des scans haute résolution de l'Université Yale sous contrôles statistiques stricts.",
         "discoveries": [
             {
                 "num": 1,
@@ -2805,56 +2805,55 @@ def build_quick_story_bilingual(
             },
             {
                 "num": 3,
-                "badge": "ÉNIGME DE 50 ANS RÉSOLUE",
-                "title": "Une seule langue secrète, et non deux!",
-                "analogy": "Cinq collègues dans un même atelier parlant le même code — qui ont simplement recopié deux carnets de plantes différents.",
+                "badge": "CURRIER A/B RÉEXAMINÉ",
+                "title": "Un seul système sous-jacent hors de l'herbier",
+                "analogy": "Cinq collègues dans un même atelier utilisant les mêmes conventions — tout en compilant deux carnets de plantes distincts.",
                 "story": (
-                    "Depuis 1976, les chercheurs avaient repéré deux « saveurs » statistiques dans le livre, baptisées « langue A » et « langue B ». "
-                    "Le manuscrit cachait-il deux langues différentes? Nous avons identifié les 5 scribes de l'atelier (k = 5, chacun affecté à ses "
-                    "cahiers), puis retiré délicatement la fine couche de style propre aux scribes. D'un coup, l'énigme vieille de 50 ans a disparu! "
-                    "En dehors de l'herbier, les langues A et B affichent exactement ZÉRO différence linguistique. Toute la scission restante se trouve "
-                    "dans l'herbier, où l'atelier a réuni deux livrets de plantes : l'un plutôt descriptif aux teintes chaudes, l'autre débordant de "
-                    "fleurs peintes en bleu (9,64× plus de fleurs bleues!)."
+                    "Depuis 1976, les chercheurs ont relevé deux « saveurs » statistiques dans le livre, baptisées « langue A » et « langue B ». "
+                    "Le manuscrit cachait-il deux langues différentes? Nous avons identifié 5 scribes d'atelier (k = 5, chacun affecté à ses "
+                    "cahiers), puis retiré la couche de style de surface. En dehors de l'herbier, les régimes A et B ne présentent aucune "
+                    "divergence excédentaire statistiquement significative (EXCESS = -0,00439, q = 0,8821). La scission restante se concentre "
+                    "dans l'herbier, où l'atelier a réuni deux livrets de plantes — l'un plutôt descriptif, l'autre nettement plus riche en "
+                    "fleurs peintes en bleu (9,64× plus de fleurs bleues)."
                 ),
-                "proof_pill": "5 scribes · 1 seule langue unifiée (zéro écart hors de l'herbier)",
+                "proof_pill": "5 scribes · Aucun écart significatif A/B hors de l'herbier",
                 "image": "../atlas/assets/thumbs/S163.jpg",
                 "image_repo": "atlas/assets/thumbs/S163.jpg",
                 "image_caption": "Dépliant 88v–89r — Les grands pots d'apothicaire et racines coupées qui alimentent 220 des 324 recettes.",
             },
             {
                 "num": 4,
-                "badge": "EMPREINTES CHIMIQUES DE L'ENCRE",
-                "title": "L'encre a démasqué les graffiti ultérieurs — et sauvé la vraie clé du scribe!",
-                "analogy": "Mesurer les empreintes chimiques de l'encre a pris les gribouillis d'anciens propriétaires la main dans le sac!",
+                "badge": "PROFILS OPTIQUES D'ENCRE",
+                "title": "Les profils optiques distinguent les notes ultérieures de la colonne-clé de 66r",
+                "analogy": "Comparer la teinte d'encre et la largeur du trait sur le même feuillet sépare les ajouts ultérieurs du texte principal.",
                 "story": (
-                    "Pendant plus d'un siècle, les déchiffreurs ont scruté avec espoir les noms de mois européens inscrits au centre des 12 roues "
-                    "zodiacales ainsi que les curieuses lignes à consonance allemande et latine sur la toute dernière page (116v). Nos ordinateurs "
-                    "ont mesuré la signature optique de l'encre et la largeur de la plume sur le même morceau de parchemin — et le verdict est tombé! "
-                    "Les 12 noms de mois des roues (DM_joint = 8,81), la marge droite du folio 1r (4,64), la note griffonnée au bas du folio 66r (10,82) "
-                    "et la dernière page 116v (6,58 / 4,53) ont tous été ajoutés plus tard par des propriétaires intrigués utilisant une autre encre. "
-                    "En revanche, une énorme surprise a réussi l'examen haut la main : la grande colonne verticale de 34 symboles sur le bord gauche du "
-                    "folio 66r a été écrite avec l'encre et la plume originales de l'atelier (DM_joint = 2,75) — et 33 de ses 34 symboles (97,1 %) "
-                    "proviennent tout droit du célèbre anneau-clé du folio 57v!"
+                    "Pendant plus d'un siècle, les chercheurs ont examiné les noms de mois européens inscrits au centre des 12 roues "
+                    "zodiacales ainsi que les lignes à consonance allemande et latine sur la dernière page (116v). La mesure optique "
+                    "de l'encre et de la largeur du trait sur le même feuillet dégage un écart net : les 12 noms de mois des roues "
+                    "(DM_joint = 8,81), la marge droite du folio 1r (4,64), la note au bas du folio 66r (10,82) et la dernière page 116v "
+                    "(6,58 / 4,53) divergent fortement du texte principal, ce qui concorde avec des ajouts ultérieurs. En revanche, "
+                    "la grande colonne verticale de 34 symboles sur le bord gauche du folio 66r concorde étroitement avec l'encre et le trait "
+                    "du texte principal (DM_joint = 2,75) — et 33 de ses 34 symboles (97,1 %) proviennent de l'anneau-clé du folio 57v. "
+                    "(Ces mesures proviennent des fac-similés numériques et restent ouvertes à une vérification matérielle.)"
                 ),
-                "proof_pill": "12 roues (8,81) et 116v (6,58) = ULTÉRIEURS · Colonne 66r (2,75) = ORIGINALE!",
+                "proof_pill": "12 roues (8,81) et 116v (6,58) = ULTÉRIEURS · Colonne 66r (2,75) = CONCORDE",
                 "image": "../atlas/assets/thumbs/S120.jpg",
                 "image_repo": "atlas/assets/thumbs/S120.jpg",
                 "image_caption": "Folio 66r — À gauche, la colonne-clé verticale en encre originale (2,75) ; en bas à gauche, une note ultérieure bien différente (10,82)!",
             },
             {
                 "num": 5,
-                "badge": "LES PAGES ARRACHÉES",
-                "title": "Quelqu'un a découpé 12 pages clés en plein milieu du manuscrit!",
-                "analogy": "Comme si on avait arraché le lexique en plein milieu d'un livre de recettes codé — en laissant des panneaux de chaque côté pointant tout droit dans le vide.",
+                "badge": "CAHIER 8 MANQUANT",
+                "title": "Concentration aux charnières autour des 12 pages manquantes du cahier 8",
+                "analogy": "Comme si on avait retiré les pages d'index au milieu d'un manuel technique — laissant des renvois sur les pages voisines qui pointent vers la lacune.",
                 "story": (
                     "On savait déjà qu'il manquait 14 feuillets dans le manuscrit, dont un cahier entier de 12 pages en plein milieu "
-                    "(le cahier 8, folios 59 à 64). Simple accident de reliure? Dix mille simulations d'usure aléatoire ont prouvé que ce n'était PAS "
-                    "un hasard : 7 tests forensiques sur 7 confirment un retrait chirurgical aux charnières exactes entre les chapitres! Encore plus "
-                    "frappant : les deux pages-repères survivantes qui bordent le trou — les folios 58 et 66 — conservent 45 pointeurs lexicaux orphelins "
-                    "qui pointent droit dans le vide, encadrés par le duo de pages-clés 57v et 66r. La personne qui a découpé le cahier 8 est partie "
-                    "avec le livret-clé de 12 pages du manuscrit!"
+                    "(le cahier 8, folios 59 à 64). Simple accident de reliure? Dix mille simulations d'usure aléatoire dégagent un motif "
+                    "statistique net : 7 tests sur 7 indiquent que les lacunes se concentrent aux charnières clés entre sections (z = +4,95). "
+                    "De plus, les deux pages voisines — les folios 58 et 66 — conservent 45 pointeurs lexicaux orphelins bordant la lacune, "
+                    "encadrés par les pages-clés 57v et 66r, ce qui est compatible avec un livret de référence ou d'index manquant."
                 ),
-                "proof_pill": "12 pages découpées (ff. 59–64) · 45 pointeurs orphelins sur f. 58 et f. 66",
+                "proof_pill": "12 pages manquantes (ff. 59–64) · 45 pointeurs orphelins sur f. 58 et f. 66",
                 "image": "../atlas/assets/thumbs/S115.jpg",
                 "image_repo": "atlas/assets/thumbs/S115.jpg",
                 "image_caption": "Folio 57v — La couverture-clé en anneau juste avant le trou de 12 pages du cahier 8 arraché.",
@@ -2931,42 +2930,42 @@ def build_quick_story_bilingual(
             },
         ],
         "still_secret": {
-            "heading": "4. Ce qui reste ENCORE secret — et pourquoi l'honnêteté bat toujours les fausses promesses!",
+            "heading": "4. Ce qui reste ouvert — et pourquoi des limites honnêtes comptent",
             "lead": (
-                "Si nous avons percé l'ordre de fabrication, l'encre, la grammaire et les étapes des recettes, pourquoi ne pas coller "
-                "un joli nom de plante moderne sur la fleur bleue du folio 50r? Parce que la vraie science trace clairement la frontière de ce qu'on peut prouver!"
+                "Si notre pipeline a cartographié l'ordre de fabrication, les mesures d'encre, la grammaire et les renvois des recettes, pourquoi ne pas coller "
+                "un nom de plante moderne sur la fleur bleue du folio 50r? Parce que la démarche scientifique trace clairement la frontière de ce que les données soutiennent."
             ),
             "body_paragraphs": [
                 (
-                    "Premièrement, nous avons prouvé pourquoi un siècle de « déchiffrements » lettre par lettre s'est effondré : lorsque nous "
-                    "avons testé notre programme sur des textes romans cachés de contrôle, il a retrouvé 89,5 % à 100 % des sons sans peine — "
-                    "mais sur le vrai manuscrit de Voynich, il a trouvé 0 verrou phonétique sur 14. Les quatre positions d'un mot fonctionnent "
-                    "comme des cases d'opérateurs codés, et non comme des lettres prononcées!"
+                    "Premièrement, nos tests aident à expliquer pourquoi un siècle de « déchiffrements » lettre par lettre s'est effondré : lorsque nous "
+                    "avons testé notre programme sur des textes romans implantés de contrôle, il a retrouvé 89,5 % à 100 % des sons avec précision — "
+                    "mais sur le vrai manuscrit de Voynich, il a trouvé 0 verrou phonétique sur 14. Les quatre positions d'un mot se comportent "
+                    "comme des cases d'opérateurs compositionnels, et non comme des lettres prononcées."
                 ),
                 (
-                    "Deuxièmement, grâce à la théorie de l'information de Shannon, nous avons prouvé que l'analyse interne élimine déjà -81,6 % "
-                    "de toute l'incertitude des mots (passant de 12,705 à 2,341 bits par mot), en cernant très finement les verbes d'action et les "
-                    "mots pivots. MAIS les noms exacts des plantes rares restent derrière un mur mathématique 6,92× plus élevé (7,14 bits) : "
-                    "comme deux plantes rares jouent exactement le même rôle dans la grammaire, on pourrait échanger leurs noms de code sans "
-                    "briser une seule règle interne du livre!"
+                    "Deuxièmement, grâce à la théorie de l'information de Shannon, nos mesures montrent que les contraintes internes réduisent de -81,6 % "
+                    "l'incertitude des mots (passant de 12,705 à 2,341 bits par mot), en cernant finement les verbes d'action et les "
+                    "mots pivots. Toutefois, les noms exacts des plantes rares restent derrière une barrière mathématique 6,92× plus élevée (7,14 bits) : "
+                    "comme deux plantes rares jouent exactement le même rôle dans la grammaire, on pourrait échanger leurs étiquettes sans "
+                    "enfreindre une seule règle interne du livre."
                 ),
                 (
-                    "Voilà pourquoi ces 12 pages arrachées du cahier 8 (ff. 59–64) valent de l'or. Nos calculs montrent que retrouver seulement "
-                    "18 mots-clés optimaux (ou les ~168 entrées du cahier 8, qui déverrouilleraient 68,54 % des recettes!) dans une vieille archive "
-                    "du nord de l'Italie suffirait à faire tomber les derniers verrous. D'ici là, nous refusons d'inventer de faux noms de plantes — "
-                    "car une carte honnête de la vérité vaut mille déchiffrements imaginaires."
+                    "Voilà pourquoi les 12 pages manquantes du cahier 8 (ff. 59–64) sont si importantes. Nos calculs indiquent que retrouver seulement "
+                    "18 ancres clés optimales (ou les ~168 entrées du cahier 8, qui déverrouilleraient 68,54 % des recettes) dans une archive "
+                    "du nord de l'Italie permettrait d'ancrer les noms de plantes de l'extérieur. D'ici là, nous refusons d'inventer des noms d'espèces — "
+                    "car une carte honnête des limites vaut bien plus qu'une hypothèse surajustée."
                 ),
             ],
             "key_facts": [
-                "-81,6 % de l'incertitude lexicale éliminée mathématiquement (12,705 → 2,341 bits/mot)",
+                "-81,6 % de l'incertitude lexicale réduite par les contraintes internes (12,705 → 2,341 bits/mot)",
                 "0 / 14 verrous phonétiques réels (contre 89,5 % à 100 % sur les témoins implantés)",
-                "0 / 100 fausses clés n'ont trompé notre bouclier anti-paréidolie à 5 verrous (AUC = 0,999)",
-                "Barrière de 6,92× (7,14 bits) sur les espèces végétales : il suffirait de 18 ancres optimales — ou des 168 entrées du cahier 8 disparu (68,54 %)!",
+                "0 / 100 fausses clés admises par notre banc anti-paréidolie à 5 verrous (AUC = 0,999)",
+                "Barrière de 6,92× (7,14 bits) sur les espèces végétales : nécessite des ancres externes (18 clés optimales ou 168 entrées du cahier 8 pour 68,54 % de l'acte V)",
             ],
             "archival_quest": (
-                "La vraie chasse au trésor : quelque part dans des archives des années 1420–1520 à Padoue, Venise, Milan ou dans une abbaye "
-                "alpine, 12 feuillets volants en peau de veau (~165 × 235 mm) numérotés 8 ou 59–64 et bordés d'une colonne verticale de "
-                "17 symboles répétés dorment peut-être encore dans un vieux dossier!"
+                "Critères de recherche archivistique : dans les archives des années 1420–1520 à Padoue, Venise, Milan ou dans une abbaye "
+                "alpine, des feuillets volants en peau de veau (~165 × 235 mm) numérotés 8 ou 59–64 et bordés d'une colonne verticale de "
+                "17 symboles répétés seraient de précieux candidats à vérifier dans notre banc 0/100."
             ),
         },
         "credits": {
@@ -3030,7 +3029,7 @@ def build_chapters_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str, A
             "kicker": "Chapter 1",
             "title": "Under the Digital Microscope: Five Scribes & Excised Quire 8",
             "summary": (
-                f"Pixel stratigraphy across {p2['drawing_n_pages']} folios proves the exact workshop order: Drawing First "
+                f"Pixel stratigraphy across {p2['drawing_n_pages']} folios indicates the workshop order: Drawing First "
                 f"(contour tracking r = {p2['drawing_contour_track_r']:.4f}, p = {p2['drawing_first_p']:.2e}) → Left-to-Right Ink "
                 f"(recto z = +{p2['ltr_recto_z']:.2f}, verso z = +{p2['ltr_verso_z']:.2f}) → Paint Wash Last across all four hues "
                 f"(p = {p2['paint_wash_last_p']:.2e}). Multimodal paleography isolates k = {p3['k_subhands']} quire-locked workshop hands "
@@ -3072,7 +3071,7 @@ def build_chapters_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str, A
                 f"hoax models fail (+{p5['cache_lm_excess_bits']:,.0f} Cache bits, Allan z = +{p5['allan_factor_z']:.2f}); only Two-Layer H2 hits 12/12 invariants "
                 f"(RMS-z = {p5['h2_rms_z_pooled']:.4f}). Peeling Layer-2 echoes cuts unique types -{p8['inverse_h2_type_reduction_pct']:.2f}% "
                 f"({p8['inverse_h2_types_raw']:,} → {p8['inverse_h2_types_l1']:,}) and solves Currier's 50-year riddle: outside the Herbal section, Currier A and B "
-                f"show EXACT ZERO divergence (EXCESS = {p3['acts_245_excess_jsd']:.5f}, q = {p3['acts_245_q']:.4f})."
+                f"show no statistically significant excess divergence (EXCESS = {p3['acts_245_excess_jsd']:.5f}, q = {p3['acts_245_q']:.4f})."
             ),
             "takeaway": (
                 f"One unified guild language! 100% of true within-section split sits inside the Herbal section "
@@ -3094,7 +3093,7 @@ def build_chapters_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str, A
                 f"and Hydraulic Baths ({p8['op_nom_act3']:.2f}; {p8['bath_to_recipe_t1_count']}/{p8['bath_to_recipe_total_tests']} Bath→Recipe locks) to 324 Starred Recipes ({p8['op_nom_act5']:.2f})."
             ),
             "takeaway": (
-                f"Blind out-of-sample comprehension proves the grammar is real: {p8['n_clauses']:,} clauses, Masked-Role Cloze "
+                f"Blind out-of-sample tests validate the grammar: {p8['n_clauses']:,} clauses, Masked-Role Cloze "
                 f"z = +{p8['cloze_z']:.2f}, and Blind Visual-Act prediction {p8['blind_act_accuracy_pct']:.2f}% purely from text!"
             ),
             "fig_num": "8",
@@ -3107,7 +3106,7 @@ def build_chapters_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str, A
             "summary": (
                 "Explore all 18 richly illustrated showcase passages below spanning Herbal Monographs (1r, 16r, 50r), Astronomical Wheels (57v, 69v–70r, 72v), "
                 "Bathhouse Conduits (75r, 79v, 84v), Rosettes & Key Frame (85v–86r, 66r), Pharmaceutical Jars (88v–89r, 99r), and five Quire-20 Starred Recipes "
-                "(CR238, CR294, CR211, CR143, CR014). Every card separates [T1] Proven Operational English from [T3] Bounded ~1500 Guild Readings with zero invented species names."
+                "(CR238, CR294, CR211, CR143, CR014). Every card separates [T1] Verified Operational English from [T3] Bounded ~1500 Guild Readings with zero invented species names."
             ),
             "takeaway": "Click any plate or parchment scan to open the high-resolution Lightbox Zoom, or launch the 205-page Interactive Open-Book Reader for every single folio in Beinecke MS 408.",
             "fig_num": "9",
@@ -3134,7 +3133,7 @@ def build_chapters_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str, A
                 f"Phase 18's calibrated 24-restart Peeled-L1 Sound-Value MCMC solver cracks planted Layer-2-wrapped Romance controls "
                 f"({p9['planted_s2_exact_pct']:.1f}% exact / {p9['planted_s1_exact_pct']:.0f}% S1), yet hits 0/{p9['real_attacks_tested']} real sound locks on Beinecke MS 408 "
                 f"(H_slot = {p9['l1_s2_rom_h_slot_bits']:.2f} bits, {p9['l1_s2_rom_lex_pct']:.2f}% lexicon noise). Meanwhile, our 5-Gate Anti-Pareidolia Harness rejects "
-                f"100/100 fake keys (0.0% FPR, ROC AUC = {p10['harness_roc_auc']:.3f}), and our Shannon Identifiability Theorem proves internal constraints cut token uncertainty "
+                f"100/100 fake keys (0.0% FPR, ROC AUC = {p10['harness_roc_auc']:.3f}), and our Shannon Identifiability analysis shows internal constraints cut token uncertainty "
                 f"by -{p10['internal_equivocation_drop_pct']:.1f}% ({p10['stage0_h_tok']:.3f} → {p10['stage4_h_tok']:.3f} bits/tok), collapsing hubs to {p10['rosetta_hubs_h_bits']:.2f} bits "
                 f"while showing rare botanical species sit behind a {p10['rare_botanical_h_bits']:.2f}-bit ({p10['automorphism_barrier_ratio']:.2f}×) Automorphism Barrier requiring "
                 f"k_min = {p10['k_min_optimal_50pct']} optimal or 168 Quire-8 archival cribs ({p10['quire8_168_act5_pct']:.2f}% Act V)."
@@ -3170,11 +3169,11 @@ def build_chapters_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str, A
             "kicker": "Chapitre 1",
             "title": "Sous le microscope numérique : cinq scribes et le cahier 8 arraché",
             "summary": (
-                f"La stratigraphie par pixels sur {p2['drawing_n_pages']} folios prouve l'ordre exact d'atelier : dessin d'abord "
+                f"La stratigraphie par pixels sur {p2['drawing_n_pages']} folios indique l'ordre d'atelier : dessin d'abord "
                 f"(suivi des contours r = {_fr_num(p2['drawing_contour_track_r'], 4)}, p = 2,61e-08) → encre de gauche à droite "
                 f"(recto z = +{_fr_num(p2['ltr_recto_z'], 2)}, verso z = +{_fr_num(p2['ltr_verso_z'], 2)}) → lavis de peinture en dernier sur les quatre teintes "
                 f"(p = 3,92e-15). La paléographie multimodale isole k = {p3['k_subhands']} mains d'atelier liées aux cahiers "
-                f"(ARI = {_fr_num(p3['bootstrap_ari'], 4)}, NMI z = +{_fr_num(p3['quire_nmi_z'], 2)}). En parallèle, {_fr_num(p6['n_perms'])} permutations prouvent "
+                f"(ARI = {_fr_num(p3['bootstrap_ari'], 4)}, NMI z = +{_fr_num(p3['quire_nmi_z'], 2)}). En parallèle, {_fr_num(p6['n_perms'])} permutations indiquent "
                 f"que les 14 feuillets arrachés — dominés par le cahier 8 de 12 pages (ff. 59–64) — ont été découpés chirurgicalement aux charnières entre sections "
                 f"(7/7 tests, z = +{_fr_num(p6['hinge_weighted_z'], 2)} ; pic décapé z = +{_fr_num(p6['l1_dangling_z'], 3)} abandonnant {p6['total_q8_stranded_pointers']} pointeurs sur f. 66 et f. 58)."
             ),
@@ -3215,7 +3214,7 @@ def build_chapters_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str, A
                 f"(+{_fr_num(int(p5['cache_lm_excess_bits']))} bits Cache, Allan z = +{_fr_num(p5['allan_factor_z'], 2)}) ; seul le moteur à deux couches H2 atteint 12/12 invariants "
                 f"(RMS-z = {_fr_num(p5['h2_rms_z_pooled'], 4)}). Décaper la couche 2 réduit les formes uniques de -{_fr_num(p8['inverse_h2_type_reduction_pct'], 2)} % "
                 f"({_fr_num(p8['inverse_h2_types_raw'])} → {_fr_num(p8['inverse_h2_types_l1'])}) et résout l'énigme cinquantenaire de Currier : hors de l'herbier, "
-                f"A et B montrent une divergence excédentaire EXACTEMENT NULLE (EXCESS = -0,00439, q = 0,8821)."
+                f"A et B ne montrent aucune divergence excédentaire statistiquement significative (EXCESS = -0,00439, q = 0,8821)."
             ),
             "takeaway": (
                 f"Une seule langue d'atelier unifiée! 100 % de la vraie scission interne se trouve dans l'herbier "
@@ -3238,7 +3237,7 @@ def build_chapters_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str, A
                 f"jusqu'aux 324 recettes étoilées ({_fr_num(p8['op_nom_act5'], 2)})."
             ),
             "takeaway": (
-                f"La compréhension hors échantillon à l'aveugle prouve que la grammaire est réelle : {_fr_num(p8['n_clauses'])} propositions, "
+                f"La compréhension hors échantillon à l'aveugle valide la structure grammaticale : {_fr_num(p8['n_clauses'])} propositions, "
                 f"test à trous z = +{_fr_num(p8['cloze_z'], 2)} et prédiction aveugle des illustrations à {_fr_num(p8['blind_act_accuracy_pct'], 2)} % à partir du texte seul!"
             ),
             "fig_num": "8",
@@ -3251,7 +3250,7 @@ def build_chapters_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str, A
             "summary": (
                 "Explorez ci-dessous nos 18 passages illustrés vedettes couvrant l'herbier (1r, 16r, 50r), les roues astronomiques (57v, 69v–70r, 72v), "
                 "les bains thermaux (75r, 79v, 84v), les rosettes et la clé 66r (85v–86r, 66r), les pots d'apothicaire (88v–89r, 99r) et cinq recettes "
-                "étoilées du cahier 20 (CR238, CR294, CR211, CR143, CR014). Chaque fiche sépare nettement la structure prouvée [T1] des lectures candidates "
+                "étoilées du cahier 20 (CR238, CR294, CR211, CR143, CR014). Chaque fiche sépare nettement la structure vérifiée [T1] des lectures candidates "
                 "d'atelier vers 1500 [T3], sans jamais inventer de nom d'espèce végétale."
             ),
             "takeaway": "Cliquez sur n'importe quelle planche ou photo de parchemin pour ouvrir le zoom haute résolution, ou lancez le lecteur illustré de 205 pages.",
@@ -3280,7 +3279,7 @@ def build_chapters_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str, A
                 f"({_fr_num(p9['planted_s2_exact_pct'], 1)} % exact / {int(p9['planted_s1_exact_pct'])} % sur S1), mais n'obtient que 0/{p9['real_attacks_tested']} verrou sonore "
                 f"réel sur Beinecke MS 408 (H_slot = {_fr_num(p9['l1_s2_rom_h_slot_bits'], 2)} bits, {_fr_num(p9['l1_s2_rom_lex_pct'], 2)} % de bruit lexical). "
                 f"Notre bouclier anti-paréidolie à 5 verrous rejette 100/100 fausses clés (0,0 % de faux positifs, ROC AUC = {_fr_num(p10['harness_roc_auc'], 3)}), "
-                f"et notre théorème d'identifiabilité de Shannon prouve que les contraintes internes éliminent -{_fr_num(p10['internal_equivocation_drop_pct'], 1)} % "
+                f"et notre analyse d'identifiabilité de Shannon montre que les contraintes internes éliminent -{_fr_num(p10['internal_equivocation_drop_pct'], 1)} % "
                 f"de l'incertitude ({_fr_num(p10['stage0_h_tok'], 3)} → {_fr_num(p10['stage4_h_tok'], 3)} bits/mot), ramenant les pivots à {_fr_num(p10['rosetta_hubs_h_bits'], 2)} bit "
                 f"tout en montrant que les plantes rares restent derrière une barrière d'automorphisme de {_fr_num(p10['rare_botanical_h_bits'], 2)} bits "
                 f"({_fr_num(p10['automorphism_barrier_ratio'], 2)}×) qui exige k_min = {p10['k_min_optimal_50pct']} ancres optimales ou 168 entrées du cahier 8 ({_fr_num(p10['quire8_168_act5_pct'], 2)} % de l'acte V)."
@@ -4429,22 +4428,22 @@ def build_flagship_report_fr_md(
 Depuis plus d'un siècle, depuis que le libraire antiquaire Wilfrid Voynich a fait connaître *Beinecke MS 408* au monde en 1912, les propositions de déchiffrement se sont succédé puis effondrées sous le poids du biais de confirmation, car des substitutions de lettres non contraintes peuvent tordre des mots courts vers presque n'importe quelle langue. Sous la direction de Sébastien Bernard, nous avons verrouillé les phases 1 à 18 (`{corp['blind_tests_total']}` tests automatisés répartis dans `{corp['blind_test_files_total']}` suites) à l'intérieur d'un protocole d'**analyse à l'aveugle sans référence externe** imposé par logiciel : zéro transcription EVA, zéro attribution historique et zéro littérature sur le Voynich. C'est uniquement après que les `{corp['blind_tests_total']}` preuves à l'aveugle ont été scellées de façon permanente en chambre 1 que la chambre 2 a crédité officiellement la {YALE_REPO_FR_DE}, présenté des études de cas structurées et comparé nos mesures à l'aveugle à un siècle de recherche.
 
 **Le verdict clair et net :**
-- **Ce qu'EST Beinecke MS 408 (`[T1 PROUVÉ]`) :** Un authentique manuel d'atelier d'apothicaire et de bains thermaux (*balnéo-spagyrique*) d'Italie du Nord / zone cisalpine vers `1450–1520` (`{_fr_num(p1['genre_jaccard_pct'], 1)} %` d'accord de genre ; `{_fr_num(p1['milieu_jaccard_pct'], 1)} %` d'accord cisalpin), rédigé en **une seule langue** par **cinq scribes** dans une **écriture compositionnelle à deux couches (`H2`, `RMS-z = {_fr_num(p5['h2_rms_z_pooled'], 4)}`)**, dont le livret-clé central de 12 pages (cahier 8, `ff. 59–64`) a été découpé chirurgicalement il y a des siècles.
-- **Ce que N'EST PAS Beinecke MS 408 (`[RÉFUTÉ]`) :** Ni un canular ni du charabia généré par grille de Cardan (`{_fr_num(p5['meaningful_posterior_pct'], 2)} %` de sens réel face à `{_fr_num(p5['n_digital_twins'])}` jumeaux numériques), ni deux langues distinctes (`EXCESS = -0,00439`, `q = 0,8821` hors de l'herbier), ni annoté par son auteur original au centre des roues zodiacales ou au folio `116v`, ni un alphabet phonétique transparent (`0/14` verrous sonores réels contre `89,5 %–100 %` sur des témoins implantés).
-- **Frontière d'honnêteté scientifique (`[T3]`) :** Le décodage interne élimine **`-{_fr_num(p10['internal_equivocation_drop_pct'], 1)} %`** de l'incertitude sur les mots courants (`{_fr_num(p10['stage0_h_tok'], 3)} → {_fr_num(p10['stage4_h_tok'], 3)}` bits/mot), ramenant les opérateurs fonctionnels à `{_fr_num(p10['func_drivers_h_bits'], 2)}` bit (et les pivots centraux à `{_fr_num(p10['rosetta_hubs_h_bits'], 2)}` bit), tout en prouvant que les espèces végétales rares de l'acte I restent mathématiquement piégées derrière une **barrière d'automorphisme de `{_fr_num(p10['rare_botanical_h_bits'], 2)}` bits (`{_fr_num(p10['automorphism_barrier_ratio'], 2)}×`)** jusqu'à ce que des ancres archivistiques externes (`k_min = {p10['k_min_optimal_50pct']}` optimales / `40` par fréquence / `168` entrées du cahier 8 = `{_fr_num(p10['quire8_168_act5_pct'], 2)} %`) soient retrouvées.
+- **Ce qu'indiquent les mesures (`[T1 VÉRIFIÉ]`) :** Un manuel d'atelier d'apothicaire et de bains thermaux (*balnéo-spagyrique*) d'Italie du Nord / zone cisalpine vers `1450–1520` (`{_fr_num(p1['genre_jaccard_pct'], 1)} %` d'accord de genre ; `{_fr_num(p1['milieu_jaccard_pct'], 1)} %` d'accord cisalpin), rédigé en **un seul système sous-jacent** par **cinq scribes** dans une **écriture compositionnelle à deux couches (`H2`, `RMS-z = {_fr_num(p5['h2_rms_z_pooled'], 4)}`)**, dont le cahier central de 12 pages (cahier 8, `ff. 59–64`) présente des lacunes concentrées aux charnières.
+- **Hypothèses non soutenues (`[RÉFUTÉ]`) :** Ni un canular sans mémoire généré par grille de Cardan (`{_fr_num(p5['meaningful_posterior_pct'], 2)} %` de sens réel face à `{_fr_num(p5['n_digital_twins'])}` jumeaux numériques), ni deux langues distinctes hors de l'herbier (`EXCESS = -0,00439`, `q = 0,8821`), ni annoté par l'encre originale au centre des roues zodiacales ou au folio `116v`, ni un alphabet phonétique transparent (`0/14` verrous sonores réels contre `89,5 %–100 %` sur des témoins implantés).
+- **Frontière d'honnêteté scientifique (`[T3]`) :** Le décodage interne élimine **`-{_fr_num(p10['internal_equivocation_drop_pct'], 1)} %`** de l'incertitude sur les mots courants (`{_fr_num(p10['stage0_h_tok'], 3)} → {_fr_num(p10['stage4_h_tok'], 3)}` bits/mot), ramenant les opérateurs fonctionnels à `{_fr_num(p10['func_drivers_h_bits'], 2)}` bit (et les pivots centraux à `{_fr_num(p10['rosetta_hubs_h_bits'], 2)}` bit), tout en montrant que les espèces végétales rares de l'acte I restent mathématiquement derrière une **barrière d'automorphisme de `{_fr_num(p10['rare_botanical_h_bits'], 2)}` bits (`{_fr_num(p10['automorphism_barrier_ratio'], 2)}×`)** jusqu'à ce que des ancres archivistiques externes (`k_min = {p10['k_min_optimal_50pct']}` optimales / `40` par fréquence / `168` entrées du cahier 8 = `{_fr_num(p10['quire8_168_act5_pct'], 2)} %`) soient retrouvées.
 
-> **Contrat d'honnêteté scientifique :** Chaque résultat de ce rapport est classé selon trois niveaux explicites : **`[T1 PROUVÉ]`** pour les preuves physiques, statistiques et structurelles établies directement sur les scans (zéro hallucination), **`[T2 EXPLORATOIRE]`** pour les motifs empiriques forts à confirmer en archives, et **`[T3 SURCOUCHE CANDIDATE]`** pour les lectures d'atelier vers 1500 toujours accompagnées de leur incertitude exacte en bits de Shannon. Nous n'inventons **aucun nom d'espèce botanique**.
+> **Contrat d'honnêteté scientifique :** Chaque résultat de ce rapport est classé selon trois niveaux explicites : **`[T1 VÉRIFIÉ]`** pour les mesures physiques, statistiques et structurelles établies directement sur les scans (zéro hallucination), **`[T2 EXPLORATOIRE]`** pour les motifs empiriques forts à confirmer en archives, et **`[T3 SURCOUCHE CANDIDATE]`** pour les lectures d'atelier vers 1500 toujours accompagnées de leur incertitude exacte en bits de Shannon. Nous n'inventons **aucun nom d'espèce botanique**.
 
 ---
 
-## Chapitre 1 — Sous le microscope numérique : cinq scribes, trois couches d'atelier et un vol chirurgical
+## Chapitre 1 — Sous le microscope numérique : cinq scribes, trois couches d'atelier et les lacunes du cahier 8
 
-Avant même de décoder un seul signe, le parchemin en peau de veau raconte par ses propres pixels la discipline d'un atelier médiéval — et la trace d'une mutilation délibérée sur les `{corp['total_content_scans']}` folios survivants (dont `{corp['foldout_count']}` dépliants).
+Avant même de décoder un seul signe, le parchemin en peau de veau révèle par ses propres pixels la discipline d'un atelier médiéval — et la trace de lacunes ciblées sur les `{corp['total_content_scans']}` folios survivants (dont `{corp['foldout_count']}` dépliants).
 
-- **Séquence d'atelier en trois étapes `[T1]` :** La stratigraphie par pixels sur `{p2['drawing_n_pages']}` pages illustrées prouve l'ordre exact : **dessin d'abord** (les lignes de texte suivent étroitement les silhouettes des plantes et des bassins, `r = {_fr_num(p2['drawing_contour_track_r'], 4)}`, Wilcoxon `p = 2,61e-08`) → **encre strictement de gauche à droite** (après contrôle de l'ombre de reliure : recto `z = +{_fr_num(p2['ltr_recto_z'], 2)}`, verso `z = +{_fr_num(p2['ltr_verso_z'], 2)}`, combiné `z = +{_fr_num(p2['ltr_pooled_z'], 2)}`, `p = 0,0005`, écartant l'écriture droite-gauche ou boustrophédon à `p = 0,96`) → **lavis de peinture en dernier** sur les quatre teintes (vert, bleu, ocre et rouge rouille, `p = 3,92e-15`).
+- **Séquence d'atelier en trois étapes `[T1]` :** La stratigraphie par pixels sur `{p2['drawing_n_pages']}` pages illustrées indique l'ordre exact : **dessin d'abord** (les lignes de texte suivent étroitement les silhouettes des plantes et des bassins, `r = {_fr_num(p2['drawing_contour_track_r'], 4)}`, Wilcoxon `p = 2,61e-08`) → **encre strictement de gauche à droite** (après contrôle de l'ombre de reliure : recto `z = +{_fr_num(p2['ltr_recto_z'], 2)}`, verso `z = +{_fr_num(p2['ltr_verso_z'], 2)}`, combiné `z = +{_fr_num(p2['ltr_pooled_z'], 2)}`, `p = 0,0005`, écartant l'écriture droite-gauche ou boustrophédon à `p = 0,96`) → **lavis de peinture en dernier** sur les quatre teintes (vert, bleu, ocre et rouge rouille, `p = 3,92e-15`).
 - **Cinq mains d'atelier liées aux cahiers `[T1]` :** La paléographie multimodale à l'aveugle retrouve `k = {p3['k_subhands']}` mains distinctes affectées par cahiers (`W1, W2, W3, W4, W5`, stabilité `ARI = {_fr_num(p3['bootstrap_ari'], 4)}`, verrouillage par cahier `NMI = {_fr_num(p3['quire_nmi'], 4)}`, `z = +{_fr_num(p3['quire_nmi_z'], 2)}`).
 - **Auto-audit rigoureux du corpus `[T1]` :** Un recensement pixel par pixel a vérifié les `{corp['clean_starred_recipes']}` étoiles marginales de l'acte V (`94,7 %` d'alternance entre rouge et ocre, `285/301`, `p = 2,25e-62`), retiré `{corp['flagged_star_boxes_removed']}` boîtes de mots qui engloutissaient une étoile (`{_fr_num(corp['clean_body_tokens'])}` mots propres sur `{_fr_num(corp['clean_lines'])}` lignes ; `{_fr_num(corp['clean_recipe_words'])}` mots de recettes) et éliminé `309` boîtes en chevauchement pour isoler `{corp['clean_isolated_labels']}` étiquettes de schémas strictement propres.
-- **Excision chirurgicale du cahier 8 de 12 pages (`ff. 59–64`) `[T1 / T2]` :** `{_fr_num(p6['n_perms'])}` permutations préservant la taille exacte des lacunes prouvent `7` signaux d'excision ciblée sur `7` (concentration aux charnières de `{_fr_num(p6['hinge_weighted_obs_pct'], 1)} %` contre `{_fr_num(p6['hinge_weighted_null_pct'], 1)} %` par hasard, `z = +{_fr_num(p6['hinge_weighted_z'], 2)}`, `q = 0,0021`, `92,9 %` après l'acte I). Après décapage de la couche 2, le pic de pointeurs orphelins s'intensifie de `z = +3,724` à **`z = +{_fr_num(p6['l1_dangling_z'], 3)}` (`p = 0,0007`)**, laissant `{p6['total_q8_stranded_pointers']}` pointeurs exclusifs abandonnés sur le folio `66` (rang n° 1, `{p6['f66_dangling_l1']}` pointeurs) et le folio `58` (rang n° 2 squelette, `{p6['f58_dangling_l1']}` pointeurs).
+- **Lacunes ciblées autour du cahier 8 de 12 pages (`ff. 59–64`) `[T1 / T2]` :** `{_fr_num(p6['n_perms'])}` permutations préservant la taille exacte des lacunes indiquent `7` signaux d'excision ciblée sur `7` (concentration aux charnières de `{_fr_num(p6['hinge_weighted_obs_pct'], 1)} %` contre `{_fr_num(p6['hinge_weighted_null_pct'], 1)} %` par hasard, `z = +{_fr_num(p6['hinge_weighted_z'], 2)}`, `q = 0,0021`, `92,9 %` après l'acte I). Après décapage de la couche 2, le pic de pointeurs orphelins s'intensifie de `z = +3,724` à **`z = +{_fr_num(p6['l1_dangling_z'], 3)}` (`p = 0,0007`)**, laissant `{p6['total_q8_stranded_pointers']}` pointeurs exclusifs abandonnés sur le folio `66` (rang n° 1, `{p6['f66_dangling_l1']}` pointeurs) et le folio `58` (rang n° 2 squelette, `{p6['f58_dangling_l1']}` pointeurs).
 
 ![Figure 1 : Preuve de stratigraphie physique](atlas/assets/plates/codicology/stratigraphy_proof_plate.png)
 ![Figure 2 : Excision chirurgicale du cahier 8](atlas/assets/plates/v7/ghost_excision_boundary_forensics.png)
@@ -4468,9 +4467,9 @@ Les `12` noms de mois au centre des roues zodiacales (`DM_joint = 8,81`, `0/12` 
 
 ## Chapitre 3 — Percer le moteur à deux couches (`H2`) et clore le débat « langue A contre langue B »
 
-- **Écriture à traits `K = 21` et grille d'atelier sur une page `[T1]` :** La segmentation Viterbi sans référence dérive `K = 21` graphèmes atomiques (la colonne 14 du folio `57v` prouve la ligature composée avec `2,90×` la masse d'encre médiane). La décomposition en 8 traits élémentaires NMF-8 (`R² = 0,8982`) établit la **loi de l'écriture à traits** (`Mantel r = +0,4289`, `z = +6,45`, `q = 0,0002`), rangeant les `42` opérateurs de position dans un tableau périodique (`84/249` déplacements vectoriels ; `SP7 ρ = +0,7486`) et comprimant les `438` règles booléennes en une **grille d'atelier de `18` blocs sur une seule page** (`99,93 %` de conformité des mots, compression de `3,97×`).
-- **Canular réfuté et percée du moteur à deux couches `H2` `[T1]` :** Face à `1 000` jumeaux numériques appariés par scribe et par section, un texte porteur de sens remporte `99,86 %` de probabilité bayésienne a posteriori (`+1 602` bits en modèle Cache-LM, facteur d'Allan `z = +14,28`, `+538,1` bits de synergie entre les 4 positions). Dans le tournoi à 8 modèles, seul le **moteur à deux couches `H2`** atteint `12/12` invariants statistiques à moins de `1σ` avec **`RMS-z = 0,4742`** (`100 %` des victoires bootstrap), face au canular sans mémoire `H8` (`RMS-z = 1,4146`).
-- **Une seule et même langue (`Q0 = Q1`) `[T1]` :** Le décapage inverse-`H2` réduit les formes uniques de `-32,93 %` (`9 955 → 6 677` radicaux propres de couche 1). `86,09 %` de la divergence brute A/B provient du plancher zipfien d'échantillon fini ; sur les actes II + IV + V combinés, les langues A et B de Currier affichent une **divergence excédentaire exactement nulle (`EXCESS = -0,00439`, `q = 0,8821`)**. Cent pour cent de la véritable scission intra-section siège dans l'herbier (livre Ia contre livre Ib, `z = +10,05`), calquée sur une frontière de `9,64×` en lavis floraux bleus (`q = 0,00070`).
+- **Écriture à traits `K = 21` et grille d'atelier sur une page `[T1]` :** La segmentation Viterbi sans référence dérive `K = 21` graphèmes atomiques (la colonne 14 du folio `57v` montre physiquement la ligature composée avec `2,90×` la masse d'encre médiane). La décomposition en 8 traits élémentaires NMF-8 (`R² = 0,8982`) établit la **loi de l'écriture à traits** (`Mantel r = +0,4289`, `z = +6,45`, `q = 0,0002`), rangeant les `42` opérateurs de position dans un tableau périodique (`84/249` déplacements vectoriels ; `SP7 ρ = +0,7486`) et comprimant les `438` règles booléennes en une **grille d'atelier de `18` blocs sur une seule page** (`99,93 %` de conformité des mots, compression de `3,97×`).
+- **Canular réfuté et moteur à deux couches `H2` `[T1]` :** Face à `1 000` jumeaux numériques appariés par scribe et par section, un texte porteur de sens remporte `99,86 %` de probabilité bayésienne a posteriori (`+1 602` bits en modèle Cache-LM, facteur d'Allan `z = +14,28`, `+538,1` bits de synergie entre les 4 positions). Dans le tournoi à 8 modèles, seul le **moteur à deux couches `H2`** atteint `12/12` invariants statistiques à moins de `1σ` avec **`RMS-z = 0,4742`** (`100 %` des victoires bootstrap), face au canular sans mémoire `H8` (`RMS-z = 1,4146`).
+- **Un seul système sous-jacent (`Q0 = Q1`) `[T1]` :** Le décapage inverse-`H2` réduit les formes uniques de `-32,93 %` (`9 955 → 6 677` radicaux propres de couche 1). `86,09 %` de la divergence brute A/B provient du plancher zipfien d'échantillon fini ; sur les actes II + IV + V combinés, les régimes A et B de Currier ne montrent **aucune divergence excédentaire statistiquement significative (`EXCESS = -0,00439`, `q = 0,8821`)**. Cent pour cent de la véritable scission intra-section siège dans l'herbier (livre Ia contre livre Ib, `z = +10,05`), calquée sur une frontière de `9,64×` en lavis floraux bleus (`q = 0,00070`).
 
 ![Figure 5 : Grille d'atelier de 18 blocs sur une seule page](atlas/assets/plates/v6/chart_printable_key_sheet.png)
 ![Figure 6 : Architecture gagnante à deux couches H2](atlas/assets/plates/v12/p12_winning_architecture_blueprint.png)
@@ -4482,7 +4481,7 @@ Les `12` noms de mois au centre des roues zodiacales (`DM_joint = 8,81`, `0/12` 
 
 La géométrie par pixels mesure `4/4` créneaux gibelins en queue d'aronde d'Italie du Nord sur le dépliant `85v–86r` (`p = 0,0138`) et distingue nettement les coupes tournées *confettiere* (`1,60×`) des grands pots d'apothicaire *albarelli* (`1,15×`, `q = 0,0538`), plaçant au 1er rang le genre `G7` (*Recueil d'atelier balnéo-spagyrique et d'apothicaire*, `97,2 %` Jaccard) et le milieu cisalpin `M1` (`96,9 %` Jaccard, `q = 0,0012`), tout en notant honnêtement que notre fenêtre stylistique d'atelier (`~1450–1510`) est légèrement postérieure au radiocarbone 2009 du parchemin (`1404–1438`). Les 205 folios forment un seul pipeline opérationnel continu (`Op/Nom` grimpant de `0,63` à `2,76`), confirmé hors échantillon sur `8 297` propositions grammaticales (test à trous `z = +19,10`, prédiction aveugle des illustrations à `63,41 %`) :
 
-| Étape du flux de travail | Folios survivants | Op / Nom | Rôle fonctionnel prouvé et liens transversaux [T1] |
+| Étape du flux de travail | Folios survivants | Op / Nom | Rôle fonctionnel vérifié et liens transversaux [T1] |
 | :--- | :---: | :---: | :--- |
 {chr(10).join(wf_rows_md)}
 
@@ -4492,10 +4491,10 @@ La géométrie par pixels mesure `4/4` créneaux gibelins en queue d'aronde d'It
 
 ## Chapitre 5 — Lire le manuscrit de Voynich aujourd'hui (les 18 passages illustrés dans les 5 sections)
 
-Chaque passage ci-dessous sépare rigoureusement la structure opérationnelle mathématiquement prouvée **`[T1]`** de la surcouche lexicale candidate d'atelier vers 1500 **`[T3]`** (toujours accompagnée de son équivocation exacte en bits de Shannon et sans aucun nom d'espèce botanique inventé).
+Chaque passage ci-dessous sépare rigoureusement la structure opérationnelle vérifiée **`[T1]`** de la surcouche lexicale candidate d'atelier vers 1500 **`[T3]`** (toujours accompagnée de son équivocation exacte en bits de Shannon et sans aucun nom d'espèce botanique inventé).
 
 ![Figure 9 : Planches de lecture humaine couvrant les cinq sections](public_edition/plates/v19_voynich_5section_human_reading_spread.png)
-![Figure 10 : Recettes étoilées du cahier 20 — lecture prouvée contre surcouche d'atelier](public_edition/plates/v19_starred_recipes_human_vs_guild_reading.png)
+![Figure 10 : Recettes étoilées du cahier 20 — lecture vérifiée contre surcouche d'atelier](public_edition/plates/v19_starred_recipes_human_vs_guild_reading.png)
 
 {chr(10).join(passages_md_blocks)}
 
@@ -4505,7 +4504,7 @@ Chaque passage ci-dessous sépare rigoureusement la structure opérationnelle ma
 
 ![Figure 11 : Matrice de concordance entre découverte à l'aveugle et un siècle d'études](public_edition/plates/v19_blind_vs_century_of_scholarship_matrix.png)
 
-| N° | Pilier du débat et verdict | Recherche classique (1912–aujourd'hui) | Preuve à l'aveugle en 18 phases et percée décisive |
+| N° | Pilier du débat et verdict | Recherche classique (1912–aujourd'hui) | Résultats à l'aveugle en 18 phases et constat majeur |
 | :---: | :--- | :--- | :--- |
 {chr(10).join(conc_rows_md)}
 

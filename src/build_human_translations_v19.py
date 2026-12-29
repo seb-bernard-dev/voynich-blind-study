@@ -69,7 +69,7 @@ OUT_PLATE_5SEC = PUB_PLATES_DIR / "v19_voynich_5section_human_reading_spread.png
 OUT_PLATE_RECIPES = PUB_PLATES_DIR / "v19_starred_recipes_human_vs_guild_reading.png"
 OUT_GUIDE_MD = ROOT / "VOYNICH_ILLUSTRATED_READER_GUIDE_V19.md"
 
-T1_TAG = "[T1 PROVEN STRUCTURE — Zero Hallucination]"
+T1_TAG = "[T1 VERIFIED STRUCTURE — Zero Hallucination]"
 T3_TAG = "[T3 CANDIDATE OVERLAY — Uncertainty Explicitly Bounded]"
 
 # Museum Archival Parchment Palette
@@ -574,7 +574,7 @@ def convert_wct_step_to_human(
     return {
         "step_num": step["step_num"],
         "stage_label": STAGE_HUMAN_LABELS.get(stage, stage.title()),
-        "confidence_tag": "[T1 PROVEN]",
+        "confidence_tag": "[T1 VERIFIED]",
         "human_sentence": sent,
         "cited_folios_human": [humanize_ref(r)[0] for r in refs],
     }
@@ -682,7 +682,7 @@ def make_honest_boundary_box(
         f"H = {mean_h:.2f} bits (~{geom_syn:.1f} statistically plausible "
         f"candidate equivalents per matched stem). {context_note} Operational "
         f"clause structure, action counts, and folio cross-references are "
-        f"[T1] proven; individual ~1500 Latin/Volgare word glosses remain "
+        f"[T1] verified; individual ~1500 Latin/Volgare word glosses remain "
         f"[T3] experimental candidates, and exact botanical species names stay "
         f"locked behind the {barrier_bits:.2f}-bit Automorphism Barrier until "
         f"the excised 12-page Quire-8 key (Folios 59–64) or a contemporary "
@@ -921,7 +921,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
                 "The weathered opening text-only recto of Beinecke MS 408, arranged in "
                 "four spacious Book Ia paragraphs with enlarged rubricated initials, "
                 "faint green leaf show-through from the plant painted on Folio 1v, and "
-                "a narrow vertical right-margin column proven by Phase 17 spectral "
+                "a narrow vertical right-margin column indicated by Phase 17 spectral "
                 "forensics to be a later, non-original hand."
             ),
             headline=(
@@ -955,12 +955,12 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
                 "timed intervals before compounding into jars."
             ),
             forensic_highlights=[
-                f"Phase 17 Ink & Nib Forensics [T1]: The narrow vertical right-margin column on Folio 1r is proven LATER non-original ink and nib (joint Mahalanobis distance DM = {dm_1r:.2f}, ink = {dm_1r_ink:.2f}, nib = {dm_1r_nib:.2f}; well outside the 95th-percentile same-hand envelope of 3.27).",
+                f"Phase 17 Ink & Nib Forensics [T1]: Scan-level measurements of the narrow vertical right-margin column on Folio 1r indicate LATER non-original ink and nib (joint Mahalanobis distance DM = {dm_1r:.2f}, ink = {dm_1r_ink:.2f}, nib = {dm_1r_nib:.2f}; well outside the 95th-percentile same-hand envelope of 3.27).",
                 "Cross-Section Bridge [T1]: 98.3% of tokens carry verified operational/structural markers and 61.0% share cross-section stems linking directly into 37 starred recipes.",
             ],
             boundary_note=(
                 "Folio 1r's opening cross-section vocabulary and the later date of its "
-                "right-margin column are physically proven."
+                "right-margin column are directly measured on the scans."
             ),
             extra_metrics={
                 "right_margin_dm_joint": round(dm_1r, 2),
@@ -1071,7 +1071,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
             ],
             boundary_note=(
                 "Folio 50r's status as the #1 cross-cited plant hub and its intense "
-                "thermal-operative grammar are [T1] proven, yet its exact historical "
+                "thermal-operative grammar are [T1] verified, yet its exact historical "
                 "plant species name remains behind the 7.14-bit barrier."
             ),
             extra_metrics={
@@ -1130,7 +1130,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
             ],
             boundary_note=(
                 "The 4×17 glyph-inventory structure and its conjugate bond to Folio 66r "
-                "are [T1] proven; only 25.7% of its 70 short ring tokens appear in the "
+                "are [T1] verified; only 25.7% of its 70 short ring tokens appear in the "
                 "Top-300 running-text guild dictionary."
             ),
             extra_metrics={
@@ -1182,7 +1182,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
                 "Cross-Act Timing Bridge [T1]: 58.6% of its stems recur in other manuscript sections, especially Astral-Timed recipes and tall-jar spreads.",
             ],
             boundary_note=(
-                "Its radial timing role and 79 recipe links are [T1] proven; individual "
+                "Its radial timing role and 79 recipe links are [T1] verified; individual "
                 "~1500 timing glosses remain [T3] candidates."
             ),
         )
@@ -1206,7 +1206,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
                 f"A landmark four-station proof wheel (212 clean words, 24 isolated ring "
                 f"labels): its 29 rare stems undergo a {scales_ratio:.1f}× operational "
                 f"register surge into Starred Recipes, while its center month gloss is "
-                f"proven later ink (DM = {dm_72v:.2f})."
+                f"measured as later ink (DM = {dm_72v:.2f})."
             ),
             narrative_t1=(
                 "On Folio 72v itself, the 212 clean words and 24 isolated ring labels "
@@ -1232,12 +1232,12 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
             ),
             forensic_highlights=[
                 f"10.5× Four-Station Grammatical Shift [T1]: The 29 rare stems of Wheel W10 jump {scales_ratio:.2f}× in operational register from Folio 72v (3.2%) → Pharmaceutical Jars (13.3%) → Quire-20 Starred Recipes (33.9%; pooled BH q = {scales_q:.4f}, paired within-stem q = 0.0147) and 2.86× in morphological affixation.",
-                f"Later Center Month Ink Forensics [T1]: Phase 17 spectral ink chronometry proves the darker Latin/Romance month name beneath the scales is a LATER non-original addition (DM_joint = {dm_72v:.2f}, DM_ink = {dm_72v_ink:.2f}; all 12 calendar-wheel centers pooled DM = 8.81).",
+                f"Later Center Month Ink Forensics [T1]: Phase 17 scan-level spectral ink chronometry indicates the darker Latin/Romance month name beneath the scales is a LATER non-original addition (DM_joint = {dm_72v:.2f}, DM_ink = {dm_72v_ink:.2f}; all 12 calendar-wheel centers pooled DM = 8.81).",
                 "Circular Year Progression [T1]: Across all 11 populated calendar wheels, adjacent wheels share significantly more stems than opposite wheels (Circular Mantel r = 0.318, q = 0.013).",
             ],
             boundary_note=(
                 "The 10.5× grammatical shift across sections and the later date of the "
-                "center month inscription are [T1] proven; exact vernacular readings of "
+                "center month inscription are [T1] verified; exact vernacular readings of "
                 "the 24 ring labels remain [T3] candidates."
             ),
             extra_metrics={
@@ -1301,7 +1301,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
             ],
             boundary_note=(
                 "Folio 75r's extreme thermal/action grammar and its links to Folio 50r "
-                "and Quire-20 thermal recipes are [T1] proven; individual ~1500 thermal "
+                "and Quire-20 thermal recipes are [T1] verified; individual ~1500 thermal "
                 "nouns remain [T3] candidates."
             ),
             extra_metrics={
@@ -1357,7 +1357,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
             ],
             boundary_note=(
                 "Folio 79v's unified hydro-thermal grammar and cross-folio citations are "
-                "[T1] proven; individual Latin/Volgare glosses remain [T3] candidates."
+                "[T1] verified; individual Latin/Volgare glosses remain [T3] candidates."
             ),
             extra_metrics={
                 "n_paragraphs": 2,
@@ -1414,7 +1414,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
             ],
             boundary_note=(
                 "The dramatic 84v|85r register cliff and Folio 84v's 71 active action "
-                "verbs are [T1] proven; individual ~1500 Latin/Volgare terms remain [T3] "
+                "verbs are [T1] verified; individual ~1500 Latin/Volgare terms remain [T3] "
                 "experimental candidates."
             ),
             extra_metrics={
@@ -1508,7 +1508,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
             ),
             headline=(
                 f"The surviving back cover of the Quire-8 Key Frame (301 clean words): "
-                f"its 34-glyph vertical margin key column is proven contemporary original "
+                f"its 34-glyph vertical margin key column matches contemporary original "
                 f"ink (DM = {dm_66r_col:.2f}) with {in_57v_cnt}/{n_66r_col} ({in_57v_pct:.1f}%) "
                 f"drawn from Folio 57v's ring — sharply contrasting with its later "
                 f"bottom-left cursive gloss (DM = {dm_66r_bot:.2f})."
@@ -1538,12 +1538,12 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
             forensic_highlights=[
                 f"Contemporary Original-Ink Proof [T1]: Phase 17 spectral ink and nib chronometry locks Folio 66r's 34-glyph vertical margin column INSIDE the original scribe's same-hand envelope (DM_joint = {dm_66r_col:.2f} vs 95th-pct threshold 3.27), while exposing the bottom-left cursive gloss as a LATER addition (DM_joint = {dm_66r_bot:.2f}!).",
                 f"Conjugate 57v ↔ 66r Key-Frame Lock [T1]: {in_57v_cnt}/{n_66r_col} ({in_57v_pct:.1f}%) of Folio 66r's vertical column glyphs come from Folio 57v's 17-glyph ring (with K=21 glyphs G08/G18/G20 100% absent from both), and clause-opening glyphs surge 3.7× (z = +4.61, q = 0.001).",
-                "Missing 12-Page Key Quantified [T1]: Phase 18 Shannon identifiability proves that recovering just the excised 12-page Quire-8 booklet (~144–180 entries) would collapse 67%–69% of all Quire-20 recipe tokens below 1 bit of ambiguity.",
+                "Missing 12-Page Key Quantified [T1]: Phase 18 Shannon identifiability modeling indicates that recovering just the excised 12-page Quire-8 booklet (~144–180 entries) would collapse 67%–69% of all Quire-20 recipe tokens below 1 bit of ambiguity.",
             ],
             boundary_note=(
                 "The contemporary ink of Folio 66r's 34-glyph column, the later date of "
                 "its bottom-left cursive gloss, and its 97.1% overlap with Folio 57v are "
-                "[T1] proven; without the missing Folios 59–64, individual word glosses "
+                "[T1] verified; without the missing Folios 59–64, individual word glosses "
                 "remain [T3] candidates."
             ),
             extra_metrics={
@@ -1608,7 +1608,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
             ],
             boundary_note=(
                 "The 81.8% vs 61.5% tall-jar vs cut-organ label morphology split and "
-                "220 downstream recipe links are [T1] proven; exact apothecary jar "
+                "220 downstream recipe links are [T1] verified; exact apothecary jar "
                 "contents remain [T3] candidates."
             ),
             extra_metrics={
@@ -1667,7 +1667,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
             ],
             boundary_note=(
                 "Folio 99r's 15 isolated jar/root labels, 56 thermal markers, and 50 "
-                "downstream recipe links are [T1] proven; exact botanical names of the "
+                "downstream recipe links are [T1] verified; exact botanical names of the "
                 "cut roots remain behind the 7.14-bit Automorphism Barrier."
             ),
             extra_metrics={
@@ -1731,7 +1731,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
             ],
             "boundary_note": (
                 "All 41 words, 5 action verbs, 17 thermal markers, the doubled thaqo thaqo "
-                "repeat, and every cited plant/jar folio are [T1] proven."
+                "repeat, and every cited plant/jar folio are [T1] verified."
             ),
         },
         {
@@ -1781,7 +1781,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
             ],
             "boundary_note": (
                 "All 38 words, 10 action verbs, 15 thermal markers, and the doubled ef ef "
-                "cadence are [T1] proven."
+                "cadence are [T1] verified."
             ),
         },
         {
@@ -1826,7 +1826,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
             ],
             "boundary_note": (
                 "All 29 words, 15 thermal markers, 3 action verbs, and wheel/Rosettes "
-                "citations are [T1] proven."
+                "citations are [T1] verified."
             ),
         },
         {
@@ -1871,7 +1871,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
             ],
             "boundary_note": (
                 "All 26 words, 2 action verbs, 11 thermal markers, and cross-folio links "
-                "are [T1] proven; higher equivocation (H = 5.62 bits) reflects broader "
+                "are [T1] verified; higher equivocation (H = 5.62 bits) reflects broader "
                 "synonym spread among its preparation verbs."
             ),
         },
@@ -1922,7 +1922,7 @@ def build_all_18_passages(src: dict[str, Any], eng: TruthHarnessEngine) -> list[
             ],
             "boundary_note": (
                 "All 23 words, 8 action verbs, 10 thermal markers, the doubled thaqo thaqo "
-                "repeat, and every cited folio are [T1] proven; CR014 achieves the tightest "
+                "repeat, and every cited folio are [T1] verified; CR014 achieves the tightest "
                 "guild equivocation of all five showcase recipes (H = 4.91 bits)."
             ),
         },
@@ -2323,7 +2323,7 @@ def build_plate_5section_spread(passages: list[dict[str, Any]]) -> None:
     )
     draw.text(
         (40, 82),
-        "Fluent Natural-English [T1] Proven Operational Translations · Real Parchment Crops & Inline Ingredients · Zero Invented Species Names",
+        "Fluent Natural-English [T1] Verified Operational Readings · Real Parchment Crops & Inline Ingredients · Zero Invented Species Names",
         font=f_sub,
         fill=(214, 206, 188),
     )
@@ -2372,11 +2372,11 @@ def build_plate_5section_spread(passages: list[dict[str, Any]]) -> None:
             fill=INK_MID,
         )
 
-        # Right side of crop: Proven Facts + Inline Miniatures
+        # Right side of crop: Verified Facts + Inline Miniatures
         rx = x0 + 372
         rw = x1 - rx - 18
         draw.rounded_rectangle((rx, y0 + 68, rx + rw, y0 + 318), radius=10, fill=accent_bg, outline=accent, width=1)
-        draw.text((rx + 12, y0 + 78), "PROVEN [T1] MEASUREMENTS", font=f_small_b, fill=accent)
+        draw.text((rx + 12, y0 + 78), "VERIFIED [T1] MEASUREMENTS", font=f_small_b, fill=accent)
         fy = y0 + 106
         for fct in facts:
             fy = _draw_wrapped(draw, (rx + 12, fy), f"• {fct}", f_small, INK_DARK, rw - 24, line_spacing=3, max_lines=2) + 5
@@ -2399,7 +2399,7 @@ def build_plate_5section_spread(passages: list[dict[str, Any]]) -> None:
         t1_y0 = y0 + 530
         t1_y1 = y0 + 776
         draw.rounded_rectangle((x0 + 18, t1_y0, x1 - 18, t1_y1), radius=10, fill=COL_RECIPE_T1_BG, outline=COL_RECIPE_T1, width=2)
-        _draw_pill(draw, x0 + 30, t1_y0 + 10, "LAYER B · [T1 PROVEN NATURAL-ENGLISH READING]", f_tiny, COL_RECIPE_T1, (252, 250, 245), pad_x=8, pad_y=4)
+        _draw_pill(draw, x0 + 30, t1_y0 + 10, "LAYER B · [T1 VERIFIED NATURAL-ENGLISH READING]", f_tiny, COL_RECIPE_T1, (252, 250, 245), pad_x=8, pad_y=4)
         _draw_wrapped(
             draw,
             (x0 + 30, t1_y0 + 44),
@@ -2474,7 +2474,7 @@ def build_plate_5section_spread(passages: list[dict[str, Any]]) -> None:
         [
             f"{m72['n_clean_words']} clean words · {m72['n_clean_labels']} ring labels (13 inner, 11 outer)",
             f"10.5× operational surge: 72v (3.2%) → Jars (13.3%) → Recipes (33.9%)",
-            f"Center month ink PROVEN LATER [T1] (DM = {m72['center_month_dm_joint']:.2f})",
+            f"Center month ink MEASURED LATER [T1] (DM = {m72['center_month_dm_joint']:.2f})",
             "0 action verbs on page · 52 timing & 55 cadence tokens",
         ],
         (
@@ -2554,7 +2554,7 @@ def build_plate_5section_spread(passages: list[dict[str, Any]]) -> None:
     rx = x0 + 754
     rw = x1 - rx - 18
     draw.rounded_rectangle((rx, by0 + 68, rx + rw, by0 + 342), radius=10, fill=COL_HUB_BG, outline=COL_HUB, width=1)
-    draw.text((rx + 12, by0 + 78), "PROVEN [T1] HUB & KEY-FRAME FACTS", font=f_small_b, fill=COL_HUB)
+    draw.text((rx + 12, by0 + 78), "VERIFIED [T1] HUB & KEY-FRAME FACTS", font=f_small_b, fill=COL_HUB)
     facts4 = [
         f"85v–86r: {m159['n_clean_words']} words, {m159['n_clean_labels']} labels · 4/4 Ghibelline swallowtail merlons (p = {m159['swallowtail_p']:.4f})",
         f"2.12× Astral-Timed recipe lock over Bath recipes (F = 9.23, q = 0.00012)",
@@ -2581,7 +2581,7 @@ def build_plate_5section_spread(passages: list[dict[str, Any]]) -> None:
 
     # Bottom Layer B & C boxes for Card 4
     draw.rounded_rectangle((x0 + 18, by0 + 530, x1 - 18, by0 + 776), radius=10, fill=COL_RECIPE_T1_BG, outline=COL_RECIPE_T1, width=2)
-    _draw_pill(draw, x0 + 30, by0 + 540, "LAYER B · [T1 PROVEN NATURAL-ENGLISH READING — HUB & KEY FRAME]", f_tiny, COL_RECIPE_T1, (252, 250, 245), pad_x=8, pad_y=4)
+    _draw_pill(draw, x0 + 30, by0 + 540, "LAYER B · [T1 VERIFIED NATURAL-ENGLISH READING — HUB & KEY FRAME]", f_tiny, COL_RECIPE_T1, (252, 250, 245), pad_x=8, pad_y=4)
     _draw_wrapped(
         draw,
         (x0 + 30, by0 + 574),
@@ -2675,7 +2675,7 @@ def build_plate_5section_spread(passages: list[dict[str, Any]]) -> None:
     rx = x0 + 754
     rw = x1 - rx - 18
     draw.rounded_rectangle((rx, by0 + 68, rx + rw, by0 + 516), radius=10, fill=COL_PHARM_BG, outline=COL_PHARM, width=1)
-    draw.text((rx + 12, by0 + 78), "PROVEN [T1] PHARMACY & JAR METRICS", font=f_small_b, fill=COL_PHARM)
+    draw.text((rx + 12, by0 + 78), "VERIFIED [T1] PHARMACY & JAR METRICS", font=f_small_b, fill=COL_PHARM)
     facts5 = [
         f"88v–89r: {m163['n_clean_words']} clean words · {m163['n_clean_labels']} isolated labels (7 Tall-Jar, 26 Cut-Organ)",
         f"Tall-Jar labels carry {m163['section_jar_tall_core_pct']:.1f}% tall-core masthead forms vs {m163['section_organ_tall_core_pct']:.1f}% on cut organs (p = 0.0104)",
@@ -2690,7 +2690,7 @@ def build_plate_5section_spread(passages: list[dict[str, Any]]) -> None:
 
     # Bottom Layer B & C boxes for Card 5
     draw.rounded_rectangle((x0 + 18, by0 + 530, x1 - 18, by0 + 776), radius=10, fill=COL_RECIPE_T1_BG, outline=COL_RECIPE_T1, width=2)
-    _draw_pill(draw, x0 + 30, by0 + 540, "LAYER B · [T1 PROVEN NATURAL-ENGLISH READING — PHARMACY SUPPLY]", f_tiny, COL_RECIPE_T1, (252, 250, 245), pad_x=8, pad_y=4)
+    _draw_pill(draw, x0 + 30, by0 + 540, "LAYER B · [T1 VERIFIED NATURAL-ENGLISH READING — PHARMACY SUPPLY]", f_tiny, COL_RECIPE_T1, (252, 250, 245), pad_x=8, pad_y=4)
     _draw_wrapped(
         draw,
         (x0 + 30, by0 + 574),
@@ -2758,7 +2758,7 @@ def build_plate_5section_spread(passages: list[dict[str, Any]]) -> None:
     )
     draw.text(
         (40, H - 38),
-        "Honest Scientific Boundary: Operational flow, action counts, ink forensics & cross-folio links are [T1] proven; individual ~1500 guild terms are [T3] candidates & plant species stay behind the 7.14-bit barrier.",
+        "Honest Scientific Boundary: Operational flow, action counts, ink forensics & cross-folio links are [T1] verified; individual ~1500 guild terms are [T3] candidates & plant species stay behind the 7.14-bit barrier.",
         font=f_small,
         fill=(216, 198, 158),
     )
@@ -2814,7 +2814,7 @@ def build_plate_starred_recipes(
     draw.rectangle((0, 142, W, 146), fill=(196, 154, 72))
     draw.text(
         (36, 22),
-        "BEINECKE MS 408 · QUIRE-20 STARRED RECIPES: PROVEN ENGLISH [T1] vs. ~1500 GUILD READING [T3]",
+        "BEINECKE MS 408 · QUIRE-20 STARRED RECIPES: VERIFIED ENGLISH [T1] vs. ~1500 GUILD READING [T3]",
         font=f_title,
         fill=(250, 246, 236),
     )
@@ -2839,7 +2839,7 @@ def build_plate_starred_recipes(
     draw.rounded_rectangle((c1_x0, 158, c1_x1, 196), radius=8, fill=(52, 58, 68))
     draw.text((c1_x0 + 16, 167), "LAYER A · PARCHMENT STRIP & INLINE MINIATURES", font=f_colhdr, fill=(248, 244, 236))
     draw.rounded_rectangle((c2_x0, 158, c2_x1, 196), radius=8, fill=COL_RECIPE_T1)
-    draw.text((c2_x0 + 16, 167), "LAYER B · [T1 PROVEN] NATURAL-ENGLISH OPERATIONAL TRANSLATION", font=f_colhdr, fill=(248, 250, 246))
+    draw.text((c2_x0 + 16, 167), "LAYER B · [T1 VERIFIED] NATURAL-ENGLISH OPERATIONAL READING", font=f_colhdr, fill=(248, 250, 246))
     draw.rounded_rectangle((c3_x0, 158, c3_x1, 196), radius=8, fill=COL_RECIPE_T3)
     draw.text((c3_x0 + 16, 167), "LAYER C · [T3 CANDIDATE] ~1500 APOTHECARY GUILD READING & H-BIT BAR", font=f_colhdr, fill=(254, 250, 242))
 
@@ -2921,13 +2921,13 @@ def build_plate_starred_recipes(
                 cap = cap[:15] + "…"
             draw.text((mx0 + 2, ry0 + 344), cap, font=f_tiny, fill=INK_MID)
 
-        # ---- COL 2: Layer B [T1] Proven Natural-English Operational Translation ----
+        # ---- COL 2: Layer B [T1] Verified Natural-English Operational Reading ----
         draw.rounded_rectangle((c2_x0, ry0 + 10, c2_x1, ry1 - 10), radius=10, fill=COL_RECIPE_T1_BG, outline=COL_RECIPE_T1, width=2)
         _draw_pill(
             draw,
             c2_x0 + 12,
             ry0 + 18,
-            f"[T1 PROVEN STRUCTURE]  ·  {m['pct_t1_operator']:.0f}% Operators  ·  {m['pct_t1_cross_act']:.1f}% Cross-Act Stems",
+            f"[T1 VERIFIED STRUCTURE]  ·  {m['pct_t1_operator']:.0f}% Operators  ·  {m['pct_t1_cross_act']:.1f}% Cross-Act Stems",
             f_tiny,
             COL_RECIPE_T1,
             (252, 250, 246),
@@ -3019,7 +3019,7 @@ def build_plate_starred_recipes(
     )
     draw.text(
         (36, H - 38),
-        "Scientific Firewall: Layer B operational grammar, counts, repeats & cited folios are [T1] proven; Layer C ~1500 apothecary terms are [T3] candidates bounded by H equivocation & the 7.14-bit species barrier.",
+        "Scientific Firewall: Layer B operational grammar, counts, repeats & cited folios are [T1] verified; Layer C ~1500 apothecary terms are [T3] candidates bounded by H equivocation & the 7.14-bit species barrier.",
         font=f_small,
         fill=(216, 198, 158),
     )
@@ -3050,7 +3050,7 @@ def build_reader_guide_markdown(
     lines.append("")
     lines.append(
         "> **Two-Layer Scientific Reading Standard (Zero Hallucination):** Every one of the **18 showcase "
-        "passages** below separates what is mathematically proven from what remains boundedly experimental:"
+        "passages** below separates what is empirically verified from what remains boundedly experimental:"
     )
     lines.append(
         "> - **Layer A — Facsimile & Inline Visual Ingredients:** Exact manuscript scan, observed visual "
@@ -3074,17 +3074,17 @@ def build_reader_guide_markdown(
     lines.append("## Flagship Visual Plates")
     lines.append("")
     lines.append("1. **Five-Section Human-Readable Illustrated Spread (`2640 × 2160`):** `public_edition/plates/v19_voynich_5section_human_reading_spread.png`")
-    lines.append("2. **Quire-20 Starred Recipes: Proven Operational English `[T1]` vs. ~1500 Guild Reading `[T3]` (`2640 × 2240`):** `public_edition/plates/v19_starred_recipes_human_vs_guild_reading.png`")
+    lines.append("2. **Quire-20 Starred Recipes: Verified Operational English `[T1]` vs. ~1500 Guild Reading `[T3]` (`2640 × 2240`):** `public_edition/plates/v19_starred_recipes_human_vs_guild_reading.png`")
     lines.append("")
 
     # Master 18-Passage Concordance Table
     lines.append("## Master Index of the 18 Showcase Passages")
     lines.append("")
-    lines.append("| ID | Section | Folio / Recipe | Hand | Clean Words | `-qo` Verbs | Thermal Ops | Top-300 Match | Mean `H` (bits) | Signature Proven Highlight `[T1]` |")
+    lines.append("| ID | Section | Folio / Recipe | Hand | Clean Words | `-qo` Verbs | Thermal Ops | Top-300 Match | Mean `H` (bits) | Signature Verified Highlight `[T1]` |")
     lines.append("| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |")
 
     short_highlights = {
-        "P01": "Right-margin note proven later ink (DM = 4.64); feeds 37 recipes",
+        "P01": "Right-margin note measured later ink (DM = 4.64); feeds 37 recipes",
         "P02": "Bulbous-root rust-spiked Book Ia herb (19.1% red); feeds 14 recipes",
         "P03": "#1 most cited plant in MS 408 (206/324 recipes; 215 codex links)",
         "P04": "4×17 repeating key ring (z = +6.73); front cover of Quire-8 frame",
@@ -3161,7 +3161,7 @@ def build_reader_guide_markdown(
         for st in lb["step_by_step"]:
             lines.append(f"{st['step_num']}. **{st['stage_label']}** *({st['confidence_tag']})* — {st['human_sentence']}")
         lines.append("")
-        lines.append("**Proven Forensic & Quantitative Highlights:**")
+        lines.append("**Verified Forensic & Quantitative Highlights:**")
         for fh in lb["forensic_highlights"]:
             lines.append(f"- {fh}")
         lines.append(
@@ -3200,7 +3200,7 @@ def build_reader_guide_markdown(
     )
     lines.append(
         f"- **Why Exact Plant Species Remain Unnamed:** Phase 18's Shannon Identifiability Theorem "
-        f"proves that while operational and functional drivers collapse to `1.03` bits/token, rare "
+        f"indicates that while operational and functional drivers collapse to `1.03` bits/token, rare "
         f"Herbal species nouns sit behind a **`{barrier_bits:.2f}`-bit Automorphism Barrier**. "
         "Naming specific modern species without recovering the excised 12-page Quire-8 key "
         "(`Folios 59–64`) or an external archival glossary would be pareidolia, not science."

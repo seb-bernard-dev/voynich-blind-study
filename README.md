@@ -70,7 +70,7 @@
 └── tests/             # 638 frozen blind unit tests (80 suites) + export integrity suite
 ```
 
-**Direct Publications:** [Full Study EN (`27 pp., 21.15 MiB`)](reports/Voynich_MS408_Study_EN.pdf) · [5-Min Summary EN (`5 pp., 6.18 MiB`)](reports/Voynich_MS408_Summary_EN.pdf) · [Étude complète FR-CA (`27 p., 21.08 MiB`)](reports/Voynich_MS408_Etude_FR_CA.pdf) · [Synthèse FR-CA (`5 p., 6.18 MiB`)](reports/Voynich_MS408_Synthese_FR_CA.pdf) · [Technical Paper V18 (`15 pp., 11.57 MiB`)](reports/Voynich_MS408_Technical_Paper.pdf) · [Scholarship Concordance](docs/scholarship_concordance.md) · [Folio Case Studies](docs/folio_case_studies.md) · [Interactive Portal](web/public_edition/index.html) · [205-Folio Workbench](web/atlas/translations.html) · [Archival Monograph (`73.94 MiB`, GitHub Releases)](https://github.com/seb-bernard-dev/voynich-blind-study/releases/tag/v1.1.0)
+**Direct Publications:** [Full Study EN (`27 pp., 21.14 MiB`)](reports/Voynich_MS408_Study_EN.pdf) · [5-Min Summary EN (`5 pp., 6.17 MiB`)](reports/Voynich_MS408_Summary_EN.pdf) · [Étude complète FR-CA (`27 p., 21.07 MiB`)](reports/Voynich_MS408_Etude_FR_CA.pdf) · [Synthèse FR-CA (`5 p., 6.18 MiB`)](reports/Voynich_MS408_Synthese_FR_CA.pdf) · [Technical Paper V18 (`15 pp., 11.57 MiB`)](reports/Voynich_MS408_Technical_Paper.pdf) · [Scholarship Concordance](docs/scholarship_concordance.md) · [Folio Case Studies](docs/folio_case_studies.md) · [Interactive Portal](web/public_edition/index.html) · [205-Folio Workbench](web/atlas/translations.html) · [Archival Monograph (`73.94 MiB`, GitHub Releases)](https://github.com/seb-bernard-dev/voynich-blind-study/releases/tag/v1.1.0)
 
 ## Methodology & AI Disclosure
 

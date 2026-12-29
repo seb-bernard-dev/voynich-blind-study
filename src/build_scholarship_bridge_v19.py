@@ -249,7 +249,7 @@ def count_blind_tests_by_phase() -> dict[str, Any]:
 
     for fp in sorted(tests_dir.glob("test_*.py")):
         name = fp.name
-        if name.endswith("_v19.py"):
+        if name.endswith(("_v19.py", "_v20.py", "_v21.py", "_v22.py", "_v23.py")):
             continue
         tree = ast.parse(fp.read_text(encoding="utf-8"))
         n_tests = sum(
@@ -831,7 +831,7 @@ def build_ten_pillars(m: dict[str, Any]) -> list[dict[str, Any]]:
                 "sections used uniform left-to-right ductus."
             ),
             "blind_discovery": (
-                f"Blind pixel stratigraphy across {p2['drawing_n_pages']} pages proves Drawing First "
+                f"Blind pixel stratigraphy across {p2['drawing_n_pages']} pages indicates Drawing First "
                 f"(text tightly wraps contours, r={p2['drawing_contour_track_r']:.4f}, Wilcoxon "
                 f"p={p2['drawing_first_p']:.2e}) → Left-to-Right Ink (gutter-shadow controlled sawtooth "
                 f"skew: recto z=+{p2['ltr_recto_z']:.2f}, verso z=+{p2['ltr_verso_z']:.2f}, pooled "
@@ -853,7 +853,7 @@ def build_ten_pillars(m: dict[str, Any]) -> list[dict[str, Any]]:
             "pillar_num": 3,
             "title": 'Currier "Language A vs. B" & 5-Scribe Paleography',
             "short_title": 'Currier A/B & 5 Scribes',
-            "verdict_badge": "DECISIVE BREAKTHROUGH",
+            "verdict_badge": "KEY FINDING",
             "badge_tone": "indigo",
             "epistemic_tier": "[T1]",
             "phases": [1, 13, 14, 15],
@@ -872,7 +872,7 @@ def build_ten_pillars(m: dict[str, Any]) -> list[dict[str, Any]]:
                 f"({', '.join(p3['hand_labels'])}; ARI={p3['bootstrap_ari']:.4f}, Quire NMI={p3['quire_nmi']:.4f}, "
                 f"z=+{p3['quire_nmi_z']:.2f}). After peeling Layer-2 wrappers (Inverse-H2), {p3['hapax_floor_share_pct']:.2f}% "
                 f"of raw Q0/Q1 divergence is Zipfian hapax floor, and across Acts II+IV+V pooled Q0 & Q1 "
-                f"show EXACT ZERO Layer-1 excess divergence (EXCESS={p3['acts_245_excess_jsd']:.5f}, "
+                f"show no statistically significant Layer-1 excess divergence (EXCESS={p3['acts_245_excess_jsd']:.5f}, "
                 f"z={p3['acts_245_z']:.2f}, q={p3['acts_245_q']:.4f}; 0/447 cognate rules pass FDR). "
                 f"100% of true within-Act split sits inside Act I (Ia vs Ib, z=+{p3['act1_ia_vs_ib_z']:.2f}, "
                 f"q={p3['act1_ia_vs_ib_q']:.4f}), paired with a {p3['blue_floral_fold']:.2f}× blue-floral "
@@ -894,7 +894,7 @@ def build_ten_pillars(m: dict[str, Any]) -> list[dict[str, Any]]:
             "pillar_num": 4,
             "title": "Alphabet & Script Design (EVA vs. Featural K=21)",
             "short_title": "Script Design & Featural K=21",
-            "verdict_badge": "DECISIVE BREAKTHROUGH",
+            "verdict_badge": "KEY FINDING",
             "badge_tone": "indigo",
             "epistemic_tier": "[T1]",
             "phases": [2, 3, 6, 11, 12, 13],
@@ -911,10 +911,10 @@ def build_ten_pillars(m: dict[str, Any]) -> list[dict[str, Any]]:
             ),
             "blind_discovery": (
                 f"Zero-reference Viterbi segmentation derives K={p4['k_graphemes']} atomic graphemes "
-                f"(G01–G21). Folio 57v Column 14 physically proves compound gallows-over-bench ligature "
+                f"(G01–G21). Folio 57v Column 14 physically demonstrates compound gallows-over-bench ligature "
                 f"construction ({p4['col14_ink_mass_ratio']:.2f}× ink mass, {p4['col14_bbox_area_ratio']:.2f}× "
                 f"area, z=+{p4['col14_ink_mass_z']:.2f}). NMF-{p4['nmf_rank']} stroke decomposition "
-                f"(R²={p4['nmf8_r2']:.4f}) proves the Featural-Script Law (Mantel r=+{p4['featural_mantel_r']:.4f}, "
+                f"(R²={p4['nmf8_r2']:.4f}) supports the Featural-Script Law (Mantel r=+{p4['featural_mantel_r']:.4f}, "
                 f"z=+{p4['featural_mantel_z']:.2f}, q={p4['featural_mantel_q']:.4f}; stronger on high-conf OCR "
                 f"{p4['ocr_hi_r']:.3f} vs {p4['ocr_lo_r']:.3f}), yielding a {p4['n_operators_periodic']}-operator "
                 f"Periodic Table ({p4['dual_gate_swaps']}/{p4['tested_swaps']} linear vector shifts; SP7→Terminal "
@@ -952,7 +952,7 @@ def build_ten_pillars(m: dict[str, Any]) -> list[dict[str, Any]]:
             ),
             "blind_discovery": (
                 f"Across {p5['n_digital_twins']:,} scribe-and-regime-matched digital twins, memoryless "
-                f"hoax generation is decisively falsified: meaningful codebook holds {p5['meaningful_posterior_pct']:.2f}% "
+                f"hoax generation is strongly rejected: meaningful codebook holds {p5['meaningful_posterior_pct']:.2f}% "
                 f"tempered posterior (+{p5['log2_bf_meaningful_vs_hoax']:.0f} log2 BF), driven by "
                 f"+{p5['cache_lm_excess_bits']:,.0f} Cache-LM bits (z=+{p5['cache_lm_z_twins']:.2f} twins, "
                 f"+{p5['cache_lm_z_rqshuf']:.2f} shuffle), Allan Factor z=+{p5['allan_factor_z']:.2f} "
@@ -977,7 +977,7 @@ def build_ten_pillars(m: dict[str, Any]) -> list[dict[str, Any]]:
             "pillar_num": 6,
             "title": "Missing Leaves & Excised Quire 8 (ff.59–64)",
             "short_title": "Excised Quire-8 Key Booklet",
-            "verdict_badge": "DECISIVE BREAKTHROUGH",
+            "verdict_badge": "KEY FINDING",
             "badge_tone": "indigo",
             "epistemic_tier": "[T1 / T2]",
             "phases": [7, 17, 18],
@@ -991,11 +991,11 @@ def build_ten_pillars(m: dict[str, Any]) -> list[dict[str, Any]]:
                 "generally treating the losses as accidental wear, binding failure, or arbitrary damage."
             ),
             "blind_discovery": (
-                f"{p6['n_perms']:,} block-size-preserving [1,6,1,2,2,2] permutations prove surgical "
-                f"boundary-targeted excision ({p6['tests_sig_fdr']}/{p6['tests_total']} tests BH q<0.03; "
+                f"{p6['n_perms']:,} block-size-preserving [1,6,1,2,2,2] permutations indicate targeted "
+                f"boundary excision ({p6['tests_sig_fdr']}/{p6['tests_total']} tests BH q<0.03; "
                 f"hinge concentration {p6['hinge_weighted_obs_pct']:.1f}% vs {p6['hinge_weighted_null_pct']:.1f}% "
                 f"null, z=+{p6['hinge_weighted_z']:.2f}, q={p6['hinge_weighted_q']:.4f}; {p6['post_act1_concentration_pct']:.1f}% "
-                f"post-Act-I). Crucially, Phase 17 proves the orphan-pointer signal STRENGTHENS after "
+                f"post-Act-I). Crucially, Phase 17 shows the orphan-pointer signal strengthens after "
                 f"Inverse-H2 peeling (raw z=+{p6['raw_dangling_z']:.2f} → Layer-1 z=+{p6['l1_dangling_z']:.3f}, "
                 f"p={p6['l1_dangling_p']:.4f}), locking flanking folios f.66 (#{p6['f66_rank_l1']}, {p6['f66_dangling_l1']} "
                 f"pointers) & f.58 (#{p6['f58_rank_skel']} skel / #{p6['f58_rank_l1']} L1, {p6['f58_dangling_l1']} pointers; "
@@ -1056,7 +1056,7 @@ def build_ten_pillars(m: dict[str, Any]) -> list[dict[str, Any]]:
             "pillar_num": 8,
             "title": "Whole-Book Functional Unity & Operational Workflow",
             "short_title": "5-Act Unity & Clause Grammar",
-            "verdict_badge": "DECISIVE BREAKTHROUGH",
+            "verdict_badge": "KEY FINDING",
             "badge_tone": "indigo",
             "epistemic_tier": "[T1]",
             "phases": [5, 6, 12, 14, 15, 16],
@@ -1073,7 +1073,7 @@ def build_ten_pillars(m: dict[str, Any]) -> list[dict[str, Any]]:
                 "speculated wildly on unrelated subject matter."
             ),
             "blind_discovery": (
-                f"Proves one cohesive 5-Act Guild Workflow (Op/Nom heartbeat {p8['op_nom_act2']:.2f} in Act II → "
+                f"Indicates one cohesive 5-Act Guild Workflow (Op/Nom heartbeat {p8['op_nom_act2']:.2f} in Act II → "
                 f"{p8['op_nom_act1']:.2f} Act I → {p8['op_nom_act4']:.2f} Act IV → {p8['op_nom_act3']:.2f} Act III → "
                 f"{p8['op_nom_act5']:.2f} in Act V): {p8['bath_to_recipe_t1_count']}/{p8['bath_to_recipe_total_tests']} [T1] "
                 f"Bath→Recipe supply locks ({p8['bath_vs_sb_thermal_ratio']:.2f}× bath cosine), {p8['wheel_circular_ratio']:.1f}× "
@@ -1154,7 +1154,7 @@ def build_ten_pillars(m: dict[str, Any]) -> list[dict[str, Any]]:
                 f"Phase 16's 5-Gate Anti-Pareidolia Harness achieves {p10['fake_false_positives']}/{p10['fake_keys_tested']} "
                 f"fake-key false positives ({p10['fake_fpr_pct']:.1f}% FPR, ROC AUC={p10['harness_roc_auc']:.3f}); "
                 f"Phase 18's OT guild alignment passes Gates 1–3 (z=+{p10['ot_real_gate1_z']:.2f}/+{p10['ot_real_gate2_z']:.2f}/+{p10['ot_real_gate3_z']:.2f}) "
-                f"while declaring Gate 5 open. The Shannon Identifiability Theorem proves internal constraints "
+                f"while declaring Gate 5 open. The Shannon Identifiability analysis shows internal constraints "
                 f"eliminate -{p10['internal_equivocation_drop_pct']:.1f}% of running-token uncertainty "
                 f"({p10['stage0_h_tok']:.3f}→{p10['stage4_h_tok']:.3f} b/tok, z={p10['stage4_z']:.2f}), collapsing "
                 f"functional drivers to {p10['func_drivers_h_bits']:.2f} b (hubs {p10['rosetta_hubs_h_bits']:.2f} b) "
@@ -1200,7 +1200,7 @@ def build_18_phase_journey(m: dict[str, Any], test_stats: dict[str, Any]) -> lis
             "title": "Physical Forensics & Blind Baseline",
             "goal": "Measure raw scan stratigraphy, ink ductus, parchment bleed, and unsupervised regimes with zero external input.",
             "breakthrough": (
-                f"Proved Drawing→Ink→Wash order (p={p2['drawing_first_p']:.2e}, p={p2['paint_wash_last_p']:.2e}), "
+                f"Measured Drawing→Ink→Wash order (p={p2['drawing_first_p']:.2e}, p={p2['paint_wash_last_p']:.2e}), "
                 f"LTR ductus (z=+{p2['ltr_recto_z']:.2f}), 5 visual-lexical regimes across {c['total_content_scans']} scans."
             ),
             "honest_falsification": "Ruled out boustrophedon/RTL writing (p=0.96) and pure noise/random-walk text.",
@@ -1224,7 +1224,7 @@ def build_18_phase_journey(m: dict[str, Any], test_stats: dict[str, Any]) -> lis
             "title": "Viterbi v3, Labels & Cross-Index",
             "goal": "Segment whole glyphs via Viterbi decoding, harvest diagram labels, and test cross-section links.",
             "breakthrough": (
-                "Harvested 1,079 initial diagram labels, proved cross-Act vocabulary hyperlinking "
+                "Harvested 1,079 initial diagram labels, verified cross-Act vocabulary hyperlinking "
                 "(BH q<0.05), and launched the offline Observatory v3."
             ),
             "honest_falsification": "Flagged raw OCR fragmentation and uncleaned label/body boundary overlaps for later audit.",
@@ -1273,7 +1273,7 @@ def build_18_phase_journey(m: dict[str, Any], test_stats: dict[str, Any]) -> lis
             "title": "Ghost Folios & Cisalpine Dossier",
             "goal": "Test whether the 14 missing leaves were targeted, and run pixel-only architectural/vessel provenance.",
             "breakthrough": (
-                f"Proved boundary-targeted excision (7/7 tests, z=+{p6['hinge_weighted_z']:.2f}), "
+                f"Measured boundary-targeted excision (7/7 tests, z=+{p6['hinge_weighted_z']:.2f}), "
                 f"Ghibelline merlons (p={p1['merlon_p']:.4f}), and #1 Cisalpine M1 ({p1['milieu_jaccard_pct']:.1f}% Jaccard)."
             ),
             "honest_falsification": "Refuted post-1550 Baroque forgery (Rank #6, 0.0% MC wins) and luxury courtly illumination.",
@@ -1297,10 +1297,10 @@ def build_18_phase_journey(m: dict[str, Any], test_stats: dict[str, Any]) -> lis
             "title": "Folio 57v Ring & 186 Star Cleanup",
             "goal": "Verify 57v ring periodicity and audit word-box hygiene against raw margins.",
             "breakthrough": (
-                f"Proved 57v 4×{p4['ring57_period']} repeating ring (p=0.0001) and caught {c['flagged_star_boxes_removed']} "
+                f"Verified 57v 4×{p4['ring57_period']} repeating ring (p=0.0001) and caught {c['flagged_star_boxes_removed']} "
                 f"star-engulfed Act V word boxes, cleaning corpus to {c['clean_body_tokens']:,} words."
             ),
-            "honest_falsification": "Proved 57v's exact consecutive ring sequence does NOT recur on S129 (p=0.6704).",
+            "honest_falsification": "Confirmed 57v's exact consecutive ring sequence does NOT recur on S129 (p=0.6704).",
         },
         {
             "phase": 10,
@@ -1349,7 +1349,7 @@ def build_18_phase_journey(m: dict[str, Any], test_stats: dict[str, Any]) -> lis
                 f"{p8['inverse_h2_types_l1']:,}), collapsed 10/10 JSD pairs; built {p4['n_operators_periodic']}-operator "
                 f"Periodic Table ({p4['dual_gate_swaps']}/{p4['tested_swaps']} vector shifts)."
             ),
-            "honest_falsification": "Proved single pen strokes govern slot geometry (SP7 q=0.0256), NOT univariate Op/Nom polarity (0/64).",
+            "honest_falsification": "Showed single pen strokes govern slot geometry (SP7 q=0.0256), NOT univariate Op/Nom polarity (0/64).",
         },
         {
             "phase": 14,
@@ -1359,7 +1359,7 @@ def build_18_phase_journey(m: dict[str, Any], test_stats: dict[str, Any]) -> lis
             "goal": "Translate all 324 clean starred recipes structurally and test visual-to-Layer-1 plant clustering.",
             "breakthrough": (
                 f"100% 42-op / 99.8% [T1] grounding across all {c['clean_starred_recipes']} recipes "
-                f"({c['clean_recipe_words']:,} clean words); proved {p3['blue_floral_fold']:.2f}× Act Ia vs Ib blue-flower split."
+                f"({c['clean_recipe_words']:,} clean words); measured {p3['blue_floral_fold']:.2f}× Act Ia vs Ib blue-flower split."
             ),
             "honest_falsification": "Honest null: 6 coarse plant archetypes do NOT partition Book Ia vs Ib cleanly (perm p=0.211).",
         },
@@ -1396,10 +1396,10 @@ def build_18_phase_journey(m: dict[str, Any], test_stats: dict[str, Any]) -> lis
             "title": "Ink Chronometry & Quire-8 Proof",
             "goal": "Separate contemporary vs later marginalia via same-leaf spectra and re-test Quire-8 after peeling.",
             "breakthrough": (
-                f"Proved all 12 wheels (DM={p7['wheels_pooled_dm_joint']:.2f}), 1r, 66r bot & 116v are LATER ink, "
-                f"while 66r 34-glyph col IS ORIGINAL (DM={p7['f66r_left_col_dm_joint']:.2f}); peeled Quire-8 hub z=+{p6['l1_dangling_z']:.3f}."
+                f"Measured all 12 wheels (DM={p7['wheels_pooled_dm_joint']:.2f}), 1r, 66r bot & 116v as LATER ink, "
+                f"while 66r 34-glyph col matches ORIGINAL body ink (DM={p7['f66r_left_col_dm_joint']:.2f}); peeled Quire-8 hub z=+{p6['l1_dangling_z']:.3f}."
             ),
-            "honest_falsification": "17r top cursive remained [T3] mixed (ink matches, nib differs DM=4.59); S208 proved blank flyleaf.",
+            "honest_falsification": "17r top cursive remained [T3] mixed (ink matches, nib differs DM=4.59); S208 confirmed blank flyleaf.",
         },
         {
             "phase": 18,
@@ -1408,7 +1408,7 @@ def build_18_phase_journey(m: dict[str, Any], test_stats: dict[str, Any]) -> lis
             "title": "Sound Attack & Shannon Theorem",
             "goal": "Run calibrated Peeled-L1 sound MCMC, OT Top-300 guild glossary, and exact Shannon Identifiability proof.",
             "breakthrough": (
-                f"Proved -{p10['internal_equivocation_drop_pct']:.1f}% equivocation collapse ({p10['stage0_h_tok']:.3f}→"
+                f"Measured -{p10['internal_equivocation_drop_pct']:.1f}% equivocation drop ({p10['stage0_h_tok']:.3f}→"
                 f"{p10['stage4_h_tok']:.3f}b), 66r/57v {p7['f66r_in_57v_ring_pct']:.1f}% lock, OT 4/8 classes [T1], "
                 f"{p10['automorphism_barrier_ratio']:.2f}× species barrier (k_min={p10['k_min_optimal_50pct']}/168)."
             ),
@@ -1651,7 +1651,7 @@ def render_plate_scholarship_matrix(
         (
             "Codicological debates over whether drawings, script, or paint washes came first, and whether writing direction was uniform across pages.",
             f"Draw p={p2['drawing_first_p']:.2e} → LTR z=+{p2['ltr_recto_z']:.2f} → Wash p={p2['paint_wash_last_p']:.2e}",
-            f"80-page wrap contour r={p2['drawing_contour_track_r']:.4f} proves Drawing First; gutter-controlled sawtooth skew proves LTR ink (recto z=+{p2['ltr_recto_z']:.2f}, verso +{p2['ltr_verso_z']:.2f}); tint projection proves Paint Wash Last.",
+            f"80-page wrap contour r={p2['drawing_contour_track_r']:.4f} indicates Drawing First; gutter-controlled sawtooth skew indicates LTR ink (recto z=+{p2['ltr_recto_z']:.2f}, verso +{p2['ltr_verso_z']:.2f}); tint projection indicates Paint Wash Last.",
             "Settles production sequence across all 4 hues and 197 pages with exact [T1] stratigraphy.",
         ),
         (
@@ -1664,7 +1664,7 @@ def render_plate_scholarship_matrix(
             "1990s EVA transcription split compound benches & gallows into separate ASCII letters, risking artificial n-gram & entropy biases.",
             f"K=21 · 57v P14 {p4['col14_ink_mass_ratio']:.2f}× ligature · Mantel r=+{p4['featural_mantel_r']:.4f}",
             f"Blind K=21 Viterbi; 57v Col-14 compound ligature ({p4['col14_ink_mass_ratio']:.2f}× ink, z=+{p4['col14_ink_mass_z']:.2f}); NMF-8 Featural Law (r=+{p4['featural_mantel_r']:.4f}, z=+{p4['featural_mantel_z']:.2f}, q={p4['featural_mantel_q']:.4f}); 42-op Periodic Table & 18-block Chart ({p4['desk_chart_token_compliance_pct']:.2f}%).",
-            "Removes EVA splitting bias & proves pen strokes systematically encode slot function.",
+            "Removes EVA splitting bias & indicates pen strokes systematically encode slot function.",
         ),
         (
             "Gordon Rugg (2004) & Cardan-grille hoax models argued low H2 entropy and rigid word templates could be generated as memoryless gibberish.",
@@ -1688,13 +1688,13 @@ def render_plate_scholarship_matrix(
             "Prior studies analyzed Herbal, Wheels, Baths, Rosettes, Pharmacy & Starred Recipes largely as disconnected silos or unrelated treatises.",
             f"Op/Nom {p8['op_nom_act2']:.2f}→{p8['op_nom_act5']:.2f} · 28/28 Bath→Recipe · Cloze z=+{p8['cloze_z']:.2f}",
             f"Cohesive 5-Act Manual: {p8['wheel_circular_ratio']:.1f}× circular 12-wheel progression, {p8['jar_tall_core_pct']:.1f}% vs {p8['organ_tall_core_pct']:.1f}% Jar Tall_Core (q={p8['jar_within_page_q']:.4f}), 6/6 Q1 84v|85r flip (z=+{p8['quire13_break_z']:.2f}), {p8['n_clauses']:,} clauses, Blind Act {p8['blind_act_accuracy_pct']:.2f}%.",
-            "Proves whole-book functional unity & held-out textual comprehension across all 205 scans.",
+            "Indicates whole-book functional unity & held-out textual comprehension across all 205 scans.",
         ),
         (
             "A century of phonetic claims (Latin acrostics, Romance, Hebrew, Arabic, Turkish, Nahuatl) repeatedly failed independent replication.",
             f"Planted {p9['planted_s2_exact_pct']:.1f}%–{p9['planted_s1_exact_pct']:.0f}% vs Real {p9['real_dual_gate_locks']}/{p9['real_attacks_tested']} Locks (H_slot={p9['l1_s2_rom_h_slot_bits']:.2f}b)",
             f"Calibrated 24-restart Peeled-L1 SA+2-opt recovers {p9['planted_s2_exact_pct']:.1f}%–{p9['planted_s1_exact_pct']:.0f}% on wrapped controls yet locks {p9['real_dual_gate_locks']}/{p9['real_attacks_tested']} on real MS 408 (lex {p9['l1_s2_rom_lex_pct']:.2f}%, agree {p9['l1_s2_rom_agree_pct']:.1f}%, NMF-8 sound constraints worsen fit +{p9['s3_featural_penalty_bits']:.3f} b/sym).",
-            "Proves 4 slots are compositional/taxonomic operators, NOT a phonetic syllabary.",
+            "Indicates 4 slots are compositional/taxonomic operators, NOT a phonetic syllabary.",
         ),
         (
             "Field lacked an automated anti-pareidolia gate for fake glossaries and a formal proof bounding internal decipherability.",
@@ -2078,7 +2078,7 @@ def render_plate_18phase_timeline(
     )
     bullets = [
         "1. Formal Yale Beinecke Rare Book & Manuscript Library Attribution (Beinecke MS 408, Digital Facsimile ID 2002046)  ·  Directed by Sébastien Bernard",
-        "2. 18 Vivid Human-Readable Illustrated Translations across all 5 Sections ([T1] Proven Operational Flow vs [T3] Bounded ~1500 Guild Readings — Zero Hallucination)",
+        "2. 18 Vivid Human-Readable Illustrated Translations across all 5 Sections ([T1] Verified Operational Flow vs [T3] Bounded ~1500 Guild Readings — Zero Hallucination)",
         "3. Objective 10-Point Blind-vs-Century-of-Scholarship Concordance (1912–2026)  ·  Flagship Public Human Report, Interactive Web Portal & SHA-256 Share Bundle",
     ]
     for i, bl in enumerate(bullets):

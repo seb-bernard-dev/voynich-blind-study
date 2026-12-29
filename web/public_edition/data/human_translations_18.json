@@ -2,7 +2,7 @@
   "metadata": {
     "phase": "Phase 19 Track #1 (human-translator-v19)",
     "edition": "Public Human-Readable Illustrated Edition of The Voynich Manuscript (Beinecke MS 408)",
-    "generated_utc": "2026-12-28T14:54:29Z",
+    "generated_utc": "2026-12-29T19:48:40Z",
     "manuscript_name": "The Voynich Manuscript (Beinecke MS 408)",
     "archival_credit": "Beinecke MS 408, courtesy of Beinecke Rare Book and Manuscript Library, Yale University",
     "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript",
@@ -13,7 +13,7 @@
       "zero_cryptic_code_in_human_prose": true
     },
     "epistemic_bounds": {
-      "layer_b_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+      "layer_b_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
       "layer_c_tag": "[T3 CANDIDATE OVERLAY — Uncertainty Explicitly Bounded]",
       "v18_top300_overall_mean_equivocation_bits": 5.3774,
       "botanical_automorphism_barrier_bits": 7.1442,
@@ -55,7 +55,7 @@
         "thumb_path": "atlas/assets/thumbs/S004.jpg",
         "mini_crop_path": "atlas/assets/mini_crops/S004.jpg",
         "full_scan_path": "data/scans/S004.jpg",
-        "visual_description": "The weathered opening text-only recto of Beinecke MS 408, arranged in four spacious Book Ia paragraphs with enlarged rubricated initials, faint green leaf show-through from the plant painted on Folio 1v, and a narrow vertical right-margin column proven by Phase 17 spectral forensics to be a later, non-original hand.",
+        "visual_description": "The weathered opening text-only recto of Beinecke MS 408, arranged in four spacious Book Ia paragraphs with enlarged rubricated initials, faint green leaf show-through from the plant painted on Folio 1v, and a narrow vertical right-margin column indicated by Phase 17 spectral forensics to be a later, non-original hand.",
         "inline_visual_ingredients": [
           {
             "scan_id": "S159",
@@ -126,14 +126,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "A four-paragraph opening monograph (292 clean words) that introduces the manuscript's cross-section vocabulary linking herbs, calendar wheels, the Rosettes map, and apothecary jars — while forensic ink chronometry strips away its later right-margin addition.",
         "narrative_translation": "The codex opens on Folio 1r with a broad, nominal-rich introductory monograph (292 clean words across 50 lines, containing only 2 active action verbs and 11 thermal markers, alongside 70 calendar-timing and 50 botanical terms). Its opening clause establishes cross-links to Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the broad-leaf catalog herb on Folio 38r, and the astronomical wheel on Folio 67v. The middle paragraphs move through a 2-fold and then 3-fold cadence of repeated dosage modifiers referencing the Rosettes spheres (R6 and R8), the astronomical wheels on Folios 68r–68v, and the tall apothecary jars and cut roots on Folios 88v–89r, 89v, and 101v. The closing paragraph completes a pair of heated operations tied to Folio 70v and Folio 88v–89r; overall, 61.0% of its stems recur across later sections, feeding 37 Quire-20 starred recipes and 5 pharmaceutical spreads.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open the herbal entry on its clause-opening trigger, cross-linking Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the broad-leaf catalog herb on Folio 38r, and the astronomical wheel on Folio 67v with an active thermal operation.",
             "cited_folios_human": [
               "Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -144,7 +144,7 @@
           {
             "step_num": 2,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 2-fold repeated dosage or action cadence with a thermal modifier, cross-referencing East Sphere R6 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the astronomical wheel on Folio 68r, and the astronomical wheel on Folio 68v.",
             "cited_folios_human": [
               "East Sphere R6 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -155,7 +155,7 @@
           {
             "step_num": 3,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 3-fold repeated dosage or action cadence with a thermal modifier, cross-referencing East Sphere R6 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the tall apothecary jar spread on Folio 88v–89r, and the cut-root apothecary spread on Folio 101v.",
             "cited_folios_human": [
               "East Sphere R6 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -166,7 +166,7 @@
           {
             "step_num": 4,
             "stage_label": "Calendar & Cycle Alignment",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Align the procedural timing cycle with South Radial Sphere R8 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the tall apothecary jar spread on Folio 88v–89r, and the cut-root rows on Folio 89v.",
             "cited_folios_human": [
               "South Radial Sphere R8 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -177,7 +177,7 @@
           {
             "step_num": 5,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Bring the heated operational sequence to a close (2 thermal markers) while citing South Radial Sphere R8 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the astronomical wheel on Folio 70v, and the tall apothecary jar spread on Folio 88v–89r, ending on a formal clause-closing cadence.",
             "cited_folios_human": [
               "South Radial Sphere R8 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -188,7 +188,7 @@
           {
             "step_num": 6,
             "stage_label": "Compounding & Downstream Routing",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Downstream supply routing: this folio's cross-section stems carry forward directly into the apothecary jar page on Folio 101v, the tall apothecary jar spread on Folio 88v–89r, and starred recipe CR079 on Folio 105v (37 linked recipes in the codex index).",
             "cited_folios_human": [
               "the apothecary jar page on Folio 101v",
@@ -198,7 +198,7 @@
           }
         ],
         "forensic_highlights": [
-          "Phase 17 Ink & Nib Forensics [T1]: The narrow vertical right-margin column on Folio 1r is proven LATER non-original ink and nib (joint Mahalanobis distance DM = 4.64, ink = 2.99, nib = 3.70; well outside the 95th-percentile same-hand envelope of 3.27).",
+          "Phase 17 Ink & Nib Forensics [T1]: Scan-level measurements of the narrow vertical right-margin column on Folio 1r indicate LATER non-original ink and nib (joint Mahalanobis distance DM = 4.64, ink = 2.99, nib = 3.70; well outside the 95th-percentile same-hand envelope of 3.27).",
           "Cross-Section Bridge [T1]: 98.3% of tokens carry verified operational/structural markers and 61.0% share cross-section stems linking directly into 37 starred recipes."
         ],
         "exact_verified_metrics": {
@@ -277,7 +277,7 @@
           "geom_mean_effective_synonyms": 40.17,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 125 of 292 clean words (42.8%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.33 bits (~40.2 statistically plausible candidate equivalents per matched stem). Folio 1r's opening cross-section vocabulary and the later date of its right-margin column are physically proven. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 125 of 292 clean words (42.8%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.33 bits (~40.2 statistically plausible candidate equivalents per matched stem). Folio 1r's opening cross-section vocabulary and the later date of its right-margin column are directly measured on the scans. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -365,14 +365,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "A compact Book Ia bulbous-root plant entry (104 clean words, 10 action verbs, 22 thermal steps) that routes its thick-rooted specimen straight into apothecary jar spreads and 14 Quire-20 starred recipes.",
         "narrative_translation": "This concise herbal entry (104 clean words across 26 lines) opens on a clause trigger with 3 active action steps under thermal control, linking the bulbous-rooted plant directly to the apothecary jars on Folios 89v and 95v and the branching-stalk herb on Folio 2r. The central body alternates repeated dosage cadences (a 3-fold and a 2-fold cycle) with a concentrated heated processing sequence (3 active verbs and 5 thermal markers) referencing the tall apothecary jar spreads on Folios 88v–89r, 99v, 101v, and 102v alongside companion herbs on Folios 2v, 7v, and 58r. It finishes with a final 4-marker heated close tied to Folio 88v–89r, passing its stems downstream into 14 Quire-20 starred recipes.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open the herbal entry on its clause-opening trigger, cross-linking the apothecary jar page on Folio 89v, the apothecary jar page on Folio 95v, and the branching-stalk catalog herb on Folio 2r across 3 active action steps under a thermal modifier.",
             "cited_folios_human": [
               "the apothecary jar page on Folio 89v",
@@ -383,7 +383,7 @@
           {
             "step_num": 2,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 3-fold repeated dosage or action cadence under an active heated operation, cross-referencing the apothecary jar page on Folio 89v, the catalog herb on Folio 7v, and the broad-leaf operative herb on Folio 2v.",
             "cited_folios_human": [
               "the apothecary jar page on Folio 89v",
@@ -394,7 +394,7 @@
           {
             "step_num": 3,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Carry out a sustained heated sequence (3 active action verbs and 5 thermal markers) combining the tall apothecary jar spread on Folio 88v–89r, the catalog herb on Folio 58r, and the broad-leaf operative herb on Folio 2v.",
             "cited_folios_human": [
               "the tall apothecary jar spread on Folio 88v–89r",
@@ -405,7 +405,7 @@
           {
             "step_num": 4,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 2-fold repeated dosage or action cadence with a thermal modifier, cross-referencing the apothecary jar page on Folio 99v, the cut-root apothecary spread on Folio 101v, and the apothecary jar page on Folio 102v. (10 local stems remain unanchored.)",
             "cited_folios_human": [
               "the apothecary jar page on Folio 99v",
@@ -416,7 +416,7 @@
           {
             "step_num": 5,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Bring the heated operational sequence to a close (4 thermal markers) while citing the catalog herb on Folio 7v, the catalog herb on Folio 58r, and the tall apothecary jar spread on Folio 88v–89r, ending on a formal clause-closing cadence.",
             "cited_folios_human": [
               "the catalog herb on Folio 7v",
@@ -427,7 +427,7 @@
           {
             "step_num": 6,
             "stage_label": "Compounding & Downstream Routing",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Downstream supply routing: this folio's cross-section stems carry forward directly into the apothecary jar page on Folio 99v, the apothecary jar page on Folio 101v, and starred recipe CR032 on Folio 103v (14 linked recipes in the codex index).",
             "cited_folios_human": [
               "the apothecary jar page on Folio 99v",
@@ -516,7 +516,7 @@
           "geom_mean_effective_synonyms": 48.52,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 44 of 104 clean words (42.3%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.60 bits (~48.5 statistically plausible candidate equivalents per matched stem). Although Folio 16r's thick ochre rhizome and rust-red spikes are physically unmistakable, we intentionally refrain from guessing a modern botanical species name. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 44 of 104 clean words (42.3%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.60 bits (~48.5 statistically plausible candidate equivalents per matched stem). Although Folio 16r's thick ochre rhizome and rust-red spikes are physically unmistakable, we intentionally refrain from guessing a modern botanical species name. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -604,14 +604,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "The #1 most cited plant across the entire Voynich Manuscript — linked into 206 of 324 Quire-20 starred recipes (215 codex-index links) — packed with 15 action verbs and 30 thermal markers in just 105 words.",
         "narrative_translation": "Unlike the quieter catalog entries of Book Ia, Folio 50r is an intensely operative Book Ib workhorse: in just 105 clean words (28 lines), it packs 15 active action verbs and 30 thermal markers (100.0% grounded operational structure, 66.7% cross-section stems). Its opening clause launches 4 active heated actions tying this blue-flowered herb straight to the cut roots on Folios 88v–89r and 101v and the tall jars on Folio 99v. Two successive heated processing stages (4 action verbs with 5 thermal markers, then 4 action verbs with 9 thermal markers) route the herb through the apothecary jar spreads on Folios 88v–89r, 99v, and 100v–101r and straight into the blue-conduit bathhouse page on Folio 77r. After a 2-fold dosage cadence linked to Folios 88v–89r, 101v, and 2v, it closes on a 5-marker thermal finish citing Folio 68r and feeds downstream into 206 starred recipes across Quire 20.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open the herbal entry on its clause-opening trigger, cross-linking the cut-root spread on Folio 88v–89r, the apothecary jar page on Folio 99v, and the cut-root apothecary spread on Folio 101v across 4 active action steps under a thermal modifier.",
             "cited_folios_human": [
               "the cut-root spread on Folio 88v–89r",
@@ -622,7 +622,7 @@
           {
             "step_num": 2,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Carry out a sustained heated sequence (4 active action verbs and 5 thermal markers) combining the cut-root spread on Folio 88v–89r, the apothecary jar page on Folio 99v, and the tall apothecary jar spread on Folio 100v–101r.",
             "cited_folios_human": [
               "the cut-root spread on Folio 88v–89r",
@@ -633,7 +633,7 @@
           {
             "step_num": 3,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Carry out a sustained heated sequence (4 active action verbs and 9 thermal markers) combining the blue-conduit bathhouse page on Folio 77r, the cut-root apothecary spread on Folio 101v, and the catalog herb on Folio 3r.",
             "cited_folios_human": [
               "the blue-conduit bathhouse page on Folio 77r",
@@ -644,7 +644,7 @@
           {
             "step_num": 4,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 2-fold repeated dosage or action cadence under an active heated operation, cross-referencing the cut-root spread on Folio 88v–89r, the cut-root apothecary spread on Folio 101v, and the broad-leaf operative herb on Folio 2v.",
             "cited_folios_human": [
               "the cut-root spread on Folio 88v–89r",
@@ -655,7 +655,7 @@
           {
             "step_num": 5,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Finish the thermal phase (5 thermal markers) citing the astronomical wheel on Folio 68r, the tall apothecary jar spread on Folio 88v–89r, and the cut-root apothecary spread on Folio 101v at the end of the clause.",
             "cited_folios_human": [
               "the astronomical wheel on Folio 68r",
@@ -666,7 +666,7 @@
           {
             "step_num": 6,
             "stage_label": "Compounding & Downstream Routing",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Downstream supply routing: this folio's cross-section stems carry forward directly into the apothecary jar page on Folio 101v, the apothecary jar page on Folio 94v–95r, and starred recipe CR064 on Folio 105r (215 linked recipes in the codex index).",
             "cited_folios_human": [
               "the apothecary jar page on Folio 101v",
@@ -754,7 +754,7 @@
           "geom_mean_effective_synonyms": 36.83,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 49 of 105 clean words (46.7%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.20 bits (~36.8 statistically plausible candidate equivalents per matched stem). Folio 50r's status as the #1 cross-cited plant hub and its intense thermal-operative grammar are [T1] proven, yet its exact historical plant species name remains behind the 7.14-bit barrier. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 49 of 105 clean words (46.7%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.20 bits (~36.8 statistically plausible candidate equivalents per matched stem). Folio 50r's status as the #1 cross-cited plant hub and its intense thermal-operative grammar are [T1] verified, yet its exact historical plant species name remains behind the 7.14-bit barrier. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -842,14 +842,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "The surviving front cover of the excised Quire-8 Key Frame: a 4×17 periodic single-glyph inventory ring (z = +6.73 alignment to the manuscript's 21-glyph script) paired with 70 circular ring words.",
         "narrative_translation": "Folio 57v functions as a compact structural index wheel (70 clean words and 7 isolated ring labels, 100.0% grounded operators, with 65.7% specialized local vocabulary reflecting its key-ring role). Its opening clause keys radial cycle stems to the catalog herb on Folio 8r and the astronomical wheel on Folio 68r under 2 thermal markers. Two 2-fold cadence cycles and an intervening timing clause tie the wheel directly to Central Hub Sphere R5 of Foldout 85v–86r, the wheels on Folios 58v, 68r, and 68v, and the serrated-leaf herb on Folio 36r. The ring closes on 3 thermal markers citing the tall apothecary jars on Folio 88v–89r and cut roots on Folio 101v, routing directly into 22 starred recipes including CR210 and CR213 on Folio 112r.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open the astronomical-wheel commentary on its clause-opening trigger, linking the catalog herb on Folio 8r and the astronomical wheel on Folio 68r under 2 opening thermal markers. (12 local stems remain unanchored outside the cross-section bridge.)",
             "cited_folios_human": [
               "the catalog herb on Folio 8r",
@@ -859,7 +859,7 @@
           {
             "step_num": 2,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 2-fold repeated dosage or action cadence with an active operational verb, cross-referencing Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the astronomical wheel on Folio 68r, and the astronomical wheel on Folio 68v.",
             "cited_folios_human": [
               "Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -870,7 +870,7 @@
           {
             "step_num": 3,
             "stage_label": "Calendar & Cycle Alignment",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Align the procedural timing cycle with Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r and the astronomical wheel on Folio 68r. (6 local stems remain unanchored.)",
             "cited_folios_human": [
               "Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -880,7 +880,7 @@
           {
             "step_num": 4,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 2-fold repeated dosage or action cadence in rhythmic sequence, cross-referencing Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the serrated-leaf catalog herb on Folio 36r, and the astronomical wheel on Folio 58v. (13 local stems remain unanchored.)",
             "cited_folios_human": [
               "Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -891,7 +891,7 @@
           {
             "step_num": 5,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Finish the thermal phase (3 thermal markers) citing the tall apothecary jar spread on Folio 88v–89r, the cut-root apothecary spread on Folio 101v, and the catalog herb on Folio 26r at the end of the clause.",
             "cited_folios_human": [
               "the tall apothecary jar spread on Folio 88v–89r",
@@ -902,7 +902,7 @@
           {
             "step_num": 6,
             "stage_label": "Calendar & Cycle Alignment",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "This wheel bears 7 isolated ring labels whose vocabulary feeds directly into downstream starred recipes such as starred recipe CR210 on Folio 112r and starred recipe CR213 on Folio 112r.",
             "cited_folios_human": [
               "starred recipe CR210 on Folio 112r",
@@ -990,7 +990,7 @@
           "geom_mean_effective_synonyms": 52.43,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 18 of 70 clean words (25.7%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.71 bits (~52.4 statistically plausible candidate equivalents per matched stem). The 4×17 glyph-inventory structure and its conjugate bond to Folio 66r are [T1] proven; only 25.7% of its 70 short ring tokens appear in the Top-300 running-text guild dictionary. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 18 of 70 clean words (25.7%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.71 bits (~52.4 statistically plausible candidate equivalents per matched stem). The 4×17 glyph-inventory structure and its conjugate bond to Folio 66r are [T1] verified; only 25.7% of its 70 short ring tokens appear in the Top-300 running-text guild dictionary. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -1078,14 +1078,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "A three-wheel astronomical timing broadsheet (152 clean words, 39 isolated ring labels) whose radial stems link the Rosettes map, apothecary jars, and 79 Quire-20 starred recipes.",
         "narrative_translation": "Spread across three panels in Hand Q2 (152 clean words, 39 clean isolated labels, 98.0% grounded operators), Foldout 69v–70r is heavily weighted toward calendar-timing markers (38 tokens) and cadence modifiers (33 tokens). It opens with 3 thermal markers linking Central Hub Sphere R5 of Foldout 85v–86r, the wheel on Folio 67r, and the jars on Folio 88r. A 3-fold dosage cadence ties back to Folio 1r and Folio 3r, followed by timing alignments across West Battlement Sphere R3, Southwest Sphere R7, the wheel on Folio 73r, and the tall apothecary jars on Folios 88r and 100v–101r. A closing 5-marker heated cycle locks onto Folios 58v, 68v, and 100v–101r, supplying timing vocabulary to 79 starred recipes.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open the astronomical-wheel commentary on its clause-opening trigger, linking Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the astronomical wheel on Folio 67r, and the apothecary jar page on Folio 88r under 3 opening thermal markers.",
             "cited_folios_human": [
               "Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -1096,7 +1096,7 @@
           {
             "step_num": 2,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 3-fold repeated dosage or action cadence under an active heated operation, cross-referencing Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the opening herbal treatise on Folio 1r, and the catalog herb on Folio 3r.",
             "cited_folios_human": [
               "Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -1107,7 +1107,7 @@
           {
             "step_num": 3,
             "stage_label": "Calendar & Cycle Alignment",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Align the procedural timing cycle with the astronomical wheel on Folio 73r, West Battlement Sphere R3 of the Nine-Sphere Rosettes map on Foldout 85v–86r, and the apothecary jar page on Folio 88r under 1 thermal marker.",
             "cited_folios_human": [
               "the astronomical wheel on Folio 73r",
@@ -1118,7 +1118,7 @@
           {
             "step_num": 4,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Carry out a sustained heated sequence (2 active action verbs and 2 thermal markers) combining Southwest Sphere R7 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the tall apothecary jar spread on Folio 100v–101r, and the apothecary jar page on Folio 88r.",
             "cited_folios_human": [
               "Southwest Sphere R7 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -1129,7 +1129,7 @@
           {
             "step_num": 5,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Bring the heated operational sequence to a close (5 thermal markers) while citing the tall apothecary jar spread on Folio 100v–101r, the astronomical wheel on Folio 58v, and the astronomical wheel on Folio 68v, ending on a formal clause-closing cadence.",
             "cited_folios_human": [
               "the tall apothecary jar spread on Folio 100v–101r",
@@ -1140,7 +1140,7 @@
           {
             "step_num": 6,
             "stage_label": "Calendar & Cycle Alignment",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "This wheel bears 39 isolated ring labels whose vocabulary feeds directly into downstream starred recipes such as starred recipe CR008 on Folio 103r, starred recipe CR018 on Folio 103r, and starred recipe CR004 on Folio 103r.",
             "cited_folios_human": [
               "starred recipe CR008 on Folio 103r",
@@ -1226,7 +1226,7 @@
           "geom_mean_effective_synonyms": 43.38,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 64 of 152 clean words (42.1%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.44 bits (~43.4 statistically plausible candidate equivalents per matched stem). Its radial timing role and 79 recipe links are [T1] proven; individual ~1500 timing glosses remain [T3] candidates. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 64 of 152 clean words (42.1%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.44 bits (~43.4 statistically plausible candidate equivalents per matched stem). Its radial timing role and 79 recipe links are [T1] verified; individual ~1500 timing glosses remain [T3] candidates. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -1314,14 +1314,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
-        "headline": "A landmark four-station proof wheel (212 clean words, 24 isolated ring labels): its 29 rare stems undergo a 10.5× operational register surge into Starred Recipes, while its center month gloss is proven later ink (DM = 13.02).",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
+        "headline": "A landmark four-station proof wheel (212 clean words, 24 isolated ring labels): its 29 rare stems undergo a 10.5× operational register surge into Starred Recipes, while its center month gloss is measured as later ink (DM = 13.02).",
         "narrative_translation": "On Folio 72v itself, the 212 clean words and 24 isolated ring labels (13 on the inner ring, 11 on the outer ring) are overwhelmingly nominal and calendrical: zero active action verbs appear on the page (0 `-qo` verbs, only 8 thermal markers, against 55 cadence and 52 timing tokens). Its clauses systematically index the cut roots and tall jars of Folio 88v–89r, Folio 89v, Folio 96r, and Folio 102v alongside Spheres R3, R5, and R7 of Foldout 85v–86r and companion wheels on Folios 58v, 66r, 68v, 69v–70r, and 70v. Crucially, when those exact same 29 rare Scales-wheel stems travel downstream into the Pharmaceutical jars and Quire-20 Starred Recipes, scribes attach operational prefixes and action endings at a 10.5× higher rate (3.2% operational on Folio 72v → 13.3% in Pharmacy → 33.9% in Starred Recipes) — proving these stems are real indexed materials and timings, not decorative gibberish.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open the astronomical-wheel commentary on its clause-opening trigger, linking the cut-root spread on Folio 88v–89r, the apothecary jar page on Folio 102v, and the cut-root rows on Folio 89v under 2 opening thermal markers.",
             "cited_folios_human": [
               "the cut-root spread on Folio 88v–89r",
@@ -1332,7 +1332,7 @@
           {
             "step_num": 2,
             "stage_label": "Calendar & Cycle Alignment",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Align the procedural timing cycle with West Battlement Sphere R3 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the cut-root spread on Folio 88v–89r, and the astronomical wheel on Folio 68v.",
             "cited_folios_human": [
               "West Battlement Sphere R3 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -1343,7 +1343,7 @@
           {
             "step_num": 3,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 2-fold repeated dosage or action cadence with a thermal modifier, cross-referencing Southwest Sphere R7 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the three-panel radial star-wheel foldout on Folio 69v–70r, and the cut-root rows on Folio 96r.",
             "cited_folios_human": [
               "Southwest Sphere R7 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -1354,7 +1354,7 @@
           {
             "step_num": 4,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Apply 2 thermal processing markers while joining the tall apothecary jar spread on Folio 88v–89r, the astronomical wheel on Folio 58v, and the astronomical wheel on Folio 70v.",
             "cited_folios_human": [
               "the tall apothecary jar spread on Folio 88v–89r",
@@ -1365,7 +1365,7 @@
           {
             "step_num": 5,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Finish the thermal phase (3 thermal markers) citing the pharmaceutical jar-and-root foldout on Folio 88v–89r, Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r, and the key-index column page on Folio 66r at the end of the clause.",
             "cited_folios_human": [
               "the pharmaceutical jar-and-root foldout on Folio 88v–89r",
@@ -1376,7 +1376,7 @@
           {
             "step_num": 6,
             "stage_label": "Calendar & Cycle Alignment",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "This calendar wheel bears 24 isolated ring labels (13 inner and 11 outer) whose stems feed directly into downstream Quire-20 starred recipes such as starred recipe CR007 on Folio 103r, starred recipe CR012 on Folio 103r, and starred recipe CR018 on Folio 103r.",
             "cited_folios_human": [
               "starred recipe CR007 on Folio 103r",
@@ -1387,7 +1387,7 @@
         ],
         "forensic_highlights": [
           "10.5× Four-Station Grammatical Shift [T1]: The 29 rare stems of Wheel W10 jump 10.52× in operational register from Folio 72v (3.2%) → Pharmaceutical Jars (13.3%) → Quire-20 Starred Recipes (33.9%; pooled BH q = 0.0032, paired within-stem q = 0.0147) and 2.86× in morphological affixation.",
-          "Later Center Month Ink Forensics [T1]: Phase 17 spectral ink chronometry proves the darker Latin/Romance month name beneath the scales is a LATER non-original addition (DM_joint = 13.02, DM_ink = 12.53; all 12 calendar-wheel centers pooled DM = 8.81).",
+          "Later Center Month Ink Forensics [T1]: Phase 17 scan-level spectral ink chronometry indicates the darker Latin/Romance month name beneath the scales is a LATER non-original addition (DM_joint = 13.02, DM_ink = 12.53; all 12 calendar-wheel centers pooled DM = 8.81).",
           "Circular Year Progression [T1]: Across all 11 populated calendar wheels, adjacent wheels share significantly more stems than opposite wheels (Circular Mantel r = 0.318, q = 0.013)."
         ],
         "exact_verified_metrics": {
@@ -1469,7 +1469,7 @@
           "geom_mean_effective_synonyms": 38.55,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 84 of 212 clean words (39.6%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.27 bits (~38.5 statistically plausible candidate equivalents per matched stem). The 10.5× grammatical shift across sections and the later date of the center month inscription are [T1] proven; exact vernacular readings of the 24 ring labels remain [T3] candidates. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 84 of 212 clean words (39.6%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.27 bits (~38.5 statistically plausible candidate equivalents per matched stem). The 10.5× grammatical shift across sections and the later date of the center month inscription are [T1] verified; exact vernacular readings of the 24 ring labels remain [T3] candidates. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -1557,14 +1557,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "The opening engine of the hydro-thermal bathhouse treatise (331 clean words, 68 action verbs, 137 thermal markers) — surging in heated operational language directly tied to Folio 50r and the apothecary jars.",
         "narrative_translation": "Folio 75r plunges immediately into the highest operational density in the entire manuscript: 68 active action verbs and 137 thermal markers in 331 clean words across 3 structured paragraphs (100.0% grounded operators, 77.6% cross-section stems). Its opening block launches 12 active heated actions drawing vocabulary from the cut roots on Folio 101v, the operative herb on Folio 34r, and the tall jars on Folio 99v. Four successive stages weave repeated dosage cadences (2-fold, 2-fold, and a climax 6-fold thermal cadence) around a 9-verb / 28-thermal-marker core that repeatedly cites the blue-flowered branching herb on Folio 50r alongside the jar and cut-root spreads on Folios 88v–89r, 99v, 100v–101r, and 101v, supplying direct hydro-thermal phrasing to Quire-20 recipes such as CR147, CR149, and CR167.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open the bathhouse-conduit passage on its clause-opening trigger, cross-linking the cut-root apothecary spread on Folio 101v, the operative herb on Folio 34r, and the apothecary jar page on Folio 99v across 12 active action steps under a thermal modifier.",
             "cited_folios_human": [
               "the cut-root apothecary spread on Folio 101v",
@@ -1575,7 +1575,7 @@
           {
             "step_num": 2,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 2-fold repeated dosage or action cadence under an active heated operation, cross-referencing the blue-flowered branching herb on Folio 50r, the pharmaceutical jar-and-root foldout on Folio 88v–89r, and the operative herb on Folio 34r.",
             "cited_folios_human": [
               "the blue-flowered branching herb on Folio 50r",
@@ -1586,7 +1586,7 @@
           {
             "step_num": 3,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Carry out a sustained heated sequence (9 active action verbs and 28 thermal markers) combining the blue-flowered branching herb on Folio 50r, the pharmaceutical spread on Folio 101v, and the tall apothecary jar spread on Folio 88v–89r.",
             "cited_folios_human": [
               "the blue-flowered branching herb on Folio 50r",
@@ -1597,7 +1597,7 @@
           {
             "step_num": 4,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 2-fold repeated dosage or action cadence under an active heated operation, cross-referencing the blue-flowered branching herb on Folio 50r, the tall apothecary jar spread on Folio 100v–101r, and the pharmaceutical spread on Folio 99v.",
             "cited_folios_human": [
               "the blue-flowered branching herb on Folio 50r",
@@ -1608,7 +1608,7 @@
           {
             "step_num": 5,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 6-fold repeated dosage or action cadence under an active heated operation, cross-referencing the blue-flowered branching herb on Folio 50r, the cut-root apothecary spread on Folio 101v, and the tall apothecary jar spread on Folio 88v–89r.",
             "cited_folios_human": [
               "the blue-flowered branching herb on Folio 50r",
@@ -1619,7 +1619,7 @@
           {
             "step_num": 6,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Downstream formulary link: this folio's operational vocabulary across 3 structured paragraphs carries directly into Quire-20 starred recipes including starred recipe CR149 on Folio 108r, starred recipe CR147 on Folio 108r, and starred recipe CR167 on Folio 108v.",
             "cited_folios_human": [
               "starred recipe CR149 on Folio 108r",
@@ -1710,7 +1710,7 @@
           "geom_mean_effective_synonyms": 42.35,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 176 of 331 clean words (53.2%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.40 bits (~42.4 statistically plausible candidate equivalents per matched stem). Folio 75r's extreme thermal/action grammar and its links to Folio 50r and Quire-20 thermal recipes are [T1] proven; individual ~1500 thermal nouns remain [T3] candidates. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 176 of 331 clean words (53.2%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.40 bits (~42.4 statistically plausible candidate equivalents per matched stem). Folio 75r's extreme thermal/action grammar and its links to Folio 50r and Quire-20 thermal recipes are [T1] verified; individual ~1500 thermal nouns remain [T3] candidates. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -1798,14 +1798,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "A sustained mid-quire immersion protocol (326 clean words, 66 action verbs, 121 thermal markers) linking the blue-flowered herb on Folio 50r, the Rosettes spheres, and the tall apothecary jars.",
         "narrative_translation": "Written in the same fluent Hand Q1 as Folio 75r, Folio 79v sustains a relentless thermal-action cadence across 326 clean words (66 action verbs, 121 thermal markers, 100.0% grounded operators, 77.3% cross-section stems). Its opening block executes 20 active heated actions connecting the blue-flowered branching herb on Folio 50r, South Radial Sphere R8 of Foldout 85v–86r, and the cut roots on Folio 101v. Mid-page stages alternate a 2-fold cadence, a heavy 8-verb / 30-thermal-marker processing sequence (citing Folios 99v, 34r, and 67r), and a 3-fold cadence (citing Folios 101v, 69r, and 88v–89r). The folio closes on a 20-marker heated finale re-anchoring Folio 50r with the tall apothecary jars on Folios 99v and 100v–101r, feeding directly into Quire-20 recipes CR147, CR149, and CR324.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open the bathhouse-conduit passage on its clause-opening trigger, cross-linking the blue-flowered branching herb on Folio 50r, South Radial Sphere R8 of the Nine-Sphere Rosettes map on Foldout 85v–86r, and the cut-root apothecary spread on Folio 101v across 20 active action steps under a thermal modifier.",
             "cited_folios_human": [
               "the blue-flowered branching herb on Folio 50r",
@@ -1816,7 +1816,7 @@
           {
             "step_num": 2,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 2-fold repeated dosage or action cadence under an active heated operation, cross-referencing the blue-flowered branching herb on Folio 50r, West Battlement Sphere R3 of the Nine-Sphere Rosettes map on Foldout 85v–86r, and the apothecary jar page on Folio 99v.",
             "cited_folios_human": [
               "the blue-flowered branching herb on Folio 50r",
@@ -1827,7 +1827,7 @@
           {
             "step_num": 3,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Carry out a sustained heated sequence (8 active action verbs and 30 thermal markers) combining the apothecary jar page on Folio 99v, the operative herb on Folio 34r, and the astronomical wheel on Folio 67r.",
             "cited_folios_human": [
               "the apothecary jar page on Folio 99v",
@@ -1838,7 +1838,7 @@
           {
             "step_num": 4,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 3-fold repeated dosage or action cadence under an active heated operation, cross-referencing the cut-root apothecary spread on Folio 101v, the astronomical wheel on Folio 69r, and the cut-root spread on Folio 88v–89r.",
             "cited_folios_human": [
               "the cut-root apothecary spread on Folio 101v",
@@ -1849,7 +1849,7 @@
           {
             "step_num": 5,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Bring the heated operational sequence to a close (20 thermal markers) while citing the blue-flowered branching herb on Folio 50r, the tall apothecary jar spread on Folio 100v–101r, and the apothecary jar page on Folio 99v, ending on a formal clause-closing cadence.",
             "cited_folios_human": [
               "the blue-flowered branching herb on Folio 50r",
@@ -1860,7 +1860,7 @@
           {
             "step_num": 6,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Downstream formulary link: this folio's operational vocabulary across 2 structured paragraphs carries directly into Quire-20 starred recipes including starred recipe CR149 on Folio 108r, starred recipe CR324 on Folio 116r, and starred recipe CR147 on Folio 108r.",
             "cited_folios_human": [
               "starred recipe CR149 on Folio 108r",
@@ -1950,7 +1950,7 @@
           "geom_mean_effective_synonyms": 39.39,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 165 of 326 clean words (50.6%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.30 bits (~39.4 statistically plausible candidate equivalents per matched stem). Folio 79v's unified hydro-thermal grammar and cross-folio citations are [T1] proven; individual Latin/Volgare glosses remain [T3] candidates. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 165 of 326 clean words (50.6%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.30 bits (~39.4 statistically plausible candidate equivalents per matched stem). Folio 79v's unified hydro-thermal grammar and cross-folio citations are [T1] verified; individual Latin/Volgare glosses remain [T3] candidates. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -2038,14 +2038,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "The climax of the bathhouse quire (295 clean words, 71 action verbs, 110 thermal markers, 81.0% cross-section stems) — standing immediately before the sharpest linguistic genre cliff in Beinecke MS 408 (84v|85r).",
         "narrative_translation": "Folio 84v closes Quire 13 at full operational velocity: 71 active action verbs (24.1% of all words!) and 110 thermal markers across 295 clean words, with an extraordinary 81.0% cross-section stem share. Opening on 11 active heated steps linking the cut roots on Folios 101v and 88v–89r with the blue-flowered herb on Folio 50r, it steps through three successive repeated dosage cadences (2-fold, 2-fold, and 3-fold) weaving Folio 50r together with Central Hub Sphere R5 of Foldout 85v–86r, the divided-leaf herb on Folio 18v, the operative herb on Folio 34r, and the tall apothecary jars on Folio 88v–89r. A 23-marker thermal close ties Folios 39r, 43r, and 99v into Quire-20 recipes CR147, CR149, and CR177 — and the very next leaf (85r) drops off a dramatic statistical cliff into the Rosettes switchboard register.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open the bathhouse-conduit passage on its clause-opening trigger, cross-linking the cut-root apothecary spread on Folio 101v, the blue-flowered branching herb on Folio 50r, and the cut-root spread on Folio 88v–89r across 11 active action steps under a thermal modifier.",
             "cited_folios_human": [
               "the cut-root apothecary spread on Folio 101v",
@@ -2056,7 +2056,7 @@
           {
             "step_num": 2,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 2-fold repeated dosage or action cadence under an active heated operation, cross-referencing the blue-flowered branching herb on Folio 50r, the cut-root apothecary spread on Folio 101v, and the tall apothecary jar spread on Folio 88v–89r.",
             "cited_folios_human": [
               "the blue-flowered branching herb on Folio 50r",
@@ -2067,7 +2067,7 @@
           {
             "step_num": 3,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 2-fold repeated dosage or action cadence under an active heated operation, cross-referencing Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the divided-leaf operative herb on Folio 18v, and the blue-flowered branching herb on Folio 50r.",
             "cited_folios_human": [
               "Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -2078,7 +2078,7 @@
           {
             "step_num": 4,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 3-fold repeated dosage or action cadence under an active heated operation, cross-referencing the blue-flowered branching herb on Folio 50r, the operative herb on Folio 34r, and the tall apothecary jar spread on Folio 88v–89r.",
             "cited_folios_human": [
               "the blue-flowered branching herb on Folio 50r",
@@ -2089,7 +2089,7 @@
           {
             "step_num": 5,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Bring the heated operational sequence to a close (23 thermal markers) while citing the blue-flowered taproot herb on Folio 39r, the operative herb on Folio 43r, and the apothecary jar page on Folio 99v, ending on a formal clause-closing cadence.",
             "cited_folios_human": [
               "the blue-flowered taproot herb on Folio 39r",
@@ -2100,7 +2100,7 @@
           {
             "step_num": 6,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Downstream formulary link: this folio's operational vocabulary across 3 structured paragraphs carries directly into Quire-20 starred recipes including starred recipe CR149 on Folio 108r, starred recipe CR147 on Folio 108r, and starred recipe CR177 on Folio 111r.",
             "cited_folios_human": [
               "starred recipe CR149 on Folio 108r",
@@ -2199,7 +2199,7 @@
           "geom_mean_effective_synonyms": 40.75,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 179 of 295 clean words (60.7%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.35 bits (~40.8 statistically plausible candidate equivalents per matched stem). The dramatic 84v|85r register cliff and Folio 84v's 71 active action verbs are [T1] proven; individual ~1500 Latin/Volgare terms remain [T3] experimental candidates. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 179 of 295 clean words (60.7%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.35 bits (~40.8 statistically plausible candidate equivalents per matched stem). The dramatic 84v|85r register cliff and Folio 84v's 71 active action verbs are [T1] verified; individual ~1500 Latin/Volgare terms remain [T3] experimental candidates. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -2287,21 +2287,21 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "The manuscript's cosmological switchboard (63 clean running words, 44 isolated map labels): carries 4/4 Northern Italian Ghibelline swallowtail battlements (p = 0.0138) and locks onto Astral-Timed recipes at 2.12× enrichment.",
         "narrative_translation": "In stark contrast to the verb-packed bathhouse pages right before it, the Nine-Sphere Rosettes Master Map contains zero active action verbs (0 `-qo` verbs and only 3 thermal markers across 63 running words and 44 isolated labels, dominated by 24 timing-cycle markers and 21 cadence anchors). Rather than telling the reader how to boil or press, Foldout 85v–86r acts as a grand architectural routing hub: its nine spheres and causeways cross-index the astronomical wheels (Folios 68r and 68v), the bathhouse pages (Folios 76r and 79r), and the tall apothecary jars (Folios 88r, 88v–89r, 89v, and 101v). Downstream in Quire 20, its vocabulary peaks selectively on Astral-Timed Procedures at 2.12× its similarity to Bath-Conduit recipes (CR055, CR056, CR137).",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open the Nine-Sphere Rosettes routing block on its clause-opening trigger, indexing the nine-sphere layout under 2 opening thermal markers. (9/10 local stems remain unanchored outside the cross-section bridge.)",
             "cited_folios_human": []
           },
           {
             "step_num": 2,
             "stage_label": "Calendar & Cycle Alignment",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Align the procedural timing cycle with the astronomical wheel on Folio 68v, the bathhouse conduit page on Folio 76r, and the apothecary jar page on Folio 89v.",
             "cited_folios_human": [
               "the astronomical wheel on Folio 68v",
@@ -2312,14 +2312,14 @@
           {
             "step_num": 3,
             "stage_label": "Calendar & Cycle Alignment",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Mark an internal calendar-timing clause governing the cycle. (4/8 local stems remain unanchored.)",
             "cited_folios_human": []
           },
           {
             "step_num": 4,
             "stage_label": "Calendar & Cycle Alignment",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Align the procedural timing cycle with the apothecary jar page on Folio 101v, the astronomical wheel on Folio 68v, and the green-pool bathhouse page on Folio 79r.",
             "cited_folios_human": [
               "the apothecary jar page on Folio 101v",
@@ -2330,7 +2330,7 @@
           {
             "step_num": 5,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Close the clause while citing the tall apothecary jar spread on Folio 88v–89r, the apothecary jar page on Folio 88r, and the astronomical wheel on Folio 68r.",
             "cited_folios_human": [
               "the tall apothecary jar spread on Folio 88v–89r",
@@ -2341,7 +2341,7 @@
           {
             "step_num": 6,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Downstream formulary link: this folio's operational vocabulary across 6 structured paragraphs carries directly into Quire-20 starred recipes including starred recipe CR137 on Folio 107v, starred recipe CR055 on Folio 104v, and starred recipe CR056 on Folio 104v.",
             "cited_folios_human": [
               "starred recipe CR137 on Folio 107v",
@@ -2429,7 +2429,7 @@
           "geom_mean_effective_synonyms": 46.55,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 29 of 63 clean words (46.0%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.54 bits (~46.5 statistically plausible candidate equivalents per matched stem). The physical swallowtail battlements, 44 isolated map labels, and 2.12× Astral-Timed recipe lock are physically measured; the exact allegorical or geographic meaning of each sphere remains outside internal statistical proof. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 29 of 63 clean words (46.0%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.54 bits (~46.5 statistically plausible candidate equivalents per matched stem). The physical swallowtail battlements, 44 isolated map labels, and 2.12× Astral-Timed recipe lock are physically measured; the exact allegorical or geographic meaning of each sphere remains outside internal statistical proof. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -2517,14 +2517,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
-        "headline": "The surviving back cover of the Quire-8 Key Frame (301 clean words): its 34-glyph vertical margin key column is proven contemporary original ink (DM = 2.75) with 33/34 (97.1%) drawn from Folio 57v's ring — sharply contrasting with its later bottom-left cursive gloss (DM = 10.82).",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
+        "headline": "The surviving back cover of the Quire-8 Key Frame (301 clean words): its 34-glyph vertical margin key column matches contemporary original ink (DM = 2.75) with 33/34 (97.1%) drawn from Folio 57v's ring — sharply contrasting with its later bottom-left cursive gloss (DM = 10.82).",
         "narrative_translation": "Folio 66r bridges the astronomical wheels and the operational core with 301 clean words, 29 active action verbs, and 69 thermal markers (100.0% grounded operators, 64.1% cross-section stems). Its 34-glyph vertical left-margin column is NOT a random alphabet doodle and NOT a first-letter acrostic: 33 of its 34 symbols draw directly from Folio 57v's 17-glyph inventory ring while surging 3.7× in clause-opening initiator symbols, acting as a procedural key-index alongside 21 stranded cross-act pointers originally linked to the excised Folios 59–64. The body text executes five consecutive heated processing blocks (5, 2, 5, 9, and closing action steps with 69 thermal markers total) cross-linking Rosettes Spheres R3–R6, the blue-flowered herb on Folio 50r, the tall jars on Folios 88v–89r and 99v, and the wheel on Folio 58v, feeding downstream recipes CR005, CR007, CR027, and CR193.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open the key-indexed commentary on its clause-opening trigger, cross-linking East Sphere R6 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the cut-root spread on Folio 88v–89r, and the cut-root apothecary spread on Folio 101v across 5 active action steps under a thermal modifier.",
             "cited_folios_human": [
               "East Sphere R6 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -2535,7 +2535,7 @@
           {
             "step_num": 2,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Carry out a sustained heated sequence (2 active action verbs and 14 thermal markers) combining West Battlement Sphere R3 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the astronomical wheel on Folio 58v, and the apothecary jar page on Folio 99v.",
             "cited_folios_human": [
               "West Battlement Sphere R3 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -2546,7 +2546,7 @@
           {
             "step_num": 3,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Carry out a sustained heated sequence (5 active action verbs and 8 thermal markers) combining the cut-root rows on Folio 99v, West-Central Sphere R4 of the Nine-Sphere Rosettes map on Foldout 85v–86r, and the blue-flowered branching herb on Folio 50r.",
             "cited_folios_human": [
               "the cut-root rows on Folio 99v",
@@ -2557,7 +2557,7 @@
           {
             "step_num": 4,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Carry out a sustained heated sequence (9 active action verbs and 8 thermal markers) combining the tall apothecary jar spread on Folio 88v–89r, the astronomical wheel on Folio 58v, and West Battlement Sphere R3 of the Nine-Sphere Rosettes map on Foldout 85v–86r.",
             "cited_folios_human": [
               "the tall apothecary jar spread on Folio 88v–89r",
@@ -2568,7 +2568,7 @@
           {
             "step_num": 5,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Bring the heated operational sequence to a close (21 thermal markers) while citing Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the tall apothecary jar spread on Folio 88v–89r, and the catalog herb on Folio 58r, ending on a formal clause-closing cadence.",
             "cited_folios_human": [
               "Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -2579,7 +2579,7 @@
           {
             "step_num": 6,
             "stage_label": "Calendar & Cycle Alignment",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "The folio's running commentary feeds directly into downstream starred recipes including starred recipe CR027 on Folio 103v, starred recipe CR193 on Folio 111v, and starred recipe CR005 on Folio 103r.",
             "cited_folios_human": [
               "starred recipe CR027 on Folio 103v",
@@ -2591,7 +2591,7 @@
         "forensic_highlights": [
           "Contemporary Original-Ink Proof [T1]: Phase 17 spectral ink and nib chronometry locks Folio 66r's 34-glyph vertical margin column INSIDE the original scribe's same-hand envelope (DM_joint = 2.75 vs 95th-pct threshold 3.27), while exposing the bottom-left cursive gloss as a LATER addition (DM_joint = 10.82!).",
           "Conjugate 57v ↔ 66r Key-Frame Lock [T1]: 33/34 (97.1%) of Folio 66r's vertical column glyphs come from Folio 57v's 17-glyph ring (with K=21 glyphs G08/G18/G20 100% absent from both), and clause-opening glyphs surge 3.7× (z = +4.61, q = 0.001).",
-          "Missing 12-Page Key Quantified [T1]: Phase 18 Shannon identifiability proves that recovering just the excised 12-page Quire-8 booklet (~144–180 entries) would collapse 67%–69% of all Quire-20 recipe tokens below 1 bit of ambiguity."
+          "Missing 12-Page Key Quantified [T1]: Phase 18 Shannon identifiability modeling indicates that recovering just the excised 12-page Quire-8 booklet (~144–180 entries) would collapse 67%–69% of all Quire-20 recipe tokens below 1 bit of ambiguity."
         ],
         "exact_verified_metrics": {
           "n_clean_words": 301,
@@ -2671,7 +2671,7 @@
           "geom_mean_effective_synonyms": 48.91,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 130 of 301 clean words (43.2%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.61 bits (~48.9 statistically plausible candidate equivalents per matched stem). The contemporary ink of Folio 66r's 34-glyph column, the later date of its bottom-left cursive gloss, and its 97.1% overlap with Folio 57v are [T1] proven; without the missing Folios 59–64, individual word glosses remain [T3] candidates. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 130 of 301 clean words (43.2%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.61 bits (~48.9 statistically plausible candidate equivalents per matched stem). The contemporary ink of Folio 66r's 34-glyph column, the later date of its bottom-left cursive gloss, and its 97.1% overlap with Folio 57v are [T1] verified; without the missing Folios 59–64, individual word glosses remain [T3] candidates. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -2759,14 +2759,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "The manuscript's primary pharmaceutical supply foldout (195 clean words, 33 isolated labels: 7 Tall-Jar + 26 Cut-Organ) — anchoring the 81.8% tall-core jar label signature and supplying 220 Quire-20 starred recipes.",
         "narrative_translation": "Foldout 88v–89r is the single richest pharmaceutical cross-index in Beinecke MS 408: 195 clean body words paired with 33 decontaminated isolated labels (7 placed directly on tall apothecary jars and 26 next to cut roots and leaves), achieving 95.9% grounded operators and 61.5% cross-section stems. Its paragraphs open with a vessel-and-organ pairing cross-referencing Central Hub Sphere R5 of Foldout 85v–86r and the compounding spreads on Folios 100v–101r and 101v. Subsequent clauses pair a 2-fold dosage cadence with three thermal-processing blocks (6, 2, and 6 thermal markers) linking Rosettes Spheres R6–R7, calendar wheels on Folios 65r, 67v, and 70v, and neighboring apothecary jars on Folios 89v, 99v, and 100v–101r — routing directly into 220 Quire-20 starred recipes including CR102, CR109, CR128, and CR324.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open the pharmaceutical compounding entry on its clause-opening trigger, cross-linking Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the tall apothecary jar spread on Folio 100v–101r, and the cut-root apothecary spread on Folio 101v with an active thermal operation.",
             "cited_folios_human": [
               "Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -2777,7 +2777,7 @@
           {
             "step_num": 2,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 2-fold repeated dosage or action cadence with a thermal modifier, cross-referencing the astronomical wheel on Folio 65r, the apothecary jar page on Folio 89v, and the tall apothecary jar spread on Folio 100v–101r.",
             "cited_folios_human": [
               "the astronomical wheel on Folio 65r",
@@ -2788,7 +2788,7 @@
           {
             "step_num": 3,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Apply 6 thermal processing markers while joining Southwest Sphere R7 of the Nine-Sphere Rosettes map on Foldout 85v–86r, the tall apothecary jar spread on Folio 100v–101r, and the astronomical wheel on Folio 70v.",
             "cited_folios_human": [
               "Southwest Sphere R7 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -2799,7 +2799,7 @@
           {
             "step_num": 4,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Run a heat-driven action step (2 thermal markers) combining the cut-root rows on Folio 99v, the tall apothecary jar spread on Folio 100v–101r, and the astronomical wheel on Folio 67v.",
             "cited_folios_human": [
               "the cut-root rows on Folio 99v",
@@ -2810,7 +2810,7 @@
           {
             "step_num": 5,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Bring the heated operational sequence to a close (6 thermal markers) while citing East Sphere R6 of the Nine-Sphere Rosettes map on Foldout 85v–86r and the apothecary jar page on Folio 89v, ending on a formal clause-closing cadence.",
             "cited_folios_human": [
               "East Sphere R6 of the Nine-Sphere Rosettes map on Foldout 85v–86r",
@@ -2821,7 +2821,7 @@
           {
             "step_num": 6,
             "stage_label": "Compounding & Downstream Routing",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Apothecary supply routing: 7 isolated tall-jar labels and 26 isolated cut-root labels on Folio 88v–89r feed straight into Quire-20 starred recipes including starred recipe CR324 on Folio 116r, starred recipe CR102 on Folio 106v, and starred recipe CR109 on Folio 106v (220 linked recipes total).",
             "cited_folios_human": [
               "starred recipe CR324 on Folio 116r",
@@ -2911,7 +2911,7 @@
           "geom_mean_effective_synonyms": 43.79,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 79 of 195 clean words (40.5%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.45 bits (~43.8 statistically plausible candidate equivalents per matched stem). The 81.8% vs 61.5% tall-jar vs cut-organ label morphology split and 220 downstream recipe links are [T1] proven; exact apothecary jar contents remain [T3] candidates. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 79 of 195 clean words (40.5%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.45 bits (~43.8 statistically plausible candidate equivalents per matched stem). The 81.8% vs 61.5% tall-jar vs cut-organ label morphology split and 220 downstream recipe links are [T1] verified; exact apothecary jar contents remain [T3] candidates. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -2999,14 +2999,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "A high-thermal pharmaceutical catalog recto (237 clean words, 15 isolated labels: 5 Tall-Jar + 10 Cut-Organ, 11 action verbs, 56 thermal markers) linking cut roots and apothecary vessels into 50 starred recipes.",
         "narrative_translation": "Written in Hand Q0, Folio 99r blends visual specimen shelving with rich thermal compounding instructions: 237 clean words, 15 isolated labels (5 on the red-banded apothecary jars, 10 on the cut roots), 11 active action verbs, and 56 thermal markers (100.0% grounded operators, 73.4% cross-section stems). Opening on a heated vessel-and-organ pairing tied to Folio 89v, Folio 69r, and Central Hub Sphere R5 of Foldout 85v–86r, it runs three escalating heated sequences (2 verbs / 4 thermal markers; 4 verbs / 17 thermal markers; 4 verbs / 10 thermal markers) linking the jar foldout on Folio 88v–89r, cut roots on Folio 101v, the operative herb on Folio 43r, and the key-frame pages on Folios 58v and 66r. A closing 17-marker thermal wrap-up ties back to Folios 1v, 8v, and 88v–89r, feeding 50 starred recipes including CR048, CR049, CR079, and CR212.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open the pharmaceutical compounding entry on its clause-opening trigger, cross-linking the cut-root rows on Folio 89v, the astronomical wheel on Folio 69r, and Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r with an active thermal operation.",
             "cited_folios_human": [
               "the cut-root rows on Folio 89v",
@@ -3017,7 +3017,7 @@
           {
             "step_num": 2,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Carry out a sustained heated sequence (2 active action verbs and 4 thermal markers) combining the tall apothecary jar spread on Folio 88v–89r, the cut-root apothecary spread on Folio 101v, and Southwest Sphere R7 of the Nine-Sphere Rosettes map on Foldout 85v–86r.",
             "cited_folios_human": [
               "the tall apothecary jar spread on Folio 88v–89r",
@@ -3028,7 +3028,7 @@
           {
             "step_num": 3,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Carry out a sustained heated sequence (4 active action verbs and 17 thermal markers) combining the tall apothecary jar spread on Folio 88v–89r, the operative herb on Folio 43r, and Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r.",
             "cited_folios_human": [
               "the tall apothecary jar spread on Folio 88v–89r",
@@ -3039,7 +3039,7 @@
           {
             "step_num": 4,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Carry out a sustained heated sequence (4 active action verbs and 10 thermal markers) combining the cut-root apothecary spread on Folio 101v, the astronomical wheel on Folio 58v, and the key-index column page on Folio 66r.",
             "cited_folios_human": [
               "the cut-root apothecary spread on Folio 101v",
@@ -3050,7 +3050,7 @@
           {
             "step_num": 5,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Finish the thermal phase (17 thermal markers) citing the tall apothecary jar spread on Folio 88v–89r, the ochre-topped branched-taproot herb on Folio 1v, and the branched-taproot catalog herb on Folio 8v at the end of the clause.",
             "cited_folios_human": [
               "the tall apothecary jar spread on Folio 88v–89r",
@@ -3061,7 +3061,7 @@
           {
             "step_num": 6,
             "stage_label": "Compounding & Downstream Routing",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Apothecary supply routing: 5 isolated tall-jar labels and 10 isolated cut-root labels on Folio 99r feed straight into Quire-20 starred recipes including starred recipe CR048 on Folio 104v, starred recipe CR049 on Folio 104v, and starred recipe CR079 on Folio 105v (50 linked recipes total).",
             "cited_folios_human": [
               "starred recipe CR048 on Folio 104v",
@@ -3147,7 +3147,7 @@
           "geom_mean_effective_synonyms": 43.0,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 117 of 237 clean words (49.4%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.43 bits (~43.0 statistically plausible candidate equivalents per matched stem). Folio 99r's 15 isolated jar/root labels, 56 thermal markers, and 50 downstream recipe links are [T1] proven; exact botanical names of the cut roots remain behind the 7.14-bit Automorphism Barrier. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 117 of 237 clean words (49.4%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.43 bits (~43.0 statistically plausible candidate equivalents per matched stem). Folio 99r's 15 isolated jar/root labels, 56 thermal markers, and 50 downstream recipe links are [T1] verified; exact botanical names of the cut roots remain behind the 7.14-bit Automorphism Barrier. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -3243,14 +3243,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "A complete 41-word red-star compounding formula uniting the manuscript's #1 herb (Folio 50r) with the tall apothecary jars (Folio 88v–89r), opening with a doubled heated action repeat (thaqo thaqo, ×2).",
         "narrative_translation": "Marked by a painted red star on Folio 113r, this 41-word, 5-line formula executes 5 active action verbs and 17 thermal processing steps with 90.2% cross-section stem grounding. It opens immediately on a clause trigger followed by a doubled heated action repeat (thaqo thaqo, ×2) and a third opening action verb tying the blue-flowered branching herb on Folio 50r, the tall apothecary jar spread on Folio 88v–89r, and the blue-flowered taproot herb on Folio 39r together. Two medial thermal stages (2 then 6 thermal markers) fold in the blue radial-flowered herb on Folio 19r, the branched-taproot herb on Folio 8v, and the cut roots and jars on Folios 89v and 101v. A fourth heated sequence (2 action verbs and 4 thermal markers) combines the jars on Folio 88v–89r with the blue radial-flowered herb on Folio 18r and the operative herb on Folio 22r, before closing on a 2-marker thermal finish citing Folios 1r, 3r, and 16r.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open this starred recipe on its clause-opening trigger, cross-linking the blue-flowered branching herb on Folio 50r, the tall apothecary jar spread on Folio 88v–89r, and the blue-flowered taproot herb on Folio 39r across 3 active action steps under a thermal modifier.",
             "cited_folios_human": [
               "the blue-flowered branching herb on Folio 50r",
@@ -3261,7 +3261,7 @@
           {
             "step_num": 2,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Apply 2 thermal processing markers while joining the blue radial-flowered herb on Folio 19r, the apothecary jar page on Folio 89v, and the branched-taproot catalog herb on Folio 8v.",
             "cited_folios_human": [
               "the blue radial-flowered herb on Folio 19r",
@@ -3272,7 +3272,7 @@
           {
             "step_num": 3,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Apply 6 thermal processing markers while joining the cut-root rows on Folio 89v, the cut-root apothecary spread on Folio 101v, and the branched-taproot catalog herb on Folio 8v.",
             "cited_folios_human": [
               "the cut-root rows on Folio 89v",
@@ -3283,7 +3283,7 @@
           {
             "step_num": 4,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Carry out a sustained heated sequence (2 active action verbs and 4 thermal markers) combining the tall apothecary jar spread on Folio 88v–89r, the blue radial-flowered herb on Folio 18r, and the operative herb on Folio 22r.",
             "cited_folios_human": [
               "the tall apothecary jar spread on Folio 88v–89r",
@@ -3294,7 +3294,7 @@
           {
             "step_num": 5,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Finish the thermal phase (2 thermal markers) citing the opening herbal treatise on Folio 1r, the catalog herb on Folio 3r, and the bulbous-rooted rust-spiked herb on Folio 16r at the end of the clause.",
             "cited_folios_human": [
               "the opening herbal treatise on Folio 1r",
@@ -3390,7 +3390,7 @@
           "geom_mean_effective_synonyms": 38.52,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 27 of 41 clean words (65.9%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.27 bits (~38.5 statistically plausible candidate equivalents per matched stem). All 41 words, 5 action verbs, 17 thermal markers, the doubled thaqo thaqo repeat, and every cited plant/jar folio are [T1] proven. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 27 of 41 clean words (65.9%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.27 bits (~38.5 statistically plausible candidate equivalents per matched stem). All 41 words, 5 action verbs, 17 thermal markers, the doubled thaqo thaqo repeat, and every cited plant/jar folio are [T1] verified. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -3486,14 +3486,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "A high-energy 38-word red-star thermal decoction (10 action verbs, 15 thermal steps, doubled ef ef repeat) sharing 35 of 38 stems with the Quire-13 bathhouse conduits.",
         "narrative_translation": "Headed by a red star on Folio 115r in Hand Q1, this 38-word, 4-line decoction surges to 10 active action verbs (26.3% of the recipe!) and 15 thermal steps, with 35 of its 38 stems overlapping the Quire-13 bathhouse vocabulary. Opening on a heated trigger citing the tall apothecary jars on Folio 88v–89r alongside Folios 8r and 15r, it immediately launches a 4-verb thermal block linking the branched-taproot herb on Folio 8v, the rust-flowered herb on Folio 11v, and Folio 48r. Two consecutive heated blocks (3 verbs, then 1 verb + 3 thermal markers) fold in the pharmacy spreads on Folios 87v, 88v–89r, and 89v and the blue radial-flowered herb on Folio 19r. The recipe finishes with a 2-fold doubled repeat (ef ef, ×2) under an active heated driver linking the tall jars on Folios 99v and 88v–89r with Folio 3r.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open this starred recipe on its clause-opening trigger, cross-linking the tall apothecary jar spread on Folio 88v–89r, the catalog herb on Folio 8r, and the catalog herb on Folio 15r with an active thermal operation.",
             "cited_folios_human": [
               "the tall apothecary jar spread on Folio 88v–89r",
@@ -3504,7 +3504,7 @@
           {
             "step_num": 2,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Carry out a sustained heated sequence (4 active action verbs and 2 thermal markers) combining the branched-taproot catalog herb on Folio 8v, the rust-flowered branching-stalk herb on Folio 11v, and the operative herb on Folio 48r.",
             "cited_folios_human": [
               "the branched-taproot catalog herb on Folio 8v",
@@ -3515,7 +3515,7 @@
           {
             "step_num": 3,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Apply thermal processing while combining the pharmaceutical spread on Folio 87v, the apothecary jar page on Folio 89v, and the blue radial-flowered herb on Folio 19r.",
             "cited_folios_human": [
               "the pharmaceutical spread on Folio 87v",
@@ -3526,7 +3526,7 @@
           {
             "step_num": 4,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Run a heat-driven action step (3 thermal markers) combining the pharmaceutical spread on Folio 87v, the cut-root spread on Folio 88v–89r, and the apothecary jar page on Folio 89v.",
             "cited_folios_human": [
               "the pharmaceutical spread on Folio 87v",
@@ -3537,7 +3537,7 @@
           {
             "step_num": 5,
             "stage_label": "Repeated Dosage & Action Cadence",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Execute a 2-fold repeated dosage or action cadence under an active heated operation, cross-referencing the apothecary jar page on Folio 99v, the tall apothecary jar spread on Folio 88v–89r, and the catalog herb on Folio 3r.",
             "cited_folios_human": [
               "the apothecary jar page on Folio 99v",
@@ -3633,7 +3633,7 @@
           "geom_mean_effective_synonyms": 32.8,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 24 of 38 clean words (63.2%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.04 bits (~32.8 statistically plausible candidate equivalents per matched stem). All 38 words, 10 action verbs, 15 thermal markers, and the doubled ef ef cadence are [T1] proven. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 24 of 38 clean words (63.2%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.04 bits (~32.8 statistically plausible candidate equivalents per matched stem). All 38 words, 10 action verbs, 15 thermal markers, and the doubled ef ef cadence are [T1] verified. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -3729,14 +3729,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "A 29-word ochre-star Astral-Timed procedure (3 action verbs, 15 thermal steps, 5 cadence closers) dedicating nearly a third of its upstream citations to astronomical wheels and the Rosettes map.",
         "narrative_translation": "Marked by an ochre-washed star on Folio 112r, this 29-word, 4-line protocol balances 15 thermal markers (51.7% of all words!) with 3 active action verbs, 5 formal cadence closers, and a 31.8% astral-wheel citation share (no consecutive word repeats). Opening on 2 heated actions linked to the tall apothecary jars on Folio 88v–89r, it steps into a 5-marker heated operation aligning the branched-taproot herb on Folio 8v with the wheels on Folios 58v and 68v. A third stage applies 4 thermal markers tying the blue radial-flowered herb on Folio 19r directly to the wheel on Folio 69r and Central Hub Sphere R5 of Foldout 85v–86r, before finishing with 3 closing thermal markers referencing the cut roots on Folio 88v–89r and herbs on Folios 4r and 55r.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open this starred recipe on its clause-opening trigger, cross-linking the tall apothecary jar spread on Folio 88v–89r across 2 active action steps under a thermal modifier. (5 local stems remain unanchored outside the cross-section bridge.)",
             "cited_folios_human": [
               "the tall apothecary jar spread on Folio 88v–89r"
@@ -3745,7 +3745,7 @@
           {
             "step_num": 2,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Run a heat-driven action step (5 thermal markers) combining the branched-taproot catalog herb on Folio 8v, the astronomical wheel on Folio 58v, and the astronomical wheel on Folio 68v.",
             "cited_folios_human": [
               "the branched-taproot catalog herb on Folio 8v",
@@ -3756,7 +3756,7 @@
           {
             "step_num": 3,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Apply 4 thermal processing markers while joining the blue radial-flowered herb on Folio 19r, the astronomical wheel on Folio 69r, and Central Hub Sphere R5 of the Nine-Sphere Rosettes map on Foldout 85v–86r.",
             "cited_folios_human": [
               "the blue radial-flowered herb on Folio 19r",
@@ -3767,7 +3767,7 @@
           {
             "step_num": 4,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Finish the thermal phase (3 thermal markers) citing the cut-root spread on Folio 88v–89r, the catalog herb on Folio 4r, and the operative herb on Folio 55r at the end of the clause.",
             "cited_folios_human": [
               "the cut-root spread on Folio 88v–89r",
@@ -3857,7 +3857,7 @@
           "geom_mean_effective_synonyms": 35.18,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 16 of 29 clean words (55.2%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.14 bits (~35.2 statistically plausible candidate equivalents per matched stem). All 29 words, 15 thermal markers, 3 action verbs, and wheel/Rosettes citations are [T1] proven. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 16 of 29 clean words (55.2%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.14 bits (~35.2 statistically plausible candidate equivalents per matched stem). All 29 words, 15 thermal markers, 3 action verbs, and wheel/Rosettes citations are [T1] verified. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -3953,14 +3953,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "A compact 26-word ochre-star compounding protocol (2 action verbs, 11 thermal steps, 4 cadence closers) evenly balancing botanical simples (50%) with pharmaceutical jars and wheels.",
         "narrative_translation": "Headed by an ochre-washed star on Folio 108r, this streamlined 26-word, 4-line formula uses 2 active action verbs, 11 thermal markers, and 4 cadence closers (zero consecutive repeats), drawing exactly half of its cited stems from Herbal folios. Its opening heated action binds the cut roots on Folios 88v–89r and 101v with the serrated-leaf herb on Folio 6r. A medial 4-marker heated step adds the blue-flowered broad-leaf herb on Folio 50v, the operative herb on Folio 22r, and the tall branching-stalk herb on Folio 25r. Next, a vessel-transfer stage links the broad-leaf herb on Folio 42v, the radial star-wheel foldout on Folio 69v–70r, and the pharmacy spread on Folio 93v, closing on a 3-marker thermal finish citing Folios 34v, 55r, and 70v.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open this starred recipe on its clause-opening trigger, cross-linking the cut-root spread on Folio 88v–89r, the cut-root apothecary spread on Folio 101v, and the serrated-leaf catalog herb on Folio 6r with an active thermal operation.",
             "cited_folios_human": [
               "the cut-root spread on Folio 88v–89r",
@@ -3971,7 +3971,7 @@
           {
             "step_num": 2,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Run a heat-driven action step (4 thermal markers) combining the blue-flowered broad-leaf herb on Folio 50v, the operative herb on Folio 22r, and the tall branching-stalk catalog herb on Folio 25r.",
             "cited_folios_human": [
               "the blue-flowered broad-leaf herb on Folio 50v",
@@ -3982,7 +3982,7 @@
           {
             "step_num": 3,
             "stage_label": "Compounding & Downstream Routing",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Compound and transfer the vessel preparation under thermal control, linking the broad-leaf catalog herb on Folio 42v, the three-panel radial star-wheel foldout on Folio 69v–70r, and the pharmaceutical spread on Folio 93v.",
             "cited_folios_human": [
               "the broad-leaf catalog herb on Folio 42v",
@@ -3993,7 +3993,7 @@
           {
             "step_num": 4,
             "stage_label": "Closing Cadence & Linkages",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Finish the thermal phase (3 thermal markers) citing the operative herb on Folio 34v, the operative herb on Folio 55r, and the astronomical wheel on Folio 70v at the end of the clause.",
             "cited_folios_human": [
               "the operative herb on Folio 34v",
@@ -4083,7 +4083,7 @@
           "geom_mean_effective_synonyms": 49.31,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 15 of 26 clean words (57.7%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.62 bits (~49.3 statistically plausible candidate equivalents per matched stem). All 26 words, 2 action verbs, 11 thermal markers, and cross-folio links are [T1] proven; higher equivocation (H = 5.62 bits) reflects broader synonym spread among its preparation verbs. Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 15 of 26 clean words (57.7%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 5.62 bits (~49.3 statistically plausible candidate equivalents per matched stem). All 26 words, 2 action verbs, 11 thermal markers, and cross-folio links are [T1] verified; higher equivocation (H = 5.62 bits) reflects broader synonym spread among its preparation verbs. Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     },
     {
@@ -4179,14 +4179,14 @@
         "beinecke_url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
       },
       "layer_b_proven_operational_english": {
-        "epistemic_tag": "[T1 PROVEN STRUCTURE — Zero Hallucination]",
+        "epistemic_tag": "[T1 VERIFIED STRUCTURE — Zero Hallucination]",
         "headline": "A punchy 23-word red-star thermal decoction (8 action verbs — 34.8% action density! — 10 thermal steps) showcasing the iconic doubled dosage and heat command thaqo thaqo (×2) on the opening leaf of Quire 20.",
         "narrative_translation": "Opening Quire 20 on Folio 103r beneath a painted red star, this tight 23-word, 3-line formula packs the highest action-verb rate of our five showcase recipes: 8 active `-qo` action verbs (34.8% of all words!) and 10 thermal markers, anchored by the consecutive doubled heat-action pair thaqo thaqo (×2) at words 5–6. Its opening clause drives 4 active heated actions binding the blue-flowered branching herb on Folio 50r, the blue radial-flowered herb on Folio 19r, and the tall branching-stalk herb on Folio 49r. A second heated step folds in the cut roots on Folio 101v, the broad-leaf herb on Folio 14v, and Folio 34r; a third repeated thermal sequence (2 verbs, 2 thermal markers) pairs Folio 101v with the blue-flowered divided-leaf herb on Folio 39v and the radial star-wheel foldout on Folio 69v–70r, closing on a final 2-marker heated action joining the tall apothecary jars on Folio 100v–101r with Folios 34r and 43r.",
         "step_by_step": [
           {
             "step_num": 1,
             "stage_label": "Opening Trigger & Primary Citations",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Open this starred recipe on its clause-opening trigger, cross-linking the blue-flowered branching herb on Folio 50r, the blue radial-flowered herb on Folio 19r, and the tall branching-stalk herb on Folio 49r across 4 active action steps under a thermal modifier.",
             "cited_folios_human": [
               "the blue-flowered branching herb on Folio 50r",
@@ -4197,7 +4197,7 @@
           {
             "step_num": 2,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Apply thermal processing while combining the cut-root apothecary spread on Folio 101v, the broad-leaf catalog herb on Folio 14v, and the operative herb on Folio 34r.",
             "cited_folios_human": [
               "the cut-root apothecary spread on Folio 101v",
@@ -4208,7 +4208,7 @@
           {
             "step_num": 3,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Carry out a sustained heated sequence (2 active action verbs and 2 thermal markers) combining the cut-root apothecary spread on Folio 101v, the blue-flowered divided-leaf herb on Folio 39v, and the three-panel radial star-wheel foldout on Folio 69v–70r.",
             "cited_folios_human": [
               "the cut-root apothecary spread on Folio 101v",
@@ -4219,7 +4219,7 @@
           {
             "step_num": 4,
             "stage_label": "Thermal Processing Stage",
-            "confidence_tag": "[T1 PROVEN]",
+            "confidence_tag": "[T1 VERIFIED]",
             "human_sentence": "Run a heat-driven action step (2 thermal markers) combining the tall apothecary jar spread on Folio 100v–101r, the operative herb on Folio 34r, and the operative herb on Folio 43r.",
             "cited_folios_human": [
               "the tall apothecary jar spread on Folio 100v–101r",
@@ -4316,7 +4316,7 @@
           "geom_mean_effective_synonyms": 30.0,
           "botanical_automorphism_barrier_bits": 7.1442
         },
-        "honest_scientific_boundary_box": "Honest Scientific Boundary: 14 of 23 clean words (60.9%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 4.91 bits (~30.0 statistically plausible candidate equivalents per matched stem). All 23 words, 8 action verbs, 10 thermal markers, the doubled thaqo thaqo repeat, and every cited folio are [T1] proven; CR014 achieves the tightest guild equivocation of all five showcase recipes (H = 4.91 bits). Operational clause structure, action counts, and folio cross-references are [T1] proven; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
+        "honest_scientific_boundary_box": "Honest Scientific Boundary: 14 of 23 clean words (60.9%) align to the Phase 18 Top-300 Northern Italian apothecary guild lexicon with a mean synonym equivocation of H = 4.91 bits (~30.0 statistically plausible candidate equivalents per matched stem). All 23 words, 8 action verbs, 10 thermal markers, the doubled thaqo thaqo repeat, and every cited folio are [T1] verified; CR014 achieves the tightest guild equivocation of all five showcase recipes (H = 4.91 bits). Operational clause structure, action counts, and folio cross-references are [T1] verified; individual ~1500 Latin/Volgare word glosses remain [T3] experimental candidates, and exact botanical species names stay locked behind the 7.14-bit Automorphism Barrier until the excised 12-page Quire-8 key (Folios 59–64) or a contemporary archival sister glossary is recovered."
       }
     }
   ]

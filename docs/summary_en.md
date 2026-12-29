@@ -33,7 +33,7 @@ Known officially as Beinecke MS 408 — and around the world as the Voynich Manu
 
 Here is the trap that tripped up almost everyone for a century: if you stare at strange short words long enough, your brain starts seeing whatever language you secretly hope to find — like spotting dragons in clouds. So Sébastien and our team did the exact opposite. We required our software to work strictly blind to external references.
 
-For 18 full phases of investigation — locked behind 638 automated blind tests — our software wasn't even allowed to know the word "Voynich," read old theories, or peek at modern letter transcriptions. Every single clue had to come straight from the raw parchment pixels and survive brutal fake-key tests (our 5-Gate shield caught 100 out of 100 fake keys with zero false alarms, AUC = 0.999). Only after all 638 blind tests were permanently locked did we compare our measurements with prior scholarship.
+For 18 full phases of investigation — locked behind 638 automated blind tests — our software wasn't even allowed to know the word "Voynich," read old theories, or peek at modern letter transcriptions. Every single clue had to come straight from the raw parchment pixels and survive strict fake-key controls (our 5-Gate shield caught 100 out of 100 fake keys with zero false alarms, AUC = 0.999). Only after all 638 blind tests were permanently locked did we compare our measurements with prior scholarship.
 
 ![Folio 50r — #1 Most Cited Plant](atlas/assets/thumbs/S100.jpg)
 *Folio 50r — The #1 most cited blue-flowered herb in the entire manuscript (referenced by 206 of 324 recipes!). Beinecke MS 408, Yale Beinecke Library.*
@@ -44,9 +44,9 @@ For 18 full phases of investigation — locked behind 638 automated blind tests 
 
 ---
 
-## 2. Five Amazing Things We Actually Proved
+## 2. Five Key Empirical Findings
 
-Every single one of these five discoveries was proven directly from the pixels of Yale's high-resolution scans — zero guesswork.
+Each of these five findings was measured directly from Yale's high-resolution digital scans under strict statistical controls.
 
 ### 1. Drawings came first, ink came second, paint came last (*ATELIER FORENSICS*)
 
@@ -70,35 +70,35 @@ Could a clever trickster have faked the whole book with a random word table? We 
 ![Discovery 2](atlas/assets/thumbs/S159.jpg)
 *Foldout 85v–86r — The Nine-Sphere Rosettes map linking herbs, baths, calendars, and jars (with 4/4 Northern Italian swallowtail battlements!).*
 
-### 3. One single secret language, not two! (*50-YEAR PUZZLE SOLVED*)
+### 3. One underlying system outside the Herbal split (*CURRIER A/B RE-EXAMINED*)
 
-> **Everyday analogy:** Five coworkers in one workshop writing the same coded language — just copying two different plant notebooks.
+> **Everyday analogy:** Five coworkers in one workshop using the same conventions — while compiling two different plant notebooks.
 
-Since 1976, scholars noticed two distinct statistical flavors in the book and nicknamed them "Language A" and "Language B." Were two different European languages hidden inside? We tracked down 5 distinct workshop scribes (k = 5, each assigned to specific booklets) and gently peeled off the surface scribal style layer. Instantly, the 50-year puzzle vanished! Outside the Herbal section, "Language A" and "Language B" have exact ZERO linguistic difference. The entire remaining split lives inside the Herbal section, where the workshop combined two plant collections — one earthy and descriptive, the other bursting with blue-painted blossoms (9.64× more blue flowers!).
+Since 1976, scholars noticed two distinct statistical flavors in the book and nicknamed them "Language A" and "Language B." Were two different European languages hidden inside? We tracked down 5 distinct workshop scribes (k = 5, each assigned to specific booklets) and peeled off the surface scribal style layer. Outside the Herbal section, "Language A" and "Language B" show no statistically significant excess divergence (EXCESS = -0.00439, q = 0.8821). The remaining split concentrates inside the Herbal section, where the workshop combined two plant collections — one earthy and descriptive, the other rich in blue-painted blossoms (9.64× more blue flowers).
 
-- **Verified proof:** `5 scribes · 1 unified language (0 excess split outside Herbal)`
+- **Verified proof:** `5 scribes · No significant A/B excess outside Herbal`
 
 ![Discovery 3](atlas/assets/thumbs/S163.jpg)
 *Foldout 88v–89r — Tall apothecary jars and cut roots supplying 220 of the 324 recipes.*
 
-### 4. Ink fingerprints caught later graffiti — and saved the scribe's real key! (*CHEMICAL INK FINGERPRINTS*)
+### 4. Scan-level ink profiles distinguish later marginalia from the 66r key column (*OPTICAL INK PROFILES*)
 
-> **Everyday analogy:** Checking chemical fingerprints in the ink caught centuries-old museum doodles red-handed.
+> **Everyday analogy:** Comparing ink tone and stroke width on the same leaf separates later owner notes from body text.
 
-For over 100 years, codebreakers stared hopefully at the European month names written inside the 12 zodiac wheels and the cryptic German-and-Latin-looking lines on the very last page (116v). Our computers measured the exact color-absorption and quill-width fingerprints right on the same piece of calfskin — and ruled out every single one! All 12 wheel month names (DM_joint = 8.81), the right margin of page 1r (4.64), the bottom scribble on 66r (10.82), and the back page 116v (6.58 / 4.53) were added later by puzzled owners using different ink. Yet one surprise passed with flying colors: the tall vertical column of 34 mystery symbols down the left side of Folio 66r matched the original scribe's ink to the hundredth of a pixel (DM_joint = 2.75) — and 33 of its 34 symbols (97.1%) match the famous circular key ring on Folio 57v!
+For over 100 years, researchers looked closely at the European month names written inside the 12 zodiac wheels and the German-and-Latin-looking lines on the last page (116v). Measuring color-absorption and stroke-width profiles on the same piece of parchment points to a clear separation: all 12 wheel month names (DM_joint = 8.81), the right margin of page 1r (4.64), the bottom note on 66r (10.82), and the back page 116v (6.58 / 4.53) diverge sharply from the body text, consistent with later additions. In contrast, the tall vertical column of 34 symbols down the left side of Folio 66r closely matches the body text's ink and stroke width (DM_joint = 2.75) — and 33 of its 34 symbols (97.1%) match the circular key ring on Folio 57v. (These are measurements from digital scans, and direct physical testing remains open.)
 
-- **Verified proof:** `12 wheels (8.81) & 116v (6.58) = LATER · 66r key column (2.75) = ORIGINAL!`
+- **Verified proof:** `12 wheels (8.81) & 116v (6.58) = LATER · 66r key column (2.75) = MATCHES BODY`
 
 ![Discovery 4](atlas/assets/thumbs/S120.jpg)
 *Folio 66r — Original-ink vertical key column on the left (2.75), vs. later scribbled gloss at bottom-left (10.82)!*
 
-### 5. Someone surgically cut 12 key pages right out of the middle! (*THE MISSING PAGES*)
+### 5. Boundary clustering around the missing 12-page Quire 8 (*MISSING QUIRE 8*)
 
-> **Everyday analogy:** Imagine ripping the glossary pages right out of the middle of a secret cookbook — leaving arrows on the pages before and after pointing straight into thin air.
+> **Everyday analogy:** Like removing the index pages from the middle of a technical manual — leaving cross-reference pointers on the flanking pages pointing into the gap.
 
-Everyone knew 14 leaves were missing from the manuscript, including an entire 12-page booklet right in the middle (Quire 8, folios 59–64). Was it just old age and loose stitching? We ran 10,000 random-damage simulations and proved it was NOT an accident: 7 out of 7 forensic tests confirmed surgical removal at the exact hinges between chapters! Even better, the two surviving signpost pages right next to the hole — Folio 58 and Folio 66 — are left holding 45 orphaned vocabulary pointers aimed straight into the empty gap, framed on both sides by the twin key pages 57v and 66r. Whoever cut out Quire 8 walked away with the book's 12-page master key!
+Codicologists have long known that 14 leaves are missing from the manuscript, including a 12-page booklet right in the middle (Quire 8, folios 59–64). Was it just old age and loose stitching? We ran 10,000 random-damage simulations and found a clear statistical pattern: 7 out of 7 tests indicate that missing leaves cluster at major section hinges (z = +4.95). In addition, the two surviving flanking pages — Folio 58 and Folio 66 — hold 45 stranded vocabulary pointers aimed across the gap, framed by the companion key pages 57v and 66r, consistent with a missing 12-page reference or index booklet.
 
-- **Verified proof:** `12 pages excised (ff. 59–64) · 45 stranded pointers on f. 58 & f. 66`
+- **Verified proof:** `12 missing pages (ff. 59–64) · 45 stranded pointers on f. 58 & f. 66`
 
 ![Discovery 5](atlas/assets/thumbs/S115.jpg)
 *Folio 57v — Front key-ring cover right before the 12-page hole of missing Quire 8.*
@@ -129,7 +129,7 @@ Marked by a painted red star on Folio 113r, this 41-word protocol calls up the m
 
 *Red-Star Recipe · 23 clean words · 3 lines* · `23 words · 8 action verbs (34.8%!) · 10 heat steps · Doubled thaqo thaqo (×2)`
 
-Right on the opening page of the recipe section (Folio 103r), this compact 23-word formula packs an astonishing 8 active action verbs (more than 1 in every 3 words!) and features the exact same doubled heat command thaqo thaqo.
+Right on the opening page of the recipe section (Folio 103r), this compact 23-word formula packs 8 active action verbs (more than 1 in every 3 words) and features the same doubled heat command thaqo thaqo.
 
 ![CR014 Folio 103r](atlas/assets/thumbs/S184.jpg)
 
@@ -142,24 +142,24 @@ Right on the opening page of the recipe section (Folio 103r), this compact 23-wo
 
 ---
 
-## 4. What Is STILL Secret — And Why Honesty Beats Fake Guesses!
+## 4. What Remains Open — And Why Honest Limits Matter
 
-If we cracked the book's structure, grammar, ink, and recipe steps, why didn't we print a tidy modern name next to Folio 50r's blue flower? Because real science tells you the exact line where proof stops!
+If our pipeline mapped the book's structure, grammar, ink profiles, and recipe cross-links, why didn't we print a tidy modern plant name next to Folio 50r's blue flower? Because honest science marks the exact boundary where internal evidence stops.
 
-First, we proved why a century of sound-by-sound "decipherments" collapsed: when we tested our computer solver on hidden test texts in Romance languages, it cracked 89.5% to 100% of the sounds effortlessly — yet on the real Voynich Manuscript it found 0 out of 14 real phonetic locks. The four parts of a Voynich word work like coded category slots, not ordinary spoken letters!
+First, our tests help explain why a century of sound-by-sound "decipherments" collapsed: when we tested our computer solver on planted test texts in Romance languages, it recovered 89.5% to 100% of the sounds accurately — yet on the real Voynich Manuscript it found 0 out of 14 real phonetic locks. The four parts of a Voynich word behave like compositional category slots, not ordinary spoken letters.
 
-Second, using Shannon's information theory, we proved that internal detective work already wipes out -81.6% of all word uncertainty (dropping from 12.705 down to 2.341 bits per word), locking down action verbs and central hub words tightly. BUT the exact names of rare individual plants sit behind a mathematical wall 6.92× higher (7.14 bits): because two rare herbs behave identically in the grammar, you could swap their secret codewords without breaking a single rule inside the book!
+Second, using Shannon's information theory, we measured that internal structural constraints reduce running-token uncertainty by -81.6% (dropping from 12.705 down to 2.341 bits per word), narrowing action verbs and central hub words tightly. However, the exact names of rare individual plants sit behind a mathematical barrier 6.92× higher (7.14 bits): because two rare herbs behave identically in the grammar, you could swap their labels without breaking a single internal rule inside the book.
 
-That is why those 12 excised pages of Quire 8 (ff. 59–64) matter so much. Our math shows that finding just 18 optimal key words (or recovering Quire 8's ~168 entries, which unlocks 68.54% of the recipe book!) in an old Northern Italian archive would finally snap the exact plant names into place. Until that day, we refuse to make up fairy-tale plant guesses — because an honest map of the truth is worth a thousand fake decipherments.
+That is why the 12 missing pages of Quire 8 (ff. 59–64) matter so much. Our calculations show that finding just 18 optimal key entries (or recovering Quire 8's ~168 entries, which would unlock 68.54% of the recipe book) in a Northern Italian archive could anchor the plant names externally. Until that day, we refuse to invent speculative plant names — because an honest map of verified limits is worth far more than an overfitted guess.
 
 ### The Exact Honest Scorecard
 
-- -81.6% of word uncertainty eliminated mathematically (12.705 → 2.341 bits/word)
+- -81.6% of word uncertainty reduced by internal constraints (12.705 → 2.341 bits/word)
 - 0 / 14 real phonetic sound locks (vs. 89.5%–100% on planted test controls)
-- 0 / 100 fake keys fooled our 5-Gate Anti-Pareidolia shield (ROC AUC = 0.999)
-- 6.92× (7.14-bit) plant-species barrier: needs just 18 optimal key cribs — or the 168 entries of missing Quire 8 (68.54%)!
+- 0 / 100 fake keys admitted by our 5-Gate Anti-Pareidolia harness (ROC AUC = 0.999)
+- 6.92× (7.14-bit) plant-species barrier: requires external cribs (18 optimal hub keys or 168 Quire-8 entries for 68.54% of Act V)
 
-> **The Real-Life Treasure Hunt: Somewhere in a ~1420–1520 archive in Padua, Venice, Milan, or an Alpine monastery, 12 loose calfskin pages (~165 × 235 mm) numbered 8 or 59–64 with a vertical left column of 17 repeating symbols may still be waiting inside an old binder!**
+> **Archival Search Criteria: In ~1420–1520 archives across Padua, Venice, Milan, or Alpine monasteries, loose calfskin leaves (~165 × 235 mm) numbered 8 or 59–64 with a vertical left column of 17 repeating symbols would be prime candidates for verification against our 0/100 harness.**
 
 ---
 

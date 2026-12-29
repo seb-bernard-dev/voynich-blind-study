@@ -179,21 +179,21 @@ QUICK_STORY_CSS = """
   margin: 0.38in 0.44in 0.38in 0.44in;
 }
 :root {
-  --ink: #1d2430;
-  --ink-soft: #3d4757;
-  --muted: #646f80;
-  --navy: #162b49;
-  --navy-deep: #0e1e34;
-  --emerald: #19684c;
-  --emerald-bg: #ecf8f2;
-  --gold: #9a6414;
-  --gold-bright: #d49a3a;
-  --gold-bg: #fdf6e6;
-  --crimson: #a12928;
-  --crimson-bg: #fdf1f0;
-  --parchment: #faf5e8;
-  --parchment-deep: #f2e8d2;
-  --border: #d7c9ad;
+  --ink: #1a202c;
+  --ink-soft: #4a5568;
+  --muted: #64748b;
+  --navy: #1b365d;
+  --navy-deep: #132744;
+  --emerald: #1e563f;
+  --emerald-bg: #f3f8f5;
+  --gold: #9a732e;
+  --gold-bright: #b58d42;
+  --gold-bg: #fcf9f2;
+  --crimson: #8b2c2c;
+  --crimson-bg: #fdf5f5;
+  --parchment: #faf8f4;
+  --parchment-deep: #f4f0e6;
+  --border: #e2dcd0;
   --serif: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
   --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
   --mono: "SF Mono", Menlo, Consolas, monospace;
@@ -228,38 +228,38 @@ html, body {
 
 /* ---- MASTHEAD & HERO ---- */
 .qs-masthead {
-  background: linear-gradient(135deg, #162b49 0%, #203d66 65%, #19684c 100%);
-  color: #fffdf7;
-  border-radius: 6pt;
-  padding: 8.5pt 12pt 7.5pt;
+  background: #1b365d;
+  color: #faf8f4;
+  border-radius: 4pt;
+  padding: 9pt 13pt 8pt;
   margin-bottom: 5.5pt;
-  border-bottom: 2.5pt solid var(--gold-bright);
+  border-bottom: 2.2pt solid var(--gold-bright);
 }
 .qs-kicker-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
   font-family: var(--sans);
-  font-size: 7.0pt;
-  font-weight: 800;
+  font-size: 6.9pt;
+  font-weight: 700;
   letter-spacing: 0.09em;
   text-transform: uppercase;
-  color: #f3ce83;
-  margin-bottom: 3pt;
+  color: #e6d2a4;
+  margin-bottom: 3.5pt;
 }
 .qs-time-pill {
-  background: rgba(255, 255, 255, 0.16);
-  border: 0.6pt solid rgba(243, 206, 131, 0.7);
-  color: #fffdf7;
+  background: rgba(255, 255, 255, 0.12);
+  border: 0.6pt solid rgba(230, 210, 164, 0.55);
+  color: #faf8f4;
   padding: 1.5pt 7pt;
-  border-radius: 10pt;
-  font-size: 6.8pt;
+  border-radius: 3pt;
+  font-size: 6.7pt;
 }
 .qs-masthead h1 {
-  margin: 0 0 3pt;
+  margin: 0 0 3.5pt;
   font-family: var(--serif);
-  font-size: 16.0pt;
-  line-height: 1.13;
+  font-size: 15.2pt;
+  line-height: 1.15;
   color: #ffffff;
   font-weight: 700;
 }
@@ -267,19 +267,19 @@ html, body {
   margin: 0 0 4.5pt;
   font-family: var(--serif);
   font-style: italic;
-  font-size: 8.6pt;
+  font-size: 8.5pt;
   line-height: 1.28;
-  color: #ebe4d5;
+  color: #e5e0d5;
 }
 .qs-tagline {
   font-family: var(--sans);
-  font-size: 7.1pt;
-  font-weight: 700;
-  color: #f8e5ba;
-  background: rgba(14, 30, 52, 0.45);
+  font-size: 6.9pt;
+  font-weight: 600;
+  color: #f3e6c8;
+  background: rgba(19, 39, 68, 0.55);
   display: inline-block;
   padding: 2pt 7pt;
-  border-radius: 3pt;
+  border-radius: 2.5pt;
 }
 
 .qs-credit-strip {
@@ -1157,25 +1157,25 @@ REPORT_FR_CSS = """
   margin: 0.48in 0.50in 0.50in 0.50in;
 }
 :root {
-  --ink: #1b2029;
-  --ink-soft: #3f4857;
-  --muted: #646e7d;
-  --navy: #162b49;
-  --navy-deep: #0f1f36;
-  --emerald: #19684c;
-  --emerald-bg: #eef8f3;
-  --gold: #9d6718;
-  --gold-bg: #fdf6e7;
-  --indigo: #393282;
-  --indigo-bg: #f2f1fb;
-  --crimson: #a12928;
-  --crimson-bg: #fdf0ef;
-  --teal: #17657a;
-  --teal-bg: #edf7fa;
-  --parchment: #faf6ec;
-  --parchment-deep: #f2ead8;
-  --line: #d6cbb5;
-  --line-cool: #d5dde8;
+  --ink: #1a202c;
+  --ink-soft: #4a5568;
+  --muted: #64748b;
+  --navy: #1b365d;
+  --navy-deep: #132744;
+  --emerald: #1e563f;
+  --emerald-bg: #f3f8f5;
+  --gold: #9a732e;
+  --gold-bg: #fcf9f2;
+  --indigo: #2e3f68;
+  --indigo-bg: #f4f6fa;
+  --crimson: #8b2c2c;
+  --crimson-bg: #fdf5f5;
+  --teal: #1e5466;
+  --teal-bg: #f2f7f9;
+  --parchment: #faf8f4;
+  --parchment-deep: #f4f0e6;
+  --line: #e2dcd0;
+  --line-cool: #d8dee8;
   --serif: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
   --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
   --mono: "SF Mono", Menlo, Consolas, monospace;
@@ -1210,9 +1210,10 @@ html, body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  background: linear-gradient(180deg, #faf6ec 0%, #ffffff 36%, #faf6ec 100%);
-  border: 1.6pt solid var(--navy);
-  padding: 17pt 19pt 15pt;
+  background: #faf8f4;
+  border: 1pt solid #d8d0c1;
+  border-top: 3pt solid var(--navy);
+  padding: 19pt 21pt 17pt;
   page-break-after: always;
   break-after: page;
 }
@@ -1220,21 +1221,25 @@ html, body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1.4pt solid var(--gold);
-  padding-bottom: 6pt;
+  gap: 8pt;
+  border-bottom: 0.9pt solid #dfd7c7;
+  padding-bottom: 7pt;
   font-family: var(--sans);
-  font-size: 7.3pt;
+  font-size: 6.5pt;
   font-weight: 700;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.055em;
   text-transform: uppercase;
-  color: var(--navy);
+  color: var(--ink-soft);
+  white-space: nowrap;
 }
 .cover-pill {
-  background: var(--navy);
-  color: #fdf6e7;
+  background: #ffffff;
+  color: var(--navy);
+  border: 0.7pt solid #cfd7e3;
   padding: 2pt 7pt;
   border-radius: 2pt;
-  font-size: 7.0pt;
+  font-size: 6.4pt;
+  white-space: nowrap;
 }
 .cover-title-block { margin: 11pt 0 7pt; }
 .cover-kicker {
@@ -2090,7 +2095,7 @@ def build_flagship_report_fr_html(data: dict[str, Any]) -> str:
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Dévoiler le manuscrit de Voynich (Beinecke MS 408) — Édition canadienne-française</title>
+  <title>Beinecke MS 408 (Le manuscrit de Voynich) : Étude informatique et forensique indépendante</title>
   <style>{REPORT_FR_CSS}</style>
 </head>
 <body>
@@ -2100,14 +2105,14 @@ def build_flagship_report_fr_html(data: dict[str, Any]) -> str:
   <section class="cover-page">
     <div>
       <div class="cover-masthead">
-        <span>Monographie scientifique publique &middot; Édition canadienne-française (fr-CA)</span>
+        <span>Publication de recherche en science ouverte &middot; Étude complète (fr-CA)</span>
         <span class="cover-pill">BEINECKE MS 408 &middot; {corp['total_content_scans']} FOLIOS &middot; {corp['blind_tests_total']} TESTS AVEUGLES</span>
       </div>
 
       <div class="cover-title-block">
-        <p class="cover-kicker">Synthèse forensique, informatique et illustrée de référence</p>
-        <h1 class="cover-title">Dévoiler le manuscrit de Voynich (<em>Beinecke MS 408</em>) : Ce qu'une enquête informatique et forensique à l'aveugle en 18 phases a prouvé, traduit et écarté</h1>
-        <p class="cover-subtitle">Synthèse accessible et scientifique des 205 folios survivants, des 324 recettes étoilées, de l'écriture compositionnelle à deux couches et de la clé perdue du cahier 8 de 12 pages</p>
+        <p class="cover-kicker">Codicologie informatique, chronométrie des encres et identifiabilité statistique</p>
+        <h1 class="cover-title">Beinecke MS 408 (<em>Le manuscrit de Voynich</em>) : Étude informatique et forensique indépendante</h1>
+        <p class="cover-subtitle">Analyse empirique de 205 folios, chronométrie des encres, structure d'écriture à deux couches et limites statistiques d'identifiabilité</p>
       </div>
 
       <div class="cover-gallery">
@@ -2116,7 +2121,7 @@ def build_flagship_report_fr_html(data: dict[str, Any]) -> str:
       <p class="cover-gallery-credit">Planches authentiques tirées du fac-similé numérique de <em>Beinecke MS 408 (« Le manuscrit de Voynich »)</em>, {YALE_REPO_FR} (identifiant de fac-similé numérique 2002046).</p>
 
       <div class="cover-verdict-summary">
-        <strong>La réponse claire et nette :</strong> Après 18 phases menées strictement les yeux bandés (<code>{corp['blind_tests_total']}</code> tests automatisés répartis dans <code>{corp['blind_test_files_total']}</code> suites, zéro littérature sur le Voynich, zéro transcription EVA), le verdict est sans équivoque. <em>Beinecke MS 408</em> <strong>n'est pas un canular</strong> (<code>{_fmt_fr_num(p5['meaningful_posterior_pct'], 2)} %</code> de probabilité a posteriori de texte sensé) et <strong>n'est pas un simple alphabet phonétique</strong> (<code>0/{p9['real_attacks_tested']}</code> verrou sonore réel contre <code>{_fmt_fr_num(p9['planted_s2_exact_pct'], 1)} %–{int(round(p9['planted_s1_exact_pct']))} %</code> sur témoins implantés). Il s'agit d'un <strong>véritable manuel d'atelier d'apothicaire et de bains thermaux (<em>balnéo-spagyrique</em>) d'Italie du Nord</strong>, rédigé en une seule langue par cinq scribes dans une <strong>écriture compositionnelle à deux couches</strong> (<code>RMS-z = {_fmt_fr_num(p5['h2_rms_z_pooled'], 4)}</code>), dont le livret-clé central de 12 pages (cahier 8, <code>ff. 59–64</code>) a été découpé chirurgicalement il y a des siècles. Le décodage interne élimine <strong><code>-{_fmt_fr_num(p10['internal_equivocation_drop_pct'], 1)} %</code></strong> de l'incertitude sur les mots — dévoilant tout le plan opérationnel en cinq actes — tout en prouvant exactement où s'arrête la mathématique et où commence la chasse archivistique au cahier 8.
+        <strong>La réponse claire et nette :</strong> Après 18 phases menées strictement les yeux bandés (<code>{corp['blind_tests_total']}</code> tests automatisés répartis dans <code>{corp['blind_test_files_total']}</code> suites, zéro littérature sur le Voynich, zéro transcription EVA), le verdict est sans équivoque. <em>Beinecke MS 408</em> <strong>n'est pas un canular</strong> (<code>{_fmt_fr_num(p5['meaningful_posterior_pct'], 2)} %</code> de probabilité a posteriori de texte sensé) et <strong>n'est pas un simple alphabet phonétique</strong> (<code>0/{p9['real_attacks_tested']}</code> verrou sonore réel contre <code>{_fmt_fr_num(p9['planted_s2_exact_pct'], 1)} %–{int(round(p9['planted_s1_exact_pct']))} %</code> sur témoins implantés). Il s'agit d'un <strong>véritable manuel d'atelier d'apothicaire et de bains thermaux (<em>balnéo-spagyrique</em>) d'Italie du Nord</strong>, rédigé en une seule langue par cinq scribes dans une <strong>écriture compositionnelle à deux couches</strong> (<code>RMS-z = {_fmt_fr_num(p5['h2_rms_z_pooled'], 4)}</code>), dont le livret-clé central de 12 pages (cahier 8, <code>ff. 59–64</code>) a été découpé chirurgicalement il y a des siècles. Le décodage interne élimine <strong><code>-{_fmt_fr_num(p10['internal_equivocation_drop_pct'], 1)} %</code></strong> de l'incertitude sur les mots — révélant tout le plan opérationnel en cinq actes — tout en prouvant exactement où s'arrête la mathématique et où commence la chasse archivistique au cahier 8.
       </div>
 
       <div class="cover-kpi-grid">
@@ -2159,7 +2164,7 @@ def build_flagship_report_fr_html(data: dict[str, Any]) -> str:
 
     <p>Depuis plus d'un siècle, dès que le libraire antiquaire Wilfrid Voynich fit connaître le manuscrit en 1912, les propositions de déchiffrement ont suivi la même tragédie prévisible. Un chercheur choisit sa langue favorite — latin, italien, hébreu, arabe, allemand, turc ou nahuatl —, emprunte la transcription ASCII moderne (EVA), ajuste ses règles d'orthographe jusqu'à ce que quelques mots d'herbier paraissent familiers, puis crie victoire. Quelques semaines plus tard, la lecture s'effondre sous l'examen indépendant, car des substitutions libres de lettres peuvent tordre des mots courts pour leur faire dire presque n'importe quoi.</p>
 
-    <p>Nous avons suivi exactement le chemin inverse. Sous la direction de Sébastien Bernard, nous avons bâti un <strong>pare-feu méthodologique à deux chambres</strong> imposé par logiciel. Tout au long des phases 1 à 18 — soit <strong><code>{corp['blind_tests_total']}</code> tests automatisés répartis dans <code>{corp['blind_test_files_total']}</code> suites</strong> — l'ensemble de notre code a travaillé avec un bandeau obligatoire. Un pare-feu automatisé rejetait toute exécution contenant le nom moderne du manuscrit, le moindre jeton EVA, toute attribution historique ou tout dictionnaire spéculatif. Chaque mesure — de l'ordre d'application de l'encre et de la peinture sur le parchemin jusqu'aux 21 graphèmes atomiques, aux cinq mains de scribes, au moteur d'écriture à deux couches, aux 8 297 propositions syntaxiques et aux bornes finales de Shannon — a dû surgir directement des pixels bruts, résister à des milliers de permutations aléatoires et franchir le contrôle du taux de faux positifs de Benjamini–Hochberg.</p>
+    <p>Nous avons suivi exactement le chemin inverse. Sous la direction de Sébastien Bernard, nous avons bâti un protocole strict d'<strong>analyse à l'aveugle sans référence externe</strong> imposé par logiciel. Tout au long des phases 1 à 18 — soit <strong><code>{corp['blind_tests_total']}</code> tests automatisés répartis dans <code>{corp['blind_test_files_total']}</code> suites</strong> — l'ensemble de notre code a travaillé avec un bandeau obligatoire. Un contrôle automatisé rejetait toute exécution contenant le nom moderne du manuscrit, le moindre jeton EVA, toute attribution historique ou tout dictionnaire spéculatif. Chaque mesure — de l'ordre d'application de l'encre et de la peinture sur le parchemin jusqu'aux 21 graphèmes atomiques, aux cinq mains de scribes, au moteur d'écriture à deux couches, aux 8 297 propositions syntaxiques et aux bornes finales de Shannon — a dû surgir directement des pixels bruts, résister à des milliers de permutations aléatoires et franchir le contrôle du taux de faux positifs de Benjamini–Hochberg.</p>
 
     <div class="pull-quote">
       « Dans la chambre 1 (phases 1 à 18), nos programmes ignoraient même le mot Voynich. C'est uniquement après que les 638 tests à l'aveugle ont été scellés pour de bon que nous avons ouvert la chambre 2 afin d'honorer la Bibliothèque Beinecke de l'Université Yale, publier des traductions accessibles et comparer ce que la machine aveugle avait trouvé face à un siècle d'études. »
@@ -2403,7 +2408,7 @@ def build_flagship_report_fr_html(data: dict[str, Any]) -> str:
       </tbody>
     </table>
 
-    <h3 class="sub-head">6.1 Le parcours d'enquête à l'aveugle en 18 phases : auto-audit continu (44 &rarr; 638 tests)</h3>
+    <h3 class="sub-head">6.1 Journal de vérification à l'aveugle en 18 phases : auto-audit continu (44 &rarr; 638 tests)</h3>
     <p>La vraie science ne cache ni ses impasses ni ses erreurs initiales — elle les consigne pour que chacun puisse faire confiance à ce qui résiste. Chaque phase de notre coffre-fort aveugle a ajouté ses tests automatisés (grimpant sans interruption de <code>44</code> tests en phase 1 à <strong><code>{corp['blind_tests_total']}</code> tests à l'aveugle figés dans <code>{corp['blind_test_files_total']}</code> fichiers</strong> en phase 18), tout en documentant chaque réfutation honnête — du nettoyage de <code>186</code> boîtes engloutissant des étoiles en phase 9 jusqu'à l'échec honnête de prédiction d'étoiles masquées en phase 8 (<code>p = 0,5004</code>) et aux <code>0/14</code> verrous phonétiques de la phase 18.</p>
 
     {_plate_fr("12", tall=True)}
@@ -2495,7 +2500,7 @@ def build_flagship_report_fr_html(data: dict[str, Any]) -> str:
     </div>
 
     <footer class="report-colophon">
-      <span><strong>Dévoiler le manuscrit de Voynich (Beinecke MS 408)</strong> &middot; {_esc(DIRECTION_CREDIT_FR)}</span>
+      <span><strong>Beinecke MS 408 (Le manuscrit de Voynich) : Étude informatique et forensique indépendante</strong> &middot; {_esc(DIRECTION_CREDIT_FR)}</span>
       <span>{_esc(YALE_REPO_FR)} (ID 2002046) &middot; {today_str}</span>
     </footer>
   </section>
@@ -2512,33 +2517,51 @@ def build_flagship_report_fr_html(data: dict[str, Any]) -> str:
 
 
 def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAULT_LINKEDIN_URL) -> str:
-    """Build upgraded Bilingual English | Français (CA) Interactive Public Magazine Portal.
+    """Build calm, authoritative 5-section Bilingual Editorial Publication (`public_edition/index.html`).
 
-    Defaults to English (`data-lang="en"`) for seamless Phase 19 test parity, and automatically
-    switches to Canadian French (`data-lang="fr"`, `<html lang="fr-CA">`) whenever URL hash or
-    query specifies `#lang=fr` / `?lang=fr` or the user clicks the sticky `Français (CA)` toggle.
+    Defaults to English (`data-lang="en"`) and switches seamlessly to Canadian French
+    (`data-lang="fr"`, `<html lang="fr-CA">`) whenever `#lang=fr` / `?lang=fr` is present
+    or the user clicks the top-bar `Français (CA)` toggle. Preserves `#lang=fr` across all
+    section jumps and methodology tabs.
     """
     ui_en = data["ui"]["en"]
     hero_en = ui_en["hero"]
     meta = data["metadata"]
     attr_en = meta["attribution_en"]
+    rep_en = ui_en["reports"]
 
-    # Static initial English CTA links (guaranteeing static HTML link assertions pass even pre-JS!)
-    cta_static_html = []
-    for btn in ui_en["cta_buttons"]:
-        cls = "cta-btn"
-        if btn["style"] == "primary":
-            cls += " primary"
-        elif btn["style"] == "emerald":
-            cls += " emerald"
-        cta_static_html.append(
-            f'<a class="{cls}" href="{_esc(btn["href"])}">{_esc(btn["label"])}</a>'
-        )
+    cta_static_html = "".join(
+        f'<a class="btn btn-{"primary" if btn["style"] == "primary" else "secondary"}" '
+        f'href="{_esc(btn["href"])}">{_esc(btn["label"])}</a>'
+        for btn in ui_en["cta_buttons"]
+    )
+
+    quiet_links_static_html = ' <span class="sep" aria-hidden="true">&middot;</span> '.join(
+        f'<a href="{_esc(lk["href"])}" target="_blank" rel="noopener">{_esc(lk["label"])}</a>'
+        for lk in hero_en["quiet_links"]
+    )
 
     kpi_static_html = "".join(
-        f'<div class="kpi-tile"><div class="v">{_esc(k["value"])}</div><div class="k">{_esc(k["label"])}</div></div>'
+        f'<div class="metric-item"><div class="metric-val">{_esc(k["value"])}</div>'
+        f'<div class="metric-lbl">{_esc(k["label"])}</div></div>'
         for k in ui_en["kpi_cards"]
     )
+
+    # Static fallback list for #reports left column (includes ../MANUSCRIPT_MONOGRAPH.pdf for Stage-2 CF rewrite)
+    docs_static_html = []
+    for doc in rep_en["documents"]:
+        alt_part = (
+            f' <a class="doc-alt" href="{_esc(doc["alt_href"])}">{_esc(doc["alt_label"])}</a>'
+            if doc.get("alt_href")
+            else ""
+        )
+        docs_static_html.append(
+            f'<li class="doc-row">'
+            f'<div><div class="doc-title">{_esc(doc["title"])}</div>'
+            f'<div class="doc-meta">{_esc(doc["meta"])}</div></div>'
+            f'<div class="doc-actions"><a class="doc-link" href="{_esc(doc["href"])}">{_esc(doc["action_label"])}</a>{alt_part}</div>'
+            f"</li>"
+        )
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -2548,645 +2571,641 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
   <title>{_esc(ui_en['page_title'])}</title>
   <style>
     :root {{
-      --bg: #f5efe2;
-      --surface: #fffdf8;
-      --surface-alt: #f9f4e8;
+      --bg: #faf8f4;
+      --surface: #ffffff;
+      --surface-subtle: #f5f1e8;
+      --border: #e2dcd0;
+      --border-strong: #cfc6b5;
       --ink: #1a202c;
-      --ink-soft: #434c5c;
-      --muted: #68707d;
-      --navy: #162b49;
-      --navy-deep: #0e1e34;
-      --emerald: #19684c;
-      --emerald-bg: #ebf7f1;
-      --gold: #9d6718;
-      --gold-bright: #e0b05c;
-      --gold-bg: #fdf5e4;
-      --indigo: #393282;
-      --indigo-bg: #f1f0fb;
-      --crimson: #a12928;
-      --crimson-bg: #fdf0ef;
-      --teal: #17657a;
-      --teal-bg: #ebf6f9;
-      --border: #d8ccb5;
-      --serif: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+      --ink-secondary: #4a5568;
+      --ink-muted: #64748b;
+      --navy: #1b365d;
+      --navy-hover: #132744;
+      --gold: #9a732e;
+      --gold-tint: #fcf9f2;
+      --gold-border: #e5d8bc;
+      --sage: #1e563f;
+      --sage-tint: #f3f8f5;
+      --sage-border: #c5ddd0;
+      --rose: #8b2c2c;
+      --rose-tint: #fdf5f5;
+      --rose-border: #e6c8c8;
+      --slate-tint: #f3f5f9;
+      --slate-border: #ccd5e3;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow-hover: 0 4px 12px rgba(15, 23, 42, 0.07);
+      --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, serif;
       --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
-      --mono: "SF Mono", Menlo, Consolas, monospace;
-      --shadow: 0 6px 24px rgba(18, 34, 58, 0.08);
+      --mono: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+      --radius: 6px;
+      --max-w: 1040px;
     }}
-    * {{ box-sizing: border-box; }}
-    html {{ scroll-behavior: smooth; }}
+    *, *::before, *::after {{ box-sizing: border-box; }}
+    html {{
+      scroll-behavior: smooth;
+      scroll-padding-top: 76px;
+    }}
     body {{
       margin: 0;
       background: var(--bg);
       color: var(--ink);
       font-family: var(--serif);
-      line-height: 1.58;
+      font-size: 16px;
+      line-height: 1.65;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
     }}
-    a {{ color: var(--navy); }}
+    a {{
+      color: var(--navy);
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+    }}
+    a:hover {{ color: var(--navy-hover); }}
+    :focus-visible {{
+      outline: 2px solid var(--navy);
+      outline-offset: 2px;
+    }}
+    code {{
+      font-family: var(--mono);
+      font-size: 0.84em;
+      background: var(--surface-subtle);
+      color: var(--ink);
+      padding: 1px 5px;
+      border-radius: 3px;
+    }}
 
-    /* Top Sticky Nav + Prominent Bilingual Toggle */
-    header.topnav {{
+    .container {{
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding-inline: clamp(18px, 3.2vw, 32px);
+    }}
+
+    /* ---- SINGLE-ROW EDITORIAL HEADER ---- */
+    header.site-header {{
       position: sticky;
       top: 0;
-      z-index: 95;
-      background: rgba(14, 30, 52, 0.97);
-      color: #f7f1e3;
-      border-bottom: 2.5px solid var(--gold);
-      backdrop-filter: blur(8px);
+      z-index: 90;
+      background: rgba(250, 248, 244, 0.95);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(10px);
     }}
-    .topnav-inner {{
-      max-width: 1320px;
+    .site-header-inner {{
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 9px 18px;
+      padding: 0 clamp(16px, 2.8vw, 28px);
+      min-height: 58px;
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 14px;
       font-family: var(--sans);
     }}
-    .brand {{
-      font-weight: 800;
-      font-size: 0.88rem;
-      letter-spacing: 0.04em;
-      color: #fdf5e4;
-      text-decoration: none;
-    }}
-    .brand span {{ color: #e8be74; }}
-    nav.nav-links {{
-      display: flex;
-      flex-wrap: wrap;
+    .site-brand {{
+      display: inline-flex;
+      align-items: baseline;
       gap: 6px;
-      font-size: 0.80rem;
-      font-weight: 600;
-    }}
-    nav.nav-links a {{
-      color: #e6dfd0;
       text-decoration: none;
-      padding: 4px 8px;
-      border-radius: 4px;
-      transition: background 0.15s;
+      white-space: nowrap;
+      flex-shrink: 0;
+      color: var(--ink);
+      font-size: 0.86rem;
+      letter-spacing: -0.01em;
     }}
-    nav.nav-links a:hover {{ background: rgba(255, 255, 255, 0.14); color: #ffffff; }}
-    nav.nav-links a.nav-pill-contact {{
-      border: 1px solid rgba(224, 176, 92, 0.72);
-      background: rgba(224, 176, 92, 0.15);
-      color: #f6d58f;
-      border-radius: 999px;
-      padding: 4px 11px;
+    .site-brand strong {{
+      font-family: var(--serif);
       font-weight: 700;
+      color: var(--navy);
+      font-size: 0.94rem;
     }}
-    nav.nav-links a.nav-pill-contact:hover {{
-      background: var(--gold-bright);
-      color: var(--navy-deep);
+    .site-brand .brand-sep {{ color: var(--border-strong); }}
+    .site-brand #brand-edition {{
+      color: var(--ink-secondary);
+      font-weight: 500;
+      font-size: 0.78rem;
     }}
 
-    .lang-toggle-wrap {{
+    nav.site-nav {{
+      display: flex;
+      align-items: center;
+      flex-wrap: nowrap;
+      gap: 16px;
+      white-space: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+      min-width: 0;
+    }}
+    nav.site-nav::-webkit-scrollbar {{ display: none; }}
+    nav.site-nav a {{
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-size: 0.81rem;
+      font-weight: 500;
+      padding: 6px 1px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.15s, border-color 0.15s;
+      flex-shrink: 0;
+    }}
+    nav.site-nav a:hover {{
+      color: var(--navy);
+      border-bottom-color: var(--gold);
+    }}
+
+    .lang-toggle {{
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1.5px solid var(--gold-bright);
-      border-radius: 999px;
-      padding: 3px;
+      background: #efeae0;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px;
+      flex-shrink: 0;
     }}
     .lang-btn {{
       font-family: var(--sans);
-      font-size: 0.78rem;
-      font-weight: 800;
+      font-size: 0.74rem;
+      font-weight: 600;
       border: none;
-      border-radius: 999px;
-      padding: 5px 12px;
+      border-radius: 4px;
+      padding: 4px 9px;
       cursor: pointer;
       background: transparent;
-      color: #f2e8d4;
+      color: var(--ink-secondary);
+      white-space: nowrap;
       transition: background 0.15s, color 0.15s;
     }}
     .lang-btn.active {{
-      background: var(--gold-bright);
-      color: var(--navy-deep);
-      box-shadow: 0 1px 6px rgba(0, 0, 0, 0.25);
+      background: var(--surface);
+      color: var(--navy);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
     }}
-    .lang-btn:hover:not(.active) {{ background: rgba(255, 255, 255, 0.14); color: #ffffff; }}
+    .lang-btn:hover:not(.active) {{ color: var(--ink); }}
 
-    /* Hero Banner */
-    .hero {{
-      background: linear-gradient(155deg, #fbf6ea 0%, #f1e6cf 52%, #e9dac0 100%);
-      border-bottom: 2px solid #cbb998;
-      padding: 34px 20px 28px;
-    }}
-    .hero-inner {{
-      max-width: 1260px;
-      margin: 0 auto;
+    /* ---- CALM EDITORIAL HERO ---- */
+    section.hero {{
+      padding: clamp(44px, 6vw, 68px) 0 clamp(36px, 5vw, 52px);
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
     }}
     .hero-kicker {{
       font-family: var(--sans);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin: 0 0 14px;
+    }}
+    .hero h1 {{
+      margin: 0 0 10px;
+      font-family: var(--serif);
+      font-size: clamp(2.0rem, 3.6vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.14;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      max-width: 24ch;
+    }}
+    .hero-subtitle {{
+      margin: 0 0 18px;
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(1.12rem, 1.8vw, 1.32rem);
+      font-weight: 400;
+      line-height: 1.38;
+      color: var(--navy);
+      max-width: 44ch;
+    }}
+    .hero-abstract {{
+      margin: 0 0 16px;
+      font-size: 1.0rem;
+      line-height: 1.68;
+      color: var(--ink-secondary);
+      max-width: 68ch;
+    }}
+    .hero-attribution {{
+      margin: 0 0 26px;
+      font-family: var(--sans);
+      font-size: 0.84rem;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }}
+
+    .hero-actions {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }}
+    .btn {{
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: var(--sans);
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 11px 18px;
+      border-radius: var(--radius);
+      border: 1px solid var(--navy);
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s, border-color 0.15s, box-shadow 0.15s;
+    }}
+    .btn-primary {{
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+      box-shadow: var(--shadow);
+    }}
+    .btn-primary:hover {{
+      background: var(--navy-hover);
+      border-color: var(--navy-hover);
+      color: #ffffff;
+    }}
+    .btn-secondary {{
+      background: var(--surface);
+      color: var(--navy);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow);
+    }}
+    .btn-secondary:hover {{
+      border-color: var(--navy);
+      background: #fdfcf9;
+      color: var(--navy-hover);
+    }}
+
+    .hero-quiet-links {{
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 30px;
+    }}
+    .hero-quiet-links a {{
+      color: var(--ink-secondary);
+      text-decoration: underline;
+      text-decoration-color: var(--border-strong);
+    }}
+    .hero-quiet-links a:hover {{
+      color: var(--navy);
+      text-decoration-color: var(--navy);
+    }}
+    .hero-quiet-links .sep {{ color: var(--border-strong); }}
+
+    .metric-strip {{
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      gap: 16px;
+    }}
+    .metric-item {{
+      border-left: 1px solid var(--border);
+      padding-left: 14px;
+    }}
+    .metric-item:first-child {{
+      border-left: none;
+      padding-left: 0;
+    }}
+    .metric-val {{
+      font-family: var(--mono);
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.2;
+    }}
+    .metric-lbl {{
+      font-family: var(--sans);
       font-size: 0.78rem;
-      font-weight: 800;
+      color: var(--ink-secondary);
+      margin-top: 4px;
+      line-height: 1.3;
+    }}
+
+    /* ---- MAIN SECTIONS ---- */
+    main {{ padding-bottom: 56px; }}
+    section.ed-section {{
+      padding-block: clamp(42px, 5.5vw, 64px);
+      border-bottom: 1px solid var(--border);
+    }}
+    section.ed-section:last-of-type {{ border-bottom: none; }}
+    .section-head {{
+      margin-bottom: 28px;
+      max-width: 720px;
+    }}
+    .section-kicker {{
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      font-weight: 700;
       letter-spacing: 0.11em;
       text-transform: uppercase;
       color: var(--gold);
-      margin-bottom: 9px;
+      margin: 0 0 8px;
     }}
-    .hero h1 {{
-      margin: 0 0 11px;
-      font-size: clamp(1.78rem, 3.1vw, 2.65rem);
-      line-height: 1.15;
-      color: var(--navy-deep);
-      max-width: 1060px;
-    }}
-    .hero-sub {{
-      margin: 0 0 16px;
-      font-size: 1.06rem;
-      font-style: italic;
-      color: var(--ink-soft);
-      max-width: 980px;
-    }}
-    .hero-credits-row {{
-      display: grid;
-      grid-template-columns: 1fr 1.35fr;
-      gap: 14px;
-      margin-bottom: 16px;
-    }}
-    .credit-card {{
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 13px 16px;
-      font-family: var(--sans);
-      font-size: 0.85rem;
-      box-shadow: var(--shadow);
-    }}
-    .credit-card.director {{
-      background: var(--navy);
-      color: #f9f4e8;
-      border-color: var(--navy-deep);
-    }}
-    .credit-card.director .c-label {{ color: #e8be74; }}
-    .credit-card .c-label {{
-      font-size: 0.71rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--gold);
-      margin-bottom: 4px;
-    }}
-    .credit-card a {{ color: var(--navy); font-weight: 600; word-break: break-all; }}
-
-    .cta-grid {{
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin-bottom: 20px;
-    }}
-    .cta-btn {{
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-family: var(--sans);
-      font-size: 0.84rem;
+    .section-head h2 {{
+      margin: 0 0 8px;
+      font-family: var(--serif);
+      font-size: clamp(1.5rem, 2.4vw, 1.9rem);
       font-weight: 700;
-      text-decoration: none;
-      padding: 9px 14px;
-      border-radius: 7px;
-      border: 1.5px solid var(--navy);
-      background: var(--surface);
-      color: var(--navy);
-      transition: transform 0.12s, filter 0.15s;
-      box-shadow: 0 2px 8px rgba(18, 34, 58, 0.07);
-    }}
-    .cta-btn.primary {{ background: var(--navy); color: #fffdf8; }}
-    .cta-btn.emerald {{ background: var(--emerald); border-color: var(--emerald); color: #ffffff; }}
-    .cta-btn:hover {{ transform: translateY(-1px); filter: brightness(1.06); }}
-
-    .kpi-ribbon {{
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
-      gap: 10px;
-    }}
-    .kpi-tile {{
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-top: 3px solid var(--navy);
-      border-radius: 7px;
-      padding: 10px 9px;
-      text-align: center;
-    }}
-    .kpi-tile .v {{
-      font-family: var(--mono);
-      font-size: 1.02rem;
-      font-weight: 800;
-      color: var(--navy);
-    }}
-    .kpi-tile .k {{
-      font-family: var(--sans);
-      font-size: 0.73rem;
-      color: var(--ink-soft);
-      margin-top: 3px;
-      line-height: 1.24;
-    }}
-
-    /* Main Container */
-    main {{
-      max-width: 1260px;
-      margin: 0 auto;
-      padding: 28px 20px 64px;
-    }}
-    section.block {{ margin-bottom: 48px; }}
-    .author-note-block {{ margin-bottom: 34px; }}
-    .author-note-card {{
-      background: linear-gradient(180deg, #fcf8ee 0%, #f7efe0 100%);
-      border: 1.5px solid #cbb78e;
-      border-left: 5px solid var(--gold);
-      border-radius: 10px;
-      padding: 22px 26px 20px;
-      box-shadow: var(--shadow);
-    }}
-    .author-note-card .an-kicker {{
-      font-family: var(--sans);
-      font-size: 0.74rem;
-      font-weight: 800;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin: 0 0 4px;
-    }}
-    .author-note-card h2 {{
-      margin: 0 0 12px;
-      font-size: 1.48rem;
-      color: var(--navy-deep);
-      border-bottom: 1px solid #d9c8a5;
-      padding-bottom: 8px;
-    }}
-    .author-note-card p {{
-      margin: 0 0 10px;
-      font-size: 0.96rem;
-      line-height: 1.62;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
       color: var(--ink);
     }}
-    .author-note-closing-row {{
-      margin-top: 14px;
-      padding-top: 11px;
-      border-top: 1px dashed #ccb892;
+    .section-head p {{
+      margin: 0;
+      font-family: var(--sans);
+      font-size: 0.93rem;
+      line-height: 1.58;
+      color: var(--ink-secondary);
+    }}
+
+    /* ---- SECTION 1: AUTHOR'S NOTE ---- */
+    .author-note-card {{
+      max-width: 780px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: var(--radius);
+      padding: clamp(22px, 3.5vw, 34px) clamp(22px, 4vw, 38px);
+      box-shadow: var(--shadow);
+    }}
+    .author-note-kicker {{
+      font-family: var(--sans);
+      font-size: 0.71rem;
+      font-weight: 700;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin: 0 0 6px;
+    }}
+    .author-note-card h2 {{
+      margin: 0 0 16px;
+      font-family: var(--serif);
+      font-size: 1.42rem;
+      color: var(--ink);
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }}
+    .author-note-card p {{
+      margin: 0 0 13px;
+      font-size: 0.98rem;
+      line-height: 1.7;
+      color: var(--ink);
+    }}
+    .author-note-closing {{
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
       align-items: baseline;
       flex-wrap: wrap;
       gap: 10px;
-      font-size: 1.01rem;
-      color: var(--navy-deep);
+      font-size: 1.0rem;
+      color: var(--navy);
     }}
-    .author-note-closing-row em {{
-      color: var(--ink-soft);
+    .author-note-closing em {{
+      color: var(--ink-secondary);
       font-style: italic;
     }}
-    .sec-header {{
-      border-bottom: 2px solid var(--navy);
-      padding-bottom: 10px;
-      margin-bottom: 20px;
-    }}
-    .sec-kicker {{
-      font-family: var(--sans);
-      font-size: 0.75rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--gold);
-    }}
-    .sec-header h2 {{
-      margin: 4px 0 6px;
-      font-size: 1.72rem;
-      color: var(--navy-deep);
-    }}
-    .sec-header p {{
-      margin: 0;
-      font-family: var(--sans);
-      font-size: 0.92rem;
-      color: var(--ink-soft);
-    }}
 
-    /* Featured 5-Minute Story Section */
-    .quick-hero-card {{
+    /* ---- SECTION 2: 6 KEY FINDINGS + 14 PLATES DISCLOSURE ---- */
+    .findings-grid {{
       display: grid;
-      grid-template-columns: 1.4fr 1fr;
+      grid-template-columns: repeat(2, 1fr);
       gap: 20px;
-      align-items: start;
-      background: var(--surface);
-      border: 1.5px solid #cbb996;
-      border-top: 4px solid var(--emerald);
-      border-radius: 10px;
-      padding: 20px 22px;
-      margin-bottom: 18px;
-      box-shadow: var(--shadow);
+      margin-bottom: 24px;
     }}
-    .quick-hero-card h3 {{
-      margin: 0 0 8px;
-      font-size: 1.32rem;
-      color: var(--navy-deep);
-    }}
-    .quick-hero-card p {{ margin: 0 0 10px; font-size: 0.96rem; }}
-    .quick-verdict {{
-      background: var(--emerald-bg);
-      border: 1px solid #96d1b8;
-      border-left: 4px solid var(--emerald);
-      border-radius: 7px;
-      padding: 12px 14px;
-      margin-top: 10px;
-      font-family: var(--sans);
-      font-size: 0.9rem;
-      color: var(--navy-deep);
-    }}
-    .quick-folio-box {{
-      background: #172334;
-      border-radius: 8px;
-      padding: 10px;
-      color: #f3ecdc;
-    }}
-    .quick-folio-box img {{
-      width: 100%;
-      height: 290px;
-      object-fit: cover;
-      border-radius: 5px;
-      cursor: zoom-in;
-      display: block;
-      margin-bottom: 7px;
-    }}
-    .quick-folio-box p {{
-      margin: 0;
-      font-family: var(--sans);
-      font-size: 0.74rem;
-      color: #e5dac2;
-    }}
-    .quick-disc-grid {{
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-      gap: 14px;
-      margin-bottom: 18px;
-    }}
-    .quick-disc-card {{
+    .finding-card {{
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 14px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      box-shadow: var(--shadow);
+      transition: box-shadow 0.16s, border-color 0.16s;
     }}
-    .quick-disc-top {{
-      display: flex;
-      gap: 12px;
-      align-items: start;
+    .finding-card:hover {{
+      box-shadow: var(--shadow-hover);
+      border-color: var(--border-strong);
     }}
-    .quick-disc-top img {{
-      width: 96px;
-      height: 112px;
-      object-fit: cover;
-      border-radius: 6px;
-      border: 1px solid #a29072;
-      flex-shrink: 0;
+    .finding-media {{
+      background: #fdfcf9;
+      border-bottom: 1px solid var(--border);
+      padding: 12px;
       cursor: zoom-in;
+      position: relative;
     }}
-    .quick-disc-badge {{
-      display: inline-block;
-      font-family: var(--sans);
-      font-size: 0.68rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--gold);
-      background: var(--gold-bg);
-      border: 1px solid #e2c58a;
-      border-radius: 4px;
-      padding: 2px 6px;
-      margin-bottom: 4px;
-    }}
-    .quick-disc-card h4 {{
-      margin: 0 0 4px;
-      font-size: 1.02rem;
-      color: var(--navy-deep);
-      line-height: 1.25;
-    }}
-    .quick-analogy {{
-      font-family: var(--sans);
-      font-size: 0.80rem;
-      font-style: italic;
-      background: var(--surface-alt);
-      border-left: 3px solid var(--gold-bright);
-      padding: 5px 8px;
-      border-radius: 0 5px 5px 0;
-      color: #6b470f;
-    }}
-    .quick-disc-card p {{ margin: 0; font-size: 0.88rem; color: var(--ink-soft); }}
-    .quick-proof-pill {{
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      font-weight: 700;
-      background: var(--emerald-bg);
-      color: var(--emerald);
-      border: 1px solid #96d1b8;
-      border-radius: 5px;
-      padding: 4px 8px;
-      margin-top: auto;
-    }}
-    .quick-recipes-grid {{
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-      margin-bottom: 18px;
-    }}
-    .quick-recipe-card {{
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-top: 3.5px solid var(--crimson);
-      border-radius: 9px;
-      padding: 15px 17px;
-      box-shadow: var(--shadow);
-    }}
-    .quick-recipe-head {{
-      display: flex;
-      gap: 12px;
-      align-items: start;
-      margin-bottom: 10px;
-    }}
-    .quick-recipe-head img {{
-      width: 92px;
-      height: 112px;
-      object-fit: cover;
-      border-radius: 6px;
-      border: 1px solid #a29072;
-      flex-shrink: 0;
-      cursor: zoom-in;
-    }}
-    .quick-recipe-card h4 {{
-      margin: 4px 0;
-      font-size: 1.05rem;
-      color: var(--navy-deep);
-    }}
-    .quick-recipe-card ul {{
-      margin: 6px 0 10px 18px;
-      padding: 0;
-      font-size: 0.86rem;
-    }}
-    .quick-recipe-card li {{ margin-bottom: 4px; }}
-    .quick-guild-note {{
-      font-family: var(--sans);
-      font-size: 0.80rem;
-      background: var(--gold-bg);
-      border: 1px solid #e2c58a;
-      border-left: 3.5px solid var(--gold);
-      border-radius: 6px;
-      padding: 8px 10px;
-      color: #5b3b0b;
-    }}
-    .quick-secret-banner {{
-      background: linear-gradient(135deg, #162b49 0%, #1d3960 100%);
-      color: #f6efe0;
-      border-radius: 10px;
-      padding: 18px 22px;
-      border-left: 5px solid var(--gold-bright);
-      box-shadow: var(--shadow);
-    }}
-    .quick-secret-banner h3 {{ margin: 0 0 8px; color: #f6d58f; font-size: 1.22rem; }}
-    .quick-secret-banner p {{ margin: 0 0 9px; font-size: 0.92rem; color: #ebe4d5; }}
-    .quick-facts-row {{
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 8px;
-      margin: 10px 0 12px;
-    }}
-    .quick-fact-pill {{
-      background: rgba(255, 255, 255, 0.10);
-      border: 1px solid rgba(246, 213, 143, 0.45);
-      border-radius: 6px;
-      padding: 8px 10px;
-      font-family: var(--sans);
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: #fffdf7;
-    }}
-    .quick-quest {{
-      background: rgba(246, 213, 143, 0.16);
-      border-left: 3px solid var(--gold-bright);
-      padding: 8px 11px;
-      border-radius: 0 6px 6px 0;
-      font-family: var(--sans);
-      font-size: 0.84rem;
-      color: #fdf6e6;
-    }}
-
-    /* Story Narrative */
-    .story-chapter {{
-      display: grid;
-      grid-template-columns: 1.15fr 1fr;
-      gap: 22px;
-      align-items: center;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 20px 22px;
-      margin-bottom: 18px;
-      box-shadow: var(--shadow);
-    }}
-    .ch-kicker {{
-      font-family: var(--sans);
-      font-size: 0.74rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.09em;
-      color: var(--gold);
-      margin-bottom: 4px;
-    }}
-    .story-text h3 {{ margin: 0 0 10px; font-size: 1.26rem; color: var(--navy-deep); }}
-    .story-text p {{ margin: 0 0 10px; font-size: 0.94rem; color: var(--ink); }}
-    .ch-takeaway {{
-      font-family: var(--sans);
-      font-size: 0.82rem;
-      background: var(--emerald-bg);
-      border-left: 3.5px solid var(--emerald);
-      padding: 8px 11px;
-      border-radius: 0 6px 6px 0;
-      color: #134a36;
-      font-weight: 600;
-    }}
-    .story-figure {{
-      margin: 0;
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 9px;
-      cursor: zoom-in;
-    }}
-    .story-figure img {{
+    .finding-media img {{
       width: 100%;
-      max-height: 270px;
+      height: 196px;
       object-fit: contain;
-      background: #ffffff;
-      border-radius: 4px;
       display: block;
+      background: #ffffff;
+      border-radius: 3px;
+    }}
+    .finding-zoom-tag {{
+      position: absolute;
+      right: 14px;
+      bottom: 14px;
+      font-family: var(--sans);
+      font-size: 0.70rem;
+      font-weight: 600;
+      color: var(--navy);
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 2px 8px;
+    }}
+    .finding-body {{
+      padding: 18px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }}
+    .finding-meta {{
+      font-family: var(--sans);
+      font-size: 0.71rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
       margin-bottom: 6px;
     }}
-    .story-figure figcaption {{
-      font-family: var(--sans);
-      font-size: 0.75rem;
-      color: var(--ink-soft);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
+    .finding-body h3 {{
+      margin: 0 0 9px;
+      font-family: var(--serif);
+      font-size: 1.12rem;
+      line-height: 1.3;
+      color: var(--ink);
     }}
-    .zoom-hint {{
-      background: var(--navy);
-      color: #ffffff;
-      font-size: 0.68rem;
-      padding: 2px 7px;
+    .finding-body p {{
+      margin: 0 0 14px;
+      font-family: var(--sans);
+      font-size: 0.87rem;
+      line-height: 1.58;
+      color: var(--ink-secondary);
+      flex: 1;
+    }}
+    .finding-metric {{
+      font-family: var(--mono);
+      font-size: 0.73rem;
+      line-height: 1.45;
+      color: var(--navy);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
       border-radius: 4px;
-      white-space: nowrap;
+      padding: 7px 10px;
     }}
 
-    /* Filter & Search Controls */
+    details.plates-disclosure {{
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }}
+    details.plates-disclosure > summary {{
+      list-style: none;
+      cursor: pointer;
+      padding: 14px 18px;
+      font-family: var(--sans);
+      font-size: 0.90rem;
+      font-weight: 600;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      user-select: none;
+    }}
+    details.plates-disclosure > summary::-webkit-details-marker {{ display: none; }}
+    details.plates-disclosure > summary::after {{
+      content: "+";
+      font-family: var(--mono);
+      font-size: 1.1rem;
+      color: var(--gold);
+      font-weight: 600;
+    }}
+    details.plates-disclosure[open] > summary {{
+      border-bottom: 1px solid var(--border);
+    }}
+    details.plates-disclosure[open] > summary::after {{
+      content: "\\2212";
+    }}
+    .plates-grid {{
+      padding: 18px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }}
+    .plate-card {{
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 10px;
+      cursor: zoom-in;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }}
+    .plate-card:hover {{
+      border-color: var(--navy);
+      box-shadow: var(--shadow-hover);
+    }}
+    .plate-card img {{
+      width: 100%;
+      height: 150px;
+      object-fit: contain;
+      background: #ffffff;
+      border-radius: 3px;
+      display: block;
+      margin-bottom: 8px;
+    }}
+    .plate-card h4 {{
+      margin: 0 0 4px;
+      font-family: var(--sans);
+      font-size: 0.80rem;
+      line-height: 1.35;
+      color: var(--ink);
+    }}
+    .plate-card p {{
+      margin: 0;
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      line-height: 1.42;
+      color: var(--ink-muted);
+    }}
+
+    /* ---- SECTION 3: SELECTED FOLIO CASE STUDIES ---- */
     .controls-bar {{
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px 14px;
-      margin-bottom: 16px;
+      gap: 12px;
+      margin-bottom: 20px;
       font-family: var(--sans);
     }}
-    .filter-pills {{ display: flex; flex-wrap: wrap; gap: 6px; }}
+    .filter-pills {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }}
     .pill-btn {{
       font-family: var(--sans);
-      font-size: 0.78rem;
-      font-weight: 700;
+      font-size: 0.80rem;
+      font-weight: 500;
       border: 1px solid var(--border);
-      background: var(--surface-alt);
-      color: var(--navy);
-      padding: 5px 11px;
+      background: var(--surface);
+      color: var(--ink-secondary);
+      padding: 6px 12px;
       border-radius: 999px;
       cursor: pointer;
+      transition: background 0.14s, color 0.14s, border-color 0.14s;
     }}
-    .pill-btn.active {{ background: var(--navy); color: #ffffff; border-color: var(--navy); }}
+    .pill-btn:hover {{
+      border-color: var(--navy);
+      color: var(--navy);
+    }}
+    .pill-btn.active {{
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+      font-weight: 600;
+    }}
+    .search-group {{
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }}
     .search-input {{
       font-family: var(--sans);
       font-size: 0.84rem;
-      padding: 6px 11px;
-      border-radius: 6px;
-      border: 1px solid #bfb095;
-      min-width: 240px;
+      padding: 7px 12px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      min-width: 230px;
     }}
-    .result-counter {{ font-size: 0.80rem; font-weight: 700; color: var(--muted); }}
+    .search-input:focus {{
+      outline: 2px solid var(--navy);
+      outline-offset: 1px;
+      border-color: var(--navy);
+    }}
+    .result-counter {{
+      font-family: var(--sans);
+      font-size: 0.80rem;
+      color: var(--ink-muted);
+    }}
 
-    /* Passage Cards */
     .passage-card {{
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px 18px;
+      border-radius: var(--radius);
+      padding: 20px 22px;
       margin-bottom: 18px;
       box-shadow: var(--shadow);
     }}
@@ -3195,34 +3214,48 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: baseline;
-      gap: 8px;
+      gap: 10px;
       border-bottom: 1px solid var(--border);
-      padding-bottom: 9px;
-      margin-bottom: 14px;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
     }}
-    .passage-head h3 {{ margin: 0; font-size: 1.12rem; color: var(--navy-deep); }}
-    .passage-badges {{ display: flex; flex-wrap: wrap; gap: 6px; font-family: var(--sans); }}
+    .passage-head h3 {{
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 1.12rem;
+      line-height: 1.3;
+      color: var(--ink);
+    }}
+    .passage-badges {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-family: var(--sans);
+    }}
     .p-badge {{
       font-size: 0.72rem;
-      font-weight: 700;
-      background: var(--surface-alt);
+      font-weight: 600;
+      background: var(--surface-subtle);
       border: 1px solid var(--border);
       padding: 2px 8px;
       border-radius: 4px;
-      color: var(--navy);
+      color: var(--ink-secondary);
+      white-space: normal;
+      max-width: 100%;
+      overflow-wrap: break-word;
     }}
     .passage-layout {{
       display: grid;
-      grid-template-columns: 210px 1fr;
-      gap: 18px;
+      grid-template-columns: 188px 1fr;
+      gap: 20px;
       align-items: start;
     }}
     .passage-media img.hero-thumb {{
       width: 100%;
-      height: 255px;
+      height: 230px;
       object-fit: cover;
-      border-radius: 6px;
-      border: 1.5px solid #9d8c6d;
+      border-radius: 4px;
+      border: 1px solid var(--border-strong);
       cursor: zoom-in;
       display: block;
       margin-bottom: 8px;
@@ -3231,404 +3264,781 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 5px;
-      margin-bottom: 6px;
+      margin-bottom: 7px;
     }}
     .mini-tile {{
       text-align: center;
       font-family: var(--sans);
-      font-size: 0.66rem;
-      color: var(--muted);
+      font-size: 0.64rem;
+      color: var(--ink-muted);
+      line-height: 1.2;
     }}
     .mini-tile img {{
       width: 100%;
-      height: 52px;
+      height: 46px;
       object-fit: cover;
-      border-radius: 4px;
-      border: 1px solid #bfb095;
+      border-radius: 3px;
+      border: 1px solid var(--border);
       display: block;
       margin-bottom: 2px;
       cursor: zoom-in;
     }}
     .yale-caption {{
       font-family: var(--sans);
-      font-size: 0.70rem;
-      color: var(--muted);
-      line-height: 1.3;
+      font-size: 0.69rem;
+      color: var(--ink-muted);
+      line-height: 1.35;
     }}
+
     .dual-tracks {{
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 14px;
     }}
     .track-panel {{
-      border-radius: 8px;
-      padding: 13px 15px;
-      font-size: 0.90rem;
+      border-radius: 5px;
+      padding: 14px 16px;
+      font-size: 0.89rem;
+      line-height: 1.56;
     }}
     .track-panel.t1 {{
-      background: var(--emerald-bg);
-      border: 1px solid #9fd4be;
-      border-left: 4px solid var(--emerald);
+      background: var(--sage-tint);
+      border: 1px solid var(--sage-border);
+      border-left: 3px solid var(--sage);
     }}
     .track-panel.t3 {{
-      background: var(--gold-bg);
-      border: 1px solid #e2c58a;
-      border-left: 4px solid var(--gold);
+      background: var(--gold-tint);
+      border: 1px solid var(--gold-border);
+      border-left: 3px solid var(--gold);
     }}
     .track-panel h4 {{
       margin: 0 0 8px;
       font-family: var(--sans);
-      font-size: 0.77rem;
-      font-weight: 800;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
     }}
-    .track-panel.t1 h4 {{ color: var(--emerald); }}
+    .track-panel.t1 h4 {{ color: var(--sage); }}
     .track-panel.t3 h4 {{ color: var(--gold); }}
-    .track-panel p {{ margin: 0 0 9px; }}
-    .step-list {{ margin: 6px 0 8px 18px; padding: 0; font-size: 0.84rem; }}
-    .step-list li {{ margin-bottom: 4px; }}
-    .forensic-note {{
+    .track-panel p {{
+      margin: 0 0 10px;
       font-family: var(--sans);
-      font-size: 0.78rem;
-      background: rgba(255, 255, 255, 0.78);
-      border-radius: 5px;
-      padding: 7px 9px;
-      margin-top: 6px;
-      color: var(--ink-soft);
+      font-size: 0.85rem;
+      color: var(--ink);
     }}
-    .boundary-box {{
+    .track-panel p.track-lead {{
+      font-family: var(--serif);
+      font-size: 0.90rem;
+      font-weight: 600;
+      color: var(--ink);
+    }}
+    .meter-wrap {{
+      margin: 10px 0;
       font-family: var(--sans);
-      font-size: 0.76rem;
-      background: rgba(255, 255, 255, 0.82);
-      border: 1px dashed #c8a258;
-      border-radius: 5px;
-      padding: 7px 9px;
-      margin-top: 8px;
-      color: #5c3d0b;
+      font-size: 0.75rem;
+      color: var(--ink-secondary);
     }}
-    .meter-wrap {{ margin: 8px 0; font-family: var(--sans); font-size: 0.76rem; }}
     .meter-track {{
-      height: 8px;
-      background: #e9d9b7;
-      border-radius: 4px;
+      height: 6px;
+      background: #eadfc8;
+      border-radius: 3px;
       overflow: hidden;
-      margin-top: 3px;
+      margin-top: 4px;
     }}
     .meter-fill {{
       height: 100%;
-      background: linear-gradient(90deg, var(--gold), var(--crimson));
+      background: var(--gold);
+    }}
+    .boundary-box {{
+      font-family: var(--sans);
+      font-size: 0.75rem;
+      line-height: 1.48;
+      background: rgba(255, 255, 255, 0.75);
+      border: 1px solid var(--gold-border);
+      border-radius: 4px;
+      padding: 8px 10px;
+      margin-top: 10px;
+      color: var(--ink-secondary);
+    }}
+    details.track-details {{
+      margin-top: 10px;
+      font-family: var(--sans);
+    }}
+    details.track-details > summary {{
+      cursor: pointer;
+      font-size: 0.77rem;
+      font-weight: 600;
+      color: var(--navy);
+      padding: 4px 0;
+    }}
+    .step-list {{
+      margin: 8px 0 8px 18px;
+      padding: 0;
+      font-size: 0.80rem;
+      line-height: 1.48;
+      color: var(--ink-secondary);
+    }}
+    .step-list li {{ margin-bottom: 5px; }}
+    .forensic-note {{
+      font-size: 0.76rem;
+      line-height: 1.45;
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid var(--sage-border);
+      border-radius: 4px;
+      padding: 7px 9px;
+      margin-top: 6px;
+      color: var(--ink-secondary);
+    }}
+    .folios-expand-row {{
+      margin-top: 22px;
+      text-align: center;
     }}
 
-    /* Tables */
-    table.portal-table {{
+    /* ---- SECTION 4: ACCESSIBLE 3-TAB METHODOLOGY + RESPONSIVE TABLES ---- */
+    .method-tablist {{
+      display: flex;
+      align-items: stretch;
+      gap: 4px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }}
+    .method-tablist::-webkit-scrollbar {{ display: none; }}
+    .method-tab {{
+      position: relative;
+      appearance: none;
+      background: transparent;
+      border: none;
+      padding: 12px 18px;
+      font-family: var(--sans);
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: color 0.15s;
+    }}
+    .method-tab:hover {{ color: var(--navy); }}
+    .method-tab[aria-selected="true"] {{ color: var(--navy); }}
+    .method-tab[aria-selected="true"]::after {{
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 3px;
+      background: var(--navy);
+    }}
+
+    .method-panel {{
+      margin: 0;
+      padding: 0;
+      border: none;
+    }}
+    .tabpanel-inner {{
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: none;
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 22px 24px 24px;
+      box-shadow: var(--shadow);
+    }}
+
+    /* Responsive Tables with Container Queries */
+    .table-wrapper {{
+      container-type: inline-size;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      background: var(--surface);
+      margin-top: 10px;
+    }}
+    table.ed-table {{
       width: 100%;
       border-collapse: collapse;
       font-family: var(--sans);
       font-size: 0.82rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      overflow: hidden;
-      margin-top: 10px;
-    }}
-    table.portal-table th {{
-      background: var(--navy);
-      color: #ffffff;
-      text-align: left;
-      padding: 8px 10px;
-      font-weight: 700;
-    }}
-    table.portal-table td {{
-      padding: 8px 10px;
-      border-bottom: 1px solid #e7dfd0;
-      vertical-align: top;
-    }}
-    table.portal-table tbody tr:nth-child(even) {{ background: #faf7f0; }}
-    .verdict-chip {{
-      display: inline-block;
-      font-size: 0.70rem;
-      font-weight: 800;
-      padding: 2px 7px;
-      border-radius: 4px;
-      letter-spacing: 0.03em;
-    }}
-    .verdict-chip.forest {{ background: var(--emerald-bg); color: var(--emerald); border: 1px solid #8bc9b0; }}
-    .verdict-chip.indigo {{ background: var(--indigo-bg); color: var(--indigo); border: 1px solid #b5b0e4; }}
-    .verdict-chip.crimson {{ background: var(--crimson-bg); color: var(--crimson); border: 1px solid #e3a7a6; }}
-    .verdict-chip.teal {{ background: var(--teal-bg); color: var(--teal); border: 1px solid #96cbd9; }}
-
-    /* Plates Gallery */
-    .plates-grid {{
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-      gap: 14px;
-    }}
-    .plate-card {{
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px;
-      cursor: zoom-in;
-      transition: transform 0.14s, box-shadow 0.14s;
-    }}
-    .plate-card:hover {{ transform: translateY(-2px); box-shadow: 0 8px 20px rgba(18, 34, 58, 0.12); }}
-    .plate-card img {{
-      width: 100%;
-      height: 185px;
-      object-fit: contain;
-      background: #ffffff;
-      border-radius: 4px;
-      display: block;
-      margin-bottom: 8px;
-    }}
-    .plate-card h4 {{ margin: 0 0 4px; font-family: var(--sans); font-size: 0.84rem; color: var(--navy); }}
-    .plate-card p {{ margin: 0; font-family: var(--sans); font-size: 0.74rem; color: var(--ink-soft); line-height: 1.35; }}
-
-    /* AI & Local Compute Disclosure Panel */
-    .ai-portal-box {{
-      background: linear-gradient(180deg, #f3f5fc 0%, var(--surface) 100%);
-      border: 1.5px solid #b6c3e0;
-      border-left: 5px solid var(--indigo);
-      border-radius: 10px;
-      padding: 20px 22px;
-      box-shadow: var(--shadow);
-    }}
-    .ai-portal-lead {{
-      margin: 0 0 16px;
-      font-size: 0.96rem;
-      color: var(--ink-soft);
-    }}
-    .ai-portal-grid {{
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-      margin-bottom: 14px;
-    }}
-    .ai-portal-card {{
-      background: var(--surface);
-      border: 1px solid #cdd6ea;
-      border-top: 3px solid var(--indigo);
-      border-radius: 8px;
-      padding: 13px 15px;
-      font-family: var(--sans);
-      font-size: 0.86rem;
       line-height: 1.48;
+      text-align: left;
+    }}
+    table.ed-table thead th {{
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background: var(--surface-subtle);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.76rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border-strong);
+      white-space: nowrap;
+    }}
+    table.ed-table td {{
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
       color: var(--ink);
     }}
-    .ai-portal-badge {{
-      display: inline-block;
-      font-size: 0.67rem;
-      font-weight: 800;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--indigo);
-      background: var(--indigo-bg);
-      border: 1px solid #c1bce9;
-      border-radius: 4px;
-      padding: 2px 7px;
-      margin-bottom: 6px;
-    }}
-    .ai-portal-card h3 {{
-      margin: 0 0 6px;
-      font-family: var(--serif);
-      font-size: 1.02rem;
-      color: var(--navy-deep);
-    }}
-    .ai-portal-card p {{ margin: 0; }}
-    .ai-portal-card code {{
-      font-family: var(--mono);
-      font-size: 0.78rem;
-      background: #eff2f8;
-      color: var(--navy);
-      padding: 1px 4px;
-      border-radius: 3px;
-    }}
-    .ai-portal-verdict {{
-      background: var(--emerald-bg);
-      border: 1px solid #96d1b8;
-      border-left: 4px solid var(--emerald);
-      border-radius: 7px;
-      padding: 11px 14px;
-      font-family: var(--sans);
-      font-size: 0.86rem;
-      font-weight: 600;
-      color: #134a36;
+    table.ed-table tbody tr:last-child td {{ border-bottom: none; }}
+    table.ed-table tbody tr:nth-child(even) {{ background: #fcfbf8; }}
+    table.ed-table.compact {{ font-size: 0.74rem; }}
+    table.ed-table.compact th,
+    table.ed-table.compact td {{ padding: 6px 8px; }}
+
+    @container (width < 680px) {{
+      table.ed-table.stackable thead {{ display: none; }}
+      table.ed-table.stackable,
+      table.ed-table.stackable tbody,
+      table.ed-table.stackable tr,
+      table.ed-table.stackable td {{
+        display: block;
+        width: 100%;
+      }}
+      table.ed-table.stackable tr {{
+        border-bottom: 1px solid var(--border-strong);
+        padding: 10px 12px;
+      }}
+      table.ed-table.stackable tr:last-child {{ border-bottom: none; }}
+      table.ed-table.stackable td {{
+        border: none;
+        padding: 4px 0;
+      }}
+      table.ed-table.stackable td::before {{
+        content: attr(data-label);
+        display: block;
+        font-size: 0.70rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--ink-muted);
+        margin-bottom: 2px;
+      }}
     }}
 
-    /* Contact & Open-Science Archive Card (Clean Read-Only Museum Exhibit) */
-    .contact-archive-card {{
-      background: linear-gradient(180deg, var(--surface) 0%, var(--surface-alt) 100%);
-      border: 1.5px solid var(--border);
-      border-top: 4px solid var(--gold);
-      border-left: 5px solid var(--navy);
-      border-radius: 10px;
-      padding: 24px 26px;
+    .verdict-chip {{
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 3px;
+      letter-spacing: 0.03em;
+      margin-top: 4px;
+    }}
+    .verdict-chip.forest {{ background: var(--sage-tint); color: var(--sage); border: 1px solid var(--sage-border); }}
+    .verdict-chip.indigo {{ background: var(--slate-tint); color: var(--navy); border: 1px solid var(--slate-border); }}
+    .verdict-chip.crimson {{ background: var(--rose-tint); color: var(--rose); border: 1px solid var(--rose-border); }}
+    .verdict-chip.teal {{ background: var(--gold-tint); color: var(--gold); border: 1px solid var(--gold-border); }}
+
+    /* AI Methodology Grid inside Tab 2 */
+    .ai-lead {{
+      margin: 0 0 18px;
+      font-family: var(--sans);
+      font-size: 0.92rem;
+      color: var(--ink-secondary);
+      max-width: 72ch;
+    }}
+    .ai-grid {{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 16px;
+    }}
+    .ai-card {{
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--navy);
+      border-radius: 5px;
+      padding: 15px 17px;
+      font-family: var(--sans);
+      font-size: 0.85rem;
+      line-height: 1.56;
+      color: var(--ink-secondary);
+    }}
+    .ai-badge {{
+      display: inline-block;
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 5px;
+    }}
+    .ai-card h3 {{
+      margin: 0 0 7px;
+      font-family: var(--serif);
+      font-size: 1.0rem;
+      color: var(--ink);
+    }}
+    .ai-card p {{ margin: 0; }}
+    .ai-verdict {{
+      background: var(--sage-tint);
+      border: 1px solid var(--sage-border);
+      border-left: 3px solid var(--sage);
+      border-radius: 5px;
+      padding: 12px 15px;
+      font-family: var(--sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--sage);
+    }}
+
+    /* ---- SECTION 5: REPORTS, REPRODUCIBLE CODE & CONTACT ---- */
+    .reports-grid {{
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }}
+    .reports-card {{
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
       box-shadow: var(--shadow);
       font-family: var(--sans);
     }}
-    .contact-archive-badge {{
-      display: inline-block;
-      font-size: 0.68rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--gold);
-      background: var(--gold-bg);
-      border: 1px solid #dec18c;
-      border-radius: 4px;
-      padding: 3px 9px;
-      margin-bottom: 10px;
-    }}
-    .contact-archive-card h3 {{
-      margin: 0 0 10px;
+    .reports-card h3 {{
+      margin: 0 0 8px;
       font-family: var(--serif);
-      font-size: 1.24rem;
-      color: var(--navy-deep);
+      font-size: 1.18rem;
+      color: var(--ink);
     }}
-    .contact-archive-card p {{
+    .reports-intro {{
+      margin: 0 0 16px;
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+      line-height: 1.52;
+    }}
+    ul.doc-list {{
+      list-style: none;
       margin: 0 0 18px;
-      max-width: 820px;
-      font-size: 0.93rem;
-      line-height: 1.6;
-      color: var(--ink-soft);
+      padding: 0;
+      border-top: 1px solid var(--border);
     }}
-    .contact-archive-actions {{
+    li.doc-row {{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }}
+    .doc-title {{
+      font-weight: 600;
+      font-size: 0.88rem;
+      color: var(--ink);
+    }}
+    .doc-meta {{
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }}
+    .doc-actions {{
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }}
+    .doc-link {{
+      font-size: 0.79rem;
+      font-weight: 600;
+      color: var(--navy);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      padding: 5px 10px;
+      text-decoration: none;
+      white-space: nowrap;
+    }}
+    .doc-link:hover {{
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #ffffff;
+    }}
+    .doc-alt {{
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+      text-decoration: underline;
+    }}
+
+    .workbench-box {{
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 13px 15px;
+    }}
+    .workbench-box a.wb-main {{
+      font-weight: 600;
+      font-size: 0.87rem;
+      color: var(--navy);
+    }}
+    .workbench-box p {{
+      margin: 5px 0 8px;
+      font-size: 0.79rem;
+      line-height: 1.48;
+      color: var(--ink-secondary);
+    }}
+    .workbench-box .wb-sub {{
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+    }}
+
+    .bibtex-header {{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }}
+    .bibtex-label {{
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }}
+    .copy-controls {{
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }}
+    .copy-btn {{
+      font-family: var(--sans);
+      font-size: 0.77rem;
+      font-weight: 600;
+      background: var(--surface);
+      color: var(--navy);
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      padding: 4px 10px;
+      cursor: pointer;
+    }}
+    .copy-btn:hover {{
+      border-color: var(--navy);
+      background: var(--surface-subtle);
+    }}
+    .copy-tip {{
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--sage);
+      min-width: 1px;
+    }}
+    pre.bibtex-pre {{
+      margin: 0 0 18px;
+      padding: 12px 14px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      overflow-x: auto;
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      line-height: 1.5;
+      color: var(--ink);
+    }}
+    pre.bibtex-pre code {{
+      background: transparent;
+      padding: 0;
+      font-size: inherit;
+    }}
+
+    .cli-box {{
+      margin-bottom: 18px;
+      padding: 12px 14px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+    }}
+    .cli-box .bibtex-label {{ display: block; margin-bottom: 6px; }}
+    .cli-box code {{
+      display: block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 9px;
+      margin-top: 5px;
+      font-size: 0.75rem;
+      overflow-x: auto;
+    }}
+
+    .contact-block {{
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }}
+    .contact-block h4 {{
+      margin: 0 0 6px;
+      font-family: var(--serif);
+      font-size: 0.98rem;
+      color: var(--ink);
+    }}
+    .contact-block p {{
+      margin: 0 0 12px;
+      font-size: 0.81rem;
+      line-height: 1.52;
+      color: var(--ink-secondary);
+    }}
+    .contact-links {{
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
+      gap: 8px;
+    }}
+    .contact-chip {{
+      font-size: 0.80rem;
+      font-weight: 600;
+      color: var(--navy);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 6px 11px;
+      text-decoration: none;
+    }}
+    .contact-chip:hover {{
+      border-color: var(--navy);
+      background: var(--surface);
     }}
 
-    /* Footer */
+    /* ---- QUIET EDITORIAL FOOTER ---- */
     footer.site-footer {{
-      background: var(--navy-deep);
-      color: #e8e0cf;
-      padding: 32px 20px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-subtle);
+      padding: 28px 0 36px;
       font-family: var(--sans);
-      font-size: 0.85rem;
+      font-size: 0.80rem;
+      line-height: 1.6;
+      color: var(--ink-secondary);
     }}
-    .footer-inner {{
-      max-width: 1260px;
-      margin: 0 auto;
+    .footer-grid {{
       display: grid;
-      grid-template-columns: 1.3fr 1fr;
+      grid-template-columns: 1.5fr 1fr;
       gap: 24px;
     }}
-    footer.site-footer a {{ color: #f0ca83; }}
-    footer.site-footer code {{
-      background: rgba(255, 255, 255, 0.12);
-      color: #fdf6e7;
-      padding: 2px 6px;
-      border-radius: 4px;
-      font-family: var(--mono);
-      font-size: 0.80rem;
+    .footer-grid h3 {{
+      margin: 0 0 6px;
+      font-family: var(--serif);
+      font-size: 0.95rem;
+      color: var(--ink);
     }}
+    .footer-grid p {{ margin: 0 0 8px; }}
 
-    /* Lightbox Modal */
-    .lightbox {{
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 200;
-      background: rgba(10, 18, 32, 0.9);
-      padding: 24px;
-      align-items: center;
-      justify-content: center;
-    }}
-    .lightbox.open {{ display: flex; }}
-    .lightbox-box {{
-      max-width: 94vw;
+    /* ---- NATIVE DIALOG LIGHTBOX ---- */
+    dialog.plate-lightbox {{
+      padding: 0;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--ink);
+      max-width: min(94vw, 1080px);
       max-height: 92vh;
-      background: #fffdf8;
-      border-radius: 10px;
-      padding: 16px;
+      width: auto;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.25);
+    }}
+    dialog.plate-lightbox:modal {{
+      overscroll-behavior: contain;
+    }}
+    dialog.plate-lightbox::backdrop {{
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(4px);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }}
+    .lightbox-inner {{
+      padding: 18px 20px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 12px;
+      max-height: 90vh;
       overflow: auto;
     }}
     .lightbox-top {{
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
+      gap: 16px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
       font-family: var(--sans);
     }}
-    .lightbox-top h3 {{ margin: 0; font-size: 1rem; color: var(--navy); }}
-    .lightbox-close {{
-      background: var(--navy);
-      color: #ffffff;
-      border: none;
-      border-radius: 5px;
-      padding: 6px 12px;
-      font-weight: 700;
-      cursor: pointer;
+    .lightbox-top h3 {{
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 1.02rem;
+      color: var(--ink);
     }}
-    .lightbox-box img {{
+    .lightbox-close {{
+      font-family: var(--sans);
+      font-size: 0.80rem;
+      font-weight: 600;
+      background: var(--surface-subtle);
+      color: var(--navy);
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      padding: 5px 12px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }}
+    .lightbox-close:hover {{
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #ffffff;
+    }}
+    .lightbox-inner img {{
       max-width: 100%;
-      max-height: 74vh;
+      max-height: 70vh;
       object-fit: contain;
       display: block;
       margin: 0 auto;
+      background: #ffffff;
     }}
-    .lightbox-cap {{ font-family: var(--sans); font-size: 0.82rem; color: var(--ink-soft); margin: 0; }}
+    .lightbox-cap {{
+      margin: 0;
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      line-height: 1.5;
+      color: var(--ink-secondary);
+    }}
 
+    .findings-grid > *,
+    .reports-grid > *,
+    .ai-grid > *,
+    .dual-tracks > *,
+    .passage-layout > *,
+    .footer-grid > *,
+    .metric-strip > * {{
+      min-width: 0;
+    }}
+    .finding-metric,
+    .hero-attribution,
+    .hero-quiet-links a,
+    .yale-caption,
+    .footer-grid a {{
+      overflow-wrap: anywhere;
+    }}
+
+    /* ---- RESPONSIVE BREAKPOINTS ---- */
     @media (max-width: 960px) {{
-      .hero-credits-row, .quick-hero-card, .quick-recipes-grid, .story-chapter, .passage-layout, .dual-tracks, .ai-portal-grid, .footer-inner {{
+      html {{
+        scroll-padding-top: 120px;
+      }}
+      .site-header-inner {{
+        flex-wrap: wrap;
+        padding-block: 10px;
+        gap: 10px;
+      }}
+      nav.site-nav {{
+        order: 3;
+        width: 100%;
+        padding-top: 6px;
+        border-top: 1px solid var(--border);
+        gap: 16px;
+      }}
+      .findings-grid,
+      .reports-grid,
+      .ai-grid,
+      .dual-tracks,
+      .footer-grid {{
         grid-template-columns: 1fr;
       }}
-      .kpi-ribbon {{ grid-template-columns: repeat(3, 1fr); }}
+      .plates-grid {{
+        grid-template-columns: repeat(2, 1fr);
+      }}
+      .passage-layout {{
+        grid-template-columns: 1fr;
+      }}
+      .passage-media img.hero-thumb {{
+        max-width: 240px;
+      }}
+      .metric-strip {{
+        grid-template-columns: repeat(2, 1fr);
+      }}
+      .metric-item:nth-child(3) {{
+        border-left: none;
+        padding-left: 0;
+      }}
+    }}
+    @media (max-width: 640px) {{
+      .site-brand .brand-sep,
+      .site-brand #brand-edition {{
+        display: none;
+      }}
+      nav.site-nav {{
+        flex-wrap: wrap;
+        white-space: normal;
+        overflow-x: visible;
+        row-gap: 4px;
+        column-gap: 14px;
+      }}
+      nav.site-nav a {{
+        padding: 4px 1px;
+      }}
+      .method-tablist {{
+        flex-wrap: wrap;
+        overflow-x: visible;
+        gap: 2px;
+      }}
+      .method-tab {{
+        white-space: normal;
+        text-align: left;
+        padding: 10px 12px;
+        font-size: 0.80rem;
+        flex-shrink: 1;
+      }}
+      .hero-actions .btn {{
+        width: 100%;
+      }}
+    }}
+    @media (max-width: 540px) {{
+      .plates-grid {{ grid-template-columns: 1fr; }}
+      .search-input {{ min-width: 0; width: 100%; }}
+      .passage-card {{ padding: 16px 14px; }}
+      .tabpanel-inner {{ padding: 16px 14px; }}
+      .reports-card {{ padding: 18px 16px; }}
+      li.doc-row {{ flex-direction: column; align-items: flex-start; }}
     }}
   </style>
 </head>
 <body data-portal-ready="false" data-render-errors="0" data-lang="en">
 
-  <header class="topnav">
-    <div class="topnav-inner">
-      <a class="brand" href="#top" id="brand-link">{_esc(ui_en['brand_prefix'])} &middot; <span id="brand-edition">{_esc(ui_en['brand_edition'])}</span></a>
-      <nav class="nav-links" id="nav-links">
-        <a href="#quick-story" data-nav="quick_story">{_esc(ui_en['nav']['quick_story'])}</a>
-        <a href="#story" data-nav="story">{_esc(ui_en['nav']['story'])}</a>
-        <a href="#translations" data-nav="translations">{_esc(ui_en['nav']['translations'])}</a>
-        <a href="#scholarship" data-nav="scholarship">{_esc(ui_en['nav']['scholarship'])}</a>
-        <a href="#timeline" data-nav="timeline">{_esc(ui_en['nav']['timeline'])}</a>
-        <a href="#gallery" data-nav="gallery">{_esc(ui_en['nav']['gallery'])}</a>
-        <a href="#ai-disclosure" data-nav="ai_disclosure">{_esc(ui_en['nav']['ai_disclosure'])}</a>
-        <a href="#contact-archive" data-nav="contact_archive" class="nav-pill-contact">{_esc(ui_en['nav']['contact_archive'])}</a>
-        <a href="#verify" data-nav="verify">{_esc(ui_en['nav']['verify'])}</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="#top" id="brand-link">
+        <strong>{_esc(ui_en['brand_prefix'])}</strong>
+        <span class="brand-sep" aria-hidden="true">&middot;</span>
+        <span id="brand-edition">{_esc(ui_en['brand_edition'])}</span>
+      </a>
+      <nav class="site-nav" id="nav-links" aria-label="Primary navigation">
+        <a href="#author-note" data-nav="author_note">{_esc(ui_en['nav']['author_note'])}</a>
+        <a href="#findings" data-nav="findings">{_esc(ui_en['nav']['findings'])}</a>
+        <a href="#folios" data-nav="folios">{_esc(ui_en['nav']['folios'])}</a>
+        <a href="#methodology" data-nav="methodology">{_esc(ui_en['nav']['methodology'])}</a>
+        <a href="#reports" data-nav="reports">{_esc(ui_en['nav']['reports'])}</a>
       </nav>
-      <div class="lang-toggle-wrap" id="lang-toggle" role="group" aria-label="Language toggle">
-        <button type="button" class="lang-btn active" data-lang-btn="en">English</button>
-        <button type="button" class="lang-btn" data-lang-btn="fr">Français (CA)</button>
+      <div class="lang-toggle" id="lang-toggle" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true">English</button>
+        <button type="button" class="lang-btn" data-lang-btn="fr" aria-pressed="false">Français (CA)</button>
       </div>
     </div>
   </header>
 
   <section class="hero" id="top">
-    <div class="hero-inner">
-      <div class="hero-kicker" id="hero-kicker">{_esc(hero_en['kicker'])}</div>
-      <h1 id="hero-title">{hero_en['title_html']}</h1>
-      <p class="hero-sub" id="hero-subtitle">{_esc(hero_en['subtitle'])}</p>
+    <div class="container">
+      <p class="hero-kicker" id="hero-kicker">{_esc(hero_en['kicker'])}</p>
+      <h1 id="hero-title">{_esc(hero_en['title'])}</h1>
+      <p class="hero-subtitle" id="hero-subtitle">{_esc(hero_en['subtitle'])}</p>
+      <p class="hero-abstract" id="hero-abstract">{_esc(hero_en['abstract'])}</p>
+      <p class="hero-attribution" id="hero-attribution">{_esc(hero_en['attribution_line'])}</p>
 
-      <div class="hero-credits-row">
-        <div class="credit-card director">
-          <div class="c-label" id="hero-director-label">{_esc(hero_en['director_label'])}</div>
-          <strong id="hero-director-credit">{_esc(hero_en['director_credit'])}</strong><br/>
-          <span id="hero-director-note" style="font-size:0.78rem;color:#dce4f0;">{_esc(hero_en['director_note'])}</span>
-        </div>
-        <div class="credit-card">
-          <div class="c-label" id="hero-source-label">{_esc(hero_en['source_label'])}</div>
-          <strong id="hero-source-title">{_esc(hero_en['source_title'])}</strong> &middot; <strong id="hero-source-repo">{_esc(hero_en['source_repo'])}</strong> (<span id="hero-source-id-label">{_esc(hero_en['source_id_label'])}</span> <code>2002046</code>)<br/>
-          <a href="{_esc(BEINECKE_URL)}" target="_blank" rel="noopener">{_esc(BEINECKE_URL)}</a>
-        </div>
+      <div class="hero-actions" id="hero-cta-grid">
+        {cta_static_html}
       </div>
 
-      <div class="cta-grid" id="hero-cta-grid">
-        {"".join(cta_static_html)}
+      <div class="hero-quiet-links" id="hero-quiet-links">
+        {quiet_links_static_html}
       </div>
 
-      <div class="kpi-ribbon" id="hero-kpi-ribbon">
+      <div class="metric-strip" id="hero-kpi-ribbon">
         {kpi_static_html}
       </div>
     </div>
@@ -3636,149 +4046,172 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
 
   <main>
 
-    <!-- SIGNED AUTHOR'S NOTE / MOT DE L'AUTEUR -->
-    <section class="block author-note-block" id="author-note">
-      <div id="author-note-container"></div>
+    <!-- SECTION 1: AUTHOR'S NOTE -->
+    <section class="ed-section" id="author-note" data-author-note-ready="true">
+      <div class="container">
+        <div id="author-note-container"></div>
+      </div>
     </section>
 
-    <!-- FEATURED 5-MINUTE STORY FOR EVERYONE -->
-    <section class="block" id="quick-story">
-      <div class="sec-header">
-        <div class="sec-kicker" id="sec-qs-kicker">{_esc(ui_en['sections']['quick_story']['kicker'])}</div>
-        <h2 id="sec-qs-title">{_esc(ui_en['sections']['quick_story']['title'])}</h2>
-        <p id="sec-qs-sub">{_esc(ui_en['sections']['quick_story']['subtitle'])}</p>
+    <!-- SECTION 2: KEY FINDINGS & HONEST LIMITS -->
+    <section class="ed-section" id="findings">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker" id="sec-findings-kicker">{_esc(ui_en['sections']['findings']['kicker'])}</p>
+          <h2 id="sec-findings-title">{_esc(ui_en['sections']['findings']['title'])}</h2>
+          <p id="sec-findings-sub">{_esc(ui_en['sections']['findings']['subtitle'])}</p>
+        </div>
+
+        <div class="findings-grid" id="findings-grid"></div>
+
+        <details class="plates-disclosure" id="plates-disclosure">
+          <summary id="plates-disclosure-summary">{_esc(ui_en['sections']['findings']['plates_disclosure'])}</summary>
+          <div class="plates-grid" id="plates-gallery"></div>
+        </details>
       </div>
-      <div id="quick-story-container"></div>
     </section>
 
-    <!-- 7-CHAPTER ILLUSTRATED NARRATIVE -->
-    <section class="block" id="story">
-      <div class="sec-header">
-        <div class="sec-kicker" id="sec-story-kicker">{_esc(ui_en['sections']['story']['kicker'])}</div>
-        <h2 id="sec-story-title">{_esc(ui_en['sections']['story']['title'])}</h2>
-        <p id="sec-story-sub">{_esc(ui_en['sections']['story']['subtitle'])}</p>
+    <!-- SECTION 3: SELECTED FOLIO CASE STUDIES -->
+    <section class="ed-section" id="folios">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker" id="sec-folios-kicker">{_esc(ui_en['sections']['folios']['kicker'])}</p>
+          <h2 id="sec-folios-title">{_esc(ui_en['sections']['folios']['title'])}</h2>
+          <p id="sec-folios-sub">{_esc(ui_en['sections']['folios']['subtitle'])}</p>
+        </div>
+
+        <div class="controls-bar">
+          <div class="filter-pills" id="sec-filters"></div>
+          <div class="search-group">
+            <input type="search" id="trans-search" class="search-input" placeholder="{_esc(ui_en['search_placeholder'])}" aria-label="{_esc(ui_en['search_aria'])}" />
+            <span class="result-counter" id="trans-count">Showing 4 featured of 18 case studies</span>
+          </div>
+        </div>
+
+        <div id="translations-container"></div>
+        <div class="folios-expand-row" id="folios-expand-row"></div>
       </div>
-      <div id="story-container"></div>
     </section>
 
-    <!-- INTERACTIVE 18-PASSAGE HUMAN TRANSLATION EXPLORER -->
-    <section class="block" id="translations">
-      <div class="sec-header">
-        <div class="sec-kicker" id="sec-trans-kicker">{_esc(ui_en['sections']['translations']['kicker'])}</div>
-        <h2 id="sec-trans-title">{_esc(ui_en['sections']['translations']['title'])}</h2>
-        <p id="sec-trans-sub">{_esc(ui_en['sections']['translations']['subtitle'])}</p>
-      </div>
+    <!-- SECTION 4: HISTORICAL CONTEXT & METHODOLOGY (3-TAB INTERFACE) -->
+    <section class="ed-section" id="methodology">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker" id="sec-methodology-kicker">{_esc(ui_en['sections']['methodology']['kicker'])}</p>
+          <h2 id="sec-methodology-title">{_esc(ui_en['sections']['methodology']['title'])}</h2>
+          <p id="sec-methodology-sub">{_esc(ui_en['sections']['methodology']['subtitle'])}</p>
+        </div>
 
-      <div class="controls-bar">
-        <div class="filter-pills" id="sec-filters"></div>
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-          <input type="search" id="trans-search" class="search-input" placeholder="{_esc(ui_en['search_placeholder'])}" aria-label="{_esc(ui_en['search_aria'])}" />
-          <span class="result-counter" id="trans-count">Showing 18 / 18 passages</span>
+        <div class="method-tablist" id="method-tablist" role="tablist" aria-label="{_esc(ui_en['sections']['methodology']['tablist_label'])}">
+          <button type="button" class="method-tab" role="tab" id="tab-scholarship" aria-controls="panel-scholarship" aria-selected="true" tabindex="0" data-tab="scholarship">{_esc(ui_en['sections']['methodology']['tabs'][0]['label'])}</button>
+          <button type="button" class="method-tab" role="tab" id="tab-ai" aria-controls="panel-ai" aria-selected="false" tabindex="-1" data-tab="ai">{_esc(ui_en['sections']['methodology']['tabs'][1]['label'])}</button>
+          <button type="button" class="method-tab" role="tab" id="tab-log" aria-controls="panel-log" aria-selected="false" tabindex="-1" data-tab="log">{_esc(ui_en['sections']['methodology']['tabs'][2]['label'])}</button>
+        </div>
+
+        <div class="method-panel" role="tabpanel" id="panel-scholarship" aria-labelledby="tab-scholarship" data-panel="scholarship">
+          <div class="tabpanel-inner">
+            <div class="controls-bar">
+              <div class="filter-pills" id="pillar-filters"></div>
+              <span class="result-counter" id="pillar-count">Showing 10 / 10 topics</span>
+            </div>
+            <div id="scholarship-container"></div>
+          </div>
+        </div>
+
+        <div class="method-panel" role="tabpanel" id="panel-ai" aria-labelledby="tab-ai" data-panel="ai" hidden="until-found" data-ai-disclosure-ready="true">
+          <div class="tabpanel-inner">
+            <div id="ai-disclosure-container"></div>
+          </div>
+        </div>
+
+        <div class="method-panel" role="tabpanel" id="panel-log" aria-labelledby="tab-log" data-panel="log" hidden="until-found">
+          <div class="tabpanel-inner">
+            <div class="controls-bar">
+              <div class="filter-pills" id="epoch-filters"></div>
+              <span class="result-counter" id="timeline-count">Showing 18 / 18 phases (638 blind tests total)</span>
+            </div>
+            <div id="timeline-container"></div>
+          </div>
         </div>
       </div>
-
-      <div id="translations-container"></div>
     </section>
 
-    <!-- INTERACTIVE 10-POINT SCHOLARSHIP CONCORDANCE -->
-    <section class="block" id="scholarship">
-      <div class="sec-header">
-        <div class="sec-kicker" id="sec-schol-kicker">{_esc(ui_en['sections']['scholarship']['kicker'])}</div>
-        <h2 id="sec-schol-title">{_esc(ui_en['sections']['scholarship']['title'])}</h2>
-        <p id="sec-schol-sub">{_esc(ui_en['sections']['scholarship']['subtitle'])}</p>
+    <!-- SECTION 5: REPORTS, REPRODUCIBLE CODE & CONTACT -->
+    <section class="ed-section" id="reports" data-contact-archive-ready="true">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker" id="sec-reports-kicker">{_esc(ui_en['sections']['reports']['kicker'])}</p>
+          <h2 id="sec-reports-title">{_esc(ui_en['sections']['reports']['title'])}</h2>
+          <p id="sec-reports-sub">{_esc(ui_en['sections']['reports']['subtitle'])}</p>
+        </div>
+
+        <div class="reports-grid">
+          <div class="reports-card" id="reports-left-card">
+            <h3 id="rep-pub-heading">{_esc(rep_en['publications_heading'])}</h3>
+            <p class="reports-intro" id="rep-pub-intro">{_esc(rep_en['publications_intro'])}</p>
+            <ul class="doc-list" id="reports-doc-list">
+              {"".join(docs_static_html)}
+            </ul>
+            <div class="workbench-box" id="reports-workbench-box">
+              <a class="wb-main" href="{_esc(rep_en['workbench_href'])}">{_esc(rep_en['workbench_label'])}</a>
+              <p>{_esc(rep_en['workbench_note'])}</p>
+              <div class="wb-sub"><a href="{_esc(rep_en['observatory_href'])}">{_esc(rep_en['observatory_label'])}</a></div>
+            </div>
+          </div>
+
+          <div class="reports-card" id="reports-right-card">
+            <h3 id="rep-cit-heading">{_esc(rep_en['citation_heading'])}</h3>
+            <div class="bibtex-header">
+              <span class="bibtex-label" id="rep-bibtex-label">{_esc(rep_en['bibtex_label'])}</span>
+              <div class="copy-controls">
+                <span class="copy-tip" id="copy-bibtex-tip" role="status" aria-live="polite"></span>
+                <button type="button" class="copy-btn" id="copy-bibtex-btn" command="--copy" commandfor="portal-bibtex">{_esc(rep_en['copy_btn'])}</button>
+              </div>
+            </div>
+            <pre class="bibtex-pre"><code id="portal-bibtex">{_esc(meta['bibtex'])}</code></pre>
+
+            <div class="cli-box">
+              <span class="bibtex-label" id="rep-cli-label">{_esc(rep_en['cli_label'])}</span>
+              <code id="rep-cli-tests">{_esc(rep_en['cli_tests'])}</code>
+              <code id="rep-cli-sha">{_esc(rep_en['cli_sha'])}</code>
+            </div>
+
+            <div class="contact-block" id="contact-archive-container"></div>
+          </div>
+        </div>
       </div>
-
-      <div class="controls-bar">
-        <div class="filter-pills" id="pillar-filters"></div>
-        <span class="result-counter" id="pillar-count">Showing 10 / 10 pillars</span>
-      </div>
-
-      <div id="scholarship-container"></div>
-    </section>
-
-    <!-- INTERACTIVE 18-PHASE DETECTIVE TIMELINE -->
-    <section class="block" id="timeline">
-      <div class="sec-header">
-        <div class="sec-kicker" id="sec-time-kicker">{_esc(ui_en['sections']['timeline']['kicker'])}</div>
-        <h2 id="sec-time-title">{_esc(ui_en['sections']['timeline']['title'])}</h2>
-        <p id="sec-time-sub">{_esc(ui_en['sections']['timeline']['subtitle'])}</p>
-      </div>
-
-      <div class="controls-bar">
-        <div class="filter-pills" id="epoch-filters"></div>
-        <span class="result-counter" id="timeline-count">Showing 18 / 18 phases (638 blind tests total)</span>
-      </div>
-
-      <div id="timeline-container"></div>
-    </section>
-
-    <!-- 14 MUSEUM PLATES LIGHTBOX GALLERY -->
-    <section class="block" id="gallery">
-      <div class="sec-header">
-        <div class="sec-kicker" id="sec-gal-kicker">{_esc(ui_en['sections']['gallery']['kicker'])}</div>
-        <h2 id="sec-gal-title">{_esc(ui_en['sections']['gallery']['title'])}</h2>
-        <p id="sec-gal-sub">{_esc(ui_en['sections']['gallery']['subtitle'])}</p>
-      </div>
-      <div class="plates-grid" id="plates-gallery"></div>
-    </section>
-
-    <!-- HUMAN-DIRECTED AI RESEARCH & LOCAL COMPUTE TRANSPARENCY DISCLOSURE -->
-    <section class="block" id="ai-disclosure">
-      <div class="sec-header">
-        <div class="sec-kicker" id="sec-ai-kicker">{_esc(ui_en['sections']['ai_disclosure']['kicker'])}</div>
-        <h2 id="sec-ai-title">{_esc(ui_en['sections']['ai_disclosure']['title'])}</h2>
-        <p id="sec-ai-sub">{_esc(ui_en['sections']['ai_disclosure']['subtitle'])}</p>
-      </div>
-      <div id="ai-disclosure-container"></div>
-    </section>
-
-    <!-- CONTACT & OPEN-SCIENCE ARCHIVE -->
-    <section class="block" id="contact-archive">
-      <div class="sec-header">
-        <div class="sec-kicker" id="sec-contact-kicker">{_esc(ui_en['sections']['contact_archive']['kicker'])}</div>
-        <h2 id="sec-contact-title">{_esc(ui_en['sections']['contact_archive']['title'])}</h2>
-        <p id="sec-contact-sub">{_esc(ui_en['sections']['contact_archive']['subtitle'])}</p>
-      </div>
-      <div id="contact-archive-container"></div>
     </section>
 
   </main>
 
-  <footer class="site-footer" id="verify">
-    <div class="footer-inner">
-      <div>
-        <h3 id="ft-yale-title" style="margin:0 0 8px;color:#fdf5e4;">{_esc(ui_en['footer']['yale_title'])}</h3>
-        <p id="ft-yale-text" style="margin:0 0 10px;">{_esc(attr_en['acknowledgment_statement'])}</p>
-        <p style="margin:0 0 8px;"><strong id="ft-source-label">{_esc(ui_en['footer']['source_label'])}</strong> <span id="ft-source-line"><em>Beinecke MS 408 ("The Voynich Manuscript")</em>, Beinecke Rare Book and Manuscript Library, Yale University (Digital Facsimile ID <code>2002046</code>)</span> &middot; <a href="{_esc(BEINECKE_URL)}" target="_blank" rel="noopener">{_esc(BEINECKE_URL)}</a></p>
-        <p style="margin:0;"><strong id="ft-direction-label">{_esc(ui_en['footer']['direction_label'])}</strong> <span id="ft-direction-credit">{_esc(DIRECTION_CREDIT_EN)}</span></p>
-      </div>
-      <div>
-        <h3 id="ft-library-title" style="margin:0 0 8px;color:#fdf5e4;">{_esc(ui_en['footer']['library_title'])}</h3>
-        <ul id="ft-library-list" style="margin:0 0 10px 18px;padding:0;line-height:1.65;">
-          <li><a href="../VOYNICH_QUICK_STORY_EN.pdf">VOYNICH_QUICK_STORY_EN.pdf</a> &middot; <a href="VOYNICH_QUICK_STORY_EN.html">HTML</a></li>
-          <li><a href="../VOYNICH_HISTOIRE_RAPIDE_FR_CA.pdf">VOYNICH_HISTOIRE_RAPIDE_FR_CA.pdf</a> &middot; <a href="VOYNICH_HISTOIRE_RAPIDE_FR_CA.html">HTML</a></li>
-          <li><a href="../VOYNICH_FINAL_HUMAN_REPORT.pdf">VOYNICH_FINAL_HUMAN_REPORT.pdf</a> &middot; <a href="VOYNICH_FINAL_HUMAN_REPORT.html">HTML</a></li>
-          <li><a href="../VOYNICH_RAPPORT_FINAL_FR_CA.pdf">VOYNICH_RAPPORT_FINAL_FR_CA.pdf</a> &middot; <a href="VOYNICH_RAPPORT_FINAL_FR_CA.html">HTML</a></li>
-          <li><a href="../atlas/translations.html">atlas/translations.html</a> &middot; <a href="../atlas/index.html">atlas/index.html</a></li>
-          <li><a href="../FINAL_RESEARCH_PAPER_V18.pdf">FINAL_RESEARCH_PAPER_V18.pdf</a> &middot; <a href="../MANUSCRIPT_MONOGRAPH.pdf">MANUSCRIPT_MONOGRAPH.pdf</a></li>
-        </ul>
-        <p style="margin:0;"><span id="ft-verify-tests">{_esc(ui_en['footer']['verify_tests_label'])}</span> <code>python3 -m unittest discover -s tests -v</code><br/>
-        <span id="ft-verify-sha">{_esc(ui_en['footer']['verify_sha_label'])}</span> <code>shasum -a 256 -c PUBLIC_RELEASE_SHA256_V20.txt</code></p>
+  <footer class="site-footer" id="attribution">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 id="ft-yale-title">{_esc(ui_en['footer']['yale_title'])}</h3>
+          <p id="ft-yale-text">{_esc(attr_en['acknowledgment_statement'])}</p>
+        </div>
+        <div>
+          <h3 id="ft-library-title">{_esc(ui_en['footer']['library_title'])}</h3>
+          <p><strong id="ft-source-label">{_esc(ui_en['footer']['source_label'])}</strong> <span id="ft-source-line"><em>Beinecke MS 408 ("The Voynich Manuscript")</em>, Beinecke Rare Book and Manuscript Library, Yale University (ID <code>2002046</code>)</span></p>
+          <p><strong id="ft-direction-label">{_esc(ui_en['footer']['direction_label'])}</strong> <span id="ft-direction-credit">{_esc(DIRECTION_CREDIT_EN)}</span></p>
+          <p style="margin-bottom:0;"><a href="{_esc(BEINECKE_URL)}" target="_blank" rel="noopener">{_esc(BEINECKE_URL)}</a></p>
+        </div>
       </div>
     </div>
   </footer>
 
-  <!-- Lightbox Modal -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Plate zoom viewer">
-    <div class="lightbox-box">
+  <!-- Native HTML Dialog Lightbox -->
+  <dialog id="plate-lightbox" class="plate-lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-inner">
       <div class="lightbox-top">
-        <h3 id="lb-title">Plate Preview</h3>
-        <button type="button" class="lightbox-close" id="lb-close">Close (ESC)</button>
+        <h3 id="lightbox-title">{_esc(ui_en['lightbox']['default_title'])}</h3>
+        <button type="button" class="lightbox-close" id="lb-close">{_esc(ui_en['lightbox']['close_btn'])}</button>
       </div>
-      <img id="lb-img" src="plates/v19_voynich_5section_human_reading_spread.png" alt="Zoomed plate preview" />
+      <img id="lb-img" src="plates/v19_voynich_5section_human_reading_spread.png" alt="Beinecke MS 408 Analytical Figure" />
       <p class="lightbox-cap" id="lb-cap"></p>
     </div>
-  </div>
+  </dialog>
 
   <script id="portal-data" type="application/json">{_safe_json_for_script(data)}</script>
   <script>
@@ -3787,13 +4220,15 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
     var dataEl = document.getElementById("portal-data");
     var DATA = JSON.parse(dataEl.textContent);
     var LINKEDIN_URL = {_safe_json_for_script(linkedin_url.strip())};
+    var FEATURED_IDS = ["P03", "P07", "P11", "P14"];
     var renderErrors = 0;
 
     var currentLang = "en";
-    var activeSec = "ALL";
+    var activeSec = "FEATURED";
     var searchQuery = "";
     var activeVerdict = "ALL";
     var activeEpoch = "ALL";
+    var activeTab = "scholarship";
 
     function langKey() {{
       return currentLang === "fr" ? "fr_ca" : "en";
@@ -3849,10 +4284,10 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
       return "en";
     }}
 
-    // Lightbox helpers
-    var lb = document.getElementById("lightbox");
+    // Native <dialog> Lightbox
+    var lb = document.getElementById("plate-lightbox");
     var lbImg = document.getElementById("lb-img");
-    var lbTitle = document.getElementById("lb-title");
+    var lbTitle = document.getElementById("lightbox-title");
     var lbCap = document.getElementById("lb-cap");
     function openLightbox(src, title, cap) {{
       var ui = DATA.ui[langKey()];
@@ -3860,18 +4295,30 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
       lbImg.alt = title || ui.lightbox.default_title;
       lbTitle.textContent = title || ui.lightbox.default_title;
       lbCap.textContent = cap || "";
-      lb.classList.add("open");
+      if (typeof lb.showModal === "function") {{
+        if (!lb.open) lb.showModal();
+      }} else {{
+        lb.setAttribute("open", "");
+      }}
     }}
     function closeLightbox() {{
-      lb.classList.remove("open");
+      if (typeof lb.close === "function" && lb.open) {{
+        lb.close();
+      }} else {{
+        lb.removeAttribute("open");
+      }}
     }}
     document.getElementById("lb-close").addEventListener("click", closeLightbox);
-    lb.addEventListener("click", function (ev) {{
-      if (ev.target === lb) closeLightbox();
-    }});
-    document.addEventListener("keydown", function (ev) {{
-      if (ev.key === "Escape") closeLightbox();
-    }});
+    if (typeof HTMLDialogElement !== "undefined" && !("closedBy" in HTMLDialogElement.prototype)) {{
+      lb.addEventListener("click", function (ev) {{
+        if (ev.target !== lb) return;
+        var rect = lb.getBoundingClientRect();
+        var inside =
+          ev.clientX >= rect.left && ev.clientX <= rect.right &&
+          ev.clientY >= rect.top && ev.clientY <= rect.bottom;
+        if (!inside) closeLightbox();
+      }});
+    }}
 
     function bindZoomables(root) {{
       if (!root) return;
@@ -3889,6 +4336,129 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
       }}
     }}
 
+    // Accessible 3-Tab Controller with hidden="until-found" + beforematch sync
+    var TAB_ORDER = ["scholarship", "ai", "log"];
+    function activateTab(tabId, moveFocus) {{
+      if (TAB_ORDER.indexOf(tabId) === -1) tabId = "scholarship";
+      activeTab = tabId;
+      for (var i = 0; i < TAB_ORDER.length; i++) {{
+        var id = TAB_ORDER[i];
+        var tabBtn = document.getElementById("tab-" + id);
+        var panelEl = document.getElementById("panel-" + id);
+        var isSel = id === tabId;
+        if (tabBtn) {{
+          tabBtn.setAttribute("aria-selected", isSel ? "true" : "false");
+          tabBtn.setAttribute("tabindex", isSel ? "0" : "-1");
+          if (isSel && moveFocus) tabBtn.focus();
+        }}
+        if (panelEl) {{
+          if (isSel) {{
+            panelEl.removeAttribute("hidden");
+          }} else {{
+            panelEl.setAttribute("hidden", "until-found");
+          }}
+        }}
+      }}
+    }}
+
+    function wireTabs() {{
+      var tablist = document.getElementById("method-tablist");
+      tablist.addEventListener("click", function (ev) {{
+        var btn = ev.target.closest('button[role="tab"]');
+        if (!btn) return;
+        activateTab(btn.getAttribute("data-tab"), false);
+      }});
+      tablist.addEventListener("keydown", function (ev) {{
+        var idx = TAB_ORDER.indexOf(activeTab);
+        if (ev.key === "ArrowRight") {{
+          ev.preventDefault();
+          activateTab(TAB_ORDER[(idx + 1) % TAB_ORDER.length], true);
+        }} else if (ev.key === "ArrowLeft") {{
+          ev.preventDefault();
+          activateTab(TAB_ORDER[(idx + TAB_ORDER.length - 1) % TAB_ORDER.length], true);
+        }} else if (ev.key === "Home") {{
+          ev.preventDefault();
+          activateTab(TAB_ORDER[0], true);
+        }} else if (ev.key === "End") {{
+          ev.preventDefault();
+          activateTab(TAB_ORDER[TAB_ORDER.length - 1], true);
+        }}
+      }});
+      for (var i = 0; i < TAB_ORDER.length; i++) {{
+        (function (id) {{
+          var panelEl = document.getElementById("panel-" + id);
+          if (panelEl) {{
+            panelEl.addEventListener("beforematch", function () {{
+              activateTab(id, false);
+            }});
+          }}
+        }})(TAB_ORDER[i]);
+      }}
+    }}
+
+    // Copy BibTeX (command="--copy" + CommandEvent fallback)
+    var copyTipTimer = null;
+    function performCopyBibtex() {{
+      var ui = DATA.ui[langKey()];
+      var codeEl = document.getElementById("portal-bibtex");
+      var tipEl = document.getElementById("copy-bibtex-tip");
+      if (!codeEl || !tipEl) return;
+      var text = codeEl.textContent || "";
+      function showTip(msg) {{
+        tipEl.textContent = msg;
+        if (copyTipTimer) clearTimeout(copyTipTimer);
+        copyTipTimer = setTimeout(function () {{ tipEl.textContent = ""; }}, 2200);
+      }}
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {{
+        navigator.clipboard.writeText(text).then(function () {{
+          showTip(ui.reports.copied_tip);
+        }}).catch(function () {{
+          showTip(ui.reports.copy_failed_tip);
+        }});
+      }} else {{
+        try {{
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+          showTip(ui.reports.copied_tip);
+        }} catch (e) {{
+          showTip(ui.reports.copy_failed_tip);
+        }}
+      }}
+    }}
+
+    function wireCopyBibtex() {{
+      var bibEl = document.getElementById("portal-bibtex");
+      var btnEl = document.getElementById("copy-bibtex-btn");
+      if (bibEl) {{
+        bibEl.addEventListener("command", function (ev) {{
+          if (ev.command === "--copy") performCopyBibtex();
+        }});
+      }}
+      if (!("CommandEvent" in window) && btnEl) {{
+        btnEl.addEventListener("click", performCopyBibtex);
+      }}
+    }}
+
+    function renderFilterGroup(groupId, attrName, mapObj, currentVal) {{
+      var grp = document.getElementById(groupId);
+      if (!grp) return;
+      var keys = Object.keys(mapObj);
+      var out = [];
+      for (var i = 0; i < keys.length; i++) {{
+        var k = keys[i];
+        var cls = k === currentVal ? "pill-btn active" : "pill-btn";
+        out.push('<button type="button" class="' + cls + '" ' + attrName + '="' + esc(k) + '">' + esc(mapObj[k]) + '</button>');
+      }}
+      grp.innerHTML = out.join("");
+    }}
+
     function renderChromeAndHero() {{
       var lk = langKey();
       var ui = DATA.ui[lk];
@@ -3898,7 +4468,6 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
       document.body.dataset.lang = currentLang;
       document.title = ui.page_title;
 
-      // Toggle buttons active state
       var toggleBtns = document.querySelectorAll("[data-lang-btn]");
       for (var b = 0; b < toggleBtns.length; b++) {{
         var isCur = toggleBtns[b].getAttribute("data-lang-btn") === currentLang;
@@ -3906,70 +4475,75 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
         toggleBtns[b].setAttribute("aria-pressed", isCur ? "true" : "false");
       }}
 
-      // Nav brand & links
       document.getElementById("brand-edition").textContent = ui.brand_edition;
+      document.getElementById("nav-links").setAttribute(
+        "aria-label",
+        currentLang === "fr" ? "Navigation principale" : "Primary navigation"
+      );
+      document.getElementById("lang-toggle").setAttribute("aria-label", ui.lang_toggle_label);
       var navEls = document.querySelectorAll("#nav-links a[data-nav]");
       for (var n = 0; n < navEls.length; n++) {{
         var k = navEls[n].getAttribute("data-nav");
         if (ui.nav[k]) navEls[n].textContent = ui.nav[k];
       }}
 
-      // Hero
       document.getElementById("hero-kicker").textContent = h.kicker;
-      document.getElementById("hero-title").innerHTML = h.title_html;
+      document.getElementById("hero-title").textContent = h.title;
       document.getElementById("hero-subtitle").textContent = h.subtitle;
-      document.getElementById("hero-director-label").textContent = h.director_label;
-      document.getElementById("hero-director-credit").textContent = h.director_credit;
-      document.getElementById("hero-director-note").textContent = h.director_note;
-      document.getElementById("hero-source-label").textContent = h.source_label;
-      document.getElementById("hero-source-title").textContent = h.source_title;
-      document.getElementById("hero-source-repo").textContent = h.source_repo;
-      document.getElementById("hero-source-id-label").textContent = h.source_id_label;
+      document.getElementById("hero-abstract").textContent = h.abstract;
+      document.getElementById("hero-attribution").textContent = h.attribution_line;
 
-      // CTA Buttons
+      // EXACTLY 2 Hero PDF buttons strictly matching active language
       var ctaHtml = [];
       for (var c = 0; c < ui.cta_buttons.length; c++) {{
         var btn = ui.cta_buttons[c];
-        var cls = "cta-btn" + (btn.style === "primary" ? " primary" : (btn.style === "emerald" ? " emerald" : ""));
+        var cls = btn.style === "primary" ? "btn btn-primary" : "btn btn-secondary";
         ctaHtml.push('<a class="' + cls + '" href="' + esc(btn.href) + '">' + esc(btn.label) + '</a>');
       }}
       document.getElementById("hero-cta-grid").innerHTML = ctaHtml.join("");
 
-      // KPI Ribbon
+      var qLinks = [];
+      for (var q = 0; q < h.quiet_links.length; q++) {{
+        var ql = h.quiet_links[q];
+        qLinks.push('<a href="' + esc(ql.href) + '" target="_blank" rel="noopener">' + esc(ql.label) + '</a>');
+      }}
+      document.getElementById("hero-quiet-links").innerHTML = qLinks.join(' <span class="sep" aria-hidden="true">&middot;</span> ');
+
       var kpiHtml = [];
       for (var kIdx = 0; kIdx < ui.kpi_cards.length; kIdx++) {{
         var tile = ui.kpi_cards[kIdx];
-        kpiHtml.push('<div class="kpi-tile"><div class="v">' + esc(tile.value) + '</div><div class="k">' + esc(tile.label) + '</div></div>');
+        kpiHtml.push(
+          '<div class="metric-item"><div class="metric-val">' + esc(tile.value) + '</div>' +
+          '<div class="metric-lbl">' + esc(tile.label) + '</div></div>'
+        );
       }}
       document.getElementById("hero-kpi-ribbon").innerHTML = kpiHtml.join("");
 
       // Section headers
-      var secMap = [
-        ["quick_story", "sec-qs"],
-        ["story", "sec-story"],
-        ["translations", "sec-trans"],
-        ["scholarship", "sec-schol"],
-        ["timeline", "sec-time"],
-        ["gallery", "sec-gal"],
-        ["ai_disclosure", "sec-ai"],
-        ["contact_archive", "sec-contact"]
-      ];
-      for (var s = 0; s < secMap.length; s++) {{
-        var sk = secMap[s][0];
-        var pref = secMap[s][1];
-        document.getElementById(pref + "-kicker").textContent = ui.sections[sk].kicker;
-        document.getElementById(pref + "-title").textContent = ui.sections[sk].title;
-        document.getElementById(pref + "-sub").textContent = ui.sections[sk].subtitle;
+      var secIds = ["findings", "folios", "methodology", "reports"];
+      for (var s = 0; s < secIds.length; s++) {{
+        var sk = secIds[s];
+        document.getElementById("sec-" + sk + "-kicker").textContent = ui.sections[sk].kicker;
+        document.getElementById("sec-" + sk + "-title").textContent = ui.sections[sk].title;
+        document.getElementById("sec-" + sk + "-sub").textContent = ui.sections[sk].subtitle;
+      }}
+      document.getElementById("plates-disclosure-summary").textContent = ui.sections.findings.plates_disclosure;
+
+      // Methodology tab labels
+      var tablistEl = document.getElementById("method-tablist");
+      tablistEl.setAttribute("aria-label", ui.sections.methodology.tablist_label);
+      for (var t = 0; t < ui.sections.methodology.tabs.length; t++) {{
+        var td = ui.sections.methodology.tabs[t];
+        var tBtn = document.getElementById("tab-" + td.id);
+        if (tBtn) tBtn.textContent = td.label;
       }}
 
-      // Search input & lightbox labels
       var sInput = document.getElementById("trans-search");
       sInput.placeholder = ui.search_placeholder;
       sInput.setAttribute("aria-label", ui.search_aria);
       document.getElementById("lb-close").textContent = ui.lightbox.close_btn;
-      document.getElementById("lb-title").textContent = ui.lightbox.default_title;
+      document.getElementById("lightbox-title").textContent = ui.lightbox.default_title;
 
-      // Filter pills (re-built in active language, preserving current selections)
       renderFilterGroup("sec-filters", "data-sec", ui.filters.sections, activeSec);
       renderFilterGroup("pillar-filters", "data-verdict", ui.filters.verdicts, activeVerdict);
       renderFilterGroup("epoch-filters", "data-epoch", ui.filters.epochs, activeEpoch);
@@ -3985,20 +4559,6 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
         '<em>' + esc(h.source_title) + '</em>, ' + esc(h.source_repo) +
         ' (' + esc(h.source_id_label) + ' <code>2002046</code>)';
       document.getElementById("ft-library-title").textContent = ft.library_title;
-      document.getElementById("ft-verify-tests").textContent = ft.verify_tests_label;
-      document.getElementById("ft-verify-sha").textContent = ft.verify_sha_label;
-    }}
-
-    function renderFilterGroup(groupId, attrName, mapObj, currentVal) {{
-      var grp = document.getElementById(groupId);
-      var keys = Object.keys(mapObj);
-      var out = [];
-      for (var i = 0; i < keys.length; i++) {{
-        var k = keys[i];
-        var cls = k === currentVal ? "pill-btn active" : "pill-btn";
-        out.push('<button type="button" class="' + cls + '" ' + attrName + '="' + esc(k) + '">' + esc(mapObj[k]) + '</button>');
-      }}
-      grp.innerHTML = out.join("");
     }}
 
     function renderAuthorNote() {{
@@ -4009,145 +4569,68 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
       var paras = an.paragraphs.map(function (p) {{ return "<p>" + esc(p) + "</p>"; }}).join("");
       wrap.innerHTML =
         '<article class="author-note-card">' +
-          '<div class="an-kicker">' + esc(an.kicker) + '</div>' +
+          '<p class="author-note-kicker">' + esc(an.kicker) + '</p>' +
           '<h2>' + esc(an.title) + '</h2>' +
           paras +
-          '<div class="author-note-closing-row">' +
+          '<div class="author-note-closing">' +
             '<strong>' + esc(an.closing) + '</strong>' +
             '<em>&mdash; ' + esc(an.signature) + '</em>' +
           '</div>' +
         '</article>';
     }}
 
-    function renderQuickStory() {{
-      var lk = langKey();
-      var qs = DATA.quick_story[lk];
-      var isFr = currentLang === "fr";
-      var wrap = document.getElementById("quick-story-container");
-      var intro = qs.intro;
-      var analogyLbl = isFr ? "Image simple :" : "Everyday analogy:";
-      var proofLbl = isFr ? "Preuve vérifiée :" : "Verified proof:";
-      var colon = isFr ? " :" : ":";
-      var pdfHref = isFr ? "../VOYNICH_HISTOIRE_RAPIDE_FR_CA.pdf" : "../VOYNICH_QUICK_STORY_EN.pdf";
-      var pdfLbl = isFr ? "Télécharger ce récit illustré en PDF (5 pages FR-CA)" : "Download This Illustrated 5-Min Story (5-Page EN PDF)";
-      var htmlHref = isFr ? "VOYNICH_HISTOIRE_RAPIDE_FR_CA.html" : "VOYNICH_QUICK_STORY_EN.html";
-      var htmlLbl = isFr ? "Ouvrir la version imprimable" : "Open Printable Brochure";
-
-      var introParas = intro.paragraphs.map(function (p) {{ return "<p>" + fmtItalics(p) + "</p>"; }}).join("");
-
-      var discCards = qs.discoveries.map(function (d) {{
-        return (
-          '<article class="quick-disc-card" data-quick-discovery="' + esc(d.num) + '">' +
-            '<div class="quick-disc-top">' +
-              '<img src="' + esc(d.image) + '" alt="' + esc(d.title) + '" ' +
-                'data-zoom-src="' + esc(d.image) + '" data-zoom-title="' + esc(d.num + ". " + d.title) + '" data-zoom-caption="' + esc(d.image_caption) + '" />' +
-              '<div>' +
-                '<span class="quick-disc-badge">' + esc(d.num) + ' &middot; ' + esc(d.badge) + '</span>' +
-                '<h4>' + esc(d.title) + '</h4>' +
-                '<div class="quick-analogy"><strong>' + esc(analogyLbl) + '</strong> ' + esc(d.analogy) + '</div>' +
-              '</div>' +
-            '</div>' +
-            '<p>' + fmtItalics(d.story) + '</p>' +
-            '<div class="quick-proof-pill">' + esc(proofLbl) + ' ' + esc(d.proof_pill) + '</div>' +
-          '</article>'
-        );
-      }}).join("");
-
-      var recCards = qs.recipes.map(function (r) {{
-        var steps = r.steps.map(function (st) {{
-          var mStep = st.match(/^((?:Step|Étape)\\s+\\d+\\s*\\([^)]+\\)\\s*:)(.*)$/);
-          if (mStep) return "<li><strong>" + esc(mStep[1]) + "</strong>" + fmtItalics(mStep[2]) + "</li>";
-          return "<li>" + fmtItalics(st) + "</li>";
-        }}).join("");
-        return (
-          '<article class="quick-recipe-card" data-quick-recipe="' + esc(r.recipe_id) + '">' +
-            '<div class="quick-recipe-head">' +
-              '<img src="' + esc(r.image) + '" alt="' + esc(r.recipe_id) + '" ' +
-                'data-zoom-src="' + esc(r.image) + '" data-zoom-title="' + esc(r.title) + '" data-zoom-caption="' + esc(r.intro) + '" />' +
-              '<div>' +
-                '<span class="quick-disc-badge">' + esc(r.star_label) + '</span>' +
-                '<h4>' + esc(r.title) + '</h4>' +
-                '<div style="font-family:var(--mono);font-size:0.72rem;color:var(--navy);">' + esc(r.metrics_pill) + '</div>' +
-              '</div>' +
-            '</div>' +
-            '<p style="margin:0 0 6px;font-size:0.88rem;color:var(--ink-soft);">' + fmtItalics(r.intro) + '</p>' +
-            '<ul>' + steps + '</ul>' +
-            '<div class="quick-guild-note">' + fmtItalics(r.guild_glimpse) + '</div>' +
-          '</article>'
-        );
-      }}).join("");
-
-      var secret = qs.still_secret;
-      var secretParas = secret.body_paragraphs.map(function (p) {{ return "<p>" + fmtItalics(p) + "</p>"; }}).join("");
-      var factPills = secret.key_facts.map(function (kf) {{ return '<div class="quick-fact-pill">' + esc(kf) + '</div>'; }}).join("");
-
-      wrap.innerHTML =
-        '<div class="quick-hero-card">' +
-          '<div>' +
-            '<span class="quick-disc-badge">' + esc(qs.reading_time) + ' &middot; ' + esc(qs.tagline) + '</span>' +
-            '<h3>' + esc(qs.title) + '</h3>' +
-            '<p><strong>' + fmtItalics(intro.lead) + '</strong></p>' +
-            introParas +
-            '<div class="quick-verdict"><strong>' + esc(intro.callout_title) + colon + '</strong> ' + fmtItalics(intro.callout_body) + '</div>' +
-            '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">' +
-              '<a class="cta-btn emerald" href="' + esc(pdfHref) + '">' + esc(pdfLbl) + '</a>' +
-              '<a class="cta-btn" href="' + esc(htmlHref) + '">' + esc(htmlLbl) + '</a>' +
-            '</div>' +
-          '</div>' +
-          '<div class="quick-folio-box">' +
-            '<img src="' + esc(intro.hero_image) + '" alt="Beinecke MS 408 Folio 50r" ' +
-              'data-zoom-src="' + esc(intro.hero_image) + '" data-zoom-title="Beinecke MS 408 — Folio 50r" data-zoom-caption="' + esc(intro.hero_caption) + '" />' +
-            '<p>' + esc(intro.hero_caption) + '</p>' +
-          '</div>' +
-        '</div>' +
-        '<h3 style="margin:6px 0 10px;font-size:1.22rem;color:var(--navy-deep);">' + esc(qs.discoveries_heading) + '</h3>' +
-        '<div class="quick-disc-grid">' + discCards + '</div>' +
-        '<h3 style="margin:6px 0 10px;font-size:1.22rem;color:var(--navy-deep);">' + esc(qs.recipes_heading) + '</h3>' +
-        '<div class="quick-recipes-grid">' + recCards + '</div>' +
-        '<div class="quick-secret-banner">' +
-          '<h3>' + esc(secret.heading) + '</h3>' +
-          '<p><strong>' + fmtItalics(secret.lead) + '</strong></p>' +
-          secretParas +
-          '<div class="quick-facts-row">' + factPills + '</div>' +
-          '<div class="quick-quest">' + fmtItalics(secret.archival_quest) + '</div>' +
-        '</div>';
-
-      bindZoomables(wrap);
-    }}
-
-    function renderStoryChapters() {{
+    function renderFindingsAndPlates() {{
       var lk = langKey();
       var ui = DATA.ui[lk];
       var platesByNum = {{}};
       for (var p = 0; p < DATA.plates_14.length; p++) {{
         platesByNum[DATA.plates_14[p].fig_num] = DATA.plates_14[p];
       }}
-      var chs = DATA.chapters[lk].filter(function (c) {{ return c.show_in_portal_story; }});
-      var parts = [];
-      for (var i = 0; i < chs.length; i++) {{
-        var ch = chs[i];
-        var pl = platesByNum[ch.fig_num];
-        var plText = pl[lk];
-        parts.push(
-          '<article class="story-chapter" id="' + esc(ch.id) + '">' +
-            '<div class="story-text">' +
-              '<div class="ch-kicker">' + esc(ch.kicker) + '</div>' +
-              '<h3>' + esc(ch.title) + '</h3>' +
-              '<p>' + fmtItalics(ch.summary) + '</p>' +
-              '<div class="ch-takeaway">' + fmtItalics(ch.takeaway) + '</div>' +
+      var cards = DATA.findings_6[lk];
+      var out = [];
+      for (var i = 0; i < cards.length; i++) {{
+        var c = cards[i];
+        var pl = platesByNum[c.fig_num];
+        var plLoc = pl[lk];
+        out.push(
+          '<article class="finding-card" data-finding-id="' + esc(c.id) + '">' +
+            '<div class="finding-media" data-zoom-src="' + esc(pl.pub_rel) + '" ' +
+              'data-zoom-title="' + esc(ui.lightbox.figure_prefix + " " + pl.fig_num + ": " + plLoc.title) + '" ' +
+              'data-zoom-caption="' + esc(plLoc.caption) + '">' +
+              '<img src="' + esc(pl.pub_rel) + '" alt="' + esc(ui.lightbox.figure_prefix + " " + pl.fig_num + ": " + plLoc.title) + '" />' +
+              '<span class="finding-zoom-tag">' + esc(ui.lightbox.fig_short + " " + pl.fig_num + " · " + ui.lightbox.zoom_hint) + '</span>' +
             '</div>' +
-            '<figure class="story-figure" data-zoom-src="' + esc(pl.pub_rel) + '" ' +
-              'data-zoom-title="' + esc(ui.lightbox.figure_prefix + " " + pl.fig_num + ": " + plText.title) + '" ' +
-              'data-zoom-caption="' + esc(plText.caption) + '">' +
-              '<img src="' + esc(pl.pub_rel) + '" alt="' + esc(ui.lightbox.figure_prefix + " " + pl.fig_num + ": " + plText.title) + '" loading="eager" />' +
-              '<figcaption><strong>' + esc(ui.lightbox.fig_short) + ' ' + esc(pl.fig_num) + ' &middot; ' + esc(plText.title) + '</strong> <span class="zoom-hint">' + esc(ui.lightbox.zoom_hint) + '</span></figcaption>' +
-            '</figure>' +
+            '<div class="finding-body">' +
+              '<div class="finding-meta">' + esc(c.num + " · " + c.tag) + '</div>' +
+              '<h3>' + esc(c.title) + '</h3>' +
+              '<p>' + esc(c.summary) + '</p>' +
+              '<div class="finding-metric">' + esc(c.metric) + '</div>' +
+            '</div>' +
           '</article>'
         );
       }}
-      var wrap = document.getElementById("story-container");
-      wrap.innerHTML = parts.join("");
-      bindZoomables(wrap);
+      var fGrid = document.getElementById("findings-grid");
+      fGrid.innerHTML = out.join("");
+      bindZoomables(fGrid);
+
+      // All 14 plates inside native <details>
+      var gal = document.getElementById("plates-gallery");
+      var pCards = [];
+      for (var j = 0; j < DATA.plates_14.length; j++) {{
+        var pl2 = DATA.plates_14[j];
+        var loc2 = pl2[lk];
+        pCards.push(
+          '<div class="plate-card" data-zoom-src="' + esc(pl2.pub_rel) + '" ' +
+            'data-zoom-title="' + esc(ui.lightbox.figure_prefix + " " + pl2.fig_num + ": " + loc2.title) + '" ' +
+            'data-zoom-caption="' + esc(loc2.caption) + '">' +
+            '<img src="' + esc(pl2.pub_rel) + '" alt="' + esc(ui.lightbox.figure_prefix + " " + pl2.fig_num + ": " + loc2.title) + '" />' +
+            '<h4>' + esc(ui.lightbox.figure_prefix) + ' ' + esc(pl2.fig_num) + ' &middot; ' + esc(loc2.title) + '</h4>' +
+            '<p>' + esc(loc2.caption) + '</p>' +
+          '</div>'
+        );
+      }}
+      gal.innerHTML = pCards.join("");
+      bindZoomables(gal);
     }}
 
     function renderPassages() {{
@@ -4155,11 +4638,18 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
       var ui = DATA.ui[lk];
       var lbl = ui.passage_card_labels;
       var wrap = document.getElementById("translations-container");
+      var expRow = document.getElementById("folios-expand-row");
       var q = searchQuery.trim().toLowerCase();
 
       var list = DATA.passages_18.filter(function (p) {{
-        if (activeSec !== "ALL" && p.section_id !== activeSec) return false;
-        if (!q) return true;
+        if (!q) {{
+          if (activeSec === "FEATURED") {{
+            return FEATURED_IDS.indexOf(p.passage_id) !== -1;
+          }}
+          if (activeSec !== "ALL" && p.section_id !== activeSec) return false;
+          return true;
+        }}
+        if (activeSec !== "ALL" && activeSec !== "FEATURED" && p.section_id !== activeSec) return false;
         var loc = p[lk];
         var hay = [
           p.passage_id, p.recipe_id, p.folio, p.scan_id,
@@ -4170,12 +4660,14 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
         return hay.indexOf(q) !== -1;
       }});
 
-      document.getElementById("trans-count").textContent = ui.counter_passages_tpl
+      var countTpl = (!q && activeSec === "FEATURED") ? ui.counter_featured_tpl : ui.counter_passages_tpl;
+      document.getElementById("trans-count").textContent = countTpl
         .replace("{{shown}}", String(list.length))
         .replace("{{total}}", String(DATA.passages_18.length));
 
       if (!list.length) {{
-        wrap.innerHTML = '<div class="passage-card"><p>' + esc(ui.no_results_text) + '</p></div>';
+        wrap.innerHTML = '<div class="passage-card"><p style="margin:0;font-family:var(--sans);color:var(--ink-secondary);">' + esc(ui.no_results_text) + '</p></div>';
+        expRow.innerHTML = "";
         return;
       }}
 
@@ -4213,11 +4705,11 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
         for (var r = 0; r < loc.t3_terms.length; r++) {{
           var t = loc.t3_terms[r];
           termRows.push(
-            '<tr><td><strong>' + esc(t.display_term) + '</strong></td>' +
-            '<td>' + esc(t.gloss) + '</td>' +
-            '<td>' + esc(t.category) + '</td>' +
-            '<td style="text-align:right;font-family:var(--mono);">' + fmtNum(t.equivocation_bits, 2) + ' b</td>' +
-            '<td style="text-align:right;font-family:var(--mono);">' + esc(t.occurrences) + '</td></tr>'
+            '<tr><td data-label="' + esc(lbl.col_term) + '"><strong>' + esc(t.display_term) + '</strong></td>' +
+            '<td data-label="' + esc(lbl.col_gloss) + '">' + esc(t.gloss) + '</td>' +
+            '<td data-label="' + esc(lbl.col_category) + '">' + esc(t.category) + '</td>' +
+            '<td data-label="' + esc(lbl.col_h) + '" style="text-align:right;font-family:var(--mono);">' + fmtNum(t.equivocation_bits, 2) + ' b</td>' +
+            '<td data-label="' + esc(lbl.col_cnt) + '" style="text-align:right;font-family:var(--mono);">' + esc(t.occurrences) + '</td></tr>'
           );
         }}
 
@@ -4250,24 +4742,32 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
               '</div>' +
               '<div class="dual-tracks">' +
                 '<div class="track-panel t1">' +
-                  '<h4>' + esc(loc.t1_tag) + '</h4>' +
-                  '<p><strong>' + fmtItalics(loc.t1_headline) + '</strong></p>' +
+                  '<h4>' + esc(lbl.t1_heading) + '</h4>' +
+                  '<p class="track-lead">' + fmtItalics(loc.t1_headline) + '</p>' +
                   '<p>' + fmtItalics(loc.t1_narrative) + '</p>' +
-                  '<ol class="step-list">' + steps.join("") + '</ol>' +
-                  '<div class="forensic-note"><strong>' + esc(lbl.forensic_highlights_label) + '</strong> ' + fmtItalics(loc.t1_highlights.join(" · ")) + '</div>' +
+                  '<details class="track-details">' +
+                    '<summary>' + esc(lbl.steps_disclosure) + '</summary>' +
+                    '<ol class="step-list">' + steps.join("") + '</ol>' +
+                    '<div class="forensic-note"><strong>' + esc(lbl.forensic_highlights_label) + '</strong> ' + fmtItalics(loc.t1_highlights.join(" · ")) + '</div>' +
+                  '</details>' +
                 '</div>' +
                 '<div class="track-panel t3">' +
-                  '<h4>' + esc(loc.t3_tag) + '</h4>' +
+                  '<h4>' + esc(lbl.t3_heading) + '</h4>' +
                   '<p>' + fmtItalics(loc.t3_reading) + '</p>' +
                   '<div class="meter-wrap">' +
                     '<strong>' + esc(lbl.uncertainty_meter_label) + '</strong> ' + esc(lbl.mean_h_label) + ' ' + fmtNum(u.mean_equivocation_bits, 2) + ' ' + esc(lbl.bits_label) +
                     ' (~' + fmtNum(u.geom_mean_effective_synonyms, 1) + ' ' + esc(lbl.equiv_per_stem_label) + '; ' + esc(lbl.top300_match_label) + ' ' + esc(u.n_top300_matched) + '/' + esc(u.n_clean_words) + ' = ' + fmtNum(u.top300_coverage_pct, 1) + pctSp + ') / ' + fmtNum(u.botanical_automorphism_barrier_bits, 2) + esc(lbl.species_barrier_label) +
                     '<div class="meter-track"><div class="meter-fill" style="width:' + pctBar + '%;"></div></div>' +
                   '</div>' +
-                  '<table class="portal-table" style="font-size:0.74rem;margin-top:6px;">' +
-                    '<thead><tr><th>' + esc(lbl.col_term) + '</th><th>' + esc(lbl.col_gloss) + '</th><th>' + esc(lbl.col_category) + '</th><th style="text-align:right;">' + esc(lbl.col_h) + '</th><th style="text-align:right;">' + esc(lbl.col_cnt) + '</th></tr></thead>' +
-                    '<tbody>' + termRows.join("") + '</tbody>' +
-                  '</table>' +
+                  '<details class="track-details">' +
+                    '<summary>' + esc(lbl.terms_disclosure) + '</summary>' +
+                    '<div tabindex="0" role="region" aria-label="' + esc(lbl.terms_disclosure) + '" class="table-wrapper">' +
+                      '<table class="ed-table compact">' +
+                        '<thead><tr><th>' + esc(lbl.col_term) + '</th><th>' + esc(lbl.col_gloss) + '</th><th>' + esc(lbl.col_category) + '</th><th style="text-align:right;">' + esc(lbl.col_h) + '</th><th style="text-align:right;">' + esc(lbl.col_cnt) + '</th></tr></thead>' +
+                        '<tbody>' + termRows.join("") + '</tbody>' +
+                      '</table>' +
+                    '</div>' +
+                  '</details>' +
                   '<div class="boundary-box">' + fmtItalics(loc.t3_boundary) + '</div>' +
                 '</div>' +
               '</div>' +
@@ -4277,6 +4777,24 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
       }}
       wrap.innerHTML = htmlParts.join("");
       bindZoomables(wrap);
+
+      if (!q && activeSec === "FEATURED") {{
+        expRow.innerHTML = '<button type="button" class="btn btn-secondary" id="show-all-folios-btn">' + esc(ui.show_all_folios_btn) + '</button>';
+        document.getElementById("show-all-folios-btn").addEventListener("click", function () {{
+          activeSec = "ALL";
+          renderFilterGroup("sec-filters", "data-sec", DATA.ui[langKey()].filters.sections, activeSec);
+          renderPassages();
+        }});
+      }} else if (!q && activeSec === "ALL") {{
+        expRow.innerHTML = '<button type="button" class="btn btn-secondary" id="show-featured-folios-btn">' + esc(ui.show_featured_folios_btn) + '</button>';
+        document.getElementById("show-featured-folios-btn").addEventListener("click", function () {{
+          activeSec = "FEATURED";
+          renderFilterGroup("sec-filters", "data-sec", DATA.ui[langKey()].filters.sections, activeSec);
+          renderPassages();
+        }});
+      }} else {{
+        expRow.innerHTML = "";
+      }}
     }}
 
     function renderScholarship() {{
@@ -4297,21 +4815,45 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
         var loc = pil[lk];
         rows.push(
           '<tr>' +
-            '<td style="text-align:center;font-weight:800;">P' + String(pil.pillar_num).padStart(2, "0") + '</td>' +
-            '<td><strong>' + esc(loc.title) + '</strong><br/>' +
+            '<td data-label="' + esc(hdr[0]) + '" style="font-weight:700;font-family:var(--mono);">P' + String(pil.pillar_num).padStart(2, "0") + '</td>' +
+            '<td data-label="' + esc(hdr[1]) + '"><strong>' + esc(loc.title) + '</strong><br/>' +
               '<span class="verdict-chip ' + esc(pil.badge_tone) + '">' + esc(loc.verdict_badge) + '</span> ' +
-              '<span style="font-family:var(--mono);font-size:0.72rem;color:var(--muted);">' + esc(pil.epistemic_tier) + '</span></td>' +
-            '<td>' + esc(loc.classical_scholarship) + '</td>' +
-            '<td><strong>' + esc(loc.headline_metric) + '</strong><br/>' + esc(loc.blind_discovery) + '</td>' +
-            '<td>' + esc(loc.convergence_vs_advance) + '</td>' +
+              '<span style="font-family:var(--mono);font-size:0.70rem;color:var(--ink-muted);">' + esc(pil.epistemic_tier) + '</span></td>' +
+            '<td data-label="' + esc(hdr[2]) + '">' + esc(loc.classical_scholarship) + '</td>' +
+            '<td data-label="' + esc(hdr[3]) + '"><strong>' + esc(loc.headline_metric) + '</strong><br/>' + esc(loc.blind_discovery) + '</td>' +
+            '<td data-label="' + esc(hdr[4]) + '">' + esc(loc.convergence_vs_advance) + '</td>' +
           '</tr>'
         );
       }}
       wrap.innerHTML =
-        '<table class="portal-table">' +
-          '<thead><tr><th>' + esc(hdr[0]) + '</th><th>' + esc(hdr[1]) + '</th><th>' + esc(hdr[2]) + '</th><th>' + esc(hdr[3]) + '</th><th>' + esc(hdr[4]) + '</th></tr></thead>' +
-          '<tbody>' + rows.join("") + '</tbody>' +
-        '</table>';
+        '<div tabindex="0" role="region" aria-label="' + esc(ui.sections.methodology.tabs[0].label) + '" class="table-wrapper">' +
+          '<table class="ed-table stackable">' +
+            '<thead><tr><th>' + esc(hdr[0]) + '</th><th>' + esc(hdr[1]) + '</th><th>' + esc(hdr[2]) + '</th><th>' + esc(hdr[3]) + '</th><th>' + esc(hdr[4]) + '</th></tr></thead>' +
+            '<tbody>' + rows.join("") + '</tbody>' +
+          '</table>' +
+        '</div>';
+    }}
+
+    function renderAiDisclosure() {{
+      var lk = langKey();
+      var ai = DATA.ai_transparency[lk];
+      var wrap = document.getElementById("ai-disclosure-container");
+      var cards = [];
+      for (var i = 0; i < ai.pillars.length; i++) {{
+        var p = ai.pillars[i];
+        cards.push(
+          '<article class="ai-card" data-ai-pillar="' + esc(p.num) + '">' +
+            '<span class="ai-badge">' + esc(p.badge) + '</span>' +
+            '<h3>' + esc(p.heading) + '</h3>' +
+            '<p>' + fmtItalics(p.body) + '</p>' +
+          '</article>'
+        );
+      }}
+      wrap.innerHTML =
+        '<h3 style="margin:0 0 8px;font-family:var(--serif);font-size:1.18rem;color:var(--ink);">' + esc(ai.title) + '</h3>' +
+        '<p class="ai-lead">' + fmtItalics(ai.lead) + '</p>' +
+        '<div class="ai-grid">' + cards.join("") + '</div>' +
+        '<div class="ai-verdict">' + fmtItalics(ai.verdict_bar) + '</div>';
     }}
 
     function renderTimeline() {{
@@ -4332,112 +4874,94 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
         var loc = ph[lk];
         rows.push(
           '<tr>' +
-            '<td style="text-align:center;font-weight:800;font-family:var(--mono);">P' + String(ph.phase).padStart(2, "0") + '</td>' +
-            '<td><strong>' + esc(loc.title) + '</strong><br/><span style="font-size:0.74rem;color:var(--muted);">' + esc(loc.epoch) + '</span></td>' +
-            '<td>' + esc(loc.breakthrough) + '</td>' +
-            '<td>' + esc(loc.honest_falsification) + '</td>' +
-            '<td style="text-align:right;font-family:var(--mono);white-space:nowrap;">+' + esc(ph.tests_added) + ' / <strong>' + esc(ph.tests_cumulative) + '</strong></td>' +
+            '<td data-label="' + esc(hdr[0]) + '" style="font-weight:700;font-family:var(--mono);">P' + String(ph.phase).padStart(2, "0") + '</td>' +
+            '<td data-label="' + esc(hdr[1]) + '"><strong>' + esc(loc.title) + '</strong><br/><span style="font-size:0.73rem;color:var(--ink-muted);">' + esc(loc.epoch) + '</span></td>' +
+            '<td data-label="' + esc(hdr[2]) + '">' + esc(loc.breakthrough) + '</td>' +
+            '<td data-label="' + esc(hdr[3]) + '">' + esc(loc.honest_falsification) + '</td>' +
+            '<td data-label="' + esc(hdr[4]) + '" style="text-align:right;font-family:var(--mono);white-space:nowrap;">+' + esc(ph.tests_added) + ' / <strong>' + esc(ph.tests_cumulative) + '</strong></td>' +
           '</tr>'
         );
       }}
       wrap.innerHTML =
-        '<table class="portal-table">' +
-          '<thead><tr><th>' + esc(hdr[0]) + '</th><th>' + esc(hdr[1]) + '</th><th>' + esc(hdr[2]) + '</th><th>' + esc(hdr[3]) + '</th><th style="text-align:right;">' + esc(hdr[4]) + '</th></tr></thead>' +
-          '<tbody>' + rows.join("") + '</tbody>' +
-        '</table>';
-    }}
-
-    function renderGallery() {{
-      var lk = langKey();
-      var ui = DATA.ui[lk];
-      var wrap = document.getElementById("plates-gallery");
-      var cards = [];
-      for (var i = 0; i < DATA.plates_14.length; i++) {{
-        var pl = DATA.plates_14[i];
-        var loc = pl[lk];
-        cards.push(
-          '<div class="plate-card" data-zoom-src="' + esc(pl.pub_rel) + '" ' +
-            'data-zoom-title="' + esc(ui.lightbox.figure_prefix + " " + pl.fig_num + ": " + loc.title) + '" ' +
-            'data-zoom-caption="' + esc(loc.caption) + '">' +
-            '<img src="' + esc(pl.pub_rel) + '" alt="' + esc(ui.lightbox.figure_prefix + " " + pl.fig_num + ": " + loc.title) + '" />' +
-            '<h4>' + esc(ui.lightbox.figure_prefix) + ' ' + esc(pl.fig_num) + ' &middot; ' + esc(loc.title) + '</h4>' +
-            '<p>' + esc(loc.caption) + '</p>' +
-          '</div>'
-        );
-      }}
-      wrap.innerHTML = cards.join("");
-      bindZoomables(wrap);
-    }}
-
-    function renderAiDisclosure() {{
-      var lk = langKey();
-      var ai = DATA.ai_transparency[lk];
-      var wrap = document.getElementById("ai-disclosure-container");
-      var cards = [];
-      for (var i = 0; i < ai.pillars.length; i++) {{
-        var p = ai.pillars[i];
-        cards.push(
-          '<article class="ai-portal-card" data-ai-pillar="' + esc(p.num) + '">' +
-            '<span class="ai-portal-badge">' + esc(p.badge) + '</span>' +
-            '<h3>' + esc(p.heading) + '</h3>' +
-            '<p>' + fmtItalics(p.body) + '</p>' +
-          '</article>'
-        );
-      }}
-      wrap.innerHTML =
-        '<div class="ai-portal-box">' +
-          '<p class="ai-portal-lead">' + fmtItalics(ai.lead) + '</p>' +
-          '<div class="ai-portal-grid">' + cards.join("") + '</div>' +
-          '<div class="ai-portal-verdict">' + fmtItalics(ai.verdict_bar) + '</div>' +
+        '<div tabindex="0" role="region" aria-label="' + esc(ui.sections.methodology.tabs[2].label) + '" class="table-wrapper">' +
+          '<table class="ed-table stackable">' +
+            '<thead><tr><th>' + esc(hdr[0]) + '</th><th>' + esc(hdr[1]) + '</th><th>' + esc(hdr[2]) + '</th><th>' + esc(hdr[3]) + '</th><th style="text-align:right;">' + esc(hdr[4]) + '</th></tr></thead>' +
+            '<tbody>' + rows.join("") + '</tbody>' +
+          '</table>' +
         '</div>';
     }}
 
-    function renderContactArchive() {{
+    function renderReportsSection() {{
       var lk = langKey();
-      var ca = DATA.ui[lk].contact_archive;
-      var wrap = document.getElementById("contact-archive-container");
-      if (!wrap || !ca) return;
-      var actions = [
-        '<a class="cta-btn primary" href="' + esc(ca.email_href) + '">' + esc(ca.email_label) + '</a>',
-        '<a class="cta-btn" href="' + esc(ca.github_href) + '" target="_blank" rel="noopener">' + esc(ca.github_label) + '</a>',
-        '<a class="cta-btn emerald" href="' + esc(ca.key_tester_href) + '">' + esc(ca.key_tester_label) + '</a>',
-        '<a class="cta-btn" href="' + esc(ca.zenodo_href) + '" target="_blank" rel="noopener">' + esc(ca.zenodo_label) + '</a>'
-      ];
-      if (LINKEDIN_URL && /^https?:\\/\\//.test(LINKEDIN_URL)) {{
-        actions.push(
-          '<a class="cta-btn" href="' + esc(LINKEDIN_URL) + '" target="_blank" rel="noopener">' + esc(ca.linkedin_label) + '</a>'
+      var rep = DATA.ui[lk].reports;
+
+      document.getElementById("rep-pub-heading").textContent = rep.publications_heading;
+      document.getElementById("rep-pub-intro").textContent = rep.publications_intro;
+      var docItems = [];
+      for (var i = 0; i < rep.documents.length; i++) {{
+        var d = rep.documents[i];
+        var altHtml = d.alt_href ? ' <a class="doc-alt" href="' + esc(d.alt_href) + '">' + esc(d.alt_label) + '</a>' : "";
+        docItems.push(
+          '<li class="doc-row">' +
+            '<div><div class="doc-title">' + esc(d.title) + '</div><div class="doc-meta">' + esc(d.meta) + '</div></div>' +
+            '<div class="doc-actions"><a class="doc-link" href="' + esc(d.href) + '">' + esc(d.action_label) + '</a>' + altHtml + '</div>' +
+          '</li>'
         );
       }}
-      wrap.innerHTML =
-        '<article class="contact-archive-card">' +
-          '<span class="contact-archive-badge">' + esc(ca.badge) + '</span>' +
-          '<h3>' + esc(ca.heading) + '</h3>' +
-          '<p>' + esc(ca.note) + '</p>' +
-          '<div class="contact-archive-actions">' + actions.join("") + '</div>' +
-        '</article>';
+      document.getElementById("reports-doc-list").innerHTML = docItems.join("");
+
+      document.getElementById("reports-workbench-box").innerHTML =
+        '<a class="wb-main" href="' + esc(rep.workbench_href) + '">' + esc(rep.workbench_label) + '</a>' +
+        '<p>' + esc(rep.workbench_note) + '</p>' +
+        '<div class="wb-sub"><a href="' + esc(rep.observatory_href) + '">' + esc(rep.observatory_label) + '</a></div>';
+
+      document.getElementById("rep-cit-heading").textContent = rep.citation_heading;
+      document.getElementById("rep-bibtex-label").textContent = rep.bibtex_label;
+      document.getElementById("copy-bibtex-btn").textContent = rep.copy_btn;
+      document.getElementById("portal-bibtex").textContent = currentLang === "fr" ? DATA.metadata.bibtex_fr_ca : DATA.metadata.bibtex;
+      document.getElementById("rep-cli-label").textContent = rep.cli_label;
+      document.getElementById("rep-cli-tests").textContent = rep.cli_tests;
+      document.getElementById("rep-cli-sha").textContent = rep.cli_sha;
+
+      var cLinks = [
+        '<a class="contact-chip" href="' + esc(rep.email_href) + '">' + esc(rep.email_label) + '</a>'
+      ];
+      if (LINKEDIN_URL && /^https?:\\/\\//.test(LINKEDIN_URL)) {{
+        cLinks.push('<a class="contact-chip" href="' + esc(LINKEDIN_URL) + '" target="_blank" rel="noopener">' + esc(rep.linkedin_label) + '</a>');
+      }}
+      cLinks.push(
+        '<a class="contact-chip" href="' + esc(rep.github_href) + '" target="_blank" rel="noopener">' + esc(rep.github_label) + '</a>',
+        '<a class="contact-chip" href="' + esc(rep.zenodo_href) + '" target="_blank" rel="noopener">' + esc(rep.zenodo_label) + '</a>',
+        '<a class="contact-chip" href="' + esc(rep.yale_href) + '" target="_blank" rel="noopener">' + esc(rep.yale_label) + '</a>'
+      );
+      document.getElementById("contact-archive-container").innerHTML =
+        '<h4>' + esc(rep.contact_heading) + '</h4>' +
+        '<p>' + esc(rep.contact_note) + '</p>' +
+        '<div class="contact-links">' + cLinks.join("") + '</div>';
     }}
 
     function renderAll() {{
       renderChromeAndHero();
       renderAuthorNote();
-      renderQuickStory();
-      renderStoryChapters();
+      renderFindingsAndPlates();
       renderPassages();
       renderScholarship();
-      renderTimeline();
-      renderGallery();
       renderAiDisclosure();
-      renderContactArchive();
+      renderTimeline();
+      renderReportsSection();
+      activateTab(activeTab, false);
     }}
 
     function setLang(newLang, updateHash) {{
       var norm = (newLang === "fr" || newLang === "fr-ca" || newLang === "fr_ca") ? "fr" : "en";
       currentLang = norm;
       if (updateHash) {{
+        var sec = detectHashSectionId();
+        var nextHash = sec ? ("#" + sec + "&lang=" + norm) : ("#lang=" + norm);
         try {{
-          window.history.replaceState(null, "", "#lang=" + norm);
+          window.history.replaceState(null, "", nextHash);
         }} catch (e) {{
-          window.location.hash = "lang=" + norm;
+          window.location.hash = nextHash;
         }}
       }}
       renderAll();
@@ -4504,6 +5028,8 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
         renderTimeline();
       }});
 
+      wireTabs();
+      wireCopyBibtex();
       renderAll();
 
       var initSec = detectHashSectionId();
@@ -4520,11 +5046,10 @@ def build_bilingual_portal_html(data: dict[str, Any], linkedin_url: str = DEFAUL
 
     document.body.setAttribute("data-render-errors", String(renderErrors));
     document.body.setAttribute("data-passages-count", String(DATA.passages_18.length));
+    document.body.setAttribute("data-featured-count", String(FEATURED_IDS.length));
     document.body.setAttribute("data-pillars-count", String(DATA.concordance_10.length));
     document.body.setAttribute("data-journey-count", String(DATA.timeline_18.length));
     document.body.setAttribute("data-plates-count", String(DATA.plates_14.length));
-    document.body.setAttribute("data-quick-discoveries", String(DATA.quick_story.en.discoveries.length));
-    document.body.setAttribute("data-quick-recipes", String(DATA.quick_story.en.recipes.length));
     document.body.setAttribute("data-author-note-ready", "true");
     document.body.setAttribute("data-ai-disclosure-ready", "true");
     document.body.setAttribute("data-contact-archive-ready", "true");
@@ -4568,21 +5093,21 @@ def build_bilingual_readme_md(data: dict[str, Any]) -> str:
 
 ## Quick Start — English & Français (CA)
 
-### 1. Start with the 5-Minute Illustrated Quick Story (Zero Jargon!) / Commencez par l'histoire en 5 minutes
+### 1. Five-Minute Executive Summaries / Synthèses illustrées en cinq minutes
 - **English (5-page illustrated PDF):** [`VOYNICH_QUICK_STORY_EN.pdf`](VOYNICH_QUICK_STORY_EN.pdf) (also [`VOYNICH_QUICK_STORY_EN.md`](VOYNICH_QUICK_STORY_EN.md) & [`public_edition/VOYNICH_QUICK_STORY_EN.html`](public_edition/VOYNICH_QUICK_STORY_EN.html))
 - **Français canadien (PDF illustré de 5 pages) :** [`VOYNICH_HISTOIRE_RAPIDE_FR_CA.pdf`](VOYNICH_HISTOIRE_RAPIDE_FR_CA.pdf) (aussi [`VOYNICH_HISTOIRE_RAPIDE_FR_CA.md`](VOYNICH_HISTOIRE_RAPIDE_FR_CA.md) et [`public_edition/VOYNICH_HISTOIRE_RAPIDE_FR_CA.html`](public_edition/VOYNICH_HISTOIRE_RAPIDE_FR_CA.html))
 
-### 2. Interactive Bilingual Magazine & Translation Portal / Portail web bilingue interactif
+### 2. Interactive Bilingual Research Publication Portal / Portail web bilingue interactif
 - **English default:** Open [`public_edition/index.html`](public_edition/index.html) directly in any browser (100% offline!).
-- **Direct Canadian French link / Lien direct en français (CA) :** Open [`public_edition/index.html#lang=fr`](public_edition/index.html#lang=fr) (or click **`Français (CA)`** in the sticky top bar to translate the entire portal live — hero, 5-minute story, 7 chapters, all 18 illustrated translations, 10 scholarship pillars, 18-phase timeline, 14 museum plates, and verification footer!).
+- **Direct Canadian French link / Lien direct en français (CA) :** Open [`public_edition/index.html#lang=fr`](public_edition/index.html#lang=fr) (or click **`Français (CA)`** in the top navigation bar to switch the entire publication live — hero, author's note, key findings, all 18 folio case studies, 3-tab methodology & verification log, 14 analytical figures, and BibTeX citation).
 
-### 3. Complete Flagship Illustrated Reports (`22–30` US Letter Pages, 14 Museum Plates)
-- **English Flagship Report (Phase 19, untouched):** [`VOYNICH_FINAL_HUMAN_REPORT.pdf`](VOYNICH_FINAL_HUMAN_REPORT.pdf)
-- **Rapport complet en français canadien (`fr-CA`) :** [`VOYNICH_RAPPORT_FINAL_FR_CA.pdf`](VOYNICH_RAPPORT_FINAL_FR_CA.pdf) (Markdown : [`VOYNICH_RAPPORT_FINAL_FR_CA.md`](VOYNICH_RAPPORT_FINAL_FR_CA.md) · HTML : [`public_edition/VOYNICH_RAPPORT_FINAL_FR_CA.html`](public_edition/VOYNICH_RAPPORT_FINAL_FR_CA.html))
+### 3. Complete Computational & Forensic Studies (`27` US Letter Pages, 14 Analytical Plates)
+- **Full Study (English):** [`VOYNICH_FINAL_HUMAN_REPORT.pdf`](VOYNICH_FINAL_HUMAN_REPORT.pdf)
+- **Étude complète en français canadien (`fr-CA`) :** [`VOYNICH_RAPPORT_FINAL_FR_CA.pdf`](VOYNICH_RAPPORT_FINAL_FR_CA.pdf) (Markdown : [`VOYNICH_RAPPORT_FINAL_FR_CA.md`](VOYNICH_RAPPORT_FINAL_FR_CA.md) · HTML : [`public_edition/VOYNICH_RAPPORT_FINAL_FR_CA.html`](public_edition/VOYNICH_RAPPORT_FINAL_FR_CA.html))
 
 ### 4. Chamber-1 Frozen Blind Technical Paper (Strictly Untouched)
 - [`FINAL_RESEARCH_PAPER_V18.pdf`](FINAL_RESEARCH_PAPER_V18.pdf) — 15-page blind zero-reference scientific paper (`RMS-z = {p5['h2_rms_z_pooled']:.4f}`, `-{p10['internal_equivocation_drop_pct']:.1f}%` equivocation drop, `0/100` fake keys accepted).
-- *(In the full workspace repository, [`atlas/translations.html`](atlas/translations.html), [`atlas/index.html`](atlas/index.html), and [`MANUSCRIPT_MONOGRAPH.pdf`](MANUSCRIPT_MONOGRAPH.pdf) provide the complete 205-page reader, 30-tab observatory, and 57-page blind monograph.)*
+- *(In the full workspace repository, [`atlas/translations.html`](atlas/translations.html), [`atlas/index.html`](atlas/index.html), and [`MANUSCRIPT_MONOGRAPH.pdf`](MANUSCRIPT_MONOGRAPH.pdf) provide the complete 205-folio technical workbench, archival observatory, and 57-page blind monograph.)*
 
 ---
 

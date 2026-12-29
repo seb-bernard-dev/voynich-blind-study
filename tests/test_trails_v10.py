@@ -68,6 +68,8 @@ class TestTrails(unittest.TestCase):
             self.assertAlmostEqual(t.exact_probability(orders,n=5),np.mean(hits))
 
     def test_saved_search_replays_on_s047(self):
+        if not (t.ROOT / "data/scans/S115.jpg").exists():
+            self.skipTest("Raw Yale scans (data/scans/) excluded from GitHub export")
         refs, boxes = t.reference()
         saved = json.loads((t.OUT/'results.json').read_text())
         self.assertEqual(boxes,saved['reference_boxes'])
@@ -85,7 +87,8 @@ class TestTrails(unittest.TestCase):
     def test_coverage_and_browser_index(self):
         with (t.OUT/'coverage.csv').open() as f:
             rows = list(csv.DictReader(f))
-        self.assertEqual([r['scan'] for r in rows],[m['scan_id'] for m in t.inventory()])
+        inv = t.inventory() if (t.ROOT / 'data/scans').is_dir() else json.loads((t.ROOT / 'data/manifest.json').read_text())['scans']
+        self.assertEqual([r['scan'] for r in rows],[m['scan_id'] for m in inv])
         self.assertEqual(sum(int(r['in_main_test']) for r in rows),204)
         viewer = json.loads((t.OUT/'viewer.js').read_text().split(' = ')[1].strip().rstrip(';'))
         retained = np.array(viewer['retained'])

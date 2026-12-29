@@ -33,7 +33,7 @@ SCRIPT_PY = ROOT / "src" / "clause_syntax_v16.py"
 OUT_JSON = ROOT / "data" / "v16" / "clause_syntax.json"
 PLATE_1 = ROOT / "data" / "v16" / "plates" / "p16_clause_syntax_grammar_tree.png"
 PLATE_2 = ROOT / "data" / "v16" / "plates" / "p16_blind_comprehension_and_wheel_cycle.png"
-REPORT_MD = ROOT / "CLAUSE_SYNTAX_AND_ROLES_V16.md"
+REPORT_MD = ROOT / "docs/phase_notes/CLAUSE_SYNTAX_AND_ROLES_V16.md"
 TEST_PY = Path(__file__).resolve()
 IH2_JSON = ROOT / "data" / "v13" / "inverse_h2.json"
 

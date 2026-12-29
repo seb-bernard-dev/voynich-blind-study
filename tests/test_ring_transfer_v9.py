@@ -21,6 +21,8 @@ class TestRingTransfer(unittest.TestCase):
         np.testing.assert_allclose(scores, direct)
 
     def test_scan_replay(self):
+        if not transfer.rings.SOURCE.exists():
+            self.skipTest('Raw Yale scans (data/scans/) excluded from GitHub export')
         saved = json.loads((transfer.rings.OUT / "transfer.json").read_text())
         current = transfer.run()
         self.assertEqual(current["S129"]["paths"], 2824)

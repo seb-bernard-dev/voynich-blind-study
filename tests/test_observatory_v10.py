@@ -15,11 +15,11 @@ from pathlib import Path
 from tests.test_atlas import _forbidden_patterns
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-ATLAS_DIR = REPO_ROOT / "atlas"
+ATLAS_DIR = REPO_ROOT / "web" / "atlas"
 ATLAS_HTML = ATLAS_DIR / "index.html"
 CURRENT_FINDINGS_HTML = ATLAS_DIR / "current_findings.html"
 PLATES_V8_V10_DIR = ATLAS_DIR / "assets" / "plates" / "v8_v10"
-FINDINGS_MD = REPO_ROOT / "FINDINGS.md"
+FINDINGS_MD = REPO_ROOT / "docs/phase_notes/FINDINGS.md"
 BUILD_ATLAS = REPO_ROOT / "src" / "build_atlas.py"
 NODE_BIN_NVM = Path("/Users/sebastienbernard/.nvm/versions/node/v22.23.4/bin/node")
 CHROME_BIN = Path("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
@@ -118,8 +118,20 @@ class TestObservatoryV10(unittest.TestCase):
         self.assertNotIn("XMLHttpRequest", cf_text)
 
         # Every relative asset and sibling page linked from current_findings.html must resolve
+        _reloc = {
+            "../monograph/MANUSCRIPT_MONOGRAPH.html": REPO_ROOT / "docs/monograph/MANUSCRIPT_MONOGRAPH.html",
+            "../FINAL_RESEARCH_PAPER_V18.pdf": REPO_ROOT / "reports/Voynich_MS408_Technical_Paper.pdf",
+            "../MANUSCRIPT_PREPRINT_V17.pdf": REPO_ROOT / "docs/phase_notes/MANUSCRIPT_PREPRINT_V17.pdf",
+        }
         for href in set(re.findall(r'(?:href|src)="([^"#]+)(?:#[^"]*)?"', cf_text)):
-            target = (ATLAS_DIR / href).resolve()
+            if href == "../MANUSCRIPT_MONOGRAPH.pdf":
+                continue
+            if href in _reloc:
+                target = _reloc[href]
+            elif href.startswith("../data/"):
+                target = (REPO_ROOT / href[3:]).resolve()
+            else:
+                target = (ATLAS_DIR / href).resolve()
             self.assertTrue(target.exists(), f"Broken link/asset in current_findings.html: {href} -> {target}")
 
     def test_03_inline_js_node_check_and_show_all_toggles(self) -> None:

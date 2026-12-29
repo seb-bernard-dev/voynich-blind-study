@@ -1,9 +1,9 @@
 {
-  "title": "Unmasking the Voynich Manuscript (Beinecke MS 408): An 18-Phase Blind Computational & Forensic Investigation (Bilingual Public Edition EN / FR-CA)",
+  "title": "Beinecke MS 408 (The Voynich Manuscript): An Independent Computational & Forensic Study (EN / FR-CA)",
   "upload_type": "publication",
   "publication_type": "report",
-  "publication_date": "2026-12-28",
-  "version": "1.0.0",
+  "publication_date": "2026-12-29",
+  "version": "1.1.0",
   "language": "eng",
   "access_right": "open",
   "license": "cc-by-4.0",
@@ -13,7 +13,7 @@
       "affiliation": "Independent Researcher (Canada)"
     }
   ],
-  "description": "<p><strong>English:</strong> An 18-phase blind computational, codicological, spectral-ink, cryptanalytic, and information-theoretic investigation of all 205 surviving folios (35,816 clean body words, 324 starred recipes, 770 isolated labels) of <em>The Voynich Manuscript</em> (<strong>Beinecke MS 408</strong>, Digital Facsimile ID <code>2002046</code>, Beinecke Rare Book and Manuscript Library, Yale University). Operating inside a strict Two-Chamber architecture (Chamber 1: 638 permanently frozen zero-reference blind tests across 80 suites; Chamber 2: bilingual English &amp; Canadian French public synthesis, scholarship concordance, and 692+ total automated tests), this work establishes a 97.22% Jaccard match to an integrated Medico-Astrological Balneo-Spagyric &amp; Apothecary Compendium (96.88% Po-Valley / Cisalpine milieu, ~1450–1510), models all 12/12 corpus invariants via a Two-Layer Compositional Script (H2, RMS-z = 0.4742), demonstrates surgical hinge excision of the 12-page Quire-8 key (7/7 FDR tests, z = +4.95), collapses internal equivocation by -81.6% (12.705 to 2.341 bits/type), proves a 6.92x Botanical Species Automorphism Barrier, and provides a 5-Gate Anti-Pareidolia Reading Verification Harness (0/100 fake keys accepted, ROC AUC = 0.999) while honestly keeping Gate 5 external archival key confirmation open.</p><p><strong>Human-Directed AI Research Experiment &amp; Local Compute Disclosure:</strong> Conceived and directed by <strong>Sébastien Bernard</strong>. Nearly all quantitative computations, spectral-ink and image forensics, 10,000-permutation BH FDR tests, Inverse-H2 peeling, Optimal Transport alignments, and 692+ automated unit tests were executed locally on Sébastien's macOS workstation in deterministic open-source <strong>Python 3.13</strong> (NumPy, SciPy, Pillow, scikit-image, NetworkX), Poppler, Node.js, and Headless Chrome. Multi-agent specialist and read-only verifier swarms were predominantly powered by Google's <strong>Gemini</strong> family (Gemini Helium, Gemini Neon, Gemini Carbon), complemented by exploratory and cross-check audit work (Phases 8–10) with <strong>OpenAI</strong> (Astra). No AI opinion or intuition was ever accepted on faith — deterministic local code, planted positive controls, and our 0/100 fake-key harness decided every verdict.</p><p><strong>Français canadien (fr-CA) :</strong> Enquête informatique et forensique à l'aveugle en 18 phases conçue et dirigée par <strong>Sébastien Bernard</strong> sur les 205 folios survivants de <em>Beinecke MS 408</em> (Bibliothèque Beinecke de livres rares et de manuscrits, Université Yale, identifiant <code>2002046</code>). Expérience de recherche IA dirigée par un humain exécutée localement sur macOS en Python 3.13 open source (NumPy, SciPy, Pillow, scikit-image, NetworkX), Poppler, Node.js et Headless Chrome, avec des essaims multi-agents propulsés principalement par Google Gemini (Gemini Helium, Gemini Neon, Gemini Carbon) et des audits croisés exploratoires (phases 8 à 10) avec OpenAI (Astra). Aucune intuition d'IA n'a été acceptée sur parole : 638 tests aveugles gelés (692+ tests au total) et un bouclier anti-paréidolie à 0 / 100 fausses clés admises (ROC AUC = 0,999) garantissent chaque résultat.</p>",
+  "description": "<p><strong>English:</strong> Beinecke MS 408 (The Voynich Manuscript): An Independent Computational &amp; Forensic Study is an 18-phase blind computational, codicological, spectral-ink, cryptanalytic, and information-theoretic study of all 205 surviving folios (35,816 clean body tokens, 324 starred recipes, 770 isolated labels) of <em>Beinecke MS 408</em> (Digital Facsimile ID <code>2002046</code>, Beinecke Rare Book and Manuscript Library, Yale University), conceived and directed by <strong>Sébastien Bernard</strong>. Conducted strictly without external transcriptions or prior Voynich literature across 638 permanently frozen automated blind unit tests, the study establishes a 97.22% Jaccard fit to a Cisalpine / Po-Valley medico-astrological bathhouse and apothecary compendium (~1450–1510, 96.88%), models all 12/12 empirical invariants with a Two-Layer Compositional Script (H2, RMS-z = 0.4742), documents surgical hinge excision of the 12-page Quire-8 key (7/7 FDR tests, z = +4.95) alongside spectral-ink proof that all 12/12 zodiac wheel month names are later foreign additions (DM = 8.81) while f.66r's left-column key is original scribe ink (DM = 2.75), reports 0/14 simple phonetic locks versus 89.5% planted recovery, collapses internal equivocation by -81.6% while proving a 7.14-bit (6.92x) botanical species automorphism barrier that keeps Gate 5 external key recovery open, and provides an Anti-Pareidolia Verification Harness admitting 0/100 fake keys (ROC AUC = 0.999). All quantitative pipelines ran locally on macOS in deterministic open-source Python 3.13 (NumPy, SciPy, Pillow, scikit-image, NetworkX) with multi-agent specialist and read-only verifier swarms predominantly powered by Google Gemini (Gemini Helium, Gemini Neon, Gemini Carbon) plus exploratory cross-check audit work (Phases 8–10) with OpenAI (Astra) under a strict zero-faith verification rule.</p><p><strong>Français canadien (fr-CA) :</strong> Beinecke MS 408 (Le manuscrit de Voynich) : Étude informatique et forensique indépendante présente une étude informatique et forensique à l'aveugle en 18 phases conçue et dirigée par <strong>Sébastien Bernard</strong> sur les 205 folios survivants de <em>Beinecke MS 408</em> (Bibliothèque Beinecke de livres rares et de manuscrits, Université Yale, identifiant <code>2002046</code>). Exécutée localement sur macOS en Python 3.13 open source (NumPy, SciPy, Pillow, scikit-image, NetworkX) avec des essaims multi-agents propulsés principalement par Google Gemini (Gemini Helium, Gemini Neon, Gemini Carbon) et des audits croisés exploratoires (phases 8 à 10) avec OpenAI (Astra), l'étude exclut toute intuition non vérifiée : 638 tests unitaires aveugles figés et un banc anti-paréidolie à 0/100 fausses clés admises (ROC AUC = 0,999) encadrent chaque résultat, tout en démontrant une barrière botanique mathématique de 7,14 bits laissant honnêtement ouverte l'étape externe de la porte 5.</p>",
   "keywords": [
     "Voynich Manuscript",
     "Beinecke MS 408",
@@ -22,7 +22,6 @@
     "Historical Forensics",
     "Information Theory",
     "Anti-Pareidolia Verification",
-    "Human-Directed AI Research",
     "Open Science",
     "Bilingual English French-Canadian"
   ],
@@ -32,7 +31,13 @@
       "relation": "isSupplementTo",
       "resource_type": "other",
       "scheme": "url"
+    },
+    {
+      "identifier": "https://voynich-blind-study.pages.dev",
+      "relation": "isDocumentedBy",
+      "resource_type": "other",
+      "scheme": "url"
     }
   ],
-  "notes": "Two-Chamber Blind Proof Vault & Local Verification: Chamber 1 (Phases 1-18; 638/638 frozen blind unit tests across 80 suites; RELEASE_SHA256_V18.txt 23/23 OK) operated under an automated zero-reference firewall and remains permanently untouched. Verify locally via `python3 -m unittest discover -s tests -v` (692+ tests) and `python3 src/reading_truth_harness_v16.py --test-key <candidate.json>`. Dual Open-Science License: MIT License for software/scripts (`src/`, `tests/`), CC BY 4.0 for reports, translations, plates, and derived JSON datasets. Yale University's raw public-domain facsimile (`2002046.pdf`) is intentionally excluded from redistribution; download directly from Yale Beinecke Digital Collections."
+  "notes": "Blind Proof Vault & Local Verification: Phases 1-18 (638/638 frozen blind unit tests across 80 suites; RELEASE_SHA256_V18.txt 23/23 OK) operated strictly without external references and remain permanently unmodified. Verify locally via `python3 -m unittest discover -s tests` and `python3 src/reading_truth_harness_v16.py --test-key <candidate.json>`. Zenodo Concept DOI: 10.5281/zenodo.25727579. Dual Open-Science License: MIT License for software/scripts (`src/`, `tests/`), CC BY 4.0 for reports, analytical plates, and derived JSON/CSV datasets. Yale University's raw public-domain facsimile (`2002046.pdf`) is intentionally excluded from redistribution; download directly from Yale Beinecke Digital Collections."
 }

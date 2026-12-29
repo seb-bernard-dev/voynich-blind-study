@@ -46,7 +46,7 @@ from tests.test_atlas import _forbidden_patterns
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SRC_SCRIPT = REPO_ROOT / "src" / "nomenclator_1500_v11.py"
-REPORT_MD = REPO_ROOT / "NOMENCLATOR_AND_ABBREVIATION_1500.md"
+REPORT_MD = REPO_ROOT / "docs/phase_notes/NOMENCLATOR_AND_ABBREVIATION_1500.md"
 THIS_TEST = Path(__file__).resolve()
 
 

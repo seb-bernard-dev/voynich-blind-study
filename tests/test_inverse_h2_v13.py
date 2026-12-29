@@ -20,7 +20,7 @@ from tests.test_atlas import _forbidden_patterns
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SRC_PY = REPO_ROOT / "src" / "inverse_h2_v13.py"
 OUT_JSON = REPO_ROOT / "data" / "v13" / "inverse_h2.json"
-REPORT_MD = REPO_ROOT / "INVERSE_H2_LAYER1_CONCEPT_DECODER_V13.md"
+REPORT_MD = REPO_ROOT / "docs/phase_notes/INVERSE_H2_LAYER1_CONCEPT_DECODER_V13.md"
 TEST_PY = Path(__file__).resolve()
 PLATE_1 = REPO_ROOT / "data" / "v13" / "plates" / "p13_inverse_h2_pipeline_and_gains.png"
 PLATE_2 = REPO_ROOT / "data" / "v13" / "plates" / "p13_layer1_formula_clusters_and_chapters.png"

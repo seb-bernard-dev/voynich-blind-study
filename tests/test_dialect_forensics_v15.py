@@ -17,7 +17,7 @@ from tests.test_atlas import _forbidden_patterns
 ROOT = Path(__file__).resolve().parent.parent
 SRC_PY = ROOT / "src" / "dialect_forensics_v15.py"
 OUT_JSON = ROOT / "data" / "v15" / "dialect_forensics.json"
-REPORT_MD = ROOT / "DIALECT_AND_COGNATE_FORENSICS_V15.md"
+REPORT_MD = ROOT / "docs/phase_notes/DIALECT_AND_COGNATE_FORENSICS_V15.md"
 PLATE_COG = ROOT / "data" / "v15" / "plates" / "p15_q0_q1_cognate_rosetta_map.png"
 PLATE_WS = ROOT / "data" / "v15" / "plates" / "p15_workshop_hands_and_residual_jsd.png"
 FLAGGED_CSV = ROOT / "data" / "v9" / "memory" / "flagged_tokens.csv"

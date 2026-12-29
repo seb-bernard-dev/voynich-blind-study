@@ -17,7 +17,7 @@ SRC_SCRIPT = REPO_ROOT / "src" / "botanical_bridge_v14.py"
 OUT_JSON = REPO_ROOT / "data" / "v14" / "botanical_bridge.json"
 PLATE_ATLAS = REPO_ROOT / "data" / "v14" / "plates" / "p14_botanical_48_morphology_atlas.png"
 PLATE_SCORECARD = REPO_ROOT / "data" / "v14" / "plates" / "p14_botanical_to_recipe_bridge_test.png"
-REPORT_MD = REPO_ROOT / "BOTANICAL_BRIDGE_HYPOTHESIS_TEST_V14.md"
+REPORT_MD = REPO_ROOT / "docs/phase_notes/BOTANICAL_BRIDGE_HYPOTHESIS_TEST_V14.md"
 TEST_SELF = Path(__file__).resolve()
 
 

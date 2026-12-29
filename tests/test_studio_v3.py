@@ -13,15 +13,15 @@ from pathlib import Path
 from tests.test_atlas import _forbidden_patterns
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-ATLAS_HTML = REPO_ROOT / "atlas" / "index.html"
-ATLAS_DIR = REPO_ROOT / "atlas"
+ATLAS_HTML = REPO_ROOT / "web" / "atlas" / "index.html"
+ATLAS_DIR = REPO_ROOT / "web" / "atlas"
 V3_PLATES_SRC = REPO_ROOT / "data" / "v3" / "plates"
 V3_PLATES_DST = ATLAS_DIR / "assets" / "plates" / "v3"
 V3_GLYPHS_DST = ATLAS_DIR / "assets" / "glyphs_v3"
-FINDINGS_MD = REPO_ROOT / "FINDINGS.md"
-GRAMMAR_MD = REPO_ROOT / "GRAMMAR_AND_LEXICON.md"
-READINGS_MD = REPO_ROOT / "DECODED_READINGS.md"
-GUIDE_MD = REPO_ROOT / "USABLE_DECIPHERMENT_GUIDE.md"
+FINDINGS_MD = REPO_ROOT / "docs/phase_notes/FINDINGS.md"
+GRAMMAR_MD = REPO_ROOT / "docs/phase_notes/GRAMMAR_AND_LEXICON.md"
+READINGS_MD = REPO_ROOT / "docs/phase_notes/DECODED_READINGS.md"
+GUIDE_MD = REPO_ROOT / "docs/phase_notes/USABLE_DECIPHERMENT_GUIDE.md"
 BUILD_SCRIPT = REPO_ROOT / "src" / "build_atlas.py"
 
 

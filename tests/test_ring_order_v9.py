@@ -45,6 +45,8 @@ class TestRing(unittest.TestCase):
         self.assertEqual(answer["at_least_as_good"],sum(v>=values[0] for v in values))
 
     def test_scan_and_export(self):
+        if not ring.SOURCE.exists():
+            self.skipTest('Raw Yale scans (data/scans/) excluded from GitHub export')
         out = ring.run()
         saved = json.loads((ring.OUT/"results.json").read_text())
         display = json.loads((ring.OUT/"viewer.js").read_text().split(" = ",1)[1].strip().rstrip(";"))

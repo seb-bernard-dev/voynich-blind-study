@@ -24,7 +24,7 @@ SRC_FILE = REPO_ROOT / "src" / "rosetta_concept_graph_v17.py"
 OUT_JSON = REPO_ROOT / "data" / "v17" / "rosetta_concept_graph.json"
 PLATE_CONCEPTS = REPO_ROOT / "data" / "v17" / "plates" / "p17_top100_concept_subclusters_and_qap.png"
 PLATE_QUIRE8 = REPO_ROOT / "data" / "v17" / "plates" / "p17_quire8_missing_key_reconstruction.png"
-REPORT_MD = REPO_ROOT / "ROSETTA_CONCEPT_GRAPH_AND_QUIRE8_V17.md"
+REPORT_MD = REPO_ROOT / "docs/phase_notes/ROSETTA_CONCEPT_GRAPH_AND_QUIRE8_V17.md"
 REF_TRUTH_JSON = REPO_ROOT / "data" / "v16" / "reading_truth_harness.json"
 TEST_FILE = Path(__file__).resolve()
 

@@ -42,7 +42,7 @@ from src.historical_genre_match import (
 from tests.test_atlas import _forbidden_patterns
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-CONTEXT_MD = REPO_ROOT / "HISTORICAL_WORKSHOP_CONTEXT.md"
+CONTEXT_MD = REPO_ROOT / "docs/phase_notes/HISTORICAL_WORKSHOP_CONTEXT.md"
 SRC_SCRIPT = REPO_ROOT / "src" / "historical_genre_match.py"
 THIS_TEST = Path(__file__).resolve()
 

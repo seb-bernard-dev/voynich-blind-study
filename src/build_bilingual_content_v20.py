@@ -86,12 +86,12 @@ YALE_ACK_FR = (
 )
 
 REPORT_TITLE_FR = (
-    "Dévoiler le manuscrit de Voynich (Beinecke MS 408) : "
-    "Ce qu'une enquête informatique et forensique à l'aveugle en 18 phases a prouvé, traduit et écarté"
+    "Beinecke MS 408 (Le manuscrit de Voynich) : "
+    "Étude informatique et forensique indépendante"
 )
 REPORT_SUBTITLE_FR = (
-    "Synthèse accessible et scientifique des 205 folios survivants, des 324 recettes étoilées, "
-    "de l'écriture compositionnelle à deux couches et de la clé perdue du cahier 8 de 12 pages"
+    "Analyse empirique de 205 folios, chronométrie des encres, "
+    "structure d'écriture à deux couches et limites statistiques d'identifiabilité"
 )
 
 T1_TAG_FR = "[T1 STRUCTURE PROUVÉE — Zéro hallucination]"
@@ -557,7 +557,7 @@ PLATES_FR: dict[str, dict[str, str]] = {
         ),
     },
     "12": {
-        "title": "Le parcours d'enquête à l'aveugle en 18 phases (0 → 638 tests vérifiés) et le dévoilement public",
+        "title": "Le parcours de vérification à l'aveugle en 18 phases (0 → 638 tests vérifiés) et la synthèse publique",
         "caption": (
             "Trajectoire méthodologique complète, de la stratigraphie brute des pixels en phase 1 (44 tests) jusqu'au théorème d'identifiabilité de Shannon "
             "en phase 18 (638 tests figés dans 80 suites), documentant chaque percée au même titre que chaque auto-vérification et réfutation honnête. "
@@ -804,7 +804,7 @@ CONCORDANCE_FR: dict[str, dict[str, str]] = {
 }
 
 # ---------------------------------------------------------------------------
-# Canadian French Translations: 18-Phase Blind Detective Timeline
+# Canadian French Translations: 18-Phase Verification Log
 # ---------------------------------------------------------------------------
 
 TIMELINE_FR: dict[int, dict[str, str]] = {
@@ -1746,126 +1746,184 @@ def build_ui_bilingual(conc: dict[str, Any]) -> dict[str, dict[str, Any]]:
 
     ui_en = {
         "html_lang": "en",
-        "page_title": "Unmasking the Voynich Manuscript (Beinecke MS 408) — Bilingual Public Edition & Human Translation Portal",
-        "brand_prefix": "BEINECKE MS 408",
-        "brand_edition": "VOYNICH BILINGUAL PUBLIC EDITION",
+        "page_title": "Beinecke MS 408 (The Voynich Manuscript): An Independent Computational & Forensic Study",
+        "brand_prefix": "Beinecke MS 408",
+        "brand_edition": "Independent Study",
         "lang_toggle_label": "Language",
         "lang_en_btn": "English",
         "lang_fr_btn": "Français (CA)",
         "nav": {
-            "quick_story": "5-Minute Story",
-            "story": "7-Chapter Story",
-            "translations": "18 Human Translations",
-            "scholarship": "10-Point Scholarship",
-            "timeline": "18-Phase Timeline",
-            "gallery": "14 Museum Plates",
-            "ai_disclosure": "AI & Local Compute",
-            "contact_archive": "Contact & Archive",
-            "verify": "Verify & Credits",
+            "author_note": "Author's Note",
+            "findings": "Findings",
+            "folios": "Folio Studies",
+            "methodology": "Methodology",
+            "reports": "Reports & Code",
         },
         "hero": {
-            "kicker": "Public Bilingual Scientific Magazine & Interactive Translation Portal",
-            "title": "Unmasking the Voynich Manuscript (Beinecke MS 408): What an 18-Phase Blind Investigation Proved, Translated & Ruled Out",
-            "title_html": "Unmasking the Voynich Manuscript (<em>Beinecke MS 408</em>): What an 18-Phase Blind Investigation Proved, Translated &amp; Ruled Out",
-            "subtitle": REPORT_SUBTITLE,
-            "director_label": "Investigation Direction",
+            "kicker": "OPEN-SCIENCE RESEARCH PUBLICATION",
+            "title": "Beinecke MS 408 (The Voynich Manuscript)",
+            "title_html": "Beinecke MS 408 (The Voynich Manuscript)",
+            "subtitle": "An Independent Computational & Forensic Study",
+            "abstract": (
+                "An empirical study of all 205 surviving folios of Beinecke MS 408, conducted across 18 automated phases "
+                "strictly without external transcriptions or prior Voynich literature. The pipeline establishes physical "
+                "stratigraphy, same-leaf ink chronometry, a two-layer compositional script architecture, and the mathematical "
+                "identifiability limits that keep rare botanical species open."
+            ),
+            "attribution_line": (
+                "Directed by Sébastien Bernard · Source facsimile: Beinecke MS 408 (ID 2002046), "
+                "Beinecke Rare Book and Manuscript Library, Yale University"
+            ),
+            "director_label": "Project Direction",
             "director_credit": DIRECTION_CREDIT_EN,
             "director_note": (
-                f"Two-Chamber Methodological Firewall: Phases 1–18 ({corp['blind_tests_total']} frozen blind tests) "
-                "strictly untouched; Public Edition opens official attribution, 5-minute stories, fluent bilingual translations & century-of-scholarship concordance."
+                f"Blind Zero-Reference Analysis: Phases 1–18 ({corp['blind_tests_total']} frozen blind tests) "
+                "remain untouched; this public edition provides Yale Beinecke attribution, bilingual reports, and prior scholarship comparisons."
             ),
-            "source_label": "Official Source Manuscript & Institutional Steward",
+            "source_label": "Source Facsimile & Institutional Steward",
             "source_title": 'Beinecke MS 408 ("The Voynich Manuscript")',
             "source_repo": "Beinecke Rare Book and Manuscript Library, Yale University",
             "source_id_label": "Digital Facsimile ID",
             "yale_acknowledgment": attr["acknowledgment_statement"],
+            "quiet_links": [
+                {"label": "GitHub Repository", "href": "https://github.com/seb-bernard-dev/voynich-blind-study"},
+                {"label": "Zenodo DOI (10.5281/zenodo.25727580)", "href": "https://doi.org/10.5281/zenodo.25727580"},
+                {"label": "Yale Digital Collection", "href": BEINECKE_URL},
+            ],
         },
         "cta_buttons": [
-            {"id": "quick_story_en_pdf", "label": "5-Min Quick Story (EN PDF)", "href": "../VOYNICH_QUICK_STORY_EN.pdf", "style": "emerald"},
-            {"id": "quick_story_fr_pdf", "label": "Histoire en 5 min (FR-CA PDF)", "href": "../VOYNICH_HISTOIRE_RAPIDE_FR_CA.pdf", "style": "emerald"},
-            {"id": "report_en_pdf", "label": "Full Illustrated Report (EN PDF)", "href": "../VOYNICH_FINAL_HUMAN_REPORT.pdf", "style": "primary"},
-            {"id": "report_fr_pdf", "label": "Rapport complet (FR-CA PDF)", "href": "../VOYNICH_RAPPORT_FINAL_FR_CA.pdf", "style": "primary"},
-            {"id": "pictorial_reader", "label": "205-Page Pictorial Reader", "href": "../atlas/translations.html", "style": "secondary"},
-            {"id": "blind_observatory", "label": "30-Tab Blind Observatory", "href": "../atlas/index.html", "style": "secondary"},
-            {"id": "blind_paper_pdf", "label": "15-Page Blind Paper (PDF)", "href": "../FINAL_RESEARCH_PAPER_V18.pdf", "style": "secondary"},
-            {"id": "blind_monograph_pdf", "label": "57-Page Blind Monograph (PDF)", "href": "../MANUSCRIPT_MONOGRAPH.pdf", "style": "secondary"},
+            {"id": "report_en_pdf", "label": "Read Full Study (PDF, 27 pp.)", "href": "../VOYNICH_FINAL_HUMAN_REPORT.pdf", "style": "primary"},
+            {"id": "quick_story_en_pdf", "label": "5-Minute Executive Summary (PDF, 5 pp.)", "href": "../VOYNICH_QUICK_STORY_EN.pdf", "style": "secondary"},
         ],
         "kpi_cards": [
-            {"value": f"{corp['total_content_scans']} / {corp['clean_starred_recipes']}", "label": "Surviving Folios & Starred Recipes"},
-            {"value": f"{corp['clean_body_tokens']:,}", "label": "Audited Clean Body Words"},
-            {"value": f"{corp['blind_tests_total']} / {corp['blind_tests_total']}", "label": "Frozen Blind Tests Passing"},
-            {"value": f"RMS-z {p5['h2_rms_z_pooled']:.4f}", "label": "Two-Layer H2 Exact Match"},
-            {"value": f"-{p10['internal_equivocation_drop_pct']:.1f}%", "label": "Token Uncertainty Eliminated"},
-            {"value": f"{p10['fake_false_positives']} / {p10['fake_keys_tested']}", "label": f"Fake Keys Accepted (AUC {p10['harness_roc_auc']:.3f})"},
+            {"value": str(corp["total_content_scans"]), "label": "Folios Analyzed"},
+            {"value": f"{corp['clean_body_tokens']:,}", "label": "Clean Tokens"},
+            {"value": str(corp["blind_tests_total"]), "label": "Blind Verification Tests"},
+            {"value": f"{p10['fake_false_positives']} / {p10['fake_keys_tested']}", "label": "Fake-Key False Positives"},
         ],
         "sections": {
-            "quick_story": {
-                "kicker": "Start Here · Zero-Jargon Express Edition",
-                "title": "The 5-Minute Story for Everyone",
-                "subtitle": "New to the Voynich Manuscript? Read the whole detective adventure in five minutes — zero heavy math, real manuscript recipes, and crystal-clear honesty about what is still locked.",
+            "author_note": {
+                "kicker": "Foreword",
+                "title": "A Note from the Author",
+                "subtitle": "Personal perspective and scope of this independent study.",
             },
-            "story": {
-                "kicker": "Part I · The Detective Narrative",
-                "title": "Seven Chapters from Raw Calfskin Pixels to Mathematical Identifiability",
-                "subtitle": "Every headline claim links directly to an audited Phase 1–18 statistical proof plate. Click any plate to open full-resolution lightbox zoom.",
+            "findings": {
+                "kicker": "01 · Empirical Results",
+                "title": "Key Findings & Honest Limits",
+                "subtitle": "Six primary results established directly from raw digital facsimiles under strict false-discovery control, alongside verified mathematical limits.",
+                "plates_disclosure": "Browse all 14 analytical figures",
             },
-            "translations": {
-                "kicker": "Part II · Real Illustrated Translations",
-                "title": "Interactive 18-Passage Human Translation Explorer (All 5 Sections + 5 Starred Recipes)",
-                "subtitle": "Filter by section or search instantly. Every card displays authentic Beinecke MS 408 facsimiles, inline cited plant/jar/wheel miniatures, [T1] Proven Operational English, and [T3] Experimental ~1500 Guild Readings with exact Shannon equivocation bounds.",
+            "folios": {
+                "kicker": "02 · Folio Case Studies",
+                "title": "Selected Folio Case Studies",
+                "subtitle": "Each study separates Verified Structural Patterns [T1] from Exploratory Apothecary Hypotheses [T3] with explicit Shannon uncertainty bounds and zero invented botanical species names.",
             },
-            "scholarship": {
-                "kicker": "Part III · Objective Historical Cross-Reference",
-                "title": "Blind Discovery vs. One Century of Voynich Scholarship (10 Pillars)",
-                "subtitle": "Filter by outcome to inspect where our blind 18-phase pipeline independently converged with prior work, settled 50-year debates, or refuted classic hypotheses.",
+            "methodology": {
+                "kicker": "03 · Context & Verification",
+                "title": "Historical Context & Methodology",
+                "subtitle": "Compare blind empirical measurements against prior Voynich scholarship, inspect our local Python 3.13 and multi-agent AI methodology, or audit all 18 automated phases.",
+                "tablist_label": "Historical context and methodology sections",
+                "tabs": [
+                    {"id": "scholarship", "label": "Prior Scholarship Comparison (10 Topics)"},
+                    {"id": "ai", "label": "Python 3.13 & AI Methodology"},
+                    {"id": "log", "label": "18-Phase Verification Log"},
+                ],
             },
-            "timeline": {
-                "kicker": "Part IV · Methodological Audit Trail",
-                "title": "The 18-Phase Blind Detective Timeline (44 → 638 Verified Tests)",
-                "subtitle": "Every phase's primary breakthrough paired alongside its honest falsifications and self-audits inside the permanently frozen Chamber-1 blind proof vault.",
-            },
-            "gallery": {
-                "kicker": "Part V · Visual Proof Vault",
-                "title": "Complete 14-Plate Museum Gallery (Click Any Plate to Zoom)",
-                "subtitle": "All four synthesis plates paired with ten cornerstone proof plates from Phases 1–18.",
-            },
-            "ai_disclosure": {
-                "kicker": "Part VI · Open Methodology & AI Attribution",
-                "title": "Human-Directed AI Research Experiment, Local Compute & Multi-Agent Methodology Disclosure",
-                "subtitle": "Full scientific transparency on Sébastien Bernard's direction, deterministic local macOS Python 3.13 compute, multi-agent AI swarms, and zero-faith verification.",
-            },
-            "contact_archive": {
-                "kicker": "Part VII · Contact & Open-Science Archive",
-                "title": "Contact & Open-Science Archive",
-                "subtitle": "Published as a quiet, read-only open-science exploration — all code, verification suites, and archival records remain freely accessible.",
+            "reports": {
+                "kicker": "04 · Publications & Reproducibility",
+                "title": "Reports, Reproducible Code & Contact",
+                "subtitle": "Download active-language PDF reports, cite via BibTeX, run independent verification suites locally, or correspond directly with the author.",
             },
         },
+        "reports": {
+            "publications_heading": "Publications & Technical Tools",
+            "publications_intro": "All PDF reports, underlying data tables, and technical workbenches run offline with zero external dependencies.",
+            "documents": [
+                {
+                    "title": "Full Computational & Forensic Study",
+                    "meta": "English · 27 pp. · 14 analytical plates",
+                    "href": "../VOYNICH_FINAL_HUMAN_REPORT.pdf",
+                    "action_label": "PDF (27 pp.)",
+                    "alt_href": "VOYNICH_FINAL_HUMAN_REPORT.html",
+                    "alt_label": "HTML",
+                },
+                {
+                    "title": "Five-Minute Executive Summary",
+                    "meta": "English · 5 pp. · Illustrated overview",
+                    "href": "../VOYNICH_QUICK_STORY_EN.pdf",
+                    "action_label": "PDF (5 pp.)",
+                    "alt_href": "VOYNICH_QUICK_STORY_EN.html",
+                    "alt_label": "HTML",
+                },
+                {
+                    "title": "Blind Zero-Reference Technical Paper",
+                    "meta": "Chamber 1 frozen technical paper · 15 pp.",
+                    "href": "../FINAL_RESEARCH_PAPER_V18.pdf",
+                    "action_label": "PDF (15 pp.)",
+                    "alt_href": "",
+                    "alt_label": "",
+                },
+                {
+                    "title": "Archival Blind Monograph",
+                    "meta": "Chamber 1 complete 18-chapter monograph · 57 pp.",
+                    "href": "../MANUSCRIPT_MONOGRAPH.pdf",
+                    "action_label": "Monograph Archive",
+                    "alt_href": "",
+                    "alt_label": "",
+                },
+            ],
+            "workbench_label": "205-Folio Structural Workbench (Technical)",
+            "workbench_href": "../atlas/translations.html",
+            "workbench_note": "Inspect all 205 folios, 324 starred recipes, and test candidate glossaries against the 5-Gate Anti-Pareidolia Harness.",
+            "observatory_label": "Archival Blind Observatory (Technical)",
+            "observatory_href": "../atlas/index.html",
+            "citation_heading": "Citation, Local Verification & Contact",
+            "bibtex_label": "BibTeX Citation",
+            "copy_btn": "Copy BibTeX",
+            "copied_tip": "Copied",
+            "copy_failed_tip": "Copy manually",
+            "cli_label": "Verify Locally (Python 3.13)",
+            "cli_tests": "python3 -m unittest discover -s tests -v",
+            "cli_sha": "shasum -a 256 -c PUBLIC_RELEASE_SHA256_V20.txt",
+            "contact_heading": "Direct Contact & Permanent Links",
+            "contact_note": "Published as a quiet, read-only open-science record with zero trackers or comments. Constructive critiques, independent verification runs, and scholarly correspondence are welcome.",
+            "email_label": "sbernard-qc@proton.me",
+            "email_href": "mailto:sbernard-qc@proton.me",
+            "linkedin_label": "LinkedIn",
+            "github_label": "GitHub",
+            "github_href": "https://github.com/seb-bernard-dev/voynich-blind-study",
+            "zenodo_label": "Zenodo DOI",
+            "zenodo_href": "https://doi.org/10.5281/zenodo.25727580",
+            "yale_label": "Yale Beinecke MS 408",
+            "yale_href": BEINECKE_URL,
+        },
         "contact_archive": {
-            "badge": "READ-ONLY MUSEUM EXHIBIT · OPEN SCIENCE",
+            "badge": "OPEN SCIENCE · READ-ONLY ARCHIVE",
             "heading": "Direct Contact & Permanent Open Archive",
-            "note": "This site is published as a quiet, read-only open-science exploration with zero ads, zero trackers, and no embedded comment moderation. For constructive feedback, independent verification runs, scholarly correspondence, or media inquiries, please reach out directly or inspect the open repository and permanent archive below.",
+            "note": "Published as a quiet, read-only open-science record with zero ads, zero trackers, and no embedded comment moderation.",
             "email_label": "Email Sébastien Bernard (sbernard-qc@proton.me)",
             "email_href": "mailto:sbernard-qc@proton.me",
             "github_label": "GitHub Repository (Code & 692+ Tests)",
             "github_href": "https://github.com/seb-bernard-dev/voynich-blind-study",
-            "key_tester_label": "Interactive Key-Tester (CR238)",
-            "key_tester_href": "../atlas/translations.html#recipe=CR238&cand=1",
-            "zenodo_label": "Zenodo Archive (CERN)",
-            "zenodo_href": "https://zenodo.org/",
-            "linkedin_label": "LinkedIn Profile",
+            "key_tester_label": "205-Folio Structural Workbench (Technical)",
+            "key_tester_href": "../atlas/translations.html",
+            "zenodo_label": "Zenodo DOI (10.5281/zenodo.25727580)",
+            "zenodo_href": "https://doi.org/10.5281/zenodo.25727580",
+            "linkedin_label": "LinkedIn",
         },
         "filters": {
             "sections": {
-                "ALL": "All 18",
-                "SEC1_HERBAL": "Herbal (3)",
-                "SEC2_WHEELS": "Astronomical Wheels (3)",
-                "SEC3_BATHHOUSE": "Bathhouse (3)",
-                "SEC4_ROSETTES_KEYFRAME": "Rosettes & 66r Key (2)",
-                "SEC5_PHARMACY": "Pharmaceutical Jars (2)",
-                "SEC6_RECIPES": "Starred Recipes (5)",
+                "FEATURED": "Featured (4)",
+                "ALL": "All (18)",
+                "SEC1_HERBAL": "Herbal",
+                "SEC2_WHEELS": "Astronomical",
+                "SEC3_BATHHOUSE": "Balneological",
+                "SEC4_ROSETTES_KEYFRAME": "Rosettes & Key",
+                "SEC5_PHARMACY": "Pharmaceutical",
+                "SEC6_RECIPES": "Starred Recipes",
             },
             "verdicts": {
-                "ALL": "All 10 Pillars",
+                "ALL": "All 10 Topics",
                 "INDEPENDENT CONVERGENCE": "Independent Convergence",
                 "DEBATE SETTLED": "Debate Settled",
                 "DECISIVE BREAKTHROUGH": "Decisive Breakthrough",
@@ -1882,12 +1940,15 @@ def build_ui_bilingual(conc: dict[str, Any]) -> dict[str, dict[str, Any]]:
                 "Epoch VI": "Epoch VI: Final Proof",
             },
         },
-        "search_placeholder": "Search folio, recipe, herb, bath, DM...",
-        "search_aria": "Search 18 passages",
-        "no_results_text": "No passages match the current filter. Clear the search box or select All 18.",
-        "counter_passages_tpl": "Showing {shown} / {total} passages",
-        "counter_pillars_tpl": "Showing {shown} / {total} pillars",
+        "search_placeholder": "Search all 18 folios, recipes, terms...",
+        "search_aria": "Search all 18 folio case studies",
+        "no_results_text": "No folio case studies match the current filter. Clear the search box or select All (18).",
+        "counter_featured_tpl": "Showing {shown} featured of {total} case studies",
+        "counter_passages_tpl": "Showing {shown} / {total} case studies",
+        "counter_pillars_tpl": "Showing {shown} / {total} topics",
         "counter_timeline_tpl": "Showing {shown} / {total} phases (638 blind tests total)",
+        "show_all_folios_btn": "Show all 18 case studies",
+        "show_featured_folios_btn": "Return to Featured (4)",
         "passage_card_labels": {
             "folio_label": "Folio",
             "word_label": "word",
@@ -1895,44 +1956,48 @@ def build_ui_bilingual(conc: dict[str, Any]) -> dict[str, dict[str, Any]]:
             "verb_label": "verb",
             "verbs_label": "verbs",
             "thermal_label": "thermal",
+            "t1_heading": "Verified Structural Pattern [T1]",
+            "t3_heading": "Exploratory Apothecary Hypothesis [T3]",
+            "steps_disclosure": "Clause-by-clause breakdown & forensic evidence",
+            "terms_disclosure": "Matched candidate terms & equivocation",
             "forensic_highlights_label": "Forensic Highlights:",
-            "uncertainty_meter_label": "Honest Uncertainty Meter:",
+            "uncertainty_meter_label": "Shannon Uncertainty:",
             "mean_h_label": "Mean H =",
             "bits_label": "bits",
             "equiv_per_stem_label": "equiv./stem",
             "top300_match_label": "Top-300 match",
-            "species_barrier_label": "-bit Species Barrier",
+            "species_barrier_label": "-bit species barrier",
             "col_term": "Candidate Term",
             "col_gloss": "Gloss",
             "col_category": "Category",
             "col_h": "H",
             "col_cnt": "Cnt",
-            "zoom_hint": "Click to zoom",
+            "zoom_hint": "Inspect figure",
             "t1_tag": T1_TAG,
             "t3_tag": T3_TAG,
         },
         "table_headers": {
-            "scholarship": ["#", "Debate Pillar & Verdict", "Classical Scholarship (1912–Present)", "Blind 18-Phase Proof", "Convergence vs. Advance"],
-            "timeline": ["Phase", "Milestone & Epoch", "Primary Breakthrough", "Honest Falsification / Self-Audit", "Tests (+Δ/Σ)"],
-            "ink_forensics": ["Forensic Marginalia / Key Site", "Folio(s)", "DM_ink", "DM_nib", "DM_joint", "Phase 17 Verdict"],
-            "workflow": ["Workflow Stage", "Surviving Folios", "Op / Nom", "Proven Functional Role & Cross-Section Links [T1]"],
+            "scholarship": ["#", "Topic & Outcome", "Prior Scholarship (1912–Present)", "Blind 18-Phase Evidence", "Assessment"],
+            "timeline": ["Phase", "Milestone & Epoch", "Verified Result", "Falsification & Self-Audit", "Tests (+Δ/Σ)"],
+            "ink_forensics": ["Marginalia / Key Site", "Folio(s)", "DM_ink", "DM_nib", "DM_joint", "Phase 17 Verdict"],
+            "workflow": ["Workflow Stage", "Surviving Folios", "Op / Nom", "Verified Functional Role & Cross-Section Links [T1]"],
             "equivocation": ["Stage", "Internal Constraint Layer Added", "H_tok (bits/tok)", "Reduction", "Act V < 1.0 bit"],
         },
         "lightbox": {
-            "default_title": "Beinecke MS 408 Plate",
-            "close_btn": "Close (ESC)",
-            "zoom_hint": "Click to zoom",
+            "default_title": "Beinecke MS 408 Analytical Figure",
+            "close_btn": "Close",
+            "zoom_hint": "Inspect figure",
             "figure_prefix": "Figure",
             "fig_short": "Fig.",
         },
         "footer": {
-            "yale_title": "Yale Beinecke Library Attribution & Acknowledgments",
+            "yale_title": "Institutional Attribution",
             "yale_text": attr["acknowledgment_statement"],
             "source_label": "Source Manuscript:",
-            "direction_label": "Direction Credit:",
-            "library_title": "Offline Library & Reproducible Verification",
-            "verify_tests_label": "Run full test verification:",
-            "verify_sha_label": "Check SHA-256 manifest:",
+            "direction_label": "Project Direction:",
+            "library_title": "Open-Science Record",
+            "verify_tests_label": "Test suite:",
+            "verify_sha_label": "SHA-256 manifest:",
             "verify_cmd_tests": "python3 -m unittest discover -s tests -v",
             "verify_cmd_sha": "shasum -a 256 -c PUBLIC_RELEASE_SHA256_V20.txt",
         },
@@ -1940,126 +2005,183 @@ def build_ui_bilingual(conc: dict[str, Any]) -> dict[str, dict[str, Any]]:
 
     ui_fr = {
         "html_lang": "fr-CA",
-        "page_title": "Dévoiler le manuscrit de Voynich (Beinecke MS 408) — Édition publique bilingue et portail de traductions",
-        "brand_prefix": "BEINECKE MS 408",
-        "brand_edition": "ÉDITION PUBLIQUE BILINGUE DU VOYNICH",
+        "page_title": "Beinecke MS 408 (Le manuscrit de Voynich) : Étude informatique et forensique indépendante",
+        "brand_prefix": "Beinecke MS 408",
+        "brand_edition": "Étude indépendante",
         "lang_toggle_label": "Langue",
         "lang_en_btn": "English",
         "lang_fr_btn": "Français (CA)",
         "nav": {
-            "quick_story": "Histoire en 5 min",
-            "story": "Récit en 7 chapitres",
-            "translations": "18 traductions",
-            "scholarship": "10 débats historiques",
-            "timeline": "Parcours en 18 phases",
-            "gallery": "14 planches",
-            "ai_disclosure": "IA et calcul local",
-            "contact_archive": "Contact et archives",
-            "verify": "Crédits et vérification",
+            "author_note": "Mot de l'auteur",
+            "findings": "Résultats",
+            "folios": "Études de folios",
+            "methodology": "Méthodologie",
+            "reports": "Rapports et code",
         },
         "hero": {
-            "kicker": "Magazine scientifique public bilingue et portail interactif de traductions",
-            "title": REPORT_TITLE_FR,
-            "title_html": "Dévoiler le manuscrit de Voynich (<em>Beinecke MS 408</em>) : Ce qu'une enquête informatique et forensique à l'aveugle en 18 phases a prouvé, traduit et écarté",
-            "subtitle": REPORT_SUBTITLE_FR,
-            "director_label": "Direction de l'enquête",
+            "kicker": "PUBLICATION DE RECHERCHE EN SCIENCE OUVERTE",
+            "title": "Beinecke MS 408 (Le manuscrit de Voynich)",
+            "title_html": "Beinecke MS 408 (Le manuscrit de Voynich)",
+            "subtitle": "Étude informatique et forensique indépendante",
+            "abstract": (
+                "Analyse empirique des 205 folios survivants de Beinecke MS 408, menée sur 18 phases automatisées "
+                "strictement à l'aveugle sans transcription externe ni littérature antérieure. L'étude établit la "
+                "stratigraphie physique, la chronométrie des encres sur un même feuillet, l'architecture d'écriture "
+                "compositionnelle à deux couches et les limites mathématiques d'identifiabilité laissant ouvertes les espèces botaniques rares."
+            ),
+            "attribution_line": (
+                f"Dirigé par Sébastien Bernard · Fac-similé source : Beinecke MS 408 (ID 2002046), {YALE_REPO_FR}"
+            ),
+            "director_label": "Direction du projet",
             "director_credit": DIRECTION_CREDIT_FR,
             "director_note": (
-                f"Pare-feu méthodologique à deux chambres : les phases 1 à 18 ({corp['blind_tests_total']} tests à l'aveugle figés) "
-                "demeurent strictement intactes ; l'édition publique ouvre les crédits officiels, les récits express en 5 minutes, les traductions bilingues et la concordance historique."
+                f"Analyse à l'aveugle sans référence externe : les phases 1 à 18 ({corp['blind_tests_total']} tests à l'aveugle figés) "
+                "demeurent intactes ; cette édition publique fournit l'attribution officielle de Yale, les rapports bilingues et la comparaison historiographique."
             ),
-            "source_label": "Manuscrit source officiel et institution dépositaire",
+            "source_label": "Fac-similé source et institution dépositaire",
             "source_title": "Beinecke MS 408 (« Le manuscrit de Voynich »)",
             "source_repo": YALE_REPO_FR,
             "source_id_label": "Identifiant de fac-similé numérique",
             "yale_acknowledgment": YALE_ACK_FR,
+            "quiet_links": [
+                {"label": "Dépôt GitHub", "href": "https://github.com/seb-bernard-dev/voynich-blind-study"},
+                {"label": "DOI Zenodo (10.5281/zenodo.25727580)", "href": "https://doi.org/10.5281/zenodo.25727580"},
+                {"label": "Collection numérique de Yale", "href": BEINECKE_URL},
+            ],
         },
         "cta_buttons": [
-            {"id": "quick_story_fr_pdf", "label": "Histoire en 5 min (PDF FR-CA)", "href": "../VOYNICH_HISTOIRE_RAPIDE_FR_CA.pdf", "style": "emerald"},
-            {"id": "quick_story_en_pdf", "label": "Histoire en 5 min (PDF anglais)", "href": "../VOYNICH_QUICK_STORY_EN.pdf", "style": "emerald"},
-            {"id": "report_fr_pdf", "label": "Rapport complet (PDF FR-CA)", "href": "../VOYNICH_RAPPORT_FINAL_FR_CA.pdf", "style": "primary"},
-            {"id": "report_en_pdf", "label": "Rapport complet (PDF anglais)", "href": "../VOYNICH_FINAL_HUMAN_REPORT.pdf", "style": "primary"},
-            {"id": "pictorial_reader", "label": "Lecteur illustré de 205 pages", "href": "../atlas/translations.html", "style": "secondary"},
-            {"id": "blind_observatory", "label": "Observatoire scientifique (30 onglets)", "href": "../atlas/index.html", "style": "secondary"},
-            {"id": "blind_paper_pdf", "label": "Article technique aveugle (15 p., PDF)", "href": "../FINAL_RESEARCH_PAPER_V18.pdf", "style": "secondary"},
-            {"id": "blind_monograph_pdf", "label": "Monographie aveugle (57 p., PDF)", "href": "../MANUSCRIPT_MONOGRAPH.pdf", "style": "secondary"},
+            {"id": "report_fr_pdf", "label": "Lire l'étude complète (PDF, 27 p.)", "href": "../VOYNICH_RAPPORT_FINAL_FR_CA.pdf", "style": "primary"},
+            {"id": "quick_story_fr_pdf", "label": "Synthèse en 5 minutes (PDF, 5 p.)", "href": "../VOYNICH_HISTOIRE_RAPIDE_FR_CA.pdf", "style": "secondary"},
         ],
         "kpi_cards": [
-            {"value": f"{corp['total_content_scans']} / {corp['clean_starred_recipes']}", "label": "Folios survivants et recettes étoilées"},
-            {"value": _fr_num(corp["clean_body_tokens"]), "label": "Mots propres vérifiés"},
-            {"value": f"{corp['blind_tests_total']} / {corp['blind_tests_total']}", "label": "Tests à l'aveugle figés réussis"},
-            {"value": f"RMS-z {_fr_num(p5['h2_rms_z_pooled'], 4)}", "label": "Accord exact du moteur H2"},
-            {"value": f"-{_fr_num(p10['internal_equivocation_drop_pct'], 1)} %", "label": "Incertitude lexicale éliminée"},
-            {"value": f"{p10['fake_false_positives']} / {p10['fake_keys_tested']}", "label": f"Fausses clés acceptées (AUC {_fr_num(p10['harness_roc_auc'], 3)})"},
+            {"value": str(corp["total_content_scans"]), "label": "Folios analysés"},
+            {"value": _fr_num(corp["clean_body_tokens"]), "label": "Mots propres"},
+            {"value": str(corp["blind_tests_total"]), "label": "Tests de vérification à l'aveugle"},
+            {"value": f"{p10['fake_false_positives']} / {p10['fake_keys_tested']}", "label": "Fausses clés admises"},
         ],
         "sections": {
-            "quick_story": {
-                "kicker": "Commencez ici · Édition express sans jargon",
-                "title": "L'histoire en 5 minutes pour tous",
-                "subtitle": "Vous découvrez le manuscrit de Voynich? Lisez toute notre enquête de détectives en cinq minutes : zéro jargon lourd, deux vraies recettes du codex et une transparence totale sur le dernier secret.",
+            "author_note": {
+                "kicker": "Avant-propos",
+                "title": "Mot de l'auteur",
+                "subtitle": "Perspective personnelle et portée de cette étude indépendante.",
             },
-            "story": {
-                "kicker": "Partie I · Le récit de l'enquête",
-                "title": "Sept chapitres, des pixels du parchemin jusqu'au théorème de Shannon",
-                "subtitle": "Chaque affirmation majeure renvoie à une planche de preuve vérifiée des phases 1 à 18. Cliquez sur une planche pour l'agrandir en haute résolution.",
+            "findings": {
+                "kicker": "01 · Résultats empiriques",
+                "title": "Résultats clés et limites établies",
+                "subtitle": "Six résultats principaux mesurés directement sur les fac-similés numériques sous contrôle du taux de faux positifs, accompagnés des limites mathématiques prouvées.",
+                "plates_disclosure": "Parcourir les 14 figures analytiques",
             },
-            "translations": {
-                "kicker": "Partie II · Vraies traductions illustrées",
-                "title": "Explorateur interactif des 18 passages traduits (5 sections + 5 recettes étoilées)",
-                "subtitle": "Filtrez par section ou recherchez instantanément. Chaque fiche associe les vrais fac-similés de Beinecke MS 408, les vignettes citées, la lecture opérationnelle prouvée [T1] et la surcouche expérimentale d'atelier vers 1500 [T3] avec ses bornes exactes d'incertitude.",
+            "folios": {
+                "kicker": "02 · Études de folios",
+                "title": "Études de cas sur folios choisis",
+                "subtitle": "Chaque étude sépare la structure opérationnelle vérifiée [T1] de l'hypothèse exploratoire d'apothicaire [T3], avec bornes exactes de Shannon et zéro nom d'espèce botanique inventé.",
             },
-            "scholarship": {
-                "kicker": "Partie III · Recoupement historique objectif",
-                "title": "Découverte à l'aveugle contre un siècle d'études sur le Voynich (10 piliers)",
-                "subtitle": "Filtrez par verdict pour voir où notre enquête à l'aveugle en 18 phases a rejoint la recherche existante, tranché des débats vieux de 50 ans ou réfuté des hypothèses célèbres.",
+            "methodology": {
+                "kicker": "03 · Contexte et vérification",
+                "title": "Contexte historique et méthodologie",
+                "subtitle": "Comparez nos mesures à l'aveugle à l'historiographie du Voynich, examinez notre méthodologie Python 3.13 et IA, ou parcourez le journal des 18 phases.",
+                "tablist_label": "Sections de contexte historique et méthodologie",
+                "tabs": [
+                    {"id": "scholarship", "label": "Comparaison historiographique (10 thèmes)"},
+                    {"id": "ai", "label": "Méthodologie Python 3.13 et IA"},
+                    {"id": "log", "label": "Journal de vérification (18 phases)"},
+                ],
             },
-            "timeline": {
-                "kicker": "Partie IV · Journal de vérification méthodologique",
-                "title": "Le parcours d'enquête à l'aveugle en 18 phases (44 → 638 tests vérifiés)",
-                "subtitle": "Chaque percée majeure présentée côte à côte avec ses réfutations et auto-vérifications honnêtes dans le coffre-fort figé de la chambre 1.",
-            },
-            "gallery": {
-                "kicker": "Partie V · Galerie visuelle des preuves",
-                "title": "Galerie complète des 14 planches de musée (cliquez pour agrandir)",
-                "subtitle": "Les quatre grandes planches de synthèse accompagnées de dix planches de preuve clés tirées des phases 1 à 18.",
-            },
-            "ai_disclosure": {
-                "kicker": "Partie VI · Méthodologie ouverte et attribution IA",
-                "title": "Expérience de recherche IA dirigée par un humain, calcul local et méthodologie multi-agents",
-                "subtitle": "Transparence scientifique complète sur la direction de Sébastien Bernard, l'exécution locale déterministe sous macOS et Python 3.13, les essaims multi-agents IA et la vérification sans compromis.",
-            },
-            "contact_archive": {
-                "kicker": "Partie VII · Contact et archives ouvertes",
-                "title": "Contact et archives en science ouverte",
-                "subtitle": "Publié comme une exposition numérique sobre en lecture seule — tout le code, les suites de vérification et les dépôts archivistiques demeurent librement accessibles.",
+            "reports": {
+                "kicker": "04 · Publications et reproductibilité",
+                "title": "Rapports, code reproductible et contact",
+                "subtitle": "Téléchargez les rapports PDF en français canadien, citez en BibTeX, exécutez la vérification localement ou écrivez directement à l'auteur.",
             },
         },
+        "reports": {
+            "publications_heading": "Publications et outils techniques",
+            "publications_intro": "Tous les rapports PDF, tableaux de données et ateliers techniques fonctionnent hors ligne sans dépendance externe.",
+            "documents": [
+                {
+                    "title": "Étude informatique et forensique complète",
+                    "meta": "Français (CA) · 27 p. · 14 planches analytiques",
+                    "href": "../VOYNICH_RAPPORT_FINAL_FR_CA.pdf",
+                    "action_label": "PDF (27 p.)",
+                    "alt_href": "VOYNICH_RAPPORT_FINAL_FR_CA.html",
+                    "alt_label": "HTML",
+                },
+                {
+                    "title": "Synthèse illustrée en cinq minutes",
+                    "meta": "Français (CA) · 5 p. · Aperçu illustré",
+                    "href": "../VOYNICH_HISTOIRE_RAPIDE_FR_CA.pdf",
+                    "action_label": "PDF (5 p.)",
+                    "alt_href": "VOYNICH_HISTOIRE_RAPIDE_FR_CA.html",
+                    "alt_label": "HTML",
+                },
+                {
+                    "title": "Article technique à l'aveugle (anglais)",
+                    "meta": "Article technique figé de la chambre 1 · 15 p.",
+                    "href": "../FINAL_RESEARCH_PAPER_V18.pdf",
+                    "action_label": "PDF (15 p.)",
+                    "alt_href": "",
+                    "alt_label": "",
+                },
+                {
+                    "title": "Monographie archivistique à l'aveugle (anglais)",
+                    "meta": "Monographie complète en 18 chapitres · 57 p.",
+                    "href": "../MANUSCRIPT_MONOGRAPH.pdf",
+                    "action_label": "Archive monographique",
+                    "alt_href": "",
+                    "alt_label": "",
+                },
+            ],
+            "workbench_label": "Atelier structural des 205 folios (technique)",
+            "workbench_href": "../atlas/translations.html",
+            "workbench_note": "Parcourez les 205 folios et les 324 recettes étoilées, et mettez tout glossaire candidat à l'épreuve du banc anti-paréidolie à 5 verrous.",
+            "observatory_label": "Observatoire archivistique à l'aveugle (technique)",
+            "observatory_href": "../atlas/index.html",
+            "citation_heading": "Citation, vérification locale et contact",
+            "bibtex_label": "Citation BibTeX",
+            "copy_btn": "Copier BibTeX",
+            "copied_tip": "Copié",
+            "copy_failed_tip": "Copier manuellement",
+            "cli_label": "Vérifier localement (Python 3.13)",
+            "cli_tests": "python3 -m unittest discover -s tests -v",
+            "cli_sha": "shasum -a 256 -c PUBLIC_RELEASE_SHA256_V20.txt",
+            "contact_heading": "Contact direct et liens permanents",
+            "contact_note": "Publié comme dossier de science ouverte sobre en lecture seule, sans pistage ni commentaires. Les critiques constructives, vérifications indépendantes et échanges scientifiques sont bienvenus.",
+            "email_label": "sbernard-qc@proton.me",
+            "email_href": "mailto:sbernard-qc@proton.me",
+            "linkedin_label": "LinkedIn",
+            "github_label": "GitHub",
+            "github_href": "https://github.com/seb-bernard-dev/voynich-blind-study",
+            "zenodo_label": "DOI Zenodo",
+            "zenodo_href": "https://doi.org/10.5281/zenodo.25727580",
+            "yale_label": "Yale Beinecke MS 408",
+            "yale_href": BEINECKE_URL,
+        },
         "contact_archive": {
-            "badge": "EXPOSITION EN LECTURE SEULE · SCIENCE OUVERTE",
+            "badge": "SCIENCE OUVERTE · ARCHIVE EN LECTURE SEULE",
             "heading": "Contact direct et archives ouvertes permanentes",
-            "note": "Ce site est publié comme une exploration en science ouverte calme et en lecture seule, sans publicité, sans pistage ni module de commentaires à modérer. Pour toute critique constructive, vérification indépendante, correspondance scientifique ou demande média, vous pouvez écrire directement ou consulter le dépôt ouvert et les archives ci-dessous.",
+            "note": "Publié comme exploration en science ouverte sobre et en lecture seule, sans publicité, sans pistage ni module de commentaires.",
             "email_label": "Écrire à Sébastien Bernard (sbernard-qc@proton.me)",
             "email_href": "mailto:sbernard-qc@proton.me",
             "github_label": "Dépôt GitHub (code et 692+ tests)",
             "github_href": "https://github.com/seb-bernard-dev/voynich-blind-study",
-            "key_tester_label": "Banc d'essai interactif de clés (CR238)",
-            "key_tester_href": "../atlas/translations.html#recipe=CR238&cand=1",
-            "zenodo_label": "Archives Zenodo (CERN)",
-            "zenodo_href": "https://zenodo.org/",
-            "linkedin_label": "Profil LinkedIn",
+            "key_tester_label": "Atelier structural des 205 folios (technique)",
+            "key_tester_href": "../atlas/translations.html",
+            "zenodo_label": "DOI Zenodo (10.5281/zenodo.25727580)",
+            "zenodo_href": "https://doi.org/10.5281/zenodo.25727580",
+            "linkedin_label": "LinkedIn",
         },
         "filters": {
             "sections": {
-                "ALL": "Tous les 18",
-                "SEC1_HERBAL": "Herbier (3)",
-                "SEC2_WHEELS": "Roues astronomiques (3)",
-                "SEC3_BATHHOUSE": "Bains thermaux (3)",
-                "SEC4_ROSETTES_KEYFRAME": "Rosettes et clé 66r (2)",
-                "SEC5_PHARMACY": "Pots d'apothicaire (2)",
-                "SEC6_RECIPES": "Recettes étoilées (5)",
+                "FEATURED": "Sélection (4)",
+                "ALL": "Tous (18)",
+                "SEC1_HERBAL": "Herbier",
+                "SEC2_WHEELS": "Astronomique",
+                "SEC3_BATHHOUSE": "Balnéologique",
+                "SEC4_ROSETTES_KEYFRAME": "Rosettes et clé",
+                "SEC5_PHARMACY": "Pharmaceutique",
+                "SEC6_RECIPES": "Recettes étoilées",
             },
             "verdicts": {
-                "ALL": "Les 10 piliers",
+                "ALL": "Les 10 thèmes",
                 "INDEPENDENT CONVERGENCE": "Convergence indépendante",
                 "DEBATE SETTLED": "Débat tranché",
                 "DECISIVE BREAKTHROUGH": "Percée décisive",
@@ -2076,12 +2198,15 @@ def build_ui_bilingual(conc: dict[str, Any]) -> dict[str, dict[str, Any]]:
                 "Epoch VI": "Époque VI : Preuve finale",
             },
         },
-        "search_placeholder": "Rechercher un folio, une recette, une plante, un bain...",
-        "search_aria": "Rechercher parmi les 18 passages",
-        "no_results_text": "Aucun passage ne correspond à ce filtre. Effacez la recherche ou sélectionnez « Tous les 18 ».",
-        "counter_passages_tpl": "Affichage de {shown} / {total} passages",
-        "counter_pillars_tpl": "Affichage de {shown} / {total} piliers",
+        "search_placeholder": "Rechercher parmi les 18 folios, recettes, termes...",
+        "search_aria": "Rechercher parmi les 18 études de folios",
+        "no_results_text": "Aucune étude de folio ne correspond à ce filtre. Effacez la recherche ou sélectionnez « Tous (18) ».",
+        "counter_featured_tpl": "Affichage de {shown} études phares sur {total}",
+        "counter_passages_tpl": "Affichage de {shown} / {total} études de cas",
+        "counter_pillars_tpl": "Affichage de {shown} / {total} thèmes",
         "counter_timeline_tpl": "Affichage de {shown} / {total} phases (638 tests à l'aveugle au total)",
+        "show_all_folios_btn": "Afficher les 18 études de cas",
+        "show_featured_folios_btn": "Revenir à la sélection (4)",
         "passage_card_labels": {
             "folio_label": "Folio",
             "word_label": "mot",
@@ -2089,8 +2214,12 @@ def build_ui_bilingual(conc: dict[str, Any]) -> dict[str, dict[str, Any]]:
             "verb_label": "verbe",
             "verbs_label": "verbes",
             "thermal_label": "therm.",
+            "t1_heading": "Structure opérationnelle vérifiée [T1]",
+            "t3_heading": "Hypothèse exploratoire d'apothicaire [T3]",
+            "steps_disclosure": "Décomposition par proposition et preuves forensiques",
+            "terms_disclosure": "Termes candidats appariés et équivocation",
             "forensic_highlights_label": "Faits forensiques marquants :",
-            "uncertainty_meter_label": "Indicateur honnête d'incertitude :",
+            "uncertainty_meter_label": "Incertitude de Shannon :",
             "mean_h_label": "H moyen =",
             "bits_label": "bits",
             "equiv_per_stem_label": "équiv./radical",
@@ -2101,38 +2230,219 @@ def build_ui_bilingual(conc: dict[str, Any]) -> dict[str, dict[str, Any]]:
             "col_category": "Catégorie",
             "col_h": "H",
             "col_cnt": "Nb",
-            "zoom_hint": "Cliquer pour agrandir",
+            "zoom_hint": "Examiner la figure",
             "t1_tag": T1_TAG_FR,
             "t3_tag": T3_TAG_FR,
         },
         "table_headers": {
-            "scholarship": ["N°", "Pilier du débat et verdict", "Recherche classique (1912–aujourd'hui)", "Preuve à l'aveugle (phases 1–18)", "Convergence et percée"],
-            "timeline": ["Phase", "Jalon et époque", "Percée principale vérifiée", "Réfutation honnête / auto-audit", "Tests (+Δ/Σ)"],
+            "scholarship": ["N°", "Thème et conclusion", "Recherche antérieure (1912–aujourd'hui)", "Preuve à l'aveugle (phases 1–18)", "Apport"],
+            "timeline": ["Phase", "Jalon et époque", "Résultat vérifié", "Réfutation et auto-audit", "Tests (+Δ/Σ)"],
             "ink_forensics": ["Site marginal ou clé étudié", "Folio(s)", "DM_ink", "DM_nib", "DM_joint", "Verdict de phase 17"],
-            "workflow": ["Étape du flux de travail", "Folios survivants", "Op / Nom", "Rôle fonctionnel prouvé et liens transversaux [T1]"],
+            "workflow": ["Étape du flux de travail", "Folios survivants", "Op / Nom", "Rôle fonctionnel vérifié et liens transversaux [T1]"],
             "equivocation": ["Étape", "Couche de contrainte interne ajoutée", "H_tok (bits/mot)", "Réduction", "Acte V < 1,0 bit"],
         },
         "lightbox": {
-            "default_title": "Planche — Beinecke MS 408",
-            "close_btn": "Fermer (ÉCHAP)",
-            "zoom_hint": "Cliquer pour agrandir",
+            "default_title": "Figure analytique — Beinecke MS 408",
+            "close_btn": "Fermer",
+            "zoom_hint": "Examiner la figure",
             "figure_prefix": "Figure",
             "fig_short": "Fig.",
         },
         "footer": {
-            "yale_title": "Attribution et remerciements — Bibliothèque Beinecke de l'Université Yale",
+            "yale_title": "Attribution institutionnelle",
             "yale_text": YALE_ACK_FR,
             "source_label": "Manuscrit source :",
             "direction_label": "Direction du projet :",
-            "library_title": "Bibliothèque hors ligne et vérification reproductible",
-            "verify_tests_label": "Lancer toute la suite de tests :",
-            "verify_sha_label": "Vérifier l'intégrité SHA-256 :",
+            "library_title": "Dossier en science ouverte",
+            "verify_tests_label": "Suite de tests :",
+            "verify_sha_label": "Empreintes SHA-256 :",
             "verify_cmd_tests": "python3 -m unittest discover -s tests -v",
             "verify_cmd_sha": "shasum -a 256 -c PUBLIC_RELEASE_SHA256_V20.txt",
         },
     }
 
     return {"en": ui_en, "fr_ca": ui_fr}
+
+
+# ---------------------------------------------------------------------------
+# Six Curated Key Findings Cards for Editorial Web Publication (`en` & `fr_ca`)
+# ---------------------------------------------------------------------------
+
+
+def build_findings_6_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:
+    vm = conc["verified_metrics"]
+    p2 = vm["pillar_2_production"]
+    p3 = vm["pillar_3_currier_scribes"]
+    p4 = vm["pillar_4_script_featural"]
+    p5 = vm["pillar_5_hoax_vs_h2"]
+    p6 = vm["pillar_6_excised_quire8"]
+    p7 = vm["pillar_7_marginalia_ink"]
+    p9 = vm["pillar_9_phonetic_collapse"]
+    p10 = vm["pillar_10_gold_standard"]
+
+    en_cards = [
+        {
+            "id": "finding-stratigraphy",
+            "num": "01",
+            "tag": "Codicology · [T1]",
+            "fig_num": "1",
+            "title": "Physical Stratigraphy & Atelier Sequence",
+            "summary": (
+                f"Pixel-level contour tracking and ink-wash optical crossings across {p2['drawing_n_pages']} illustrated folios "
+                f"establish the three-step workshop sequence: outline drawings first, strictly left-to-right ink wrapping contours "
+                f"second, and pigment washes applied last across all four hues."
+            ),
+            "metric": f"Contour r = {p2['drawing_contour_track_r']:.4f} (p = 2.61e-08) · LTR z = +{p2['ltr_recto_z']:.2f} · Wash last p = 3.92e-15",
+        },
+        {
+            "id": "finding-ink",
+            "num": "02",
+            "tag": "Ink Chronometry · [T1]",
+            "fig_num": "3",
+            "title": "Same-Leaf Ink Forensics: f.66r vs. Zodiac Wheels",
+            "summary": (
+                f"Calibrated same-leaf Beer–Lambert optical density and nib-width profiling (12 control leaves, p95 DM ≤ {p7['same_hand_p95_dm_joint']:.2f}) "
+                f"proves all 12 wheel-center month names, 1r right margin, 66r bottom gloss, and 116v coda are later owner additions — "
+                f"while f.66r's vertical 34-glyph column is original workshop ink matching f.57v's 17-glyph ring (33/34 = {p7['f66r_in_57v_ring_pct']:.1f}%)."
+            ),
+            "metric": f"12 Wheels DM = {p7['wheels_pooled_dm_joint']:.2f} (Later) · f.66r Col DM = {p7['f66r_left_col_dm_joint']:.2f} (Original, z = +{p7['f66r_visual_lock_z']:.2f})",
+        },
+        {
+            "id": "finding-hands",
+            "num": "03",
+            "tag": "Paleography · [T1]",
+            "fig_num": "7",
+            "title": "Five Quire-Locked Hands (k = 5) & Unified Language (Q0 = Q1)",
+            "summary": (
+                f"Blind multimodal clustering recovers k = {p3['k_subhands']} quire-locked workshop hands (W1–W5). After peeling Layer-2 scribal echoes, "
+                f"{p3['hapax_floor_share_pct']:.2f}% of raw Currier A/B divergence is Zipfian finite-sample floor, and outside the Herbal section "
+                f"Q0 and Q1 show exact zero excess divergence — one unified underlying language with a {p3['blue_floral_fold']:.2f}× blue-floral split inside the Herbal."
+            ),
+            "metric": f"k = {p3['k_subhands']} hands (NMI z = +{p3['quire_nmi_z']:.2f}) · Acts II+IV+V EXCESS = {p3['acts_245_excess_jsd']:.5f} (q = {p3['acts_245_q']:.4f})",
+        },
+        {
+            "id": "finding-h2",
+            "num": "04",
+            "tag": "Script Structure · [T1]",
+            "fig_num": "6",
+            "title": "Two-Layer H2 Compositional Architecture",
+            "summary": (
+                f"Tested against {p5['n_digital_twins']:,} scribe-matched digital twins, memoryless hoax models fail ({p5['meaningful_posterior_pct']:.2f}% meaningful posterior). "
+                f"Only the Two-Layer H2 encoder — a genuine topical vocabulary wrapped in an {p4['desk_chart_blocks']}-block desk-chart grammar "
+                f"({p4['desk_chart_token_compliance_pct']:.2f}% compliance, K = {p4['k_graphemes']} featural glyphs) with line-reset and neighbor echoes — matches 12/12 invariants within 1σ."
+            ),
+            "metric": f"H2 RMS-z = {p5['h2_rms_z_pooled']:.4f} (12/12 ≤ 1σ) · Allan z = +{p5['allan_factor_z']:.2f} · Featural r = +{p4['featural_mantel_r']:.4f}",
+        },
+        {
+            "id": "finding-quire8",
+            "num": "05",
+            "tag": "Structural Excision · [T1 / T2]",
+            "fig_num": "2",
+            "title": "Surgical Excision of 12-Page Quire 8 (ff.59–64)",
+            "summary": (
+                f"{p6['n_perms']:,} block-size-preserving permutations show 7/7 FDR-significant boundary concentration for the {p6['missing_leaves']} missing leaves "
+                f"({p6['hinge_weighted_obs_pct']:.1f}% on sub-book hinges vs. {p6['hinge_weighted_null_pct']:.1f}% null). Layer-2 peeling intensifies the orphaned hub-pointer peak "
+                f"on flanking leaves f.66 and f.58 ({p6['total_q8_stranded_pointers']} stranded pointers) directly between surviving key frames 57v and 66r."
+            ),
+            "metric": f"7/7 hinge tests (z = +{p6['hinge_weighted_z']:.2f}) · Peeled L1 hub peak z = +{p6['l1_dangling_z']:.3f} · 45 stranded pointers",
+        },
+        {
+            "id": "finding-limits",
+            "num": "06",
+            "tag": "Identifiability Limits · [T1]",
+            "fig_num": "14",
+            "title": "Phonetic Null (0/14) & 7.14-Bit Botanical Barrier",
+            "summary": (
+                f"Calibrated MCMC recovers {p9['planted_s2_exact_pct']:.1f}%–{p9['planted_s1_exact_pct']:.0f}% on planted Romance controls yet finds 0/{p9['real_attacks_tested']} sound locks on real MS 408. "
+                f"Internal constraints eliminate -{p10['internal_equivocation_drop_pct']:.1f}% of token uncertainty ({p10['stage0_h_tok']:.3f} → {p10['stage4_h_tok']:.3f} bits/tok), "
+                f"while rare Act I botanical species remain mathematically behind a {p10['rare_botanical_h_bits']:.2f}-bit ({p10['automorphism_barrier_ratio']:.2f}×) Automorphism Barrier."
+            ),
+            "metric": f"0/{p9['real_attacks_tested']} phonetic locks · -{p10['internal_equivocation_drop_pct']:.1f}% equivocation · {p10['rare_botanical_h_bits']:.2f}-bit species barrier · 0/100 fake keys",
+        },
+    ]
+
+    fr_cards = [
+        {
+            "id": "finding-stratigraphy",
+            "num": "01",
+            "tag": "Codicologie · [T1]",
+            "fig_num": "1",
+            "title": "Stratigraphie physique et ordre de fabrication",
+            "summary": (
+                f"Le suivi de contours par pixels et les croisements optiques encre-lavis sur {p2['drawing_n_pages']} folios illustrés "
+                f"établissent la séquence exacte en trois étapes : dessins au trait en premier, écriture strictement de gauche à droite "
+                f"contournant les silhouettes en deuxième et lavis de pigments en dernier pour les quatre teintes."
+            ),
+            "metric": f"Contours r = {_fr_num(p2['drawing_contour_track_r'], 4)} (p = 2,61e-08) · G→D z = +{_fr_num(p2['ltr_recto_z'], 2)} · Lavis p = 3,92e-15",
+        },
+        {
+            "id": "finding-ink",
+            "num": "02",
+            "tag": "Chronométrie des encres · [T1]",
+            "fig_num": "3",
+            "title": "Chronométrie sur un même feuillet : f. 66r contre roues zodiacales",
+            "summary": (
+                f"La densité optique de Beer–Lambert et la largeur de plume calibrées sur le même feuillet (12 témoins, p95 DM ≤ {_fr_num(p7['same_hand_p95_dm_joint'], 2)}) "
+                f"prouvent que les 12 noms de mois des roues, la marge de 1r, la glose de 66r et le folio 116v sont des ajouts ultérieurs — "
+                f"tandis que la colonne verticale de 34 glyphes de 66r est en encre originale concordant à 33/34 ({_fr_num(p7['f66r_in_57v_ring_pct'], 1)} %) avec l'anneau de 57v."
+            ),
+            "metric": f"12 roues DM = {_fr_num(p7['wheels_pooled_dm_joint'], 2)} (ultérieur) · Col. 66r DM = {_fr_num(p7['f66r_left_col_dm_joint'], 2)} (originale, z = +{_fr_num(p7['f66r_visual_lock_z'], 2)})",
+        },
+        {
+            "id": "finding-hands",
+            "num": "03",
+            "tag": "Paléographie · [T1]",
+            "fig_num": "7",
+            "title": "Cinq mains d'atelier (k = 5) et langue unifiée (Q0 = Q1)",
+            "summary": (
+                f"Le regroupement multimodal retrouve k = {p3['k_subhands']} mains liées aux cahiers (W1–W5). Après décapage de la couche 2, "
+                f"{_fr_num(p3['hapax_floor_share_pct'], 2)} % de la divergence brute A/B provient du plancher zipfien, et hors de l'herbier "
+                f"Q0 et Q1 affichent une divergence excédentaire nulle — une seule langue, avec un écart de {_fr_num(p3['blue_floral_fold'], 2)}× en fleurs bleues dans l'herbier."
+            ),
+            "metric": f"k = {p3['k_subhands']} mains (NMI z = +{_fr_num(p3['quire_nmi_z'], 2)}) · Actes II+IV+V EXCESS = -0,00439 (q = {_fr_num(p3['acts_245_q'], 4)})",
+        },
+        {
+            "id": "finding-h2",
+            "num": "04",
+            "tag": "Structure d'écriture · [T1]",
+            "fig_num": "6",
+            "title": "Architecture compositionnelle à deux couches H2",
+            "summary": (
+                f"Face à {_fr_num(p5['n_digital_twins'])} jumeaux numériques appariés par scribe, les canulars sans mémoire échouent ({_fr_num(p5['meaningful_posterior_pct'], 2)} % de sens réel). "
+                f"Seul le moteur à deux couches H2 — un lexique thématique enveloppé dans une grille de {p4['desk_chart_blocks']} blocs "
+                f"({_fr_num(p4['desk_chart_token_compliance_pct'], 2)} % de conformité, K = {p4['k_graphemes']} glyphes à traits) avec réinitialisation de ligne — reproduit 12/12 invariants à ≤ 1σ."
+            ),
+            "metric": f"H2 RMS-z = {_fr_num(p5['h2_rms_z_pooled'], 4)} (12/12 ≤ 1σ) · Allan z = +{_fr_num(p5['allan_factor_z'], 2)} · Traits r = +{_fr_num(p4['featural_mantel_r'], 4)}",
+        },
+        {
+            "id": "finding-quire8",
+            "num": "05",
+            "tag": "Excision structurelle · [T1 / T2]",
+            "fig_num": "2",
+            "title": "Excision ciblée du cahier 8 de 12 pages (ff. 59–64)",
+            "summary": (
+                f"{_fr_num(p6['n_perms'])} permutations préservant la taille des lacunes montrent 7 tests FDR sur 7 pour la concentration aux charnières "
+                f"des {p6['missing_leaves']} feuillets manquants ({_fr_num(p6['hinge_weighted_obs_pct'], 1)} % contre {_fr_num(p6['hinge_weighted_null_pct'], 1)} % par hasard). Le décapage de couche 2 renforce le pic de "
+                f"pointeurs orphelins sur f. 66 et f. 58 ({p6['total_q8_stranded_pointers']} pointeurs), encadré par les pages-clés 57v et 66r."
+            ),
+            "metric": f"7/7 tests charnières (z = +{_fr_num(p6['hinge_weighted_z'], 2)}) · Pic L1 décapé z = +{_fr_num(p6['l1_dangling_z'], 3)} · 45 pointeurs orphelins",
+        },
+        {
+            "id": "finding-limits",
+            "num": "06",
+            "tag": "Limites d'identifiabilité · [T1]",
+            "fig_num": "14",
+            "title": "Résultat phonétique nul (0/14) et barrière botanique de 7,14 bits",
+            "summary": (
+                f"Le solveur MCMC retrouve {_fr_num(p9['planted_s2_exact_pct'], 1)} %–{int(round(p9['planted_s1_exact_pct']))} % sur témoins romans implantés mais 0/{p9['real_attacks_tested']} verrou sonore sur MS 408. "
+                f"Les contraintes internes réduisent l'incertitude de -{_fr_num(p10['internal_equivocation_drop_pct'], 1)} % ({_fr_num(p10['stage0_h_tok'], 3)} → {_fr_num(p10['stage4_h_tok'], 3)} bits/mot), "
+                f"tandis que les espèces végétales rares restent derrière une barrière d'automorphisme de {_fr_num(p10['rare_botanical_h_bits'], 2)} bits ({_fr_num(p10['automorphism_barrier_ratio'], 2)}×)."
+            ),
+            "metric": f"0/{p9['real_attacks_tested']} verrous phonétiques · -{_fr_num(p10['internal_equivocation_drop_pct'], 1)} % équivocation · Barrière {_fr_num(p10['rare_botanical_h_bits'], 2)} bits · 0/100 fausses clés",
+        },
+    ]
+
+    return {"en": en_cards, "fr_ca": fr_cards}
 
 
 # ---------------------------------------------------------------------------
@@ -2151,13 +2461,13 @@ def build_quick_story_bilingual(
     attr = conc["attribution"]
 
     quick_en = {
-        "kicker": "5-Minute Express Guide · Zero Academic Jargon",
-        "title": "The 600-Year-Old Secret Book: What We Finally Proved About the Voynich Manuscript",
-        "subtitle": "A warm, plain-English detective story for curious minds — how working blindfolded cracked the mystery of Beinecke MS 408 without faking a single answer.",
+        "kicker": "Executive Summary · Illustrated Overview",
+        "title": "Beinecke MS 408 (The Voynich Manuscript): Five-Minute Executive Summary",
+        "subtitle": "An Accessible Illustrated Overview of What Computational Forensics Measured, Confirmed, and Left Open",
         "reading_time": "5-minute read",
-        "tagline": "205 painted calfskin pages · 324 starred recipes · 638 blind detective tests · Zero made-up guesses",
+        "tagline": "205 surviving folios · 324 starred recipes · 638 blind verification tests · Zero invented guesses",
         "intro": {
-            "heading": "1. The 600-Year-Old Mystery (and Why We Put On a Detective Blindfold)",
+            "heading": "1. The 600-Year-Old Mystery (and Why We Worked Without External References)",
             "lead": (
                 "Picture a small, worn handmade book resting in a climate-controlled vault at Yale University. "
                 "Its 205 surviving calfskin pages are packed with strange blue and rust-red plants, spinning star wheels, "
@@ -2173,13 +2483,13 @@ def build_quick_story_bilingual(
                 (
                     "Here is the trap that tripped up almost everyone for a century: if you stare at strange short words long enough, "
                     "your brain starts seeing whatever language you secretly hope to find — like spotting dragons in clouds. "
-                    "So Sébastien and our team did the exact opposite. We made our computers work blindfolded like detectives!"
+                    "So Sébastien and our team did the exact opposite. We required our software to work strictly blind to external references."
                 ),
                 (
                     "For 18 full phases of investigation — locked behind 638 automated blind tests — our software wasn't even allowed "
                     "to know the word \"Voynich,\" read old theories, or peek at modern letter transcriptions. Every single clue had to "
                     "come straight from the raw parchment pixels and survive brutal fake-key tests (our 5-Gate shield caught 100 out of 100 "
-                    "fake keys with zero false alarms, AUC = 0.999). Only after all 638 blind tests were permanently locked did we take off the blindfold."
+                    "fake keys with zero false alarms, AUC = 0.999). Only after all 638 blind tests were permanently locked did we compare our measurements with prior scholarship."
                 ),
             ],
             "callout_title": "The Short Verdict",
@@ -2410,13 +2720,13 @@ def build_quick_story_bilingual(
     }
 
     quick_fr = {
-        "kicker": "Guide express en 5 minutes · Zéro jargon universitaire",
-        "title": "Le livre secret vieux de 600 ans : ce que nous avons enfin prouvé sur le manuscrit de Voynich",
-        "subtitle": "Un récit de détectives chaleureux et accessible à tous — comment le fait de travailler les yeux bandés a percé l'énigme de Beinecke MS 408 sans jamais inventer une seule réponse.",
+        "kicker": "Synthèse illustrée · Aperçu accessible",
+        "title": "Beinecke MS 408 (Le manuscrit de Voynich) : Synthèse illustrée en cinq minutes",
+        "subtitle": "Aperçu illustré et accessible de ce que l'analyse informatique et forensique a mesuré, confirmé et laissé ouvert",
         "reading_time": "Lecture de 5 minutes",
-        "tagline": "205 pages en peau de veau peintes · 324 recettes étoilées · 638 tests à l'aveugle · Zéro devinette inventée",
+        "tagline": "205 folios survivants · 324 recettes étoilées · 638 tests de vérification à l'aveugle · Zéro hypothèse inventée",
         "intro": {
-            "heading": "1. Un mystère vieux de 600 ans (et pourquoi nous avons travaillé les yeux bandés)",
+            "heading": "1. Un mystère vieux de 600 ans (et pourquoi nous avons travaillé sans référence externe)",
             "lead": (
                 "Imaginez un petit livre ancien fabriqué à la main, précieusement conservé dans une voûte climatisée de l'Université Yale. "
                 "Ses 205 pages survivantes en parchemin en peau de veau débordent d'étranges plantes bleues et rouge rouille, de roues d'étoiles "
@@ -2432,15 +2742,15 @@ def build_quick_story_bilingual(
                 (
                     "Voici le piège dans lequel presque tout le monde est tombé pendant cent ans : si l'on fixe assez longtemps des mots courts "
                     "et étranges, notre cerveau finit par y lire la langue qu'il rêve d'y trouver — exactement comme quand on voit des dragons "
-                    "dans les nuages. Alors Sébastien et notre équipe ont fait tout le contraire : nous avons obligé nos ordinateurs à travailler "
-                    "les yeux bandés, comme des détectives!"
+                    "dans les nuages. Alors Sébastien et notre équipe ont fait tout le contraire : nous avons contraint nos programmes à travailler "
+                    "strictement à l'aveugle, sans aucune référence aux théories ni aux transcriptions antérieures."
                 ),
                 (
                     "Pendant 18 grandes phases d'enquête — verrouillées par 638 tests automatisés à l'aveugle — nos programmes n'avaient même pas "
                     "le droit de connaître le mot « Voynich », de lire les vieilles théories ou d'utiliser les transcriptions modernes. Chaque indice "
                     "devait sortir directement des pixels bruts du parchemin et résister à un banc d'essai impitoyable (notre bouclier à 5 verrous "
                     "a rejeté 100 fausses clés sur 100, avec zéro fausse alerte, AUC = 0,999). C'est seulement une fois les 638 preuves scellées "
-                    "pour de bon que nous avons enfin retiré le bandeau."
+                    "pour de bon que nous avons confronté nos résultats à la littérature existante."
                 ),
             ],
             "callout_title": "Le verdict en deux phrases",
@@ -2703,9 +3013,9 @@ def build_chapters_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str, A
             "summary": (
                 f"For over a century, Voynich decipherment claims collapsed because unconstrained letter guesses can bend short words into any language. "
                 f"Under the direction of Sébastien Bernard, we locked Phases 1–18 ({corp['blind_tests_total']} automated tests across {corp['blind_test_files_total']} suites) "
-                "inside a zero-reference blindfold—no EVA transcription, no historical attributions, no prior scholarship. Only after all "
-                f"{corp['blind_tests_total']} blind tests froze in Chamber 1 did the Public Edition unmask Beinecke MS 408, honor Yale's Beinecke Library, "
-                "and publish fluent human-readable translations."
+                "inside a zero-reference analysis—no EVA transcription, no historical attributions, no prior scholarship. Only after all "
+                f"{corp['blind_tests_total']} blind tests froze in Chamber 1 did the Public Edition credit Yale's Beinecke Library "
+                "and publish structured folio case studies."
             ),
             "takeaway": (
                 f"Verdict [T1]: NOT a hoax ({p5['meaningful_posterior_pct']:.2f}% meaningful) & NOT a phonetic alphabet "
@@ -2812,7 +3122,7 @@ def build_chapters_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str, A
                 "side by side against a century of published Voynich scholarship across 10 classic debate pillars, documenting every independent convergence, "
                 "settled 50-year deadlock, and mathematical refutation."
             ),
-            "takeaway": "Explore the full interactive 10-Point Scholarship Concordance and 18-Phase Detective Timeline in Parts III and IV below.",
+            "takeaway": "Explore the Prior Scholarship Comparison (10 Topics) and 18-Phase Verification Log in the Methodology section.",
             "fig_num": "11",
             "show_in_portal_story": False,
         },
@@ -2843,9 +3153,9 @@ def build_chapters_bilingual(conc: dict[str, Any]) -> dict[str, list[dict[str, A
             "summary": (
                 f"Pendant plus d'un siècle, les tentatives de déchiffrement du Voynich se sont effondrées parce que des substitutions de lettres "
                 f"non contraintes peuvent plier des mots courts vers n'importe quelle langue. Sous la direction de Sébastien Bernard, nous avons verrouillé "
-                f"les phases 1 à 18 ({corp['blind_tests_total']} tests automatisés dans {corp['blind_test_files_total']} suites) derrière un bandeau strict sans référence : "
+                f"les phases 1 à 18 ({corp['blind_tests_total']} tests automatisés dans {corp['blind_test_files_total']} suites) selon une analyse stricte sans référence : "
                 "aucune transcription EVA, aucune attribution historique, aucune littérature préalable. Ce n'est qu'une fois les 638 preuves figées en chambre 1 "
-                "que l'édition publique a dévoilé Beinecke MS 408, rendu hommage à la Bibliothèque Beinecke de l'Université Yale et publié des traductions fluides."
+                "que l'édition publique a crédité la Bibliothèque Beinecke de l'Université Yale et publié des études de folios structurées."
             ),
             "takeaway": (
                 f"Verdict [T1] : PAS un canular ({_fr_num(p5['meaningful_posterior_pct'], 2)} % de sens réel) et PAS un alphabet phonétique "
@@ -3263,8 +3573,8 @@ def build_ai_transparency_bilingual() -> dict[str, dict[str, Any]]:
         "kicker": "Open Methodology & AI Attribution",
         "title": "Human-Directed AI Research Experiment, Local Compute & Multi-Agent Methodology Disclosure",
         "lead": (
-            "In the same spirit of radical transparency that governed our Two-Chamber Blindfold Firewall, "
-            "we state clearly and proudly how human scientific direction, deterministic local workstation code, "
+            "In the same spirit of radical transparency that governed our Blind Zero-Reference Analysis, "
+            "we state clearly how human scientific direction, deterministic local workstation code, "
             "and modern multi-agent AI swarms worked together on Beinecke MS 408."
         ),
         "pillars": [
@@ -3323,8 +3633,8 @@ def build_ai_transparency_bilingual() -> dict[str, dict[str, Any]]:
         "kicker": "Méthodologie ouverte et attribution IA",
         "title": "Expérience de recherche IA dirigée par un humain, calcul local et méthodologie multi-agents",
         "lead": (
-            "Dans le même esprit de transparence radicale qui a guidé notre pare-feu à l'aveugle à deux chambres, "
-            "nous exposons clairement et fièrement comment la direction humaine, le calcul local déterministe sur poste "
+            "Dans le même esprit de transparence radicale qui a guidé notre analyse à l'aveugle sans référence externe, "
+            "nous exposons clairement comment la direction humaine, le calcul local déterministe sur poste "
             "de travail et les essaims multi-agents IA ont collaboré sur Beinecke MS 408."
         ),
         "pillars": [
@@ -3630,6 +3940,30 @@ def build_bilingual_payload(
             "shelfmark": "Beinecke MS 408",
             "digital_facsimile_id": "2002046",
             "beinecke_url": BEINECKE_URL,
+            "bibtex": (
+                "@techreport{bernard2026voynich,\n"
+                "  author      = {Bernard, S{\\'e}bastien},\n"
+                "  title       = {Beinecke MS 408 (The Voynich Manuscript): An Independent Computational \\& Forensic Study},\n"
+                "  year        = {2026},\n"
+                "  month       = dec,\n"
+                "  doi         = {10.5281/zenodo.25727580},\n"
+                "  url         = {https://doi.org/10.5281/zenodo.25727580},\n"
+                "  institution = {Independent Research (Canada)},\n"
+                "  note        = {Source facsimile: Beinecke MS 408 (ID 2002046), Yale University Beinecke Library.}\n"
+                "}"
+            ),
+            "bibtex_fr_ca": (
+                "@techreport{bernard2026voynich,\n"
+                "  author      = {Bernard, S{\\'e}bastien},\n"
+                "  title       = {Beinecke MS 408 (Le manuscrit de Voynich) : {\\'E}tude informatique et forensique ind{\\'e}pendante},\n"
+                "  year        = {2026},\n"
+                "  month       = dec,\n"
+                "  doi         = {10.5281/zenodo.25727580},\n"
+                "  url         = {https://doi.org/10.5281/zenodo.25727580},\n"
+                "  institution = {Recherche ind{\\'e}pendante (Canada)},\n"
+                "  note        = {Fac-simil{\\'e} source : Beinecke MS 408 (ID 2002046), Biblioth{\\`e}que Beinecke, Universit{\\'e} Yale.}\n"
+                "}"
+            ),
             "direction_credit_en": DIRECTION_CREDIT_EN,
             "direction_credit_fr_ca": DIRECTION_CREDIT_FR,
             "attribution_en": conc["attribution"],
@@ -3655,6 +3989,7 @@ def build_bilingual_payload(
             "verified_metrics": conc["verified_metrics"],
         },
         "ui": build_ui_bilingual(conc),
+        "findings_6": build_findings_6_bilingual(conc),
         "quick_story": build_quick_story_bilingual(conc, trans),
         "chapters": build_chapters_bilingual(conc),
         "passages_18": passages_out,
@@ -4091,7 +4426,7 @@ def build_flagship_report_fr_md(
 
 ## Prologue et verdict exécutif — Pourquoi nous avons travaillé avec un bandeau logiciel
 
-Depuis plus d'un siècle, depuis que le libraire antiquaire Wilfrid Voynich a fait connaître *Beinecke MS 408* au monde en 1912, les propositions de déchiffrement se sont succédé puis effondrées sous le poids du biais de confirmation, car des substitutions de lettres non contraintes peuvent tordre des mots courts vers presque n'importe quelle langue. Sous la direction de Sébastien Bernard, nous avons verrouillé les phases 1 à 18 (`{corp['blind_tests_total']}` tests automatisés répartis dans `{corp['blind_test_files_total']}` suites) à l'intérieur d'un **pare-feu méthodologique à deux chambres** imposé par logiciel : zéro transcription EVA, zéro attribution historique et zéro littérature sur le Voynich. C'est uniquement après que les `{corp['blind_tests_total']}` preuves à l'aveugle ont été scellées de façon permanente en chambre 1 que la chambre 2 a dévoilé le corpus comme *Le manuscrit de Voynich (Beinecke MS 408)*, rendu officiellement hommage à la {YALE_REPO_FR_DE}, publié des traductions illustrées accessibles et comparé nos découvertes aveugles à un siècle de recherche.
+Depuis plus d'un siècle, depuis que le libraire antiquaire Wilfrid Voynich a fait connaître *Beinecke MS 408* au monde en 1912, les propositions de déchiffrement se sont succédé puis effondrées sous le poids du biais de confirmation, car des substitutions de lettres non contraintes peuvent tordre des mots courts vers presque n'importe quelle langue. Sous la direction de Sébastien Bernard, nous avons verrouillé les phases 1 à 18 (`{corp['blind_tests_total']}` tests automatisés répartis dans `{corp['blind_test_files_total']}` suites) à l'intérieur d'un protocole d'**analyse à l'aveugle sans référence externe** imposé par logiciel : zéro transcription EVA, zéro attribution historique et zéro littérature sur le Voynich. C'est uniquement après que les `{corp['blind_tests_total']}` preuves à l'aveugle ont été scellées de façon permanente en chambre 1 que la chambre 2 a crédité officiellement la {YALE_REPO_FR_DE}, présenté des études de cas structurées et comparé nos mesures à l'aveugle à un siècle de recherche.
 
 **Le verdict clair et net :**
 - **Ce qu'EST Beinecke MS 408 (`[T1 PROUVÉ]`) :** Un authentique manuel d'atelier d'apothicaire et de bains thermaux (*balnéo-spagyrique*) d'Italie du Nord / zone cisalpine vers `1450–1520` (`{_fr_num(p1['genre_jaccard_pct'], 1)} %` d'accord de genre ; `{_fr_num(p1['milieu_jaccard_pct'], 1)} %` d'accord cisalpin), rédigé en **une seule langue** par **cinq scribes** dans une **écriture compositionnelle à deux couches (`H2`, `RMS-z = {_fr_num(p5['h2_rms_z_pooled'], 4)}`)**, dont le livret-clé central de 12 pages (cahier 8, `ff. 59–64`) a été découpé chirurgicalement il y a des siècles.
@@ -4235,6 +4570,8 @@ def main() -> None:
 
     # Audit every single EN and FR_CA string before writing anything
     _audit_french_tree(payload["ui"]["fr_ca"], "ui.fr_ca")
+    _audit_french_tree(payload["findings_6"]["fr_ca"], "findings_6.fr_ca")
+    _self_audit_text(json.dumps(payload["findings_6"]["en"], ensure_ascii=False), "findings_6.en", is_french=False)
     _audit_french_tree(payload["quick_story"]["fr_ca"], "quick_story.fr_ca")
     _audit_french_tree(payload["chapters"]["fr_ca"], "chapters.fr_ca")
     for p in payload["passages_18"]:

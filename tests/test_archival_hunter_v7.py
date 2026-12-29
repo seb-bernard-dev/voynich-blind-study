@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DOSSIER_JSON = ROOT / "data" / "v7" / "archival_dossier.json"
 PLATES_DIR = ROOT / "data" / "v7" / "plates"
 SRC_SCRIPT = ROOT / "src" / "archival_hunting_dossier_v7.py"
-MD_FILE = ROOT / "ARCHIVAL_HUNTING_DOSSIER_1450_1520.md"
+MD_FILE = ROOT / "docs/phase_notes/ARCHIVAL_HUNTING_DOSSIER_1450_1520.md"
 
 
 class TestArchivalHunter(unittest.TestCase):

@@ -49,6 +49,8 @@ class CircleTest(unittest.TestCase):
             np.testing.assert_array_equal(row[1:16:2]-row[:16:2],1)
 
     def test_paths_from_source(self):
+        if not (c.ROOT / "data/scans/S115.jpg").exists():
+            self.skipTest("Raw Yale scans (data/scans/) excluded from GitHub export")
         specs=c.geometry()
         self.assertEqual(len(specs),58)
         self.assertEqual(len({s["diagram"] for s in specs}),34)
@@ -58,6 +60,8 @@ class CircleTest(unittest.TestCase):
         np.testing.assert_array_equal(np.sort(points.ravel()),c.rings.centers())
 
     def test_s129_legacy_reproduces_old_score(self):
+        if not (c.ROOT / "data/scans/S115.jpg").exists():
+            self.skipTest("Raw Yale scans (data/scans/) excluded from GitHub export")
         # No reference rotations here, as in the baseline.
         gray=c.scan("S129")
         folds,_,_=c.reference()
@@ -81,6 +85,8 @@ class CircleTest(unittest.TestCase):
         self.assertAlmostEqual(best,baseline["best"],places=6)
 
     def test_control_runs(self):
+        if not (c.ROOT / "data/scans/S115.jpg").exists():
+            self.skipTest("Raw Yale scans (data/scans/) excluded from GitHub export")
         controls=c.positive_control(c.reference()[0],c.shuffles(29))
         for run in controls["17"].values():
             self.assertEqual(run["direction"],1)
@@ -88,6 +94,8 @@ class CircleTest(unittest.TestCase):
             self.assertEqual(run["p"],1/30)
 
     def test_published_scores_match_illustrated_windows(self):
+        if not (c.ROOT / "data/scans/S115.jpg").exists():
+            self.skipTest("Raw Yale scans (data/scans/) excluded from GitHub export")
         data=json.loads((c.OUT/"results.json").read_text())
         reference=c.reference()[0].mean(0)
         for key,study in data["tests"].items():

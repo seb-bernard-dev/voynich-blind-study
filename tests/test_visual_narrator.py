@@ -103,7 +103,7 @@ class TestVisualNarrator(unittest.TestCase):
         covered_acts = {c["act_id"] for c in cards}
         self.assertEqual(covered_acts, {"ACT_I", "ACT_II", "ACT_III", "ACT_IV", "ACT_V"})
         for c in cards:
-            self.assertTrue((ROOT / "data" / "scans" / f"{c['scan_id']}.jpg").exists())
+            self.assertTrue(((ROOT / "data" / "scans" / f"{c['scan_id']}.jpg").exists() or (ROOT / "web" / "atlas" / "assets" / "thumbs" / f"{c['scan_id']}.jpg").exists()))
             self.assertIn("T1/T2 Proven Structure", c["epistemic_badges"])
             self.assertIn("T3 Holistic Visual-Story Synthesis", c["epistemic_badges"])
             self.assertTrue(c["visual_story_t3"])

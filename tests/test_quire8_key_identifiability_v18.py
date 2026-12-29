@@ -40,7 +40,7 @@ from tests.test_atlas import _forbidden_patterns
 ROOT = Path(__file__).resolve().parents[1]
 SRC_PY = ROOT / "src" / "quire8_key_identifiability_v18.py"
 OUT_JSON = ROOT / "data" / "v18" / "quire8_identifiability.json"
-REPORT_MD = ROOT / "QUIRE8_KEY_AND_IDENTIFIABILITY_THEOREM_V18.md"
+REPORT_MD = ROOT / "docs/phase_notes/QUIRE8_KEY_AND_IDENTIFIABILITY_THEOREM_V18.md"
 TEST_PY = Path(__file__).resolve()
 PLATE_KEY = ROOT / "data" / "v18" / "plates" / "p18_66r_57v_contemporary_key_synthesis.png"
 PLATE_THM = ROOT / "data" / "v18" / "plates" / "p18_shannon_equivocation_and_identifiability_theorem.png"

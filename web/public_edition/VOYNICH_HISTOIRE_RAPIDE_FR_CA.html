@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beinecke MS 408 (Le manuscrit de Voynich) : Synthèse illustrée en cinq minutes</title>
+  <style>
+@page {
+  size: letter;
+  margin: 0.38in 0.44in 0.38in 0.44in;
+}
+:root {
+  --ink: #1a202c;
+  --ink-soft: #4a5568;
+  --muted: #64748b;
+  --navy: #1b365d;
+  --navy-deep: #132744;
+  --emerald: #1e563f;
+  --emerald-bg: #f3f8f5;
+  --gold: #9a732e;
+  --gold-bright: #b58d42;
+  --gold-bg: #fcf9f2;
+  --crimson: #8b2c2c;
+  --crimson-bg: #fdf5f5;
+  --parchment: #faf8f4;
+  --parchment-deep: #f4f0e6;
+  --border: #e2dcd0;
+  --serif: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --mono: "SF Mono", Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #e9e2d4;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 9.2pt;
+  line-height: 1.40;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.sheet {
+  max-width: 8.5in;
+  margin: 18px auto;
+  background: #ffffff;
+  padding: 0.38in 0.44in;
+  box-shadow: 0 12px 38px rgba(15, 31, 54, 0.16);
+}
+@media print {
+  html, body { background: #ffffff; }
+  .sheet { max-width: none; margin: 0; padding: 0; box-shadow: none; }
+}
+.page-break {
+  page-break-before: always;
+  break-before: page;
+}
+
+/* ---- MASTHEAD & HERO ---- */
+.qs-masthead {
+  background: #1b365d;
+  color: #faf8f4;
+  border-radius: 4pt;
+  padding: 9pt 13pt 8pt;
+  margin-bottom: 5.5pt;
+  border-bottom: 2.2pt solid var(--gold-bright);
+}
+.qs-kicker-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--sans);
+  font-size: 6.9pt;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #e6d2a4;
+  margin-bottom: 3.5pt;
+}
+.qs-time-pill {
+  background: rgba(255, 255, 255, 0.12);
+  border: 0.6pt solid rgba(230, 210, 164, 0.55);
+  color: #faf8f4;
+  padding: 1.5pt 7pt;
+  border-radius: 3pt;
+  font-size: 6.7pt;
+}
+.qs-masthead h1 {
+  margin: 0 0 3.5pt;
+  font-family: var(--serif);
+  font-size: 15.2pt;
+  line-height: 1.15;
+  color: #ffffff;
+  font-weight: 700;
+}
+.qs-subtitle {
+  margin: 0 0 4.5pt;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 8.5pt;
+  line-height: 1.28;
+  color: #e5e0d5;
+}
+.qs-tagline {
+  font-family: var(--sans);
+  font-size: 6.9pt;
+  font-weight: 600;
+  color: #f3e6c8;
+  background: rgba(19, 39, 68, 0.55);
+  display: inline-block;
+  padding: 2pt 7pt;
+  border-radius: 2.5pt;
+}
+
+.qs-credit-strip {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 6pt;
+  margin-bottom: 5.5pt;
+  font-family: var(--sans);
+  font-size: 6.9pt;
+  line-height: 1.26;
+}
+.qs-credit-pill {
+  background: var(--parchment);
+  border: 0.7pt solid var(--border);
+  border-left: 3pt solid var(--navy);
+  border-radius: 4pt;
+  padding: 3.8pt 6.8pt;
+}
+.qs-credit-pill.yale { border-left-color: var(--gold); }
+.qs-credit-pill strong { color: var(--navy); }
+
+/* ---- SECTION HEADINGS ---- */
+.qs-sec-head {
+  display: flex;
+  align-items: center;
+  gap: 8pt;
+  border-bottom: 1.6pt solid var(--navy);
+  padding-bottom: 2.5pt;
+  margin: 5pt 0 4.5pt;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+.qs-sec-head h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 12.2pt;
+  line-height: 1.15;
+  color: var(--navy-deep);
+}
+.qs-sec-intro {
+  margin: 0 0 5.5pt;
+  font-family: var(--sans);
+  font-size: 8.1pt;
+  color: var(--ink-soft);
+  line-height: 1.32;
+}
+
+/* ---- INTRO STORY + HERO FOLIO ---- */
+.qs-intro-grid {
+  display: grid;
+  grid-template-columns: 1.54fr 1fr;
+  gap: 9pt;
+  align-items: start;
+  margin-bottom: 5pt;
+}
+.qs-intro-text p {
+  margin: 0 0 3.6pt;
+  text-align: left;
+  font-size: 8.15pt;
+  line-height: 1.30;
+}
+.qs-intro-text p.lead {
+  font-size: 8.55pt;
+  line-height: 1.32;
+  color: #151c27;
+}
+.qs-hero-card {
+  background: #172334;
+  border-radius: 5pt;
+  padding: 5pt;
+  color: #f3ecdc;
+  border: 0.8pt solid #8a7859;
+}
+.qs-hero-card img.main-folio {
+  width: 100%;
+  height: 1.72in;
+  object-fit: cover;
+  border-radius: 3pt;
+  border: 0.6pt solid #aa956e;
+  display: block;
+  margin-bottom: 3.5pt;
+}
+.qs-mini-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.5pt;
+  margin-bottom: 3.5pt;
+}
+.qs-mini-gallery img {
+  width: 100%;
+  height: 0.44in;
+  object-fit: cover;
+  border-radius: 2pt;
+  border: 0.5pt solid #8d7a59;
+  display: block;
+}
+.qs-hero-cap {
+  font-family: var(--sans);
+  font-size: 6.35pt;
+  line-height: 1.24;
+  color: #e5dac2;
+  margin: 0;
+}
+
+.qs-verdict-box {
+  background: linear-gradient(90deg, var(--emerald-bg) 0%, #f7fcf9 100%);
+  border: 0.85pt solid #8bc9b0;
+  border-left: 3.5pt solid var(--emerald);
+  border-radius: 4.5pt;
+  padding: 5.5pt 8.5pt;
+  margin: 3pt 0 5.5pt;
+  break-inside: avoid;
+}
+.qs-verdict-box h3 {
+  margin: 0 0 2pt;
+  font-family: var(--sans);
+  font-size: 7.4pt;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--emerald);
+}
+.qs-verdict-box p {
+  margin: 0;
+  font-size: 8.2pt;
+  line-height: 1.31;
+  color: var(--navy-deep);
+  font-weight: 600;
+}
+
+/* ---- COMPACT SIGNED AUTHOR'S NOTE ON PAGE 1 ---- */
+.qs-author-note {
+  background: linear-gradient(180deg, #fbf6ea 0%, #f6eddc 100%);
+  border: 0.9pt solid #cbb78e;
+  border-left: 3.5pt solid var(--gold);
+  border-radius: 4.5pt;
+  padding: 6pt 8.5pt 5.5pt;
+  margin: 0;
+  break-inside: avoid;
+}
+.qs-author-note-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 0.55pt solid #d9c8a5;
+  padding-bottom: 2.2pt;
+  margin-bottom: 4pt;
+}
+.qs-author-note-head h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 9.4pt;
+  color: var(--navy-deep);
+}
+.qs-author-note-head span {
+  font-family: var(--sans);
+  font-size: 6.3pt;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.qs-author-note-cols {
+  column-count: 2;
+  column-gap: 11pt;
+}
+.qs-author-note-cols p {
+  margin: 0 0 3.2pt;
+  font-family: var(--serif);
+  font-size: 6.85pt;
+  line-height: 1.26;
+  color: #262c36;
+  text-align: left;
+  break-inside: avoid;
+}
+.qs-author-note-cols p:last-child { margin-bottom: 0; }
+.qs-author-note-footer {
+  margin-top: 4pt;
+  padding-top: 3.5pt;
+  border-top: 0.55pt dashed #ccb892;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6pt;
+  font-family: var(--serif);
+  font-size: 7.4pt;
+  color: var(--navy-deep);
+}
+.qs-author-note-footer em {
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+/* ---- 5 AMAZING DISCOVERY CARDS ---- */
+.discovery-card {
+  display: grid;
+  grid-template-columns: 1.40in 1fr;
+  gap: 10pt;
+  align-items: start;
+  background: var(--parchment);
+  border: 0.8pt solid var(--border);
+  border-radius: 5pt;
+  padding: 8pt 10pt;
+  margin-bottom: 8.5pt;
+  break-inside: avoid;
+}
+.discovery-media img {
+  width: 100%;
+  height: 1.62in;
+  object-fit: cover;
+  border-radius: 3.5pt;
+  border: 0.7pt solid #9c8b6e;
+  display: block;
+  margin-bottom: 3.5pt;
+}
+.discovery-media .cap {
+  font-family: var(--sans);
+  font-size: 6.5pt;
+  line-height: 1.24;
+  color: var(--muted);
+}
+.discovery-top {
+  display: flex;
+  align-items: center;
+  gap: 6pt;
+  margin-bottom: 3pt;
+}
+.discovery-num {
+  width: 17pt;
+  height: 17pt;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #fdf6e6;
+  font-family: var(--sans);
+  font-size: 8.5pt;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.discovery-badge {
+  font-family: var(--sans);
+  font-size: 6.7pt;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--gold);
+  background: #ffffff;
+  border: 0.5pt solid #d9be89;
+  border-radius: 3pt;
+  padding: 1pt 5pt;
+}
+.discovery-body h3 {
+  margin: 0 0 4pt;
+  font-family: var(--serif);
+  font-size: 10.7pt;
+  line-height: 1.20;
+  color: var(--navy-deep);
+}
+.discovery-analogy {
+  background: #ffffff;
+  border-left: 2.5pt solid var(--gold-bright);
+  padding: 3.5pt 7pt;
+  margin: 0 0 5pt;
+  font-family: var(--sans);
+  font-size: 8.2pt;
+  font-style: italic;
+  color: #6b470f;
+  border-radius: 0 3pt 3pt 0;
+}
+.discovery-body p.story {
+  margin: 0 0 5pt;
+  font-size: 8.95pt;
+  line-height: 1.40;
+  color: var(--ink);
+}
+.proof-pill {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 7.0pt;
+  font-weight: 700;
+  background: var(--emerald-bg);
+  color: var(--emerald);
+  border: 0.5pt solid #94cfb6;
+  border-radius: 3pt;
+  padding: 1.8pt 6pt;
+}
+
+/* ---- SHOWCASE PLATE BANNER ---- */
+.qs-plate-banner {
+  background: var(--parchment);
+  border: 0.8pt solid var(--border);
+  border-radius: 5pt;
+  padding: 5pt 6pt;
+  margin: 4pt 0 7pt;
+  break-inside: avoid;
+}
+.qs-plate-banner img {
+  width: 100%;
+  max-height: 1.62in;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 3pt;
+  display: block;
+  margin: 0 auto 3pt;
+}
+.qs-plate-banner.tall img { max-height: 2.75in; }
+.qs-plate-banner .cap {
+  font-family: var(--sans);
+  font-size: 6.8pt;
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+/* ---- 2 REAL RECIPES (BOTH FIT CRISP ON PAGE 4) ---- */
+.recipe-card {
+  background: #fffdf8;
+  border: 0.9pt solid #c8b899;
+  border-top: 2.8pt solid var(--crimson);
+  border-radius: 5pt;
+  padding: 6pt 8pt;
+  margin-bottom: 6.5pt;
+  break-inside: avoid;
+}
+.recipe-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 5pt;
+  border-bottom: 0.6pt solid var(--border);
+  padding-bottom: 2.5pt;
+  margin-bottom: 4.5pt;
+}
+.recipe-head h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 9.8pt;
+  color: var(--navy-deep);
+}
+.recipe-star-tag {
+  font-family: var(--sans);
+  font-size: 6.7pt;
+  font-weight: 800;
+  background: var(--crimson-bg);
+  color: var(--crimson);
+  border: 0.5pt solid #e3a7a6;
+  padding: 1pt 5.5pt;
+  border-radius: 3pt;
+}
+.recipe-grid {
+  display: grid;
+  grid-template-columns: 1.15in 1fr;
+  gap: 8pt;
+  align-items: start;
+}
+.recipe-media img.folio {
+  width: 100%;
+  height: 1.28in;
+  object-fit: cover;
+  border-radius: 3pt;
+  border: 0.6pt solid #9c8b6e;
+  display: block;
+  margin-bottom: 3.5pt;
+}
+.recipe-crops {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2pt;
+}
+.recipe-crop-item {
+  text-align: center;
+  font-family: var(--sans);
+  font-size: 5.5pt;
+  color: var(--muted);
+  line-height: 1.12;
+}
+.recipe-crop-item img {
+  width: 100%;
+  height: 0.34in;
+  object-fit: cover;
+  border-radius: 2pt;
+  border: 0.4pt solid #b2a286;
+  display: block;
+  margin-bottom: 1.5pt;
+}
+.recipe-intro {
+  margin: 0 0 3.5pt;
+  font-size: 7.9pt;
+  line-height: 1.30;
+  color: var(--ink-soft);
+}
+.recipe-metrics {
+  font-family: var(--mono);
+  font-size: 6.5pt;
+  color: var(--navy);
+  background: #f1f4f9;
+  padding: 1.5pt 5.5pt;
+  border-radius: 3pt;
+  display: inline-block;
+  margin-bottom: 3.5pt;
+}
+.recipe-steps {
+  margin: 0 0 4pt 11pt;
+  padding: 0;
+  font-size: 7.65pt;
+  line-height: 1.28;
+  list-style: disc;
+}
+.recipe-steps li { margin-bottom: 1.9pt; }
+.guild-glimpse {
+  background: var(--gold-bg);
+  border: 0.6pt solid #e2c58a;
+  border-left: 3pt solid var(--gold);
+  border-radius: 3pt;
+  padding: 3.8pt 6.5pt;
+  font-family: var(--sans);
+  font-size: 7.25pt;
+  line-height: 1.28;
+  color: #5a3a0b;
+}
+
+/* ---- WHAT IS STILL SECRET, AI DISCLOSURE & CREDITS (PAGE 5) ---- */
+.secret-box {
+  background: linear-gradient(180deg, #faf7ef 0%, #ffffff 100%);
+  border: 0.9pt solid var(--border);
+  border-left: 3.5pt solid var(--navy);
+  border-radius: 5pt;
+  padding: 5.2pt 8.2pt;
+  margin-bottom: 4.5pt;
+  break-inside: avoid;
+}
+.secret-box p {
+  margin: 0 0 3.0pt;
+  font-size: 7.75pt;
+  line-height: 1.29;
+}
+.secret-box p:last-child { margin-bottom: 0; }
+.secret-box p.lead {
+  font-weight: 700;
+  color: var(--navy-deep);
+  font-size: 8.15pt;
+}
+.scorecard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4.5pt;
+  margin: 3.5pt 0 4.5pt;
+  break-inside: avoid;
+}
+.score-tile {
+  background: #ffffff;
+  border: 0.7pt solid var(--border);
+  border-top: 2pt solid var(--emerald);
+  border-radius: 4pt;
+  padding: 3.6pt 6.5pt;
+  font-family: var(--sans);
+  font-size: 7.05pt;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.22;
+}
+.quest-callout {
+  background: linear-gradient(90deg, var(--gold-bg) 0%, #fffdf6 100%);
+  border: 0.8pt solid #dbb978;
+  border-left: 3.5pt solid var(--gold);
+  border-radius: 4.5pt;
+  padding: 4.2pt 7.5pt;
+  margin-bottom: 4.5pt;
+  font-family: var(--sans);
+  font-size: 7.2pt;
+  line-height: 1.26;
+  color: #4f340a;
+  break-inside: avoid;
+}
+.folio-strip-banner {
+  background: #172334;
+  border-radius: 4.5pt;
+  padding: 4pt 6pt 3.2pt;
+  margin-bottom: 4.5pt;
+  border: 0.7pt solid #8a7859;
+  break-inside: avoid;
+}
+.folio-strip-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4.5pt;
+  margin-bottom: 2.2pt;
+}
+.folio-strip-item {
+  text-align: center;
+  font-family: var(--sans);
+  font-size: 5.8pt;
+  color: #efe5cf;
+}
+.folio-strip-item img {
+  width: 100%;
+  height: 0.56in;
+  object-fit: cover;
+  border-radius: 2pt;
+  border: 0.5pt solid #9c8b6e;
+  display: block;
+  margin-bottom: 1.5pt;
+}
+.folio-strip-cap {
+  font-family: var(--sans);
+  font-size: 5.9pt;
+  color: #d8ccb3;
+  text-align: center;
+}
+.ai-qs-box {
+  background: linear-gradient(180deg, #f3f5fc 0%, #ffffff 100%);
+  border: 0.85pt solid #adb9d8;
+  border-left: 3.5pt solid #393282;
+  border-radius: 4.5pt;
+  padding: 5pt 7.5pt;
+  margin-bottom: 4.5pt;
+  break-inside: avoid;
+}
+.ai-qs-box h3 {
+  margin: 0 0 3.2pt;
+  font-family: var(--sans);
+  font-size: 7.75pt;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  color: #24215a;
+}
+.ai-qs-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4pt;
+}
+.ai-qs-item {
+  background: #ffffff;
+  border: 0.5pt solid #cdd6ea;
+  border-radius: 3pt;
+  padding: 3.3pt 5.5pt;
+  font-family: var(--sans);
+  font-size: 6.45pt;
+  line-height: 1.24;
+  color: var(--ink);
+}
+.ai-qs-item strong { color: var(--navy-deep); }
+.ai-qs-item code {
+  font-family: var(--mono);
+  font-size: 6.1pt;
+  background: #eff2f8;
+  color: var(--navy);
+  padding: 0 1.8pt;
+  border-radius: 1.5pt;
+  white-space: nowrap;
+}
+.qs-footer-card {
+  background: var(--navy-deep);
+  color: #f3ecdc;
+  border-radius: 4.5pt;
+  padding: 5.8pt 8.5pt;
+  font-family: var(--sans);
+  font-size: 6.75pt;
+  line-height: 1.26;
+  border-top: 2.2pt solid var(--gold-bright);
+  break-inside: avoid;
+}
+.qs-footer-card h3 {
+  margin: 0 0 2.8pt;
+  font-size: 7.35pt;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #f3ce83;
+}
+.qs-footer-card p { margin: 0 0 2.3pt; }
+.qs-footer-card a { color: #f6d58f; text-decoration: underline; word-break: break-all; }
+</style>
+</head>
+<body>
+<article class="sheet">
+
+  <!-- ==================== PAGE 1: MASTHEAD & INTRO ==================== -->
+  <section id="qs-intro">
+    <div class="qs-masthead">
+      <div class="qs-kicker-row">
+        <span>Synthèse illustrée · Aperçu accessible</span>
+        <span class="qs-time-pill">Lecture de 5 minutes</span>
+      </div>
+      <h1>Beinecke MS 408 (Le manuscrit de Voynich) : Synthèse illustrée en cinq minutes</h1>
+      <p class="qs-subtitle">Aperçu illustré et accessible de ce que l&#x27;analyse informatique et forensique a mesuré, confirmé et laissé ouvert</p>
+      <div class="qs-tagline">205 folios survivants · 324 recettes étoilées · 638 tests de vérification à l&#x27;aveugle · Zéro hypothèse inventée</div>
+    </div>
+
+    <div class="qs-credit-strip">
+      <div class="qs-credit-pill">
+        <strong>Direction du projet :</strong><br/>
+        Dirigé par Sébastien Bernard — Enquête informatique et forensique indépendante à l&#x27;aveugle
+      </div>
+      <div class="qs-credit-pill yale">
+        <strong>Attribution officielle du manuscrit :</strong><br/>
+        Manuscrit source : Beinecke MS 408 (« Le manuscrit de Voynich »), Bibliothèque Beinecke de livres rares et de manuscrits, Université Yale (identifiant de fac-similé numérique 2002046)
+      </div>
+    </div>
+
+    <div class="qs-sec-head" style="margin-top:6pt;">
+      <h2>1. Un mystère vieux de 600 ans (et pourquoi nous avons travaillé sans référence externe)</h2>
+    </div>
+
+    <div class="qs-intro-grid">
+      <div class="qs-intro-text">
+        <p class="lead">Imaginez un petit livre ancien fabriqué à la main, précieusement conservé dans une voûte climatisée de l&#x27;Université Yale. Ses 205 pages survivantes en parchemin en peau de veau débordent d&#x27;étranges plantes bleues et rouge rouille, de roues d&#x27;étoiles tournantes, de bassins de bains thermaux peints en vert, d&#x27;étagères de grands pots d&#x27;apothicaire et de 324 recettes marquées d&#x27;étoiles — le tout rédigé dans une écriture gracieuse et mystérieuse que personne sur Terre n&#x27;a réussi à lire à voix haute depuis 600 ans.</p>
+        <p>Connu officiellement sous la cote Beinecke MS 408 — et dans le monde entier comme le manuscrit de Voynich — ce livre fascine les historiens, les cryptographes et les curieux depuis 1912. Il a aussi inspiré une enquête indépendante de longue date dirigée par Sébastien Bernard : comment un livre illustré aussi fluide et soigné pouvait-il garder son secret pendant six siècles?</p>
+<p>Voici le piège dans lequel presque tout le monde est tombé pendant cent ans : si l&#x27;on fixe assez longtemps des mots courts et étranges, notre cerveau finit par y lire la langue qu&#x27;il rêve d&#x27;y trouver — exactement comme quand on voit des dragons dans les nuages. Alors Sébastien et notre équipe ont fait tout le contraire : nous avons contraint nos programmes à travailler strictement à l&#x27;aveugle, sans aucune référence aux théories ni aux transcriptions antérieures.</p>
+<p>Pendant 18 grandes phases d&#x27;enquête — verrouillées par 638 tests automatisés à l&#x27;aveugle — nos programmes n&#x27;avaient même pas le droit de connaître le mot « Voynich », de lire les vieilles théories ou d&#x27;utiliser les transcriptions modernes. Chaque indice devait sortir directement des pixels bruts du parchemin et résister à un banc d&#x27;essai impitoyable (notre bouclier à 5 verrous a rejeté 100 fausses clés sur 100, avec zéro fausse alerte, AUC = 0,999). C&#x27;est seulement une fois les 638 preuves scellées pour de bon que nous avons confronté nos résultats à la littérature existante.</p>
+      </div>
+      <div class="qs-hero-card">
+        <img class="main-folio" src="../atlas/assets/thumbs/S100.jpg" alt="Folio 50r — Beinecke MS 408" />
+        <div class="qs-mini-gallery">
+          <img src="../atlas/assets/thumbs/S136.jpg" alt="Folio 75r" />
+          <img src="../atlas/assets/thumbs/S159.jpg" alt="Foldout 85v-86r" />
+          <img src="../atlas/assets/thumbs/S163.jpg" alt="Foldout 88v-89r" />
+          <img src="../atlas/assets/thumbs/S200.jpg" alt="Folio 113r" />
+        </div>
+        <p class="qs-hero-cap">Folio 50r — La plante à fleurs bleues n° 1 la plus citée du manuscrit (reliée à 206 des 324 recettes!). Beinecke MS 408, Bibliothèque Beinecke, Université Yale.</p>
+      </div>
+    </div>
+
+    <div class="qs-verdict-box">
+      <h3>Le verdict en deux phrases</h3>
+      <p>Le manuscrit de Voynich n&#x27;est PAS un canular, PAS du charabia et PAS un simple alphabet phonétique secret. C&#x27;est un véritable manuel d&#x27;atelier d&#x27;apothicaire et de bains thermaux du nord de l&#x27;Italie (~1450–1520) — construit en cinq actes reliés comme un livre de recettes illustré à la IKEA, rédigé à l&#x27;aide d&#x27;un astucieux aide-mémoire d&#x27;atelier d&#x27;une seule page — et quelqu&#x27;un a chirurgicalement découpé 12 pages d&#x27;index secrètes en plein milieu du livre il y a plusieurs siècles!</p>
+    </div>
+
+    <div class="qs-author-note">
+      <div class="qs-author-note-head">
+        <h3>Mot de l&#x27;auteur</h3>
+        <span>Avant-propos · Perspective personnelle</span>
+      </div>
+      <div class="qs-author-note-cols">
+        <p>Les mystères qui entourent le manuscrit de Voynich me fascinent depuis ma jeunesse.</p>
+<p>J&#x27;aborde cette enquête non pas à titre de cryptographe, d&#x27;historien ou de linguiste professionnel, mais comme penseur indépendant, programmeur, entrepreneur et passionné de technologie animé par le désir de repousser les limites des outils modernes.</p>
+<p>Ce projet est une expérience orchestrée, portée par la curiosité, une approche non conventionnelle, l&#x27;exploration technologique et l&#x27;expérience pratique en résolution de problèmes. Mon intention en publiant ces résultats n&#x27;est pas de prétendre avoir déchiffré le manuscrit, mais plutôt de partager des observations empiriques, d&#x27;explorer des hypothèses alternatives, de soulever de nouvelles questions et de contribuer de façon constructive à l&#x27;effort collectif de recherche.</p>
+<p>J&#x27;éprouve un immense respect pour les chercheurs, les universitaires et les enquêteurs indépendants qui consacrent leur temps et leur expertise à l&#x27;étude de ce manuscrit extraordinaire. Ce travail ne vise nullement à diminuer leurs contributions ni à écarter les théories existantes.</p>
+<p>Certaines de ces observations se révéleront peut-être utiles, tandis que d&#x27;autres pourront s&#x27;avérer inexactes. J&#x27;accueille avec ouverture les critiques constructives, les vérifications indépendantes et la discussion ouverte. En somme, il s&#x27;agit simplement de ma perspective sur l&#x27;une des énigmes les plus fascinantes de l&#x27;histoire, explorée à travers le prisme de la technologie moderne et de la curiosité intellectuelle.</p>
+      </div>
+      <div class="qs-author-note-footer">
+        <strong>Ce travail est une exploration, et non une déclaration de découverte.</strong>
+        <em>&mdash; Sébastien Bernard</em>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PAGE 2: DISCOVERIES 1–3 ==================== -->
+  <section id="qs-discoveries-a" class="page-break">
+    <div class="qs-sec-head" style="margin-top:0;">
+      <h2>2. Cinq découvertes étonnantes que nous avons vraiment prouvées</h2>
+    </div>
+    <p class="qs-sec-intro">Chacune de ces cinq découvertes a été démontrée directement à partir des pixels haute résolution de l&#x27;Université Yale — sans jamais rien inventer.</p>
+    
+        <div class="discovery-card">
+          <div class="discovery-media">
+            <img src="../atlas/assets/thumbs/S136.jpg" alt="Les dessins d&#x27;abord, l&#x27;encre ensuite, la peinture en dernier" />
+            <div class="cap">Folio 75r — Voyez comme l&#x27;écriture contourne fidèlement chaque courbe du courant vert des bains!</div>
+          </div>
+          <div class="discovery-body">
+            <div class="discovery-top">
+              <span class="discovery-num">1</span>
+              <span class="discovery-badge">FORENSIQUE D&#x27;ATELIER</span>
+            </div>
+            <h3>Les dessins d&#x27;abord, l&#x27;encre ensuite, la peinture en dernier</h3>
+            <div class="discovery-analogy"><strong>Image simple :</strong> Comme une bande dessinée coloriée à la chaîne — dans un ordre parfaitement réglé!</div>
+            <p class="story">Pendant des décennies, les spécialistes se sont demandé qui avait travaillé en premier sur chaque feuille de parchemin. En zoomant au pixel près sur 80 pages illustrées, nous avons revu l&#x27;atelier travailler au ralenti : d&#x27;abord, un dessinateur a tracé les racines, les plantes et les bassins à l&#x27;encre brune ; ensuite, les scribes ont écrit strictement de gauche à droite, en faisant gentiment contourner chaque feuille et chaque tige par leurs lignes de texte (r = 0,9796) ; enfin, un peintre a posé les lavis verts, bleus, ocre et rouge rouille par-dessus l&#x27;encre déjà sèche!</p>
+            <div class="proof-pill">Preuve vérifiée : 80 pages mesurées · Dessin d&#x27;abord → Encre de gauche à droite → Peinture en dernier</div>
+          </div>
+        </div>
+        
+
+        <div class="discovery-card">
+          <div class="discovery-media">
+            <img src="../atlas/assets/thumbs/S159.jpg" alt="Ni charabia ni canular — un vrai manuel illustré en cinq actes" />
+            <div class="cap">Dépliant 85v–86r — La grande carte des neuf sphères reliant plantes, bains, calendriers et pots (avec 4/4 créneaux gibelins d&#x27;Italie du Nord!).</div>
+          </div>
+          <div class="discovery-body">
+            <div class="discovery-top">
+              <span class="discovery-num">2</span>
+              <span class="discovery-badge">CANULAR RÉFUTÉ</span>
+            </div>
+            <h3>Ni charabia ni canular — un vrai manuel illustré en cinq actes</h3>
+            <div class="discovery-analogy"><strong>Image simple :</strong> Comme un livre de recettes illustré à la IKEA accompagné d&#x27;un aide-mémoire d&#x27;atelier d&#x27;une seule page!</div>
+            <p class="story">Un farceur aurait-il pu fabriquer tout le livre avec une simple table de mots vides de sens? Nous avons mis cette idée à l&#x27;épreuve de 1 000 jumeaux numériques et la thèse du canular s&#x27;est effondrée (99,86 % de texte porteur de sens!). En réalité, l&#x27;atelier utilisait un système d&#x27;écriture à deux couches (accord exact sur 12 tests statistiques sur 12, RMS-z = 0,4742) : sous la surface se trouve un vrai contenu médical, mis en forme grâce à une grille d&#x27;atelier tenant sur une seule page (18 blocs, 99,93 % de conformité). Mieux encore, les 205 pages s&#x27;enchaînent comme un manuel complet du nord de l&#x27;Italie (~1450–1520, reconnu jusqu&#x27;aux créneaux en queue d&#x27;aronde sur le dépliant 85v–86r) : (1) l&#x27;herbier → (2) les 12 roues calendaires → (3) les bains thermaux → (4) les grands pots d&#x27;apothicaire → (5) les 324 recettes étoilées!</p>
+            <div class="proof-pill">Preuve vérifiée : 99,86 % sens réel · Moteur H2 RMS-z = 0,4742 · 35 816 mots propres</div>
+          </div>
+        </div>
+        
+
+        <div class="discovery-card">
+          <div class="discovery-media">
+            <img src="../atlas/assets/thumbs/S163.jpg" alt="Une seule langue secrète, et non deux!" />
+            <div class="cap">Dépliant 88v–89r — Les grands pots d&#x27;apothicaire et racines coupées qui alimentent 220 des 324 recettes.</div>
+          </div>
+          <div class="discovery-body">
+            <div class="discovery-top">
+              <span class="discovery-num">3</span>
+              <span class="discovery-badge">ÉNIGME DE 50 ANS RÉSOLUE</span>
+            </div>
+            <h3>Une seule langue secrète, et non deux!</h3>
+            <div class="discovery-analogy"><strong>Image simple :</strong> Cinq collègues dans un même atelier parlant le même code — qui ont simplement recopié deux carnets de plantes différents.</div>
+            <p class="story">Depuis 1976, les chercheurs avaient repéré deux « saveurs » statistiques dans le livre, baptisées « langue A » et « langue B ». Le manuscrit cachait-il deux langues différentes? Nous avons identifié les 5 scribes de l&#x27;atelier (k = 5, chacun affecté à ses cahiers), puis retiré délicatement la fine couche de style propre aux scribes. D&#x27;un coup, l&#x27;énigme vieille de 50 ans a disparu! En dehors de l&#x27;herbier, les langues A et B affichent exactement ZÉRO différence linguistique. Toute la scission restante se trouve dans l&#x27;herbier, où l&#x27;atelier a réuni deux livrets de plantes : l&#x27;un plutôt descriptif aux teintes chaudes, l&#x27;autre débordant de fleurs peintes en bleu (9,64× plus de fleurs bleues!).</p>
+            <div class="proof-pill">Preuve vérifiée : 5 scribes · 1 seule langue unifiée (zéro écart hors de l&#x27;herbier)</div>
+          </div>
+        </div>
+        
+  </section>
+
+  <!-- ==================== PAGE 3: DISCOVERIES 4–5 + 5-SECTION PLATE ==================== -->
+  <section id="qs-discoveries-b" class="page-break">
+    <div class="qs-sec-head" style="margin-top:0;">
+      <h2>2. Cinq découvertes étonnantes (suite — découvertes 4 et 5)</h2>
+    </div>
+    
+        <div class="discovery-card">
+          <div class="discovery-media">
+            <img src="../atlas/assets/thumbs/S120.jpg" alt="L&#x27;encre a démasqué les graffiti ultérieurs — et sauvé la vraie clé du scribe!" />
+            <div class="cap">Folio 66r — À gauche, la colonne-clé verticale en encre originale (2,75) ; en bas à gauche, une note ultérieure bien différente (10,82)!</div>
+          </div>
+          <div class="discovery-body">
+            <div class="discovery-top">
+              <span class="discovery-num">4</span>
+              <span class="discovery-badge">EMPREINTES CHIMIQUES DE L&#x27;ENCRE</span>
+            </div>
+            <h3>L&#x27;encre a démasqué les graffiti ultérieurs — et sauvé la vraie clé du scribe!</h3>
+            <div class="discovery-analogy"><strong>Image simple :</strong> Mesurer les empreintes chimiques de l&#x27;encre a pris les gribouillis d&#x27;anciens propriétaires la main dans le sac!</div>
+            <p class="story">Pendant plus d&#x27;un siècle, les déchiffreurs ont scruté avec espoir les noms de mois européens inscrits au centre des 12 roues zodiacales ainsi que les curieuses lignes à consonance allemande et latine sur la toute dernière page (116v). Nos ordinateurs ont mesuré la signature optique de l&#x27;encre et la largeur de la plume sur le même morceau de parchemin — et le verdict est tombé! Les 12 noms de mois des roues (DM_joint = 8,81), la marge droite du folio 1r (4,64), la note griffonnée au bas du folio 66r (10,82) et la dernière page 116v (6,58 / 4,53) ont tous été ajoutés plus tard par des propriétaires intrigués utilisant une autre encre. En revanche, une énorme surprise a réussi l&#x27;examen haut la main : la grande colonne verticale de 34 symboles sur le bord gauche du folio 66r a été écrite avec l&#x27;encre et la plume originales de l&#x27;atelier (DM_joint = 2,75) — et 33 de ses 34 symboles (97,1 %) proviennent tout droit du célèbre anneau-clé du folio 57v!</p>
+            <div class="proof-pill">Preuve vérifiée : 12 roues (8,81) et 116v (6,58) = ULTÉRIEURS · Colonne 66r (2,75) = ORIGINALE!</div>
+          </div>
+        </div>
+        
+
+        <div class="discovery-card">
+          <div class="discovery-media">
+            <img src="../atlas/assets/thumbs/S115.jpg" alt="Quelqu&#x27;un a découpé 12 pages clés en plein milieu du manuscrit!" />
+            <div class="cap">Folio 57v — La couverture-clé en anneau juste avant le trou de 12 pages du cahier 8 arraché.</div>
+          </div>
+          <div class="discovery-body">
+            <div class="discovery-top">
+              <span class="discovery-num">5</span>
+              <span class="discovery-badge">LES PAGES ARRACHÉES</span>
+            </div>
+            <h3>Quelqu&#x27;un a découpé 12 pages clés en plein milieu du manuscrit!</h3>
+            <div class="discovery-analogy"><strong>Image simple :</strong> Comme si on avait arraché le lexique en plein milieu d&#x27;un livre de recettes codé — en laissant des panneaux de chaque côté pointant tout droit dans le vide.</div>
+            <p class="story">On savait déjà qu&#x27;il manquait 14 feuillets dans le manuscrit, dont un cahier entier de 12 pages en plein milieu (le cahier 8, folios 59 à 64). Simple accident de reliure? Dix mille simulations d&#x27;usure aléatoire ont prouvé que ce n&#x27;était PAS un hasard : 7 tests forensiques sur 7 confirment un retrait chirurgical aux charnières exactes entre les chapitres! Encore plus frappant : les deux pages-repères survivantes qui bordent le trou — les folios 58 et 66 — conservent 45 pointeurs lexicaux orphelins qui pointent droit dans le vide, encadrés par le duo de pages-clés 57v et 66r. La personne qui a découpé le cahier 8 est partie avec le livret-clé de 12 pages du manuscrit!</p>
+            <div class="proof-pill">Preuve vérifiée : 12 pages découpées (ff. 59–64) · 45 pointeurs orphelins sur f. 58 et f. 66</div>
+          </div>
+        </div>
+        
+
+    <div class="qs-plate-banner tall" style="margin-top:8pt;">
+      <img src="plates/v19_voynich_5section_human_reading_spread.png" alt="Beinecke MS 408 Five-Section Spread" />
+      <div class="cap">Les cinq actes illustrés de Beinecke MS 408 — herbes, roues, bains, pots et recettes (Bibliothèque Beinecke, Université Yale).</div>
+    </div>
+  </section>
+
+  <!-- ==================== PAGE 4: TWO REAL VOYNICH RECIPES ==================== -->
+  <section id="qs-recipes" class="page-break">
+    <div class="qs-sec-head" style="margin-top:0;">
+      <h2>3. Ce que disent vraiment deux recettes du manuscrit!</h2>
+    </div>
+    <p class="qs-sec-intro">À la fin du livre (cahier 20), 324 petites étoiles — alternant presque parfaitement entre le rouge peint et l&#x27;ocre doré (94,7 % d&#x27;alternance!) — ouvrent 324 vraies recettes d&#x27;apothicaire étape par étape. Grâce à la grammaire et aux renvois visuels du livre, on peut regarder l&#x27;apothicaire des années 1500 travailler en direct!</p>
+
+    <div class="qs-plate-banner">
+      <img src="plates/v19_starred_recipes_human_vs_guild_reading.png" alt="Beinecke MS 408 Starred Recipes" />
+      <div class="cap">Planches illustrées de lecture humaine et recettes étoilées du cahier 20 (Beinecke MS 408, Bibliothèque Beinecke, Université Yale).</div>
+    </div>
+
+    
+        <div class="recipe-card">
+          <div class="recipe-head">
+            <h3>Recette CR238 (Folio 113r) — La grande préparation à la plante bleue et aux pots</h3>
+            <span class="recipe-star-tag">Recette à étoile rouge · 41 mots propres · 5 lignes</span>
+          </div>
+          <div class="recipe-grid">
+            <div class="recipe-media">
+              <img class="folio" src="../atlas/assets/thumbs/S200.jpg" alt="CR238 Folio 113r" />
+              <div class="recipe-crops"><div class="recipe-crop-item"><img src="../atlas/assets/mini_crops/S100.jpg" alt="Folio 50r (Plante bleue n° 1)" /><span>Folio 50r (Plante bleue n° 1)</span></div>
+<div class="recipe-crop-item"><img src="../atlas/assets/mini_crops/S163.jpg" alt="88v–89r (Grands pots)" /><span>88v–89r (Grands pots)</span></div>
+<div class="recipe-crop-item"><img src="../atlas/assets/mini_crops/S180.jpg" alt="Folio 101v (Racines coupées)" /><span>Folio 101v (Racines coupées)</span></div></div>
+            </div>
+            <div>
+              <div class="recipe-metrics">41 mots · 5 verbes d&#x27;action · 17 étapes thermiques · Doublé thaqo thaqo (×2) · 90,2 % relié</div>
+              <p class="recipe-intro">Signalée par une étoile rouge peinte au folio 113r, cette recette de 41 mots convoque la plante à fleurs bleues n° 1 du manuscrit et les grands pots d&#x27;apothicaire — et démarre en trombe par une consigne de chauffage doublée!</p>
+              <ul class="recipe-steps"><li><strong>Étape 1 (Départ à double chauffe) :</strong> Commence aussitôt par la commande d&#x27;action chauffée répétée deux fois thaqo thaqo (×2!), reliant la plante ramifiée à fleurs bleues du folio 50r, les grands pots d&#x27;apothicaire du dépliant 88v–89r et la plante à racine pivotante bleue du folio 39r.</li>
+<li><strong>Étape 2 (Premier mélange chauffé) :</strong> Ajoute 2 marqueurs thermiques en incorporant la plante à fleurs bleues radiales (folio 19r), les pots du folio 89v et la plante à racine pivotante du folio 8v.</li>
+<li><strong>Étape 3 (Infusion chauffée soutenue) :</strong> Enchaîne une forte étape thermique à 6 marqueurs mêlant les racines coupées des folios 89v et 101v avec le folio 8v.</li>
+<li><strong>Étape 4 (Transfert en pots) :</strong> Exécute 2 verbes d&#x27;action et 4 étapes thermiques réunissant les grands pots (dépliant 88v–89r) avec les plantes des folios 18r et 22r.</li>
+<li><strong>Étape 5 (Finition douce) :</strong> Se termine sur une clôture chauffée à 2 marqueurs renvoyant au traité d&#x27;ouverture (folio 1r), au folio 3r et à la plante à racine bulbeuse et épis rouille (folio 16r).</li></ul>
+              <div class="guild-glimpse">À quoi elle ressemble en vocabulaire d&#x27;atelier vers 1500 (aperçu expérimental [T3]) : Appliquer une double poussée de chaleur maximale (×2) pour distiller sous chapiteau d&#x27;alambic avec des plantes non identifiées, faire tourner un cycle de reflux entre grands pots d&#x27;apothicaire et boîte à onguent, ajouter écorce pelée et bourgeons à vive ébullition, puis laisser redescendre à chaleur douce.</div>
+            </div>
+          </div>
+        </div>
+        
+
+        <div class="recipe-card">
+          <div class="recipe-head">
+            <h3>Recette CR014 (Folio 103r) — La décoction thermique vive en trois lignes</h3>
+            <span class="recipe-star-tag">Recette à étoile rouge · 23 mots propres · 3 lignes</span>
+          </div>
+          <div class="recipe-grid">
+            <div class="recipe-media">
+              <img class="folio" src="../atlas/assets/thumbs/S184.jpg" alt="CR014 Folio 103r" />
+              <div class="recipe-crops"><div class="recipe-crop-item"><img src="../atlas/assets/mini_crops/S100.jpg" alt="Folio 50r (Plante bleue n° 1)" /><span>Folio 50r (Plante bleue n° 1)</span></div>
+<div class="recipe-crop-item"><img src="../atlas/assets/mini_crops/S180.jpg" alt="Folio 101v (Racines coupées)" /><span>Folio 101v (Racines coupées)</span></div>
+<div class="recipe-crop-item"><img src="../atlas/assets/mini_crops/S127.jpg" alt="69v–70r (Roues étoilées)" /><span>69v–70r (Roues étoilées)</span></div></div>
+            </div>
+            <div>
+              <div class="recipe-metrics">23 mots · 8 verbes d&#x27;action (34,8 %!) · 10 étapes thermiques · Doublé thaqo thaqo (×2)</div>
+              <p class="recipe-intro">Dès la toute première page du recueil de recettes (folio 103r), cette formule nerveuse de 23 mots concentre 8 verbes d&#x27;action actifs (plus d&#x27;un mot sur trois!) et reprend exactement la même commande chauffée doublée thaqo thaqo.</p>
+              <ul class="recipe-steps"><li><strong>Étape 1 (Départ rapide à 4 actions) :</strong> Lance 4 actions chauffées — centrées sur la paire doublée thaqo thaqo (×2) aux mots 5 et 6 — en unissant la plante à fleurs bleues n° 1 (folio 50r) aux plantes des folios 19r et 49r.</li>
+<li><strong>Étape 2 (Infusion aux racines coupées) :</strong> Applique un traitement thermique associant les racines coupées du folio 101v à la plante à larges feuilles (folio 14v) et à la plante opérative du folio 34r.</li>
+<li><strong>Étape 3 (Cycle chauffé cadencé) :</strong> Enchaîne 2 verbes actifs et 2 marqueurs thermiques liant les racines du folio 101v à la plante bleue du folio 39v et au dépliant calendaire à trois roues des folios 69v–70r.</li>
+<li><strong>Étape 4 (Scellement final en pot) :</strong> Conclut par 2 derniers marqueurs chauffés reliant les grands pots du dépliant 100v–101r aux folios 34r et 43r.</li></ul>
+              <div class="guild-glimpse">À quoi elle ressemble en vocabulaire d&#x27;atelier vers 1500 (aperçu expérimental [T3]) : Déposer une plante non identifiée dans un grand pot d&#x27;apothicaire et la porter deux fois de suite à chaleur maximale (×2), tenir un cycle de sept jours avec un lavage purifiant sur de l&#x27;écorce pelée, broyer au pilon en cataplasme avec des épis floraux, rincer et sceller au repère calendaire.</div>
+            </div>
+          </div>
+        </div>
+        
+  </section>
+
+  <!-- ==================== PAGE 5: WHAT IS STILL SECRET & CREDITS ==================== -->
+  <section id="qs-secret" class="page-break">
+    <div class="qs-sec-head" style="margin-top:0;">
+      <h2>4. Ce qui reste ENCORE secret — et pourquoi l&#x27;honnêteté bat toujours les fausses promesses!</h2>
+    </div>
+
+    <div class="secret-box">
+      <p class="lead">Si nous avons percé l&#x27;ordre de fabrication, l&#x27;encre, la grammaire et les étapes des recettes, pourquoi ne pas coller un joli nom de plante moderne sur la fleur bleue du folio 50r? Parce que la vraie science trace clairement la frontière de ce qu&#x27;on peut prouver!</p>
+      <p>Premièrement, nous avons prouvé pourquoi un siècle de « déchiffrements » lettre par lettre s&#x27;est effondré : lorsque nous avons testé notre programme sur des textes romans cachés de contrôle, il a retrouvé 89,5 % à 100 % des sons sans peine — mais sur le vrai manuscrit de Voynich, il a trouvé 0 verrou phonétique sur 14. Les quatre positions d&#x27;un mot fonctionnent comme des cases d&#x27;opérateurs codés, et non comme des lettres prononcées!</p>
+<p>Deuxièmement, grâce à la théorie de l&#x27;information de Shannon, nous avons prouvé que l&#x27;analyse interne élimine déjà -81,6 % de toute l&#x27;incertitude des mots (passant de 12,705 à 2,341 bits par mot), en cernant très finement les verbes d&#x27;action et les mots pivots. MAIS les noms exacts des plantes rares restent derrière un mur mathématique 6,92× plus élevé (7,14 bits) : comme deux plantes rares jouent exactement le même rôle dans la grammaire, on pourrait échanger leurs noms de code sans briser une seule règle interne du livre!</p>
+<p>Voilà pourquoi ces 12 pages arrachées du cahier 8 (ff. 59–64) valent de l&#x27;or. Nos calculs montrent que retrouver seulement 18 mots-clés optimaux (ou les ~168 entrées du cahier 8, qui déverrouilleraient 68,54 % des recettes!) dans une vieille archive du nord de l&#x27;Italie suffirait à faire tomber les derniers verrous. D&#x27;ici là, nous refusons d&#x27;inventer de faux noms de plantes — car une carte honnête de la vérité vaut mille déchiffrements imaginaires.</p>
+    </div>
+
+    <div class="qs-sec-head" style="margin-top:4pt;margin-bottom:3.5pt;">
+      <h2 style="font-size:10.6pt;">Le bilan honnête en chiffres exacts</h2>
+    </div>
+    <div class="scorecard-grid">
+      <div class="score-tile">-81,6 % de l&#x27;incertitude lexicale éliminée mathématiquement (12,705 → 2,341 bits/mot)</div>
+<div class="score-tile">0 / 14 verrous phonétiques réels (contre 89,5 % à 100 % sur les témoins implantés)</div>
+<div class="score-tile">0 / 100 fausses clés n&#x27;ont trompé notre bouclier anti-paréidolie à 5 verrous (AUC = 0,999)</div>
+<div class="score-tile">Barrière de 6,92× (7,14 bits) sur les espèces végétales : il suffirait de 18 ancres optimales — ou des 168 entrées du cahier 8 disparu (68,54 %)!</div>
+    </div>
+
+    <div class="quest-callout">
+      La vraie chasse au trésor : quelque part dans des archives des années 1420–1520 à Padoue, Venise, Milan ou dans une abbaye alpine, 12 feuillets volants en peau de veau (~165 × 235 mm) numérotés 8 ou 59–64 et bordés d&#x27;une colonne verticale de 17 symboles répétés dorment peut-être encore dans un vieux dossier!
+    </div>
+
+    <div class="folio-strip-banner">
+      <div class="folio-strip-grid"><div class="folio-strip-item"><img src="../atlas/assets/thumbs/S100.jpg" alt="Folio 50r · Herbier" /><span>Folio 50r · Herbier</span></div>
+<div class="folio-strip-item"><img src="../atlas/assets/thumbs/S133.jpg" alt="Folio 72v · Roue" /><span>Folio 72v · Roue</span></div>
+<div class="folio-strip-item"><img src="../atlas/assets/thumbs/S136.jpg" alt="Folio 75r · Bains" /><span>Folio 75r · Bains</span></div>
+<div class="folio-strip-item"><img src="../atlas/assets/thumbs/S163.jpg" alt="88v–89r · Pots" /><span>88v–89r · Pots</span></div>
+<div class="folio-strip-item"><img src="../atlas/assets/thumbs/S200.jpg" alt="Folio 113r · Recettes" /><span>Folio 113r · Recettes</span></div></div>
+      <div class="folio-strip-cap">Beinecke MS 408, Bibliothèque Beinecke, Université Yale.</div>
+    </div>
+
+    <div class="ai-qs-box">
+      <h3>Expérience de recherche IA dirigée par un humain, calcul local et méthodologie multi-agents</h3>
+      <div class="ai-qs-grid"><div class="ai-qs-item"><strong>1. Nature du projet — Expérience de recherche IA dirigée par un humain :</strong> Une expérience ouverte de recherche IA dirigée par un humain, conçue et dirigée par Sébastien Bernard — née d&#x27;une curiosité indépendante de longue date pour <em>Beinecke MS 408</em> et de sa volonté de pousser les systèmes multi-agents IA modernes et la forensique informatique jusqu&#x27;à leurs limites scientifiques, sans biais ni hallucination.</div>
+<div class="ai-qs-item"><strong>2. Exécution locale sur poste de travail (scripts déterministes) :</strong> La quasi-totalité des mesures quantitatives, de la forensique d&#x27;image, de la chronométrie spectrale des encres, des tests à <code>10 000</code> permutations sous contrôle BH FDR, du décapage inverse-<code>H2</code>, des alignements par transport optimal et des <code>692+</code> tests unitaires automatisés ont été exécutés localement sur l&#x27;ordinateur macOS de Sébastien à l&#x27;aide de scripts reproductibles open source en Python 3.13 reposant sur <code>NumPy</code>, <code>SciPy</code>, <code>Pillow (PIL)</code>, <code>scikit-image</code> et <code>NetworkX</code>, accompagnés de Poppler (<code>pdfinfo</code>, <code>pdftoppm</code>, <code>pdftotext</code>), des vérifications syntaxiques Node.js et de la validation DOM et PDF en direct par Headless Chrome.</div>
+<div class="ai-qs-item"><strong>3. Essaims multi-agents IA crédités :</strong> Coordonnés sous la direction de Sébastien Bernard en essaims multi-agents spécialistes et vérificateurs en lecture seule appliquant des techniques analytiques variées — propulsés principalement par la récente famille de modèles Gemini de Google (Gemini Helium, Gemini Neon et Gemini Carbon), complétés par un faible pourcentage de travaux exploratoires et d&#x27;audits croisés (phases 8 à 10) menés avec des modèles récents d&#x27;OpenAI (Astra).</div>
+<div class="ai-qs-item"><strong>4. Principe de vérification — Le code et les témoins avant l&#x27;intuition :</strong> <em>Aucune opinion ni intuition d&#x27;IA n&#x27;a jamais été acceptée sur parole</em> — les agents IA ont conçu les hypothèses et écrit du code Python local déterministe, tandis que des vérificateurs indépendants en lecture seule, des témoins positifs implantés et notre bouclier anti-paréidolie à <code>0 / 100</code> fausses clés admises (<code>ROC AUC = 0,999</code>) ont tranché chaque verdict.</div></div>
+    </div>
+
+    <footer class="qs-footer-card">
+      <h3>Crédits officiels et remerciements — Bibliothèque Beinecke, Université Yale</h3>
+      <p><strong>Direction du projet :</strong> Dirigé par Sébastien Bernard — Enquête informatique et forensique indépendante à l&#x27;aveugle</p>
+      <p><strong>Attribution officielle du manuscrit :</strong> Manuscrit source : Beinecke MS 408 (« Le manuscrit de Voynich »), Bibliothèque Beinecke de livres rares et de manuscrits, Université Yale (identifiant de fac-similé numérique 2002046)</p>
+      <p>Cette enquête a été rendue possible grâce à la Bibliothèque Beinecke de livres rares et de manuscrits de l&#x27;Université Yale, qui a mis en libre accès en ligne le fac-similé numérique haute résolution du manuscrit Beinecke MS 408 (identifiant de fac-similé numérique 2002046) pour les chercheurs et les passionnés du monde entier. Nous remercions chaleureusement l&#x27;Université Yale et la Bibliothèque Beinecke à titre d&#x27;institution dépositaire de Beinecke MS 408.</p>
+      <p style="margin-bottom:0;"><strong>URL :</strong> <a href="https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript">https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript</a></p>
+    </footer>
+  </section>
+
+</article>
+</body>
+</html>

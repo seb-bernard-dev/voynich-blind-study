@@ -38,6 +38,7 @@ from src.sound_value_attack_v18 import (
 from tests.test_atlas import _forbidden_patterns
 
 SRC_PY = ROOT / "src" / "sound_value_attack_v18.py"
+REPORT_MD = ROOT / "docs" / "phase_notes" / "SOUND_VALUE_CRYPTANALYSIS_V18.md"
 TEST_PY = ROOT / "tests" / "test_sound_value_attack_v18.py"
 V13_IH2_JSON = ROOT / "data" / "v13" / "inverse_h2.json"
 V16_HARNESS_JSON = ROOT / "data" / "v16" / "reading_truth_harness.json"

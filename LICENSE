@@ -1,6 +1,6 @@
 DUAL OPEN-SCIENCE LICENSE
-Unmasking the Voynich Manuscript (Beinecke MS 408)
-Directed by Sébastien Bernard — Release 1.0.0 (2026-12-28)
+Beinecke MS 408 (The Voynich Manuscript): An Independent Computational & Forensic Study
+Directed by Sébastien Bernard — Release 1.1.0 (2026-12-29)
 
 This repository and archival deposit use a Dual Open-Science License designed to maximize
 reproducibility for both software engineers and humanities/scientific researchers:
@@ -8,8 +8,8 @@ reproducibility for both software engineers and humanities/scientific researcher
   1. SOFTWARE & CODE (`src/`, `tests/`, HTML/JS/CSS builders, build scripts):
      Licensed under the MIT License (below).
 
-  2. REPORTS, TRANSLATIONS, PLATES, FIGURES, DOCUMENTATION & DERIVED DATASETS
-     (`*.md`, `*.pdf`, `public_edition/`, `data/`, `atlas/`):
+  2. REPORTS, FOLIO CASE STUDIES, PLATES, FIGURES, DOCUMENTATION & DERIVED DATASETS
+     (`reports/`, `docs/`, `web/`, `data/`):
      Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) (below).
 
   3. THIRD-PARTY ARCHIVAL SOURCE IMAGERY (YALE UNIVERSITY BEINECKE MS 408):
@@ -42,13 +42,13 @@ SOFTWARE.
 
 ===============================================================================
 SECTION 2 — CREATIVE COMMONS ATTRIBUTION 4.0 INTERNATIONAL (CC BY 4.0)
-            (REPORTS, TRANSLATIONS, MUSEUM PLATES & DERIVED JSON DATASETS)
+            (REPORTS, CASE STUDIES, ANALYTICAL PLATES & DERIVED DATASETS)
 ===============================================================================
 
 Copyright (c) 2026 Sébastien Bernard
 
 All original prose, bilingual reports (English and Canadian French fr-CA),
-translations, analytical figures, museum plates, scholarship concordances,
+folio case studies, analytical figures, plates, scholarship concordances,
 and derived JSON/CSV datasets in this release are licensed under the Creative
 Commons Attribution 4.0 International License (CC BY 4.0).
 

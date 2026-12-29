@@ -20,7 +20,7 @@ SCRIPT_PATH = REPO_ROOT / "src" / "scales_thread_v12.py"
 JSON_PATH = REPO_ROOT / "data" / "v12" / "scales_thread.json"
 PLATE_MAP = REPO_ROOT / "data" / "v12" / "plates" / "p12_scales_to_jar_to_recipe_map.png"
 PLATE_CARDS = REPO_ROOT / "data" / "v12" / "plates" / "p12_clean_reading_cards_5recipes.png"
-REPORT_MD = REPO_ROOT / "SCALES_THREAD_DECODED_CARDS_V12.md"
+REPORT_MD = REPO_ROOT / "docs/phase_notes/SCALES_THREAD_DECODED_CARDS_V12.md"
 FLAGGED_CSV = REPO_ROOT / "data" / "v9" / "memory" / "flagged_tokens.csv"
 COORD_AUDIT_CSV = REPO_ROOT / "data" / "v9" / "diagrams" / "coordinate_audit.csv"
 

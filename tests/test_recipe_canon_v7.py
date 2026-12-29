@@ -28,7 +28,7 @@ from build_monograph import _firewall_patterns
 DATA_DIR = REPO_ROOT / "data"
 V7_DIR = DATA_DIR / "v7"
 OUT_JSON = V7_DIR / "star_recipe_canon.json"
-OUT_MD = REPO_ROOT / "ACT_V_306_STAR_RECIPE_CANON.md"
+OUT_MD = REPO_ROOT / "docs/phase_notes/ACT_V_306_STAR_RECIPE_CANON.md"
 SRC_SCRIPT = SRC_DIR / "star_recipe_canon_v7.py"
 TEST_SCRIPT = pathlib.Path(__file__).resolve()
 

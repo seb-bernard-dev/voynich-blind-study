@@ -51,7 +51,7 @@ from tests.test_atlas import _forbidden_patterns
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SRC_SCRIPT = REPO_ROOT / "src" / "hybrid_encoder_v12.py"
-REPORT_MD = REPO_ROOT / "HYBRID_TWO_LAYER_MECHANISM_V12.md"
+REPORT_MD = REPO_ROOT / "docs/phase_notes/HYBRID_TWO_LAYER_MECHANISM_V12.md"
 THIS_TEST = Path(__file__).resolve()
 
 EXPECTED_8_MODELS = {

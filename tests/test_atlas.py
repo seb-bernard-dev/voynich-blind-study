@@ -9,9 +9,9 @@ import unittest
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-ATLAS_HTML = REPO_ROOT / "atlas" / "index.html"
-ATLAS_DIR = REPO_ROOT / "atlas"
-FINDINGS_MD = REPO_ROOT / "FINDINGS.md"
+ATLAS_HTML = REPO_ROOT / "web" / "atlas" / "index.html"
+ATLAS_DIR = REPO_ROOT / "web" / "atlas"
+FINDINGS_MD = REPO_ROOT / "docs/phase_notes/FINDINGS.md"
 BUILD_SCRIPT = REPO_ROOT / "src" / "build_atlas.py"
 
 

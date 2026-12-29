@@ -46,7 +46,7 @@ from src.lullian_vectors_v12 import (
 from tests.test_atlas import _forbidden_patterns
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-REPORT_MD = REPO_ROOT / "LULLIAN_VECTOR_ALGEBRA_V12.md"
+REPORT_MD = REPO_ROOT / "docs/phase_notes/LULLIAN_VECTOR_ALGEBRA_V12.md"
 SRC_SCRIPT = REPO_ROOT / "src" / "lullian_vectors_v12.py"
 THIS_TEST = Path(__file__).resolve()
 

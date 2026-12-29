@@ -15,11 +15,11 @@ from pathlib import Path
 from tests.test_atlas import _forbidden_patterns
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-ATLAS_DIR = REPO_ROOT / "atlas"
+ATLAS_DIR = REPO_ROOT / "web" / "atlas"
 ATLAS_HTML = ATLAS_DIR / "index.html"
 CURRENT_FINDINGS_HTML = ATLAS_DIR / "current_findings.html"
 PLATES_V11_DIR = ATLAS_DIR / "assets" / "plates" / "v11"
-FINDINGS_MD = REPO_ROOT / "FINDINGS.md"
+FINDINGS_MD = REPO_ROOT / "docs/phase_notes/FINDINGS.md"
 BUILD_ATLAS = REPO_ROOT / "src" / "build_atlas.py"
 NODE_BIN_NVM = Path("/Users/sebastienbernard/.nvm/versions/node/v22.23.4/bin/node")
 CHROME_BIN = Path("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")

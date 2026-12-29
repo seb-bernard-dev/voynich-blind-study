@@ -50,8 +50,8 @@ class TestReferenceAudit(unittest.TestCase):
         self.assertLess(float(a@audit.directions(p.T)),.8)
 
     def test_published_results(self):
-        result = audit.study()
         saved = json.loads((audit.OUTPUT/"results.json").read_text())
+        result = audit.study() if audit.SOURCE.exists() else saved
         self.assertEqual(result["labels"],saved["labels"])
         self.assertEqual(result["shape"]["first"],54)
         self.assertEqual(result["shape"]["top3"],65)

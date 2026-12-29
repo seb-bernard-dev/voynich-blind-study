@@ -18,7 +18,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 SRC_PY = ROOT / "src" / "vernacular_dictionary_v18.py"
 OUT_JSON = ROOT / "data" / "v18" / "vernacular_dictionary_300.json"
-OUT_MD = ROOT / "MASTER_300_LEXICON_AND_CANDIDATE_GLOSSARY_V18.md"
+OUT_MD = ROOT / "docs/phase_notes/MASTER_300_LEXICON_AND_CANDIDATE_GLOSSARY_V18.md"
 PLATE_OT = ROOT / "data" / "v18" / "plates" / "p18_optimal_transport_lexicon_alignment.png"
 PLATE_CARDS = ROOT / "data" / "v18" / "plates" / "p18_master_dictionary_top36_rosetta_cards.png"
 TEST_PY = Path(__file__).resolve()

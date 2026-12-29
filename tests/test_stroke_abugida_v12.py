@@ -40,7 +40,7 @@ from tests.test_atlas import _forbidden_patterns
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SRC_FILE = REPO_ROOT / "src" / "stroke_abugida_v12.py"
-REPORT_MD = REPO_ROOT / "STROKE_ABUGIDA_DECOMPOSITION_V12.md"
+REPORT_MD = REPO_ROOT / "docs/phase_notes/STROKE_ABUGIDA_DECOMPOSITION_V12.md"
 THIS_TEST = Path(__file__).resolve()
 
 

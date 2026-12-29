@@ -18,7 +18,7 @@ from tests.test_atlas import _forbidden_patterns
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 OUT_JSON = DATA / "v14" / "formulary_324.json"
-BOOK_MD = ROOT / "ACT_V_STRUCTURAL_TRANSLATION_BOOK_V14.md"
+BOOK_MD = ROOT / "docs/phase_notes/ACT_V_STRUCTURAL_TRANSLATION_BOOK_V14.md"
 SCRIPT_PY = ROOT / "src" / "formulary_translation_v14.py"
 PLATE_OVERVIEW = DATA / "v14" / "plates" / "p14_formulary_324_overview.png"
 PLATE_SAMPLES = DATA / "v14" / "plates" / "p14_sample_translated_recipes.png"

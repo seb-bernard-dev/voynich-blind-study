@@ -1,11 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this research, code, translations, datasets, or verification harness, please cite it using the metadata below."
+message: "If you use this study, code, datasets, or verification harness, please cite it using the metadata below."
 type: software
-title: "Unmasking the Voynich Manuscript (Beinecke MS 408): An 18-Phase Blind Computational & Forensic Investigation"
-version: "1.0.0"
-date-released: "2026-12-28"
+title: "Beinecke MS 408 (The Voynich Manuscript): An Independent Computational & Forensic Study"
+version: "1.1.0"
+date-released: "2026-12-29"
 doi: "10.5281/zenodo.25727580"
-url: "https://doi.org/10.5281/zenodo.25727580"
+url: "https://voynich-blind-study.pages.dev"
+repository-code: "https://github.com/seb-bernard-dev/voynich-blind-study"
 license: CC-BY-4.0
 authors:
   - family-names: "Bernard"
@@ -18,28 +19,26 @@ keywords:
   - "cryptanalysis"
   - "historical-forensics"
   - "information-theory"
-  - "human-directed-ai-research"
   - "open-science"
   - "bilingual-en-fr-ca"
 abstract: >-
-  An open Human-Directed AI Research Experiment conceived and directed by Sébastien Bernard
-  conducting an 18-phase blind computational and forensic investigation of all 205 surviving
-  folios (35816 clean tokens, 324 starred recipes) of The Voynich Manuscript
-  (Beinecke MS 408, Digital Facsimile ID 2002046, Beinecke Rare Book and Manuscript Library,
-  Yale University). Built on a Two-Chamber scientific architecture preserving 638 permanently
-  frozen zero-reference blind unit tests (692+ automated tests total), the study refutes a
+  An independent 18-phase blind computational and forensic study of all 205 surviving
+  folios (35816 clean tokens, 324 starred recipes) of Beinecke MS 408
+  (The Voynich Manuscript, Digital Facsimile ID 2002046, Beinecke Rare Book and Manuscript Library,
+  Yale University), conceived and directed by Sébastien Bernard. Preserving 638 permanently
+  frozen zero-reference blind unit tests across 80 suites, the study refutes a
   random hoax, models the compositional script via a Two-Layer H2 encoder (RMS-z = 0.4742,
   12/12 invariants within 1 sigma), collapses internal token equivocation by -81.6%
   (12.705 to 2.341 bits/type), identifies the surgically excised 12-page Quire-8 key, proves
-  a 6.92x botanical species automorphism barrier, and delivers an Anti-Pareidolia Reading
-  Verification Harness (0/100 fake keys accepted, ROC AUC = 0.999) while honestly declaring
-  Gate 5 external archival key recovery open. Nearly all quantitative analyses, image/spectral
-  forensics, 10,000-permutation BH FDR tests, and unit tests ran locally on macOS in
-  open-source Python 3.13 (NumPy, SciPy, Pillow, scikit-image, NetworkX), Poppler, Node.js,
-  and Headless Chrome, coordinated with multi-agent specialist and read-only verifier swarms
-  predominantly powered by Google Gemini (Gemini Helium, Gemini Neon, Gemini Carbon) plus
-  exploratory and cross-check audit work (Phases 8-10) with OpenAI (Astra). Dual-licensed:
-  MIT License for code and CC BY 4.0 for reports, translations, plates, and derived datasets.
+  a 6.92x botanical species automorphism barrier (7.14 bits), and delivers an
+  Anti-Pareidolia Reading Verification Harness (0/100 fake keys admitted, ROC AUC = 0.999)
+  while honestly declaring Gate 5 external archival key recovery open. Nearly all quantitative
+  analyses, image/spectral forensics, 10,000-permutation BH FDR tests, and unit tests ran locally
+  on macOS in deterministic open-source Python 3.13 (NumPy, SciPy, Pillow, scikit-image, NetworkX),
+  Poppler, Node.js, and Headless Chrome, coordinated with multi-agent specialist and read-only
+  verifier swarms predominantly powered by Google Gemini (Gemini Helium, Gemini Neon, Gemini Carbon)
+  plus exploratory cross-check audit work (Phases 8-10) with OpenAI (Astra). Zenodo Concept DOI:
+  10.5281/zenodo.25727579. Dual-licensed: MIT License for code and CC BY 4.0 for reports and derived datasets.
 references:
   - type: generic
     title: "Beinecke MS 408 (The Voynich Manuscript), Digital Facsimile ID 2002046"

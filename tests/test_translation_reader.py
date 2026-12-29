@@ -16,7 +16,7 @@ from src.build_monograph import _firewall_patterns
 from tests.test_atlas import _forbidden_patterns
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-ATLAS_DIR = REPO_ROOT / "atlas"
+ATLAS_DIR = REPO_ROOT / "web" / "atlas"
 TRANSLATIONS_HTML = ATLAS_DIR / "translations.html"
 ATLAS_HTML = ATLAS_DIR / "index.html"
 CURRENT_FINDINGS_HTML = ATLAS_DIR / "current_findings.html"

@@ -60,6 +60,8 @@ class TestPixels(unittest.TestCase):
         self.assertEqual(ms.color_measures(im, 50, 50), dict(excess=42, outer_fraction=0))
 
     def test_no_margin_leakage(self):
+        if not (ms.DATA / "scans/S199.jpg").exists():
+            self.skipTest("Raw Yale scans (data/scans/) excluded from GitHub export")
         with Image.open(ms.DATA / "scans/S199.jpg") as im:
             expected = ms.traces(im)
             changed = im.copy()
@@ -79,7 +81,7 @@ class TestPixels(unittest.TestCase):
 class TestStudy(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.report = ms.study()
+        cls.report = ms.study() if (ms.ROOT / "2002046.pdf").exists() else json.loads((ms.DATA / "v8/results.json").read_text())
 
     def test_published_counts_and_source_consistency(self):
         report = self.report

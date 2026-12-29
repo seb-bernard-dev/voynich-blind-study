@@ -19,7 +19,7 @@ DESK_JSON = ROOT / "data" / "v6" / "desk_chart.json"
 CORPUS_V4_JSON = ROOT / "data" / "v4" / "corpus_v4.json"
 LABELS_V4_JSON = ROOT / "data" / "v4" / "labels_v4.json"
 FORMAL_LOGIC_JSON = ROOT / "data" / "v4" / "formal_logic.json"
-DOC_MD = ROOT / "SCRIBAL_WORKSHOP_DESK_CHART.md"
+DOC_MD = ROOT / "docs/phase_notes/SCRIBAL_WORKSHOP_DESK_CHART.md"
 SRC_PY = ROOT / "src" / "workshop_desk_chart.py"
 
 PLATES = [

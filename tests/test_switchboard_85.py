@@ -21,7 +21,7 @@ from switchboard_85_86 import bh_fdr
 
 DATA_DIR = REPO_ROOT / "data"
 SWITCHBOARD_JSON = DATA_DIR / "v6" / "switchboard_85_86.json"
-REPORT_MD = REPO_ROOT / "MASTER_SWITCHBOARD_85_86.md"
+REPORT_MD = REPO_ROOT / "docs/phase_notes/MASTER_SWITCHBOARD_85_86.md"
 SCRIPT_PY = SRC_DIR / "switchboard_85_86.py"
 
 PLATES = [

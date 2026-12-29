@@ -22,7 +22,7 @@ SRC_SCRIPT = REPO_ROOT / "src" / "inflection_lexicon_v13.py"
 OUT_JSON = REPO_ROOT / "data" / "v13" / "inflection_lexicon.json"
 PLATE_MATRIX = REPO_ROOT / "data" / "v13" / "plates" / "p13_cross_act_inflection_matrix.png"
 PLATE_DICT = REPO_ROOT / "data" / "v13" / "plates" / "p13_master_illustrated_dictionary_sample.png"
-REPORT_MD = REPO_ROOT / "WHOLE_CODEX_INFLECTION_DICTIONARY_V13.md"
+REPORT_MD = REPO_ROOT / "docs/phase_notes/WHOLE_CODEX_INFLECTION_DICTIONARY_V13.md"
 THIS_TEST = Path(__file__).resolve()
 
 

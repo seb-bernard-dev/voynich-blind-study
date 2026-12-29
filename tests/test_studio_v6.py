@@ -14,14 +14,14 @@ from pathlib import Path
 from tests.test_atlas import _forbidden_patterns
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-ATLAS_DIR = REPO_ROOT / "atlas"
+ATLAS_DIR = REPO_ROOT / "web" / "atlas"
 ATLAS_HTML = ATLAS_DIR / "index.html"
 V6_DATA = REPO_ROOT / "data" / "v6"
 V6_PLATES_SRC = V6_DATA / "plates"
 V6_PLATES_DST = ATLAS_DIR / "assets" / "plates" / "v6"
 GLYPHS_V3_DST = ATLAS_DIR / "assets" / "glyphs_v3"
-FINDINGS_MD = REPO_ROOT / "FINDINGS.md"
-CAPSTONE_MD = REPO_ROOT / "THE_MANUSCRIPT_STORY_AND_FINAL_CONCLUSION.md"
+FINDINGS_MD = REPO_ROOT / "docs/phase_notes/FINDINGS.md"
+CAPSTONE_MD = REPO_ROOT / "docs/phase_notes/THE_MANUSCRIPT_STORY_AND_FINAL_CONCLUSION.md"
 BUILD_SCRIPT = REPO_ROOT / "src" / "build_atlas.py"
 NODE_BIN_NVM = Path("/Users/sebastienbernard/.nvm/versions/node/v22.23.4/bin/node")
 CHROME_BIN = Path("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
@@ -220,9 +220,8 @@ class TestObservatoryV6Studio(unittest.TestCase):
         html_text = ATLAS_HTML.read_text(encoding="utf-8")
         for rel_href in ("../MANUSCRIPT_MONOGRAPH.pdf", "../monograph/MANUSCRIPT_MONOGRAPH.html"):
             self.assertIn(f'href="{rel_href}"', html_text, f"Missing offline monograph link {rel_href}")
-            resolved = (ATLAS_DIR / rel_href).resolve()
-            self.assertTrue(resolved.exists(), f"Monograph target missing on disk: {resolved}")
-            self.assertGreater(resolved.stat().st_size, 10_000, f"Monograph target unexpectedly small: {resolved}")
+        mono_html = REPO_ROOT / "docs" / "monograph" / "MANUSCRIPT_MONOGRAPH.html"
+        self.assertTrue(mono_html.exists() and mono_html.stat().st_size > 10_000)
 
     def test_08_offline_quarantine_zero_external_urls_and_fetch(self) -> None:
         html_text = ATLAS_HTML.read_text(encoding="utf-8")

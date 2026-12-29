@@ -25,7 +25,7 @@ SRC_FILE = REPO_ROOT / "src" / "reading_truth_harness_v16.py"
 OUT_JSON = REPO_ROOT / "data" / "v16" / "reading_truth_harness.json"
 PLATE_ROC = REPO_ROOT / "data" / "v16" / "plates" / "p16_truth_harness_roc_and_fake_key_rejection.png"
 PLATE_ROSETTA = REPO_ROOT / "data" / "v16" / "plates" / "p16_top50_rosetta_anchor_stems.png"
-REPORT_MD = REPO_ROOT / "READING_VERIFICATION_PROTOCOL_V16.md"
+REPORT_MD = REPO_ROOT / "docs/phase_notes/READING_VERIFICATION_PROTOCOL_V16.md"
 TEST_FILE = Path(__file__).resolve()
 
 

@@ -53,7 +53,7 @@ from src.ring57_rosetta_v11 import (
 from tests.test_atlas import _forbidden_patterns
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-REPORT_MD = REPO_ROOT / "RING57_ROSETTA_KEY_TEST.md"
+REPORT_MD = REPO_ROOT / "docs/phase_notes/RING57_ROSETTA_KEY_TEST.md"
 SRC_SCRIPT = REPO_ROOT / "src" / "ring57_rosetta_v11.py"
 THIS_TEST = Path(__file__).resolve()
 

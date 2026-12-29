@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT_JSON = ROOT / "data" / "v13" / "operator_periodic.json"
 PLATE_1 = ROOT / "data" / "v13" / "plates" / "p13_periodic_table_4slots.png"
 PLATE_2 = ROOT / "data" / "v13" / "plates" / "p13_featural_operator_geometry.png"
-DOC_MD = ROOT / "PERIODIC_TABLE_OF_OPERATORS_V13.md"
+DOC_MD = ROOT / "docs/phase_notes/PERIODIC_TABLE_OF_OPERATORS_V13.md"
 SRC_PY = ROOT / "src" / "operator_periodic_v13.py"
 TEST_PY = Path(__file__).resolve()
 

@@ -16,7 +16,7 @@ from tests.test_atlas import _forbidden_patterns
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SRC_FILE = REPO_ROOT / "src" / "closed_crib_v11.py"
 OUT_JSON = REPO_ROOT / "data" / "v11" / "closed_crib.json"
-MD_REPORT = REPO_ROOT / "CLOSED_CRIB_CALENDAR_AND_RECIPES.md"
+MD_REPORT = REPO_ROOT / "docs/phase_notes/CLOSED_CRIB_CALENDAR_AND_RECIPES.md"
 TEST_FILE = REPO_ROOT / "tests" / "test_closed_crib_v11.py"
 PLATE_WHEELS = REPO_ROOT / "data" / "v11" / "plates" / "p11_calendar_12wheel_crib_matrix.png"
 PLATE_RECIPES = REPO_ROOT / "data" / "v11" / "plates" / "p11_clean_recipes_formula_openers.png"

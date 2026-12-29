@@ -11,9 +11,9 @@ from pathlib import Path
 from tests.test_atlas import _forbidden_patterns
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-GRAMMAR_MD = REPO_ROOT / "GRAMMAR_AND_LEXICON.md"
-READINGS_MD = REPO_ROOT / "DECODED_READINGS.md"
-FINDINGS_MD = REPO_ROOT / "FINDINGS.md"
+GRAMMAR_MD = REPO_ROOT / "docs/phase_notes/GRAMMAR_AND_LEXICON.md"
+READINGS_MD = REPO_ROOT / "docs/phase_notes/DECODED_READINGS.md"
+FINDINGS_MD = REPO_ROOT / "docs/phase_notes/FINDINGS.md"
 DECODER_SCRIPT = REPO_ROOT / "src" / "interlinear_decoder.py"
 PLATES_DIR = REPO_ROOT / "data" / "lang" / "plates"
 

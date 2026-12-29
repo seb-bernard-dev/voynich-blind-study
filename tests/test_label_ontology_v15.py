@@ -31,7 +31,7 @@ DATA = ROOT / "data"
 OUT_JSON = DATA / "v15" / "label_ontology.json"
 PLATE_ACT4 = DATA / "v15" / "plates" / "p15_act4_jar_vs_organ_ontology.png"
 PLATE_ACT2 = DATA / "v15" / "plates" / "p15_act2_wheel_cyclic_structure.png"
-REPORT_MD = ROOT / "LABEL_ONTOLOGY_V15.md"
+REPORT_MD = ROOT / "docs/phase_notes/LABEL_ONTOLOGY_V15.md"
 SCRIPT_PY = ROOT / "src" / "label_ontology_v15.py"
 
 

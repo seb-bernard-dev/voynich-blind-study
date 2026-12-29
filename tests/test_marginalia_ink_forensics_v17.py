@@ -17,7 +17,7 @@ SCRIPT_PATH = REPO_ROOT / "src" / "marginalia_ink_forensics_v17.py"
 JSON_PATH = REPO_ROOT / "data" / "v17" / "marginalia_ink_forensics.json"
 PLATE_CROPS = REPO_ROOT / "data" / "v17" / "plates" / "p17_marginalia_spectral_ink_crops.png"
 PLATE_SCORECARD = REPO_ROOT / "data" / "v17" / "plates" / "p17_ink_nib_chronometry_scorecard.png"
-REPORT_MD = REPO_ROOT / "MARGINALIA_INK_FORENSICS_V17.md"
+REPORT_MD = REPO_ROOT / "docs/phase_notes/MARGINALIA_INK_FORENSICS_V17.md"
 TEST_SELF = Path(__file__).resolve()
 
 

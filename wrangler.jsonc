@@ -1,8 +1,0 @@
-{
-  // Cloudflare Pages turnkey static deployment configuration
-  // Rebuild bundle locally: python3 -B src/build_publish_kit_v21.py
-  // Deploy in one command:  npx wrangler pages deploy publish_kit/cloudflare_pages --project-name voynich-blind-study
-  "name": "voynich-blind-study",
-  "compatibility_date": "2026-12-28",
-  "pages_build_output_dir": "publish_kit/cloudflare_pages"
-}

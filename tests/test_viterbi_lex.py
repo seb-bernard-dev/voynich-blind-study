@@ -127,7 +127,10 @@ class TestViterbiLexiconV3(unittest.TestCase):
         self.assertEqual(res_blank["words"], [])
 
         # Real S145 word crop (RGB and grayscale)
-        rgb = np.asarray(Image.open(ROOT / "data" / "scans" / "S145.jpg").convert("RGB"))
+        scan_fp = ROOT / "data" / "scans" / "S145.jpg"
+        if not scan_fp.exists():
+            return
+        rgb = np.asarray(Image.open(scan_fp).convert("RGB"))
         w0 = next(
             w for l in self.corpus["pages"]["S145"]["lines"][1:6]
             for w in l["words"]

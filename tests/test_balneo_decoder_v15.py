@@ -19,7 +19,7 @@ SRC_PY = ROOT / "src" / "balneo_decoder_v15.py"
 OUT_JSON = ROOT / "data" / "v15" / "balneo_decoded.json"
 PLATE_MATRIX = ROOT / "data" / "v15" / "plates" / "p15_balneo_scene_to_layer1_matrix.png"
 PLATE_SAMPLES = ROOT / "data" / "v15" / "plates" / "p15_balneo_sample_decoded_pages.png"
-REPORT_MD = ROOT / "ACT_III_BALNEOLOGY_DECODED_V15.md"
+REPORT_MD = ROOT / "docs/phase_notes/ACT_III_BALNEOLOGY_DECODED_V15.md"
 IH2_JSON = ROOT / "data" / "v13" / "inverse_h2.json"
 TEST_PY = Path(__file__).resolve()
 

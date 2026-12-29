@@ -22,7 +22,7 @@ from ghost_folio_tomography_v7 import bh_fdr
 DATA_DIR = REPO_ROOT / "data"
 V7_DIR = DATA_DIR / "v7"
 GHOST_JSON = V7_DIR / "ghost_folios.json"
-REPORT_MD = REPO_ROOT / "EXCISED_GHOST_FOLIOS_TOMOGRAPHY.md"
+REPORT_MD = REPO_ROOT / "docs/phase_notes/EXCISED_GHOST_FOLIOS_TOMOGRAPHY.md"
 SCRIPT_PY = SRC_DIR / "ghost_folio_tomography_v7.py"
 
 PLATES = [

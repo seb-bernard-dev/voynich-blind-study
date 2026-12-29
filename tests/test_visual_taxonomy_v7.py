@@ -23,7 +23,7 @@ PLATES = [
     DATA_DIR / "v7" / "plates" / "tax_botanical_jar_feature_atlas.png",
     DATA_DIR / "v7" / "plates" / "tax_label_patch_grounding.png",
 ]
-MD_PATH = ROOT / "VISUAL_TAXONOMY_OF_THE_DESK_CHART.md"
+MD_PATH = ROOT / "docs/phase_notes/VISUAL_TAXONOMY_OF_THE_DESK_CHART.md"
 SRC_PATH = ROOT / "src" / "visual_taxonomy_v7.py"
 
 

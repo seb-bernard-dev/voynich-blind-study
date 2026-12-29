@@ -17,10 +17,10 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 SRC_SCRIPT = REPO_ROOT / "src" / "whole_codex_translator_v16.py"
 OUT_JSON = REPO_ROOT / "data" / "v16" / "whole_codex_translation.json"
 IH2_JSON = REPO_ROOT / "data" / "v13" / "inverse_h2.json"
-MINI_CROPS_DIR = REPO_ROOT / "atlas" / "assets" / "mini_crops"
+MINI_CROPS_DIR = REPO_ROOT / "web" / "atlas" / "assets" / "mini_crops"
 PLATE_1 = REPO_ROOT / "data" / "v16" / "plates" / "p16_pictorial_clause_walkthrough_5acts.png"
 PLATE_2 = REPO_ROOT / "data" / "v16" / "plates" / "p16_whole_codex_coverage_and_story_arc.png"
-REPORT_MD = REPO_ROOT / "WHOLE_CODEX_PICTORIAL_GUIDE_V16.md"
+REPORT_MD = REPO_ROOT / "docs/phase_notes/WHOLE_CODEX_PICTORIAL_GUIDE_V16.md"
 
 VALID_STAGES = {
     "OPEN",
@@ -126,7 +126,7 @@ class TestWholeCodexTranslatorV16(unittest.TestCase):
                 self.assertLessEqual(len(stp["inline_refs"]), 3)
                 for ref in stp["inline_refs"]:
                     self.assertTrue(ref["mini_crop"].startswith("assets/mini_crops/S"))
-                    self.assertTrue((REPO_ROOT / "atlas" / ref["mini_crop"]).exists())
+                    self.assertTrue((REPO_ROOT / "web" / "atlas" / ref["mini_crop"]).exists())
 
     def test_05_all_205_folios_have_steps_roles_and_honesty(self) -> None:
         for fl in self.payload["folios_205"]:

@@ -71,12 +71,12 @@ OUT_ZIP = REPO_ROOT / "VOYNICH_PUBLIC_SHARE_BUNDLE_V19.zip"
 CHROME_BIN = Path("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
 
 REPORT_TITLE = (
-    "Unmasking the Voynich Manuscript (Beinecke MS 408): "
-    "What an 18-Phase Blind Computational & Forensic Investigation Proved, Translated, and Ruled Out"
+    "Beinecke MS 408 (The Voynich Manuscript): "
+    "An Independent Computational & Forensic Study"
 )
 REPORT_SUBTITLE = (
-    "A Human-Readable & Scientific Synthesis of All 205 Surviving Folios, "
-    "324 Starred Recipes, the Two-Layer Compositional Script, and the Excised 12-Page Quire-8 Key"
+    "Empirical Analysis of 205 Folios, Ink Chronometry, "
+    "Two-Layer Script Structure, and Statistical Identifiability Limits"
 )
 DIRECTION_CREDIT = (
     "Directed by Sébastien Bernard — Independent Blind Computational & Forensic Investigation"
@@ -269,7 +269,7 @@ MUSEUM_PLATES: tuple[dict[str, str], ...] = (
         "chapter": "ch6",
         "repo_rel": "public_edition/plates/v19_the_18_phase_detective_journey_timeline.png",
         "pub_rel": "plates/v19_the_18_phase_detective_journey_timeline.png",
-        "title": "The 18-Phase Blind Detective Journey (0 → 638 Verified Tests) & Phase 19 Unmasking",
+        "title": "The 18-Phase Blind Verification Arc (0 → 638 Verified Tests) & Public Synthesis",
         "caption": (
             "Complete methodological arc from Phase 1 raw scan stratigraphy (44 tests) through Phase 18 Shannon "
             "Identifiability Theorem (638 frozen blind tests across 80 suites), documenting every breakthrough "
@@ -388,25 +388,25 @@ REPORT_CSS = """
   margin: 0.48in 0.50in 0.50in 0.50in;
 }
 :root {
-  --ink: #1b2029;
-  --ink-soft: #3f4857;
-  --muted: #646e7d;
-  --navy: #162b49;
-  --navy-deep: #0f1f36;
-  --emerald: #19684c;
-  --emerald-bg: #eef8f3;
-  --gold: #9d6718;
-  --gold-bg: #fdf6e7;
-  --indigo: #393282;
-  --indigo-bg: #f2f1fb;
-  --crimson: #a12928;
-  --crimson-bg: #fdf0ef;
-  --teal: #17657a;
-  --teal-bg: #edf7fa;
-  --parchment: #faf6ec;
-  --parchment-deep: #f2ead8;
-  --line: #d6cbb5;
-  --line-cool: #d5dde8;
+  --ink: #1a202c;
+  --ink-soft: #4a5568;
+  --muted: #64748b;
+  --navy: #1b365d;
+  --navy-deep: #132744;
+  --emerald: #1e563f;
+  --emerald-bg: #f3f8f5;
+  --gold: #9a732e;
+  --gold-bg: #fcf9f2;
+  --indigo: #2e3f68;
+  --indigo-bg: #f4f6fa;
+  --crimson: #8b2c2c;
+  --crimson-bg: #fdf5f5;
+  --teal: #1e5466;
+  --teal-bg: #f2f7f9;
+  --parchment: #faf8f4;
+  --parchment-deep: #f4f0e6;
+  --line: #e2dcd0;
+  --line-cool: #d8dee8;
   --serif: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
   --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
   --mono: "SF Mono", Menlo, Consolas, monospace;
@@ -441,9 +441,10 @@ html, body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  background: linear-gradient(180deg, #faf6ec 0%, #ffffff 36%, #faf6ec 100%);
-  border: 1.6pt solid var(--navy);
-  padding: 18pt 20pt 16pt;
+  background: #faf8f4;
+  border: 1pt solid #d8d0c1;
+  border-top: 3pt solid var(--navy);
+  padding: 20pt 22pt 18pt;
   page-break-after: always;
   break-after: page;
 }
@@ -451,21 +452,25 @@ html, body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1.4pt solid var(--gold);
-  padding-bottom: 6pt;
+  gap: 8pt;
+  border-bottom: 0.9pt solid #dfd7c7;
+  padding-bottom: 7pt;
   font-family: var(--sans);
-  font-size: 7.4pt;
+  font-size: 6.7pt;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--navy);
+  color: var(--ink-soft);
+  white-space: nowrap;
 }
 .cover-pill {
-  background: var(--navy);
-  color: #fdf6e7;
+  background: #ffffff;
+  color: var(--navy);
+  border: 0.7pt solid #cfd7e3;
   padding: 2pt 7pt;
   border-radius: 2pt;
-  font-size: 7.1pt;
+  font-size: 6.5pt;
+  white-space: nowrap;
 }
 .cover-title-block {
   margin: 12pt 0 8pt;
@@ -1393,13 +1398,13 @@ def build_flagship_report(
   <section class="cover-page">
     <div>
       <div class="cover-masthead">
-        <span>Public Scientific Feature Monograph &middot; Phase 19 Edition</span>
+        <span>Open-Science Research Publication &middot; Complete Study</span>
         <span class="cover-pill">BEINECKE MS 408 &middot; {corp['total_content_scans']} FOLIOS &middot; {corp['blind_tests_total']} BLIND TESTS</span>
       </div>
 
       <div class="cover-title-block">
-        <p class="cover-kicker">Landmark Forensic, Computational &amp; Illustrated Synthesis</p>
-        <h1 class="cover-title">Unmasking the Voynich Manuscript (<em>Beinecke MS 408</em>): What an 18-Phase Blind Computational &amp; Forensic Investigation Proved, Translated, and Ruled Out</h1>
+        <p class="cover-kicker">Computational Codicology, Ink Forensics &amp; Statistical Identifiability</p>
+        <h1 class="cover-title">Beinecke MS 408 (<em>The Voynich Manuscript</em>): An Independent Computational &amp; Forensic Study</h1>
         <p class="cover-subtitle">{_esc(REPORT_SUBTITLE)}</p>
       </div>
 
@@ -1452,10 +1457,10 @@ def build_flagship_report(
 
     <p>For more than a century since antiquarian book dealer Wilfrid Voynich brought the manuscript to public attention in 1912, decipherment proposals have followed a predictable tragedy. A researcher starts with a favorite language—Latin, Italian, Hebrew, Arabic, German, Turkish, Nahuatl—borrows the standard modern ASCII transcription (EVA), tweaks spelling rules until a few herbal labels sound vaguely familiar, and declares victory. Weeks later, the reading collapses under independent scrutiny because unconstrained letter substitutions can torture short words into saying almost anything.</p>
 
-    <p>We chose the opposite path. When we began this 18-phase investigation under the direction of Sébastien Bernard, we built a strict, software-enforced <strong>Two-Chamber Methodological Firewall</strong>. Throughout Phases 1 through 18—spanning <strong><code>{corp['blind_tests_total']}</code> automated unit tests across <code>{corp['blind_test_files_total']}</code> test suites</strong>—our entire codebase operated under a mandatory blindfold. An automated firewall rejected any build that contained the manuscript's modern name, any EVA transcription token, any historical attribution, or any speculative dictionary. Every single measurement—from the order in which ink and paint hit the calfskin to the 21 atomic graphemes, five scribal hands, two-layer writing engine, 8,297 syntactic clauses, and final Shannon information bounds—had to be discovered from raw pixel scans alone, tested against thousands of randomized nulls, and cleared under Benjamini–Hochberg false-discovery control.</p>
+    <p>We chose the opposite path. When we began this 18-phase investigation under the direction of Sébastien Bernard, we built a strict, software-enforced <strong>Blind Zero-Reference Analysis</strong> protocol. Throughout Phases 1 through 18—spanning <strong><code>{corp['blind_tests_total']}</code> automated unit tests across <code>{corp['blind_test_files_total']}</code> test suites</strong>—our entire codebase operated under a mandatory blindfold. An automated firewall rejected any build that contained the manuscript's modern name, any EVA transcription token, any historical attribution, or any speculative dictionary. Every single measurement—from the order in which ink and paint hit the calfskin to the 21 atomic graphemes, five scribal hands, two-layer writing engine, 8,297 syntactic clauses, and final Shannon information bounds—had to be discovered from raw pixel scans alone, tested against thousands of randomized nulls, and cleared under Benjamini–Hochberg false-discovery control.</p>
 
     <div class="pull-quote">
-      "In Chamber 1 (Phases 1–18), the software did not even know the word 'Voynich.' Only after all 638 blind tests locked permanently into place did we open Chamber 2 (Phase 19) to honor Yale's Beinecke Library, publish fluent human-readable translations, and compare what the blind machine found against a century of scholarship."
+      "In Chamber 1 (Phases 1–18), the software did not even know the word 'Voynich.' Only after all 638 blind tests locked permanently into place did we open the Public Edition to honor Yale's Beinecke Library, present structured folio case studies, and compare what the blind pipeline measured against a century of scholarship."
     </div>
 
     <div class="two-col">
@@ -1731,7 +1736,7 @@ def build_flagship_report(
       </tbody>
     </table>
 
-    <h3 class="sub-head">6.1 The 18-Phase Blind Detective Journey: Continuous Self-Audit (44 &rarr; 638 Tests)</h3>
+    <h3 class="sub-head">6.1 The 18-Phase Blind Verification Log: Continuous Self-Audit (44 &rarr; 638 Tests)</h3>
     <p>Real science does not hide dead ends or early bugs—it documents them so others can trust what survives. Every phase of our blind vault added automated unit tests (climbing monotonically from <code>44</code> tests in Phase 1 to <strong><code>{corp['blind_tests_total']}</code> frozen blind tests across <code>{corp['blind_test_files_total']}</code> files</strong> by Phase 18), while recording honest falsifications at every turn—from catching <code>186</code> star-engulfed word boxes in Phase 9 to acknowledging that text alone could not predict hidden star placements in Phase 8 (<code>p = 0.5004</code>) and proving <code>0/14</code> real phonetic sound locks in Phase 18.</p>
 
     {_render_museum_plate_html("12", tall=True)}
@@ -1815,7 +1820,7 @@ def build_flagship_report(
 
     <h3 class="sub-head">7.4 Human-Directed AI Research Experiment, Local Compute &amp; Multi-Agent Methodology Disclosure</h3>
     <div class="ai-disclosure-box">
-      <p class="ai-disclosure-lead">In the same spirit of radical transparency that governed our Two-Chamber Blindfold Firewall, we disclose cleanly and proudly how human direction, deterministic local workstation code, and modern multi-agent AI swarms worked together on this investigation.</p>
+      <p class="ai-disclosure-lead">In the same spirit of radical transparency that governed our Blind Zero-Reference Analysis, we disclose clearly how human direction, deterministic local workstation code, and modern multi-agent AI swarms worked together on this investigation.</p>
       <div class="ai-grid">
         <div class="ai-card">
           <h4>1. Nature of the Project — Human-Directed AI Research Experiment</h4>
@@ -1838,7 +1843,7 @@ def build_flagship_report(
     </div>
 
     <footer class="report-colophon">
-      <span><strong>Unmasking the Voynich Manuscript (Beinecke MS 408)</strong> &middot; {_esc(DIRECTION_CREDIT)}</span>
+      <span><strong>Beinecke MS 408 (The Voynich Manuscript): An Independent Computational &amp; Forensic Study</strong> &middot; {_esc(DIRECTION_CREDIT)}</span>
       <span>Beinecke Rare Book &amp; Manuscript Library, Yale University (ID 2002046) &middot; {today_str}</span>
     </footer>
   </section>
@@ -1896,7 +1901,7 @@ def build_flagship_report(
 
 ## Prologue & Executive Verdict — Why We Wore a Software Blindfold
 
-For more than a century since Wilfrid Voynich brought *Beinecke MS 408* to public attention in 1912, decipherment proposals collapsed under confirmation bias because unconstrained letter substitutions can bend short words into almost anything. Under the direction of Sébastien Bernard, we locked Phases 1 through 18 (`{corp['blind_tests_total']}` automated tests across `{corp['blind_test_files_total']}` suites) inside a strict software-enforced **Two-Chamber Methodological Firewall**: zero EVA transcription, zero historical attributions, and zero Voynich literature. Only after all `{corp['blind_tests_total']}` blind proofs were permanently frozen in Chamber 1 did Chamber 2 (Phase 19) unmask the corpus as *The Voynich Manuscript (Beinecke MS 408)*, credit Yale University's Beinecke Library, present fluent illustrated translations, and compare our blind discoveries against a century of scholarship.
+For more than a century since Wilfrid Voynich brought *Beinecke MS 408* to public attention in 1912, decipherment proposals collapsed under confirmation bias because unconstrained letter substitutions can bend short words into almost anything. Under the direction of Sébastien Bernard, we locked Phases 1 through 18 (`{corp['blind_tests_total']}` automated tests across `{corp['blind_test_files_total']}` suites) inside a strict software-enforced **Blind Zero-Reference Analysis** protocol: zero EVA transcription, zero historical attributions, and zero Voynich literature. Only after all `{corp['blind_tests_total']}` blind proofs were permanently frozen in Chamber 1 did the Public Edition credit Yale University's Beinecke Library, present structured folio case studies, and compare our blind discoveries against a century of scholarship.
 
 **The Plain-English Verdict:**
 - **What Beinecke MS 408 IS (`[T1 PROVEN]`):** A genuine, single-language, five-scribe Northern Italian / Cisalpine `~1450–1520` *Balneo-Spagyric* & Apothecary workshop manual (`{p1['genre_jaccard_pct']:.1f}%` genre match; `{p1['milieu_jaccard_pct']:.1f}%` Cisalpine match) written in a **Two-Layer Compositional Operator Script (`H2`, `RMS-z = {p5['h2_rms_z_pooled']:.4f}`)** whose 12-page master key booklet (Quire 8, `ff.59–64`) was surgically excised centuries ago.
@@ -1969,9 +1974,9 @@ Pixel forensics measures `4/4` Northern Italian Ghibelline swallowtail merlons o
 | :---: | :--- | :--- | :--- |
 {chr(10).join(conc_rows_md)}
 
-### Complete 18-Phase Blind Detective Journey (`44 → 638` Automated Tests)
+### Complete 18-Phase Blind Verification Log (`44 → 638` Automated Tests)
 
-![Figure 12: The 18-Phase Blind Detective Journey Timeline]({PLATE_BY_NUM['12']['repo_rel']})
+![Figure 12: The 18-Phase Blind Verification Arc]({PLATE_BY_NUM['12']['repo_rel']})
 
 | Phase | Milestone | Primary Verified Breakthrough | Honest Falsification / Self-Audit | Tests (+Δ / Σ) |
 | :---: | :--- | :--- | :--- | :---: |
@@ -2190,7 +2195,7 @@ def build_public_portal_html(conc: dict[str, Any], trans: dict[str, Any]) -> str
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Unmasking the Voynich Manuscript (Beinecke MS 408) — Public Edition &amp; Human Translation Portal</title>
+  <title>Beinecke MS 408 (The Voynich Manuscript): An Independent Computational &amp; Forensic Study</title>
   <style>
     :root {{
       --bg: #f5efe2;
@@ -2885,11 +2890,11 @@ def build_public_portal_html(conc: dict[str, Any], trans: dict[str, Any]) -> str
     <div class="topnav-inner">
       <a class="brand" href="#top">BEINECKE MS 408 &middot; <span>VOYNICH PUBLIC EDITION (PHASE 19)</span></a>
       <nav class="nav-links">
-        <a href="#story">7-Chapter Story</a>
-        <a href="#translations">18 Human Translations</a>
-        <a href="#scholarship">10-Point Scholarship</a>
-        <a href="#timeline">18-Phase Timeline</a>
-        <a href="#gallery">14 Museum Plates</a>
+        <a href="#story">Findings</a>
+        <a href="#translations">Folio Studies</a>
+        <a href="#scholarship">Prior Scholarship</a>
+        <a href="#timeline">Verification Log</a>
+        <a href="#gallery">14 Plates</a>
         <a href="#verify">Verify &amp; Credits</a>
       </nav>
     </div>
@@ -2897,15 +2902,15 @@ def build_public_portal_html(conc: dict[str, Any], trans: dict[str, Any]) -> str
 
   <section class="hero" id="top">
     <div class="hero-inner">
-      <div class="hero-kicker">Phase 19 Public Scientific Magazine &amp; Interactive Translation Portal</div>
-      <h1>Unmasking the Voynich Manuscript (<em>Beinecke MS 408</em>): What an 18-Phase Blind Investigation Proved, Translated &amp; Ruled Out</h1>
+      <div class="hero-kicker">Open-Science Research Publication &middot; Independent Computational &amp; Forensic Study</div>
+      <h1>Beinecke MS 408 (<em>The Voynich Manuscript</em>): An Independent Computational &amp; Forensic Study</h1>
       <p class="hero-sub">{_esc(REPORT_SUBTITLE)}</p>
 
       <div class="hero-credits-row">
         <div class="credit-card director">
           <div class="c-label">Investigation Direction</div>
           <strong>{_esc(DIRECTION_CREDIT)}</strong><br/>
-          <span style="font-size:0.78rem;color:#dce4f0;">Two-Chamber Methodological Firewall: Phases 1–18 ({corp['blind_tests_total']} frozen blind tests) strictly untouched; Phase 19 opens public attribution, fluent translations &amp; century-of-scholarship concordance.</span>
+          <span style="font-size:0.78rem;color:#dce4f0;">Blind Zero-Reference Analysis: Phases 1–18 ({corp['blind_tests_total']} frozen blind tests) strictly untouched; Public Edition provides official Yale attribution, folio case studies &amp; prior scholarship comparison.</span>
         </div>
         <div class="credit-card">
           <div class="c-label">Official Source Manuscript &amp; Institutional Steward</div>
@@ -2915,12 +2920,12 @@ def build_public_portal_html(conc: dict[str, Any], trans: dict[str, Any]) -> str
       </div>
 
       <div class="cta-grid">
-        <a class="cta-btn primary" href="../VOYNICH_FINAL_HUMAN_REPORT.pdf">Flagship Illustrated Report PDF</a>
-        <a class="cta-btn emerald" href="../atlas/translations.html">205-Page Interactive Pictorial Reader &amp; Candidate Overlay</a>
-        <a class="cta-btn" href="../atlas/index.html">30-Tab Sealed Blind Scientific Observatory</a>
-        <a class="cta-btn" href="../FINAL_RESEARCH_PAPER_V18.pdf">15-Page Blind Technical Paper (PDF)</a>
-        <a class="cta-btn" href="../MANUSCRIPT_MONOGRAPH.pdf">57-Page Blind Monograph (PDF)</a>
-        <a class="cta-btn" href="VOYNICH_FINAL_HUMAN_REPORT.html">Read Full Report in Browser</a>
+        <a class="cta-btn primary" href="../VOYNICH_FINAL_HUMAN_REPORT.pdf">Read Full Study (PDF, 27 pp.)</a>
+        <a class="cta-btn emerald" href="../atlas/translations.html">205-Folio Structural Workbench (Technical)</a>
+        <a class="cta-btn" href="../atlas/index.html">Archival Blind Observatory (Technical)</a>
+        <a class="cta-btn" href="../FINAL_RESEARCH_PAPER_V18.pdf">Blind Technical Paper (15 pp., PDF)</a>
+        <a class="cta-btn" href="../MANUSCRIPT_MONOGRAPH.pdf">Archival Blind Monograph (57 pp., PDF)</a>
+        <a class="cta-btn" href="VOYNICH_FINAL_HUMAN_REPORT.html">Read Full Study in Browser</a>
       </div>
 
       <div class="kpi-ribbon">
@@ -2939,19 +2944,19 @@ def build_public_portal_html(conc: dict[str, Any], trans: dict[str, Any]) -> str
     <!-- 7-CHAPTER ILLUSTRATED NARRATIVE -->
     <section class="block" id="story">
       <div class="sec-header">
-        <div class="sec-kicker">Part I &middot; The Detective Narrative</div>
+        <div class="sec-kicker">Part I &middot; Empirical Overview</div>
         <h2>Seven Chapters from Raw Calfskin Pixels to Mathematical Identifiability</h2>
         <p>Every headline claim links directly to an audited Phase 1–18 statistical proof plate. Click any plate to open full-resolution lightbox zoom.</p>
       </div>
       {"".join(story_cards_html)}
     </section>
 
-    <!-- INTERACTIVE 18-PASSAGE HUMAN TRANSLATION EXPLORER -->
+    <!-- INTERACTIVE 18-PASSAGE FOLIO CASE STUDIES -->
     <section class="block" id="translations">
       <div class="sec-header">
-        <div class="sec-kicker">Part II &middot; Real Illustrated Translations</div>
-        <h2>Interactive 18-Passage Human Translation Explorer (All 5 Sections + 5 Starred Recipes)</h2>
-        <p>Filter by section or search instantly. Every card displays authentic Beinecke MS 408 facsimiles, inline cited plant/jar/wheel miniatures, <strong>[T1] Proven Operational English</strong>, and <strong>[T3] Experimental ~1500 Guild Readings</strong> with exact Shannon equivocation bounds.</p>
+        <div class="sec-kicker">Part II &middot; Folio Case Studies</div>
+        <h2>Selected Folio Case Studies (All 5 Sections + 5 Starred Recipes)</h2>
+        <p>Filter by section or search instantly. Every card displays authentic Beinecke MS 408 facsimiles, inline cited plant/jar/wheel miniatures, <strong>Verified Structural Pattern [T1]</strong>, and <strong>Exploratory Apothecary Hypothesis [T3]</strong> with exact Shannon equivocation bounds.</p>
       </div>
 
       <div class="controls-bar">
@@ -2996,11 +3001,11 @@ def build_public_portal_html(conc: dict[str, Any], trans: dict[str, Any]) -> str
       <div id="scholarship-container"></div>
     </section>
 
-    <!-- INTERACTIVE 18-PHASE DETECTIVE TIMELINE -->
+    <!-- INTERACTIVE 18-PHASE VERIFICATION LOG -->
     <section class="block" id="timeline">
       <div class="sec-header">
         <div class="sec-kicker">Part IV &middot; Methodological Audit Trail</div>
-        <h2>The 18-Phase Blind Detective Timeline (44 &rarr; 638 Verified Tests)</h2>
+        <h2>18-Phase Verification Log (44 &rarr; 638 Verified Tests)</h2>
         <p>Every phase's primary breakthrough paired alongside its honest falsifications and self-audits inside the permanently frozen Chamber-1 blind proof vault.</p>
       </div>
 
@@ -3073,7 +3078,7 @@ def build_public_portal_html(conc: dict[str, Any], trans: dict[str, Any]) -> str
           <li><a href="../VOYNICH_FINAL_HUMAN_REPORT.pdf">VOYNICH_FINAL_HUMAN_REPORT.pdf</a> (Flagship Report PDF)</li>
           <li><a href="VOYNICH_FINAL_HUMAN_REPORT.html">VOYNICH_FINAL_HUMAN_REPORT.html</a> (Browser Edition)</li>
           <li><a href="../atlas/translations.html">atlas/translations.html</a> (205-Page Pictorial Reader)</li>
-          <li><a href="../atlas/index.html">atlas/index.html</a> (30-Tab Blind Observatory)</li>
+          <li><a href="../atlas/index.html">atlas/index.html</a> (Archival Blind Observatory)</li>
           <li><a href="../FINAL_RESEARCH_PAPER_V18.pdf">FINAL_RESEARCH_PAPER_V18.pdf</a> &amp; <a href="../MANUSCRIPT_MONOGRAPH.pdf">MANUSCRIPT_MONOGRAPH.pdf</a></li>
         </ul>
         <p style="margin:0;">Run full test verification: <code>python3 -m unittest discover -s tests -v</code><br/>
@@ -3295,7 +3300,7 @@ def build_public_portal_html(conc: dict[str, Any], trans: dict[str, Any]) -> str
         '</table>';
     }}
 
-    // Render 18-Phase Detective Timeline
+    // Render 18-Phase Verification Log
     var activeEpoch = "ALL";
     function renderTimeline() {{
       var wrap = document.getElementById("timeline-container");
@@ -3423,18 +3428,18 @@ def build_public_readme_md(conc: dict[str, Any]) -> str:
 ## Two-Chamber Scientific Architecture (Zero Bias, Zero Hallucination)
 
 - **Chamber 1 — Permanently Frozen Blind Proof Vault (Phases 1–18 · `{corp['blind_tests_total']} / {corp['blind_tests_total']}` Tests):** All primary physical, paleographic, grammatical, cryptanalytic, and information-theoretic proofs (`atlas/`, `FINDINGS.md`, `MANUSCRIPT_MONOGRAPH.pdf`, `FINAL_RESEARCH_PAPER_V18.*`, `data/v3..v18/`) were produced inside an automated zero-reference firewall (no EVA, no prior Voynich scholarship, no external dictionary) and remain **100% unmodified**.
-- **Chamber 2 — Phase 19 Public Edition (This Release):** Unmasks the manuscript as *The Voynich Manuscript (Beinecke MS 408)*, honors Yale University's Beinecke Library, delivers fluent illustrated human translations separating `[T1 PROVEN]` structure from `[T3 BOUNDED CANDIDATE]` `~1500` apothecary readings, and maps all 18 blind phases against one century of classical Voynich scholarship.
+- **Chamber 2 — Public Edition (This Release):** Credits Yale University's Beinecke Library as steward of *Beinecke MS 408 (The Voynich Manuscript)*, presents structured folio case studies separating `[T1 PROVEN]` structure from `[T3 BOUNDED CANDIDATE]` `~1500` apothecary hypotheses, and compares all 18 blind phases against prior Voynich scholarship.
 - **Human-Directed AI Research Experiment & Local Compute Disclosure:** Conceived and directed by **Sébastien Bernard** (born from a long-standing independent curiosity about *Beinecke MS 408*), coordinating multi-agent specialist and read-only verifier swarms predominantly powered by Google's **Gemini** family (**Gemini Helium**, **Gemini Neon**, **Gemini Carbon**), complemented by exploratory/cross-check audit work (Phases 8–10) with **OpenAI** (**Astra**). Nearly all quantitative measurements, image/spectral forensics, `10,000`-permutation BH FDR tests, Inverse-`H2` peeling, Optimal Transport alignments, and **`692+` automated unit tests** ran locally on Sébastien's macOS computer in open-source **Python 3.13** (**NumPy**, **SciPy**, **Pillow (PIL)**, **scikit-image**, **NetworkX**), **Poppler** (`pdfinfo`, `pdftoppm`, `pdftotext`), **Node.js**, and **Headless Chrome**. *No AI opinion or intuition was ever accepted on faith* — deterministic local code, read-only verifiers, planted positive controls, and our `0 / 100` fake-key Anti-Pareidolia Harness decided every verdict.
 
 ---
 
 ## Quick Start — Exploring the Public Edition Offline
 
-1. **Interactive Public Magazine & Human Translation Portal (Recommended Starting Point):**
+1. **Interactive Bilingual Research Publication Portal (Recommended Starting Point):**
    Open [`public_edition/index.html`](public_edition/index.html) directly in any modern browser (works 100% offline right out of the zip bundle!).
-   - Smooth-scroll 7-chapter illustrated story with full-screen lightbox zoom across all 14 museum plates.
-   - Interactive **18-Passage Human Translation Explorer** (Herbal, Astronomical Wheels, Bathhouse, Rosettes & 66r Key, Pharmaceutical Jars, and 5 Quire-20 Starred Recipes) with section filters, instant search, real *Beinecke MS 408* thumbnails, inline plant/jar miniatures, `[T1]` Proven Operational English, and `[T3]` Bounded `~1500` Guild Overlay.
-   - Interactive **10-Point Blind vs. Classical Scholarship Concordance** and **18-Phase Detective Timeline**.
+   - Calm editorial overview with full-screen lightbox zoom across all 14 analytical figures.
+   - Interactive **Selected Folio Case Studies** (Herbal, Astronomical Wheels, Bathhouse, Rosettes & 66r Key, Pharmaceutical Jars, and 5 Quire-20 Starred Recipes) with section filters, instant search, real *Beinecke MS 408* thumbnails, inline plant/jar miniatures, Verified Structural Patterns `[T1]`, and Exploratory Apothecary Hypotheses `[T3]`.
+   - Interactive **Prior Scholarship Comparison (10 Topics)** and **18-Phase Verification Log**.
    - 1-click links to every PDF, reader, and blind observatory tool.
 
 2. **Flagship Human-Readable Illustrated Monograph (`20–30` US Letter Pages):**
@@ -3444,8 +3449,8 @@ def build_public_readme_md(conc: dict[str, Any]) -> str:
 3. **205-Page Interactive Open-Book Reader & Live Key-Tester:**
    Open [`atlas/translations.html`](atlas/translations.html) to browse all `205` folios and `324` recipes with one-click Top-300 `~1500` Candidate Glossary Overlay and the live 5-Gate Anti-Pareidolia `"Test Your Own Key"` sandbox.
 
-4. **30-Tab Sealed Blind Scientific Observatory & Blind Technical Monographs:**
-   - [`atlas/index.html`](atlas/index.html) — Complete 30-Tab Offline Codex Observatory (Chamber 1 frozen vault).
+4. **Archival Blind Observatory & Blind Technical Monographs:**
+   - [`atlas/index.html`](atlas/index.html) — Complete Offline Codex Observatory (Chamber 1 frozen vault).
    - [`FINAL_RESEARCH_PAPER_V18.pdf`](FINAL_RESEARCH_PAPER_V18.pdf) — 15-Page Blind Technical Paper.
    - [`MANUSCRIPT_MONOGRAPH.pdf`](MANUSCRIPT_MONOGRAPH.pdf) — 57-Page 18-Chapter Blind Scientific Monograph.
 
